@@ -579,6 +579,46 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1186/s41747-026-00763-6",
+  "doi": "10.1186/s41747-026-00763-6",
+  "title": "The AI implementation gap in trauma radiography: standalone versus discretionary AI-integrated fracture detection",
+  "abstract": "ObjectiveIn emergency trauma care, artificial intelligence (AI) may aid fracture detection on radiographs, potentially reducing radiologists' workload. We evaluated the role of deep learning-based decision-support software in the reporting of trauma cases.Materials and methodsWe retrospectively analyzed 2317 trauma radiographs acquired at a single center: 1,174 images obtained from November 1 to 16, 2023, without access to the AI tool during reporting, and 1,143 images from February 1 to 13, 2024, with discretionary use of the AI output during reporting. The AI software output was compared with final radiology reports, with ground truth established by a musculoskeletal radiologist with 9 years' experience. Accuracy, sensitivity, specificity, positive predictive value (PPV), and negative predictive value (NPV) were calculated at both the fracture and patient levels.ResultsThe dataset included 1,914 patients with 1,188 acute fractures (621 in November, 567 in February). At the fracture level, standalone AI achieved 90.7% accuracy, 87.8% sensitivity, 94.0% specificity, 94.3% PPV, and 87.2% NPV in November, 94.1%, 93.5%, 94.6%, 94.5%, and 93.6% in February, respectively. Non-AI-assisted radiologists reached 92.4%, 89.0%, 96.2%, 96.3%, and 88.7%, AI-assisted radiologists 93.4%, 90.0%, 96.7%, 96.4%, and 90.7%, respectively. At the patient level, AI's overall performance reached up to",
+  "authors": [
+   "Gurabi A",
+   "Hosseini-Begtary SS",
+   "Hegedus P",
+   "Gal AV",
+   "Maurovich-Horvat P",
+   "Marton N"
+  ],
+  "affiliations": [
+   "Department of Diagnostic and Interventional Radiology, Heidelberg University Hospital, Heidelberg, Germany.",
+   "Department of Neuroradiology, Clinic for Medical Imaging, Semmelweis University, Budapest, Hungary.",
+   "Department of Radiology, Clinic for Medical Imaging, Semmelweis University, Budapest, Hungary.",
+   "Department of Radiology, Clinic for Medical Imaging, Semmelweis University, Budapest, Hungary. marton.nikolett@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "European radiology experimental",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s41747-026-00763-6",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 53,
+  "startup_signals": [
+   "algorithm",
+   "software",
+   "patient",
+   "diagnostic",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41378-025-01115-x",
   "doi": "10.1038/s41378-025-01115-x",
   "title": "Optimal inter-electrode distances for maximizing single unit yield per electrode in neural recordings",
@@ -831,6 +871,84 @@
   "startup_score": 50,
   "startup_signals": [
    "electrode",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.lpm.2026.104376",
+  "doi": "10.1016/j.lpm.2026.104376",
+  "title": "Artificial intelligence in skin disease therapeutics: from drug discovery to personalized treatment pathways",
+  "abstract": "Artificial intelligence (AI) comprises computational methods capable of performing tasks associated with human cognition, and includes specialized subfields such as machine learning, deep learning, convolutional neural networks for image analysis, and large language models for text-based workflows. In dermatology, these methods are increasingly used across research and clinical practice, supporting drug discovery, diagnosis, decision-making, and personalized treatment. In drug discovery, AI can accelerate target identification, support in silico compound design, and predict the effectiveness and safety profiles of compounds. It also offers opportunities for drug repurposing, helping identify candidates for conditions with limited treatment options. In clinical practice, AI enhances teledermatology and imaging-based assessment, providing consistent lesion analysis, severity evaluation, and triage support across malignant, inflammatory, and infectious skin diseases. Beyond diagnosis, AI is beginning to play a significant role in supporting therapeutic decision-making. Clinical decision-support systems and multimodal AI tools assist clinicians by organizing information, suggesting management strategies, monitoring disease progression, and helping align treatment choices with current guidelines. AI models can further estimate treatment response, durability, and the likelihood of th",
+  "authors": [
+   "Szondy I",
+   "Martyin K",
+   "Mohos G",
+   "Kiss T",
+   "Szabó K",
+   "Boostani M",
+   "Goldust M",
+   "Grzybowski A",
+   "Bánvölgyi A",
+   "Kiss N"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
+   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA."
+  ],
+  "year": 2026,
+  "journal": "Presse medicale (Paris, France : 1983)",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.lpm.2026.104376",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fmed.2026.1918272",
+  "doi": "10.3389/fmed.2026.1918272",
+  "title": "The road from standardized to personalized medicine: the difficult-to-treat framework as a critical waystation",
+  "abstract": "Standardized care has become the cornerstone of modern medicine. However, many patients remain symptomatic despite following the appropriate guidelines and the application of treatment escalation, and become difficult-to-treat (D2T). The D2T concept can also provide a framework for identifying when standard care is no longer sufficient and when individualized management becomes clinically justified. Rather than reflecting therapeutic failure alone, the D2T state can be a consequence of various reasons, including underlying biological, clinical, psychosocial, or contextual complexity, which draws attention to the importance of multidomain reassessment in these conditions. Combined with emerging artificial intelligence-based trajectory recognition, the D2T framework may support earlier identification of complex patients and more selective implementation of precision strategies. In this way, the D2T concept can be understood as a practical bridge between standardized medicine and individualized care, with a potential relevance as a cross-disciplinary framework.",
+  "authors": [
+   "Gunkl-Tóth L",
+   "Fűr-Kovács C",
+   "Nagy G"
+  ],
+  "affiliations": [
+   "AcademyEX Education Limited Partnership, Auckland, New Zealand.",
+   "Department of Genetics, Cell- and Immunobiology, Semmelweis University, Budapest, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, University of Pécs, Pécs, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fmed.2026.1918272",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "patient",
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
@@ -1168,6 +1286,215 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/healthcare14142103",
+  "doi": "10.3390/healthcare14142103",
+  "title": "Artificial Intelligence and Healthcare Policy: A Bibliometric Analysis of Global Research Trends",
+  "abstract": "Background: Artificial intelligence is increasingly influencing health care and policy, yet the global research landscape linking artificial intelligence and health care policy remains underexplored. This study aimed to map publication trends, major contributors, collaboration networks, citation structures, and emerging themes in this field. Methods: A bibliometric analysis was conducted using the Web of Science Core Collection. The search was performed on 3 May 2026, and covered publications from 2000 to 3 May 2026. The final dataset included 347 peer-reviewed English-language original research and review articles. Biblioshiny, VOSviewer, and CiteSpace were used to analyze publication trends, country and institutional contributions, author and journal productivity, collaboration networks, citation and co-citation structures, keyword patterns, and thematic evolution. Results: Publications increased markedly after 2020 and reached their highest annual output in 2025. The 2026 publication count was lower because data for that year were partial at the time of database retrieval. Researchers from 82 countries and 900 institutions contributed to the field, with the United States leading in output, followed by China, England, Canada, and India. Harvard Medical School was the most productive institution, whereas Harvard University had the highest institutional centrality. Frontiers in",
+  "authors": [
+   "Rashidian P",
+   "Heidarzad-Pahlaviani F",
+   "Moghimnejadhosseini S",
+   "Chellapuram N",
+   "Somu KP",
+   "Reddy Adla Jala S",
+   "Jeanty H",
+   "Sahu S",
+   "Mahapatro A",
+   "Talebzadeh M",
+   "Khosousi MJ",
+   "Amouzadeh-Lichahi M",
+   "Amini-Salehi E",
+   "Fatehi Hassanabad A"
+  ],
+  "affiliations": [
+   "Centinela Hospital Medical Center, 555 E Hardy St, Inglewood, CA 90301, USA.",
+   "Cooper University Hospital, Cooper Plaza, Camden, NJ 08103, USA.",
+   "Division of Cardiac Surgery, Department of Surgery, Columbia University Irving Medical Center, New York, NY 10032, USA.",
+   "Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Healthcare (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/healthcare14142103",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "speech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/bib/bbag484",
+  "doi": "10.1093/bib/bbag484",
+  "title": "Machine learning-based prediction of cross-immunity",
+  "abstract": "Cross-immunity, defined as the ability of T-cells to recognize multiple antigen peptide-major histocompatibility complexes, is a fundamental feature of adaptive immunity. However, the prediction of different peptide epitopes that can be recognized by the same T-cell receptor remains challenging. Currently, artificial intelligent (AI)-based machine learning (ML) methods can be successfully used for pattern recognition in epitope molecular space by detecting the functional similarity between peptide sequences. In this study, using literature-based experimental data, we examined ML-based binary classification models trained on small datasets to predict the activity of nine-amino-acid-long peptides. Our results suggest that the consensus function of well-established similarity matrix-based representations and structural-based descriptors of epitopes yields better performance because representation-specific noises are reduced and individual model weaknesses are partially compensated. We also sought to determine the extent to which the predictive power of the applied AIs procedure depended on the physicochemical content of the descriptor set during the training process. In addition, challenging the models, we applied them to an independent experimental dataset to examine the effects of diverse laboratory conditions on a regulated biological measurement. In summary, applying a consens",
+  "authors": [
+   "Resch VE",
+   "Tóth L",
+   "Rácz A",
+   "Virok D",
+   "Paragi G"
+  ],
+  "affiliations": [
+   "Department of Medical Microbiology, Albert Szent-Györgyi Health Center and Albert Szent-Györgyi Medical School, University of Szeged, Semmelweis Str. 6, H-6725 Szeged, Hungary.",
+   "Department of Medicinal Chemistry, University of Szeged, Dóm tér 8, H-6720 Szeged, Hungary.",
+   "Department of Theoretical Physics, University of Szeged, Tisza L. krt. 84-86, H-7625 Pécs, Hungary.",
+   "Institute of Informatics, University of Szeged, Árpád tér 2, 6720 Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Briefings in bioinformatics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/bib/bbag484",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fpain.2026.1857591",
+  "doi": "10.3389/fpain.2026.1857591",
+  "title": "Electrophysiological biomarkers for foundational signal markers in chronic pancreatitis using machine learning models",
+  "abstract": "BackgroundMost patients with chronic pancreatitis (CP) experience abdominal pain, but the pathophysiology differs. We aimed to investigate whether using only electroencephalography (EEG) and electrocardiography (ECG) could be used to identify distinct differences between healthy controls and people with CP with and without pain.MethodsThis study utilised cross-sectional data from a multicentre research project, including healthy controls (n = 35) and patients with CP (n = 124), with (n = 94) and without (n = 30) pain. EEG and ECG recordings were analysed while resting and in experimental pain states. Analysis was performed using the machine learning models: decision tree classifier, random forest classifier, logistic regression, and support vector machine. The features used in the machine learning models were statistical-, entropy-, and fractal-feature extraction.ResultsClassifying differences between all CP patients and controls yielded 78% F1-score (both EEG and ECG) using a support vector machine. Classifying differences between CP patients with and without pain was less precise, with a maximum 63% F1-score (both EEG and ECG) using a support vector machine. Overall, EEG and ECG improved classifications by up to 10 percentage points. Adding the cold pressor (tonic pain) condition did not reliably change the separation between patients with and without pain, which remained nea",
+  "authors": [
+   "Nedergaard RB",
+   "Niazi IK",
+   "Rojas F",
+   "Ghani U",
+   "Dugic A",
+   "Phillips AE",
+   "Faghih M",
+   "Unnisa M",
+   "Hagn-Meincke R",
+   "Hajnády Z",
+   "Yadav D",
+   "de-Madaria E",
+   "Hegyi P",
+   "Garg P",
+   "Talukdar R",
+   "Olesen SS",
+   "Farheen S",
+   "Jagannath S",
+   "Singh V",
+   "Drewes AM"
+  ],
+  "affiliations": [
+   "Center for Pancreatic Diseases and Mech-Sense, Department of Gastroenterology and Hepatology, Aalborg University Hospital, Aalborg, Denmark.",
+   "Department of Gastroenterology, All-India Institute of Medical Science, New Delhi, India.",
+   "Department of Gastroenterology, Asian Institute of Gastroenterology, Hyderabad, India.",
+   "Department of Gastroenterology, Hospital General Universitario Dr. Balmis, Alicante, Spain."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in pain research (Lausanne, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fpain.2026.1857591",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author"
+ },
+ {
+  "id": "10.1016/j.euroneuro.2026.113904",
+  "doi": "10.1016/j.euroneuro.2026.113904",
+  "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
+  "abstract": "Major depressive disorder (MDD) is a highly heterogeneous condition, yet current diagnostic systems inadequately capture its complexity, leaving precision psychiatry an unmet goal. We previously identified seven MDD-related clusters derived from temporal trajectories of co-occurring conditions across the lifespan using machine learning approaches. Here, we investigated their clinical and cognitive characteristics to define candidate depression subtypes based on cluster-associated phenotypic profiles. Using the UK Biobank dataset, we examined associations between posterior log-odds of cluster membership and a broad range of sociodemographic, clinical, lifestyle, and cognitive phenotypes. Linear regression models were fitted with age and sex as a priori covariates and individual phenotypes as predictors. Bonferroni correction was applied for multiple testing across 336 models. Three broad cluster-associated symptom-based depression phenotypic profiles emerged: a typical-feature depression-profile (Clusters 1-4), an atypical-feature depression profile (Clusters 5 and 7), and an anhedonia-associated depression profile with global cognitive impairment (Cluster 6). Fatigue emerged as a key discriminating feature separating the typical-feature profile from both atypical-feature and anhedonia-predominant profiles. Within the atypical-feature clusters, Cluster 5 was associated with risk",
+  "authors": [
+   "Krause S",
+   "Gonda X",
+   "Torok D",
+   "Eszlari N",
+   "Nagy T",
+   "Kuokkanen M",
+   "Gezsi A",
+   "Antal P",
+   "Juhasz G"
+  ],
+  "affiliations": [
+   "Department of Artificial Intelligence and Systems Engineering, Budapest University of Technology and Economics, Budapest, Hungary. Magyar tudósok körútja 2., Budapest, 1117 Hungary.",
+   "Department of Pharmacodynamics, Faculty of Pharmaceutical Sciences, Semmelweis University, Budapest, Hungary. Nagyvárad tér 4., Budapest, 1089 Hungary; Center of Pharmacology and Drug Research & Development, Semmelweis University, Budapest, Hungary. Nagyvárad tér 4., Budapest, 1089 Hungary; NAP4.0-SE Neuropsychopharmacology Research Group, Hungarian Brain Research Program, Semmelweis University, Budapest, Hungary. Nagyvárad tér 4, Budapest, 1089, Hungary.",
+   "Department of Pharmacodynamics, Faculty of Pharmaceutical Sciences, Semmelweis University, Budapest, Hungary. Nagyvárad tér 4., Budapest, 1089 Hungary; Center of Pharmacology and Drug Research & Development, Semmelweis University, Budapest, Hungary. Nagyvárad tér 4., Budapest, 1089 Hungary; NAP4.0-SE Neuropsychopharmacology Research Group, Hungarian Brain Research Program, Semmelweis University, Budapest, Hungary. Nagyvárad tér 4, Budapest, 1089, Hungary; Department of Psychiatry and Psychotherapy, Semmelweis University, Budapest, Hungary. Balassa utca 6., Budapest, 1083 Hungary; Department of Clinical Psychology, Department of Psychiatry and Psychotherapy, Semmelweis University, Budapest, Hungary. Üllői út 25., Budapest, 1091 Hungary. Electronic address: gonda.xenia@semmelweis.hu.",
+   "Research Program for Clinical and Molecular Metabolism, Faculty of Medicine, University of Helsinki, Finland. Haartmaninkatu 8, 00290 Helsinki, Finland."
+  ],
+  "year": 2026,
+  "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.euroneuro.2026.113904",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "diagnostic",
+   "framework",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/microorganisms14102148",
+  "doi": "10.3390/microorganisms14102148",
+  "title": "Validation, Calibration and Transparency, More than Accuracy: An Appraisal of Artificial Intelligence Against Antimicrobial Resistance and a Sustainable, Testable Diagnostic Architecture",
+  "abstract": "Artificial intelligence is widely proposed against antimicrobial resistance, but how much of that literature could support clinical deployment is unclear. We searched PubMed (2016-2026) across four domains, retrieving all 2446 records. Of 725 eligible studies, 80 were appraised at full text against the artificial-intelligence appraisal extensions (PROBAST+AI, TRIPOD+AI). Selection favoured externally validated work, so the validation figures are upper bounds. Output grew from 10 studies in 2016 to 142 in 2025; within the appraised set there was no evidence that genuinely external evaluation became more likely (odds ratio 1.08/year, 95% CI 0.89-1.34). Of the 80, 45% were externally validated, 24% released a model a reader could apply, 23% assessed calibration, 16% justified a sample size, and five compared performances across patient characteristics against eight across sites; 8.8% called a random split external validation. Risk of bias was low in 16, unclear in 55 and high in nine, and none of the 18 deep-learning studies reported calibration (95% CI 0-17.6%, a loose bound on 18). We derive the design constraints these impose on a culture-independent diagnostic platform, a projection with no performance data. Validation, calibration and transparency limit this field more than accuracy does: discrimination was reported in every study appraised.",
+  "authors": [
+   "Gulyás-Oldal V",
+   "Gálóczi I",
+   "Paschali E",
+   "Sallai D",
+   "Dézsi C",
+   "Mészáros PT",
+   "Virok D",
+   "Várbíró S",
+   "Nagy S",
+   "Szili K"
+  ],
+  "affiliations": [
+   "Department of Clinical Microbiology, Faculty of Medicine, University of Szeged, Semmelweis utca 1, 6725 Szeged, Hungary.",
+   "Department of Obstetrics and Gynecology, Faculty of Health and Sport Science, Széchenyi István University, Egyetem tér 1, 9026 Győr, Hungary.",
+   "Department of Obstetrics and Gynecology, Faculty of Medicine, University of Szeged, Semmelweis utca 1, 6725 Szeged, Hungary.",
+   "Doctoral School of Regional Sciences and Business Administration, Széchenyi István University, Egyetem tér 1, 9026 Győr, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Microorganisms",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3390/microorganisms14102148",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "platform",
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -1581,6 +1908,45 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1177/23800844251403962",
+  "doi": "10.1177/23800844251403962",
+  "title": "Artificial Intelligence Helps Diagnose Oral Potentially Malignant Disorders: A Systematic Review and Meta-Analysis",
+  "abstract": "IntroductionOral potentially malignant disorders (OPMDs) can lead to oral cancer, which is one of the most common cancers worldwide. Prevention is crucial in the avoidance of malignant transformations of OPMDs. Artificial intelligence (AI) provides a new and noninvasive tool for analyzing medical data, such as patient data, radiologic images, and clinical photographs. These AI-based tools can help in the decision-making process. However, histological examination is still the gold standard for diagnosing OPMDs.ObjectivesThis systematic review and meta-analysis aimed to investigate the diagnostic accuracy of artificial intelligence on intraoral photographs of patients with OPMDs.MethodsA systematic search was conducted on 5 major databases (MEDLINE, Embase, Cochrane Library, Scopus, and Web of Science) on November 10, 2023. Included studies compared AI methods to histology examination as the reference. A quantitative analysis was carried out to assess sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), diagnostic odds ratio (DOR), positive likelihood ratio (LR+), and negative likelihood ratio (LR-) calculated with 95% confidence intervals (CIs).ResultsSix eligible articles were included, with 898 images out of 4,046 tested using AI-based architectures. Five studies investigated at least 2 AI models. The overall sensitivity, specificity, DOR",
+  "authors": [
+   "Horvath D",
+   "Fekete A",
+   "Martinekova P",
+   "Kiss-Dala S",
+   "Abram E",
+   "Marton K",
+   "Zsembery A",
+   "Hegyi P",
+   "Brody A"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Oral Biology, Faculty of Dentistry, Semmelweis University, Budapest, Hungary.",
+   "Department of Oral Diagnostics, Semmelweis University, Budapest, Hungary.",
+   "Department of Preclinical Dentistry, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "JDR clinical and translational research",
+  "cited_by": 5,
+  "url": "https://doi.org/10.1177/23800844251403962",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 39,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1212/cpj.0000000000200589",
   "doi": "10.1212/cpj.0000000000200589",
   "title": "Epilepsy and Alzheimer Disease: Epidemiologic, Clinical, Molecular, and Neuropathologic Convergences and Divergences",
@@ -1613,6 +1979,265 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/diagnostics16213681",
+  "doi": "10.3390/diagnostics16213681",
+  "title": "Advancements in Artificial Intelligence for Dentomaxillofacial Radiology-2nd Edition: From Proof of Concept to Generalizable and Clinically Trustworthy AI",
+  "abstract": "Only a few years ago, the central question in artificial intelligence (AI) for dentomaxillofacial radiology was whether algorithms could match human experts at narrowly defined diagnostic tasks [...].",
+  "authors": [
+   "Orhan K",
+   "Costa ALF",
+   "de Castro Lopes SLP"
+  ],
+  "affiliations": [
+   "Department of Dentomaxillofacial Radiology, Faculty of Dentistry, Ankara University, Ankara 06560, Turkey.",
+   "Department of Diagnosis and Surgery, São José dos Campos School of Dentistry, São Paulo State University (UNESP), São José dos Campos 12245-000, SP, Brazil.",
+   "Department of Oral Diagnostics, Faculty of Dentistry, Semmelweis University, 1088 Budapest, Hungary.",
+   "Medical Design Application and Research Center (MEDITAM), Ankara University, Ankara 06000, Turkey."
+  ],
+  "year": 2026,
+  "journal": "Diagnostics (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/diagnostics16213681",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "algorithm",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/bib/bbag463",
+  "doi": "10.1093/bib/bbag463",
+  "title": "Contrastive learning of adverse events to provide effective and interpretable vector representations for machine-assisted pharmacovigilance",
+  "abstract": "Post-marketing surveillance is crucial for drug safety, yet the tools of pharmacovigilance rely solely on text-based data that may limit contemporary machine learning methodologies in the support of decision-making. With the recent surge of employing large language models (LLMs) for text-based tasks, there also arises an unmet need for a different approach which is not grounded in the linguistic patterns of unfiltered natural text, like LLMs, but rather based on real-world drug safety data. Here, we adapt contrastive learning algorithms to generate adverse event vector representations from spontaneous adverse event reports to serve as machine-readable (i.e. numerical) resources for downstream pharmacovigilance applications, such as drug-event association prediction for signal detection or causality assessment. We present comprehensive interpretability analyses of the resulting representations through density-based clustering, semantic evaluation, and comparison of multivariate dispersions, revealing patterns that reflect both functional and causal relations of the adverse events while also capturing drug-safety-related information better than existing medical terminologies and encoder-only LLMs. Furthermore, we demonstrate the applicability of our representations as input features in our downstream classifier model, outperforming the reporting odds ratio method, commonly used b",
+  "authors": [
+   "Balogh OM",
+   "Pétervári M",
+   "Csernák ÁM",
+   "Puhl E",
+   "Horváth A",
+   "Ferdinandy P",
+   "Ágg B"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Üllői út 26., Üllői út 26., H-1085 Budapest, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Semmelweis University, Üllői út 26., Üllői út 26., H-1085 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/A., H-1083 Budapest, Hungary.",
+   "HUN-REN-SU System Pharmacology Research Group, Department of Pharmacology and Pharmacotherapy, Semmelweis University, Üllői út 26., H-1089 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Briefings in bioinformatics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/bib/bbag463",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcm15062447",
+  "doi": "10.3390/jcm15062447",
+  "title": "Artificial Intelligence in the Diagnosis of Odontogenous Cysts and Ameloblastomas-A Systematic Review and Meta-Analysis",
+  "abstract": "Background/Objectives: Odontogenic cysts and ameloblastomas (AB) are mostly asymptomatic, often discovered later due to severe symptoms, and only histopathological examination provides definitive diagnosis. AI-assisted diagnostics offer a fast, noninvasive, painless diagnostic tool. To our knowledge, this is the first meta-analysis aiming to evaluate the classification, detection, and segmentation performance of artificial intelligence (AI) for odontogenic cysts and ABs as distinct entities and to determine if it can achieve clinically acceptable accuracy. Methods: Our systematic search was conducted on 11 January 2026, in Medline, EMBASE, and Cochrane Central Register of Controlled Trials without restrictions or filters. Studies comparing AI diagnostics with histopathological diagnostics for odontogenic cysts and ABs were included. Diagnostic parameters, including sensitivity, specificity, and accuracy, were extracted and analyzed; additionally, diagnostic odds ratios were calculated. Risk of bias was assessed using the Quality Assessment of Diagnostic Accuracy Studies (QUADAS-2) tool. Recommendations of the GRADE workgroup were followed to determine the certainty of evidence. Results: Thirteen articles were found eligible, of which seven were included in our meta-analysis. The group with the highest sensitivity (Se) was the \"no lesion\" (N) group (0.9726, 95% CI 0.9284-1; I2 =",
+  "authors": [
+   "Takács A",
+   "Tábi D",
+   "Cavalcante BGN",
+   "Szabó B",
+   "Wenning AS",
+   "Gerber G",
+   "Hermann P",
+   "Varga G",
+   "Hegyi P",
+   "Kivovics M"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross u. 22., 1085 Budapest, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó u. 58., 1094 Budapest, Hungary.",
+   "Department of Oral Biology, Semmelweis University, Nagyvárad tér 4., 1089 Budapest, Hungary.",
+   "Department of Prosthodontics, Semmelweis University, Szentkirályi u. 47., 1088 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcm15062447",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ctarc.2025.101086",
+  "doi": "10.1016/j.ctarc.2025.101086",
+  "title": "Contemporary insights into head and neck cancers: Epidemiology, molecular biology, diagnosis, and therapeutic advances",
+  "abstract": "Head and Neck Cancers (HNCs) continue to pose significant challenges in oncology due to their complex heterogeneity and the persistent limitations of current therapeutic strategies, underscoring the critical need for contemporary, insightful reviews. This comprehensive review synthesizes recent advancements in HNC research, encompassing epidemiology, molecular biology, diagnosis, and therapeutic interventions, with a particular emphasis on the transformative impact of emerging concepts. Key innovations highlighted include the integration of multi-omics data for developing personalized treatment strategies and the pivotal role of artificial intelligence and machine learning in refining diagnostic accuracy and optimizing therapeutic planning. Furthermore, the review explores novel therapeutic modalities beyond conventional approaches, such as advanced immunotherapies and sophisticated strategies targeting the tumor microenvironment. It also emphasizes the potential of liquid biopsies for non-invasive early detection and precise minimal residual disease monitoring, alongside critical innovations in prophylaxis and early detection methods. Collectively, these advancements hold substantial promise for profoundly improving the diagnosis, treatment, and ultimately, the clinical outcomes for patients afflicted with HNCs.",
+  "authors": [
+   "Singh A"
+  ],
+  "affiliations": [
+   "Semmelweis University, Doctoral School, Budapest, Hungary. Electronic address: ankit.singh@stud.semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Cancer treatment and research communications",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ctarc.2025.101086",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s40635-026-00934-0",
+  "doi": "10.1186/s40635-026-00934-0",
+  "title": "Machine learning models predicting extubation success in mechanically ventilated patients: a systematic review and meta-analysis",
+  "abstract": "BackgroundOptimal timing of extubation in mechanically ventilated patients remains a major challenge in intensive care. Machine learning (ML) models have been increasingly proposed to support clinical decision-making, yet their predictive performance and readiness for clinical application in extubation outcomes remain uncertain. This study aimed to evaluate the predictive performance and clinical readiness of ML models for predicting extubation success.MethodsA systematic search was performed in PubMed, Embase and CENTRAL up to November 5, 2024. Studies including mechanically ventilated critically ill adult patients undergoing planned extubation were eligible. The index test was any ML model predicting extubation outcome. Models reporting an area under the receiver operating characteristic curve (AUC) were meta-analyzed, and subgroup analyses were conducted. Risk of bias was assessed using a modified version of the Quality Assessment of Diagnostic Accuracy Studies-Comparative (QUADAS-C) tool, adapted for ML-based prediction studies.ResultsTwenty-six studies were included in the systematic review, and 47 ML models from 14 studies (n = 34,322 patients) were eligible for meta-analysis. Reported AUC values across predictive models ranged from 0.59 to 0.98. Pooled AUCs by model type were 0.88 (95% CI: 0.78-0.94) for classical ML models and 0.85 (95% CI: 0.68-0.94) for deep learning ",
+  "authors": [
+   "Bakos P",
+   "Szabó B",
+   "Laczkó D",
+   "Turan C",
+   "Galin S",
+   "Hegyi P",
+   "Zubek L",
+   "Lovas A",
+   "Molnár Z"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. ifjbakospeti@gmail.com.",
+   "Department of Anesthesiology and Intensive Therapy, Csolnoky Ferenc Hospital, Veszprém, Hungary. ifjbakospeti@gmail.com.",
+   "Department of Anesthesiology and Intensive Therapy, Faculty of Medicine, Poznan University of Medical Sciences, Poznan, Poland."
+  ],
+  "year": 2026,
+  "journal": "Intensive care medicine experimental",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s40635-026-00934-0",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41597-026-07873-1",
+  "doi": "10.1038/s41597-026-07873-1",
+  "title": "Imaging and hyperspectral data from colorectal cancer tissue samples for multimodal machine learning models",
+  "abstract": "Colorectal cancer is one of the most common and deadly cancer types worldwide, with diagnosis and treatment outcomes heavily relying on histopathological assessment. While Whole Slide Images remain the gold standard for tissue data evaluation, techniques such as Fourier transform infrared spectroscopy may offer complementary molecular insights that are not visible through conventional staining. We present a multimodal dataset combining data recorded, using the two techniques, from 9 human colorectal cancer tissue microarrays containing 30-48 circular tissue cores extracted from 130 patients. The dataset includes Whole Slide Images of the whole tissue microarrays and individual mid-infrared spectroscopic measurements of the tissue cores, as well as RGB images of the measurement areas. The tissue cores consist of normal colon tissue, colorectal adenocarcinoma and colorectal liver metastasis tissue samples. Metadata files containing tissue core IDs and cancer labels were provided for convenient cross-modal matching as well as matching to patient IDs. Image quality and atmospheric effects influencing the infrared measurements were also evaluated and showcased in the article.",
+  "authors": [
+   "Borkovits B",
+   "Kontsek E",
+   "Pesti A",
+   "Antóny C",
+   "Gergely S",
+   "Slezsák J",
+   "Salgó A",
+   "Medgyes B",
+   "Csabai I",
+   "Kiss A",
+   "Pollner P"
+  ],
+  "affiliations": [
+   "Anatomy and Innovation Center for Education and Research, Semmelweis University, Budapest, Hungary. kontsek.endre@semmelweis.hu.",
+   "Data-Driven Health Division of National Laboratory for Health Security, Health Services Management Training Centre, Semmelweis University, Budapest, Hungary.",
+   "Department of Applied Biotechnology and Food Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biological Physics, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Scientific data",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41597-026-07873-1",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "patient",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.jelectrocard.2026.154194",
+  "doi": "10.1016/j.jelectrocard.2026.154194",
+  "title": "Malignant arrhythmia risk assessment based on lead-I mobile ECG measurements using machine learning",
+  "abstract": "This paper presents an algorithm capable of estimating malignant arrhythmia risk based on a short lead-I ECG record. We chose the mean and relative standard deviation of beat-to-beat QRST integrals as feature parameters. The algorithm was trained on a learning set consisting of three subgroups: 55 healthy subjects, 48 patients without malignant arrhythmia history, and 48 malignant arrhythmia patients. These subgroups represented the normal, moderate, and high risk, respectively. The 3 nearest neighbors (3-NN), and the 1-D and 2-D Bayesian classifiers were used as supervised machine-learning techniques. The test set contained ECG signals of 63 healthy subjects and 52 patients with confirmed malignant arrhythmia records. We obtained the best classification results with the 2-D Bayesian classifier, which produced a decision efficiency of 87.30% and 94.23% for the normal and malignant arrhythmia cases, respectively. Slightly lower results were achieved by the 3-NN method (80.95%, 94.23%) and the 1-D Bayesian classifier (77.78%, 94.23%). Considering the QTc parameter instead of the QRST integral produced a relatively low decision efficiency in the malignant arrhythmia case (84.62%). The proposed method performs best with the 2-D Bayesian method, while it is still efficient with the 3-NN classifier. According to our current knowledge, our algorithm is the first one which only require",
+  "authors": [
+   "Tuboly G",
+   "Kiss O",
+   "Babity M",
+   "Zámodics M",
+   "Merkely B",
+   "Kozmann G",
+   "Issa MF"
+  ],
+  "affiliations": [
+   "Department of Electrical Engineering and Information Systems, University of Pannonia, Egyetem u. 10, 8200 Veszprém, Hungary.",
+   "Department of Electrical Engineering and Information Systems, University of Pannonia, Egyetem u. 10, 8200 Veszprém, Hungary. Electronic address: tuboly.gergely@mik.uni-pannon.hu.",
+   "Department of Electrical Engineering and Information Systems, University of Pannonia, Egyetem u. 10, 8200 Veszprém, Hungary; Department of Scientific Computing, Faculty of Computers and Artificial Intelligence, Benha University, Benha 13511, Egypt. Electronic address: mohamed.issa@fci.bu.edu.eg.",
+   "Heart and Vascular Center, Semmelweis University, Városmajor u. 68, 1122 Budapest, Hungary. Electronic address: babity.mate@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Journal of electrocardiology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.jelectrocard.2026.154194",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -3193,6 +3818,112 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1556/650.2026.33668",
+  "doi": "10.1556/650.2026.33668",
+  "title": "[Teaching resuscitation in different settings and situations]",
+  "abstract": "The 2025 guidelines of the European Resuscitation Council (ERC) include a dedicated chapter on resuscitation education, emphasizing its key role in improving survival outcomes. The aim of this review is to summarize the educational recommendations of the guidelines, with particular focus on their applicability in Hungary. The guidelines highlight the importance of target group-specific training for both laypersons and healthcare professionals, as well as the integration of modern educational strategies such as blended learning, simulation-based training, gamification, and technology-enhanced learning. Structured feedback and debriefing, the development of non-technical skills, and the importance of instructor training are also emphasized. Key updates in the 2025 guidelines include tailored education for specific populations, training approaches adapted to low-resource settings, and the increasing role of digital technologies and artificial intelligence. Simulation remains a cornerstone of resuscitation education, particularly for improving teamwork and human factors. In Hungary, resuscitation education has significantly developed in recent years, especially in school-based training and community programs. However, challenges remain regarding standardization, unequal resource distribution, and long-term sustainability. The adaptation of ERC recommendations provides an opportunit",
+  "authors": [
+   "Bánfai-Csonka H",
+   "Betlehem J",
+   "Bánfai B",
+   "Fritúz G",
+   "Hauser B",
+   "Kovács E"
+  ],
+  "affiliations": [
+   "1 Pécsi Tudományegyetem, Egészségtudományi Kar, Sürgősségi, Egészségpedagógiai és Ápolástudományi Intézet Pécs, Vörösmarty u. 4., 7621 Magyarország.",
+   "2 Magyar Resuscitatiós Társaság Budapest Magyarország.",
+   "3 Semmelweis Egyetem, Általános Orvostudományi Kar, Aneszteziológiai és Intenzív Terápiás Tanszék, Klinikai Szimulációs Tanszéki Csoport Budapest Magyarország.",
+   "4 Semmelweis Egyetem, Általános Orvostudományi Kar, Aneszteziológiai és Perioperatív Betegellátó Intézet Budapest Magyarország."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/650.2026.33668",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/sports14100431",
+  "doi": "10.3390/sports14100431",
+  "title": "Machine Learning-Based Estimation of Sports Performance in Elite Athletes",
+  "abstract": "Achievements and endurance represent distinct aspects of sports performance, influenced by different underlying factors. However, these determinants are not well characterized. To address this gap between achievements and endurance, we evaluated machine learning models to estimate the competition results-based Achievement Score and the absolute cardiorespiratory capacity-based Endurance Score in elite athletes. We analyzed these models using SHapley Additive exPlanations to identify the most influential determinants of each performance component. Altogether, 688 healthy, asymptomatic elite athletes (19.7 ± 6.9 years; males: 75%) with 1194 sports cardiology screening exams were included in our machine learning-based analysis. In a hold-out test set of randomly selected 100 athletes (21.5 ± 9.2 years, males 67%), the best-performing models predicted Achievement Score and Endurance Score with the coefficients of determination values of 0.29 (95% bootstrap CI (0.00, 0.48)) and 0.69 (95% bootstrap CI (0.56, 0.79)), respectively. For Achievement Score, the strongest determinants were training years, weekly training hours, and age. In contrast, Endurance Score was primarily driven by skeletal muscle mass, weight, and peak heart rate. These findings suggest that achievements are predominantly related to training history and experience, whereas endurance is more closely associated with ",
+  "authors": [
+   "Takács T",
+   "Bohus G",
+   "Tokodi M",
+   "Csulak E",
+   "Kovács A",
+   "Szijártó Á",
+   "Szabó K",
+   "Bátai L",
+   "Tősér Z",
+   "Vágó H",
+   "Szabó LE",
+   "Becker D",
+   "Merkely B",
+   "Sydó N"
+  ],
+  "affiliations": [
+   "Argus Cognitive, Inc., Lebanon, NH 03766-1441, USA.",
+   "Department of Cardiology, Petz Aladár University Teaching Hospital, 9024 Győr, Hungary.",
+   "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
+   "Heart and Vascular Center, Semmelweis University, 1122 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/sports14100431",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1021/acs.jcim.5c02931",
+  "doi": "10.1021/acs.jcim.5c02931",
+  "title": "A Comparative Study of QSPR Methods on a Unique Multitask PAMPA Data Set",
+  "abstract": "We present a unique, multitask data set comprising 143 drug and drug candidate molecules, each evaluated on in vitro parallel artificial membrane permeability assays (PAMPA) using six different model membranes. Using this resource, we systematically assessed the effectiveness of various molecular descriptors and regression models in predicting passive membrane permeability. The studied models range from simple linear regression to a modern pretrained transformer architecture. Particular attention is given to the trade-off between predictive performance and model interpretability, highlighting the challenges introduced by machine learning approaches. To our knowledge, this is the most comprehensive study of simultaneous modeling of multiple organ-specific PAMPA membranes to date, offering novel insights into membrane-specific permeability profiles. We found that expert-designed physicochemical property descriptors are more fitting for a limited sample size permeability study than deep learning-based representations.",
+  "authors": [
+   "Formanek A",
+   "Vincze A",
+   "Bicsak R",
+   "Balogh GT",
+   "Moreau Y",
+   "Arany Á"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllöi Str. 26, H-1085 Budapest, Hungary.",
+   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Müegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Electrical Engineering (ESAT), STADIUS Center for Dynamical Systems, Signal Processing and Data Analytics, KU Leuven, 3001 Leuven, Belgium."
+  ],
+  "year": 2026,
+  "journal": "Journal of chemical information and modeling",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acs.jcim.5c02931",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "drug-discovery"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41434-025-00567-0",
   "doi": "10.1038/s41434-025-00567-0",
   "title": "Overcoming matrix effects in AAV neutralization assays with a constant serum concentration approach",
@@ -3419,6 +4150,43 @@
    "clinical trial"
   ],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/pore.2026.1612448",
+  "doi": "10.3389/pore.2026.1612448",
+  "title": "SPOCK1 overexpression suggests poor prognosis in head and neck squamous cell carcinomas",
+  "abstract": "Head and neck squamous cell carcinomas (HNSCCs) are mostly associated with smoking, alcohol intake, and/or human papillomavirus HPV16 and/or HPV18 infection. However, most tumors are diagnosed at an advanced stage. In the search for biomarkers of HNSCC, we studied the prognostic role of SPOCK1, a heparan sulfate proteoglycan. In HNSCC, SPOCK1 expression was tested both at in silico mRNA level using the Kaplan-Meier Plotter and at in situ protein level after SPOCK1 immunohistochemistry after whole slide digitalization. Protein expression results were analyzed using H-Scores, both by eye-control testing and with a machine-learning-based automated image analysis tool, DensitoQuant. SPOCK1 mRNA expression was found to be significantly higher in oral carcinomas than in the normal oral mucosa (log-rank p = 5.76e-06). Elevated SPOCK1 mRNA expression was consistently associated with a strongly reduced overall survival (OS; HR = 1.57 (1.2-2.06); log-rank p = 0.001) in HNSCC. This was particularly true for tumors with high (log-rank p = 0.00085) vs. low (log-rank p = 0.55) neoantigen (NeoAG) levels, at median antigen level stratification. Both the Cox-regression analysis and the log-rank test revealed elevated SPOCK1 protein levels in association with significantly reduced OS in our 97 HNSCC patients (both p = 0.002), which was supported by automated image analysis testing (p = 0.008 and",
+  "authors": [
+   "Jakob NP",
+   "Majoros M",
+   "Uri I",
+   "Szakadati H",
+   "Birtalan E",
+   "Baghy K",
+   "Kelemen Z",
+   "Tamas L",
+   "Danos K",
+   "Krenacs T"
+  ],
+  "affiliations": [
+   "Department of Oro-Maxillofacial Surgery and Stomatology, Faculty of Dentistry, Semmelweis University, Budapest, Hungary.",
+   "Department of Otorhinolaryngology, Head and Neck Surgery, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Pathology oncology research : POR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/pore.2026.1612448",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -3733,6 +4501,31 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fdgth.2026.1754061",
+  "doi": "10.3389/fdgth.2026.1754061",
+  "title": "The repaired man or the man with extras: medical human-cyborgs",
+  "abstract": "",
+  "authors": [
+   "Speer G"
+  ],
+  "affiliations": [
+   "Private Practitioner, Budapest, Hungary.",
+   "Semmelweis University Doctoral College, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in digital health",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fdgth.2026.1754061",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
   "budapest_link": "strong"
  },
  {
@@ -4939,6 +5732,35 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "PMC12438440",
+  "doi": null,
+  "title": "Innovation in Suicidology: Artificial Intelligence-Based Risk Assessment",
+  "abstract": "",
+  "authors": [
+   "Szeifert N",
+   "Gonda X",
+   "Kerepesi C"
+  ],
+  "affiliations": [
+   "Department of Psychiatry and Psychotherapy",
+   "Department of Sports Medicine, Semmelweis University",
+   "Doctoral School of Psychology, ELTE Eotvos Lorand University",
+   "Institute for Computer Science and Control (SZTAKI) , Hungarian Research Network (HUN-REN), Budapest,"
+  ],
+  "year": 2025,
+  "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
+  "cited_by": 0,
+  "url": "https://europepmc.org/article/MED/PMC12438440",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
