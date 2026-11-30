@@ -1001,6 +1001,38 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/s26113528",
+  "doi": "10.3390/s26113528",
+  "title": "Multimodal Sensor Fusion in Autonomous Vehicles: Technologies, Architectures, and Open Challenges",
+  "abstract": "The rapid progress of sensing technologies, artificial intelligence, and embedded computing has significantly accelerated the development of autonomous vehicles. Among the core challenges of higher-level driving automation, reliable environmental perception remains one of the most critical. This review presents a systematic PRISMA-based analysis of multimodal sensor technologies and fusion architectures applied in autonomous driving, based on 66 peer-reviewed studies published between 2014 and 2025. The study examines the operational characteristics, advantages, and limitations of major sensing modalities, including cameras, LiDAR, radar, ultrasonic sensors, and GNSS/IMU-based localization systems. Particular attention is given to multimodal fusion strategies, covering early, mid-level, high-level, and transformer-based architectures that combine complementary sensor information to improve perception robustness and decision reliability. The review further synthesizes current evidence on performance under adverse environmental conditions, benchmark validation practices, real-time computational constraints, and the growing role of functional safety frameworks such as ISO 26262 and SOTIF. Emerging research directions, including 4D radar, self-supervised long-range fusion, foundation models, and cooperative V2X perception, are also discussed. The findings indicate that multimodal s",
+  "authors": [
+   "Viktor P",
+   "Kiss G"
+  ],
+  "affiliations": [
+   "Department of Computer Science, J. Selye University, 945 01 Komarno, Slovakia.",
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26113528",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 48,
+  "startup_signals": [
+   "sensor",
+   "software",
+   "real-time",
+   "framework"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.64898/2026.10.04.755411",
   "doi": "10.64898/2026.10.04.755411",
   "title": "Thermoplastic polyurethane as a base material for soft, high-density neural interfaces",
@@ -1447,6 +1479,35 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s42977-026-00322-5",
+  "doi": "10.1007/s42977-026-00322-5",
+  "title": "Listening forward: emerging roles of bioacoustics in ecology, evolution, and conservation",
+  "abstract": "Bioacoustics is increasingly shifting from a mostly descriptive pursuit to one that can anticipate ecological change. Recent innovations-from autonomous recording units and edge-computing sensors to speech-inspired feature extraction and machine-learning techniques like transfer learning, unsupervised discovery, and explainable AI-are transforming the study of animal communication. These advances let us work at scales previously difficult to imagine. Automated species recognition, individual identification, and even tracking cultural evolution over decades are now within reach. Entire ecosystem soundscapes can be mapped with unprecedented resolution. Looking ahead, global listening networks, adaptive acoustic indices, and live biodiversity dashboards seem increasingly realistic. We may soon build digital models that simulate communication networks under future scenarios. Closer integration with genomics, physiology, and robotics could link vocal traits to their genetic, physiological, and ecological drivers. Challenges remain, including data governance, acoustic privacy, and equitable access to the planet's sonic heritage. Bioacoustics may be on the way to becoming a predictive, integrative science - one particularly well suited to monitoring, interpreting, and helping safeguard life's communication systems in a rapidly changing world.",
+  "authors": [
+   "Zsebők S"
+  ],
+  "affiliations": [
+   "Department of Systematic Zoology and Ecology, Eötvös Loránd University, Pázmány Péter Promenade 1/c, Budapest, 1117, Hungary. zsebok.s@gmail.com.",
+   "Institute of Ecology and Botany, HUN-REN Centre for Ecological Research, Alkotmány Road 2-4, Vácrátót, 2163, Hungary. zsebok.s@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "Biologia futura",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s42977-026-00322-5",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "robotics",
+   "speech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -1562,6 +1623,41 @@
    "framework"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s26123766",
+  "doi": "10.3390/s26123766",
+  "title": "Digital-Twin-Oriented Virtual Training Environment for Agricultural Robot Navigation: A Vineyard Rover Case Study",
+  "abstract": "A virtual training environment offers clear advantages for agricultural robotics. It provides a safe setting in which perception, navigation, and control algorithms can be evaluated without risking damage to either the robot or the crop. It also supports efficient data generation: large volumes of training data can be collected under diverse environmental conditions that would be costly, slow, and often season-dependent in real-world deployments. This broader variability improves model adaptability, reduces the risk of overfitting, and leads to more robust operation. In this paper, we argue that digital twin technology should therefore be understood not merely as a passive mirror of a physical robot, but as an active training environment in which multiple sensor-related subprocesses can be developed, tested, validated, and refined jointly. This paper is based on our experiences with digital twin technology used in the development of a vineyard robot, including a self-driving rover, sensor simulation, procedural map generation, and agriculture-specific movement models. Our contribution is threefold: we reinterpret the digital twin as a training space, propose a layered framework for training agricultural robots in virtual environments, and explain why agriculture is a particularly strong use case, given variable field conditions, expensive real-world experimentation, and persist",
+  "authors": [
+   "Kusper G",
+   "Barócsi Z",
+   "Csóka P",
+   "Vajda K",
+   "Sütő J"
+  ],
+  "affiliations": [
+   "Department of IT Systems and Networks, University of Debrecen, 4028 Debrecen, Hungary.",
+   "Department of IT, Eszterházy Károly Catholic University, 3300 Eger, Hungary.",
+   "InnovITech Ltd., 1037 Budapest, Hungary.",
+   "Institute of Viticulture and Enology, Eszterházy Károly Catholic University, 3300 Eger, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26123766",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "sensor",
+   "algorithm",
+   "framework"
+  ],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
   "budapest_link": "strong"
  },
  {
@@ -2334,6 +2430,38 @@
    "platform"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s26206460",
+  "doi": "10.3390/s26206460",
+  "title": "From Intelligent Control to Integrated Autonomy: Reflections on Advanced Intelligent Robotics and Autonomous Control Systems",
+  "abstract": "Robotics is advancing toward embodied intelligence and high-level autonomy, requiring the seamless integration of sensing, computation, communication, control, and human interaction to be designed as a coherent system. This Editorial synthesizes ten contributions to this Special Issue, entitled \"Advanced Intelligent Robotics and Autonomous Control Systems-Celebrating the 75th Birthday of Professor Imre J. Rudas\", and relates their findings to computational intelligence and autonomous systems. Spanning robot navigation, human-robot safety, laboratory automation, digital pathology, manufacturing, medical robotics, and archeology, the collection highlights the complementary roles of hybrid reasoning, uncertainty management, network-aware control, digital twins, and reproducible sensor validation. Emerging research priorities include integrating learning methods with physical models and explicit constraints, coordinating distributed computation and control, and extending verification from individual components to system behavior. Multimodal AI offers further opportunities for task interpretation and adaptation, while reinforcing the need for auditable execution and deterministic safety mechanisms. The central perspective is that reliable autonomy depends on system integration and verifiable behavior alongside algorithmic performance.",
+  "authors": [
+   "Haidegger T",
+   "Kovács LA",
+   "Galambos P"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "John von Neumann Faculty of Informatics, Obuda University, 1034 Budapest, Hungary.",
+   "Physiological Controls Research Center, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "School of Computing, Queen's University, Kingston, ON K7L 3N6, Canada."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26206460",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "sensor",
+   "algorithm"
+  ],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
   "budapest_link": "strong"
  },
  {
@@ -3406,6 +3534,67 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1038/s41598-026-47133-1",
+  "doi": "10.1038/s41598-026-47133-1",
+  "title": "Integration of artificial intelligence competencies into a holistic digital literacy framework for middle school education",
+  "abstract": "The rise of artificial intelligence (AI) and its rapidly expanding tools is revolutionizing various sectors, with education standing out as a profoundly affected domain, creating an urgent need to incorporate AI competencies into education. This study proposes an AI-enriched digital Educational Framework (AIEDF) based on a newly developed Holistic Digital Literacy Framework (HDLF), synthesizing competencies from existing frameworks. It investigates the essential AI competencies for preparing young learners, specifically middle-school students, to prosper in an AI-driven world. Middle-school students are targeted due to their developmental readiness for abstract thinking, allowing effective early engagement with foundational AI concepts. Initially, four established digital education frameworks are analyzed and synthesized to create HDLF to be used as the foundation for incorporating AI competencies suitable for the cognitive level of the intended age group. The HDLF contains four core areas (Core Computational Concepts and Skills, Digital Citizenship and Ethical Competence, Impact of Computing on Society, and Digital Competence and Lifelong Learning). A literature review identified AI competencies essential for thriving in the 21st century. Using a systematic integration approach, these competencies were analyzed and mapped to the subtopics of the HDLF. The resulting AIEDF is th",
+  "authors": [
+   "Altamimi R",
+   "Al-Haija'a AA"
+  ],
+  "affiliations": [
+   "Institute of Computer Science, Faculty of Informatics of Eötvös, ELTE, Loránd University, Budapest, Hungary.",
+   "Institute of Computer Science, Faculty of Informatics of Eötvös, ELTE, Loránd University, Budapest, Hungary. uu7bui@inf.elte.hu."
+  ],
+  "year": 2026,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-026-47133-1",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.jvscit.2025.102113",
+  "doi": "10.1016/j.jvscit.2025.102113",
+  "title": "Dynamic CTA image guidance for targeted robotic ligation of type II aortic endoleak",
+  "abstract": "Type II endoleaks are frequent after endovascular aortic repair, and recurrent endovascular failures may require open repair with high morbidity. We report a 73-year-old patient with a persistent type II endoleak managed by targeted robot-assisted retroperitoneal ligation of lumbar arteries. Dynamic computed tomography-based three-dimensional reconstructions of target vessels provided intraoperative navigation, enabling precise localization through a minimally invasive robotic approach, while minimizing procedural complications and effective management. This case demonstrates the feasibility of combining advanced imaging and robotic technology, highlighting the potential advantages of image-guided robotic surgery for complex vascular pathologies requiring innovative, definite treatment options.",
+  "authors": [
+   "Zatyko DZ",
+   "Chinnadurai P",
+   "Bardoczi A",
+   "Lumsden AB",
+   "Bavare CS"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Centre, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of vascular surgery cases and innovative techniques",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.jvscit.2025.102113",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "robotics",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1126/science.aeh9302",
   "doi": "10.1126/science.aeh9302",
   "title": "Parallel independent voltage computing along dendrites of CA3 pyramidal neurons",
@@ -4214,6 +4403,33 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/s26165316",
+  "doi": "10.3390/s26165316",
+  "title": "From Modality Performance to Graceful Degradation: A PRISMA 2020 Systematic Review of Sensor Architectures for Autonomous Vehicles",
+  "abstract": "Autonomous vehicles depend on heterogeneous sensing systems whose performance varies with range, illumination, weather, object material, traffic geometry, contamination, calibration quality, and cyber-physical interference. This PRISMA 2020 and PRISMA-S systematic review synthesized 65 peer-reviewed primary studies selected from 2143 records identified through four databases. After removal of 793 records before screening, 1350 titles and abstracts were screened; 273 full texts were assessed and 208 were excluded with documented reasons. The final evidence base covers cameras, LiDAR, radar, thermal and event cameras, GNSS/IMU localization, calibration, synchronization, multimodal fusion, adverse-weather perception, sensor-health monitoring, and fault-tolerant perception. No modality was universally superior: comparative performance depended on hardware generation, dataset, environmental severity, range, and metric. Direct evidence was strongest for component-level perception and controlled degradation, whereas health-conditioned fusion, ODD restriction, and minimum-risk behavior were supported mainly by partial experimental evidence and safety-oriented synthesis. The review therefore proposes, rather than claims to validate, a reliability-aware architecture that separates sensor health from task confidence, preserves uncertainty and provenance, adapts fusion, and constrains oper",
+  "authors": [
+   "Viktor P"
+  ],
+  "affiliations": [
+   "Keleti Károly Faculty of Business and Management, Óbuda University, Tavaszmező u. 15-17, 1084 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26165316",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "sensor",
+   "dataset"
+  ],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -4345,6 +4561,98 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s10198-026-01903-w",
+  "doi": "10.1007/s10198-026-01903-w",
+  "title": "The value of social robots supporting informal care: a discrete choice experiment among informal caregivers",
+  "abstract": "OBJECTIVES: To elicit informal caregivers’ preferences and willingness to pay for using social robots to support informal care provision. METHODS: We conducted an exploratory online discrete choice experiment in 2024 with 400 informal caregivers in Hungary and 400 Poland. We used a D-efficient fractional design with 40 pairs of robot profiles blocked into four sets, randomly assigned to respondents. Robots were described by appearance, size, function, availability of remote monitoring, availability of a built-in emergency call system, and monthly cost. Responses were analysed using multinomial logit models, adjusting for caregivers’ and care recipients’ characteristics such as EQ-5D-5L and CarerQol scores. RESULTS: The most valued robots were those helping with everyday tasks, followed by robots performing nursing tasks. Compared with robots helping with mobility, respondents were willing to pay, on average, 372 and 206 EUR more per month for such robots in Hungary and 402/182 EUR more in Poland. Caregivers were willing to pay monthly 119/94 EUR more for the option of remote monitoring and 124/70 EUR more for a built-in emergency call system. Medium-size and robot-like appearance was preferred, and animal-like robots were strongly disliked in both countries. Preferences varied by caregiver characteristics, and caregiving situations. Only 7% (Hungary) and 4% (Poland) would have ",
+  "authors": [
+   "Baji P",
+   "Golicki D",
+   "Gulácsi L",
+   "Zrubka Z",
+   "Haidegger T",
+   "Marques EMR",
+   "Vágvölgyi A",
+   "Kovács L",
+   "Péntek M"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "year": 2026,
+  "journal": "The European journal of health economics : HEPAC : health economics in prevention and care",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10198-026-01903-w",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ejvs.2026.01.007",
+  "doi": "10.1016/j.ejvs.2026.01.007",
+  "title": "Robotics in Vascular Surgery: Have we Missed the Boat?",
+  "abstract": "",
+  "authors": [
+   "Lumsden AB",
+   "Zatyko DZ",
+   "Bavare CS"
+  ],
+  "affiliations": [
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA. Electronic address: ablumsden@houstonmethodist.org.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA; Semmelweis University Heart and Vascular Centre, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ejvs.2026.01.007",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-26837-w",
+  "doi": "10.1038/s41598-025-26837-w",
+  "title": "Perception of animacy leads to expectation of goal-directed behaviour in dogs",
+  "abstract": "Human newborns preferentially attend to self-propelled objects, and three-month-olds expect them to act in a goal-directed manner. Dogs also prefer animate objects, and anticipate human actions to be goal-driven, but it is unclear whether perceiving an object as animate leads to the expectation that it has goals. Here, first dogs observed either (1) a human moving around the room, (2) a robot interacting with a human, (3) a robot displaying self-propelled motion, or (4) a robot moving ambiguously. Next, the human or the robot repeatedly approached one of two objects. Finally, the objects’ places were switched, and the actor approached the same-object or same-location as before. We measured dogs’ look toward the objects after switching their locations. Dogs looked at the goal object before the actor turned toward either object, and looked longer at the goal object when the actor moved in a route-consistent, instead of a goal-consistent manner. These suggest that irrespectively of the actor type, dogs anticipated it to approach the goal-object, and the actor violated this expectation when moving to the same location. Thus, dogs’ goal attribution is not uniquely tied to human action, but it can be elicited by broader features of animacy.",
+  "authors": [
+   "Gedai Z",
+   "Miklósi Á",
+   "Abdai J"
+  ],
+  "affiliations": [
+   "Center for Mind/Brain Sciences, University of Trento, Rovereto, Italy.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary. adam.miklosi@ttk.elte.hu.",
+   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest, Hungary. adam.miklosi@ttk.elte.hu."
+  ],
+  "year": 2026,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-025-26837-w",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
   "budapest_link": "strong"
  },
  {
@@ -4649,6 +4957,49 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41467-026-77330-5",
+  "doi": "10.1038/s41467-026-77330-5",
+  "title": "Patient-derived separation-of-function mutations reveal specific role for BRCA1 coiled coil domain in genome stability",
+  "abstract": "Specific inherited mutations of BRCA1 compromise homologous recombination repair and increase the risk of cancer. Here, we employ a panel of isogenic chicken DT40 cell lines for the comparative study of the main BRCA1 protein domains and of common BRCA1 founder mutations in genome stability and DNA repair. Whole genome sequencing of cell clones demonstrates that the L1407P-equivalent coiled coil domain variant is a separation-of-function mutant with an increased rate of base substitution mutagenesis but not of deletions or large-scale genomic instability, reflecting its proficiency in repairing DNA double strand breaks and promoting sister chromatid exchanges. The BRCA1 coiled coil domain mediates interaction with PALB2, and PALB2 coiled coil domain mutations also primarily affect base substitution mutagenesis. In contrast, truncating and missense mutations in the RING and BRCT domains affect all functions of BRCA1, inducing larger deletions and rearrangements typical of BRCA1 loss. PARP inhibitor sensitivity is marginal in the coiled coil domain mutants, instead it correlates with deletion mutagenesis, degradation of stalled replication forks, and impaired RAD51 loading following topoisomerase I inhibition. Our results suggest a specific function for the BRCA1-PALB2 interaction in promoting error-free DNA damage bypass as an alternative to mutagenic translesion DNA synthesis.",
+  "authors": [
+   "Szikriszt B",
+   "Németh E",
+   "Hosen B",
+   "Krawczyk M",
+   "Martinek R",
+   "Szabó B",
+   "Póti Á",
+   "Szeltner Z",
+   "Várady G",
+   "Sztupinszki Z",
+   "Szallasi Z",
+   "Branzei D",
+   "Richardson AL",
+   "Szüts D"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nature communications",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41467-026-77330-5",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -5470,6 +5821,40 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1556/650.2025.33224",
+  "doi": "10.1556/650.2025.33224",
+  "title": "[Investigation of impedance drop during lesions created by robot-assisted radiofrequency ablation]",
+  "abstract": "Introduction: The efficiency and safety of radiofrequency catheter ablation can be further improved using robotics. We can employ the objective data provided by the related sensors during the intervention. Objective: The aim of our research was to develop and implement a custom robotic measurement platform to investigate sensor-controlled ablation processes during in vitro experiments, ensuring stable catheter positioning. We then observed the impedance drop during lesion formation under varying temperature settings and ablation durations while maintaining a constant contact force. Method: Our experiments were carried out with a custom-developed equipment. The sizes of the lesions formed under different temperatures (60, 65, 70 °C) and ablation times (10, 20, 30 seconds) were investigated. Porcine heart tissue samples were ablated, creating a total of 186 lesions. After treatment, impedance drop were measured. A multivariate linear regression model was used to examine the effect of temperature and ablation duration on lesion impedance drop. Results: A robot-assisted radiofrequency ablation assisting in vitro device was set up using a proprietary designed and manufactured contact force measurement device. Our experiments have successfully generated accurate and repeatable ablation patterns, producing consistent and reliable results. The results of the multivariable regression an",
+  "authors": [
+   "Marton HZ",
+   "Inczeffy PE",
+   "Kardos A",
+   "Haidegger T"
+  ],
+  "affiliations": [
+   "1 Semmelweis Egyetem Budapest, Üllői út 26., 1085 Magyarország.",
+   "2 Gottsegen György Országos Kardiovaszkuláris Intézet Budapest Magyarország.",
+   "3 Budapesti Műszaki és Gazdaságtudományi Egyetem Budapest Magyarország.",
+   "4 Óbudai Egyetem, EKIK Egyetemi Kutató és Innovációs Központ Budapest Magyarország."
+  ],
+  "year": 2025,
+  "journal": "Orvosi hetilap",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/650.2025.33224",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "device",
+   "sensor",
+   "platform"
+  ],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1101/2025.09.15.676310",
   "doi": "10.1101/2025.09.15.676310",
   "title": "Focal infrared stimulation modulates somatosensory cortical activity in mice: evidence for TRPV1 ion channel involvement",
@@ -5655,6 +6040,42 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/s25144465",
+  "doi": "10.3390/s25144465",
+  "title": "Enhanced Tumor Diagnostics via Cyber-Physical Workflow: Integrating Morphology, Morphometry, and Genomic MultimodalData Analysis and Visualization in Digital Pathology",
+  "abstract": "The rapid advancement of genomic technologies has significantly transformed biomedical research and clinical applications, particularly in oncology. Identifying patient-specific genetic mutations has become a crucial tool for early cancer detection and personalized treatment strategies. Detecting tumors at the earliest possible stage provides critical insights beyond traditional tissue analysis. This paper presents a novel cyber-physical system that combines high-resolution tissue scanning, laser microdissection, next-generation sequencing, and genomic analysis to offer a comprehensive solution for early cancer detection. We describe the methodologies for scanning tissue samples, image processing of the morphology of single cells, quantifying morphometric parameters, and generating and analyzing real-time genomic metadata. Additionally, the intelligent system integrates data from open-access genomic databases for gene-specific molecular pathways and drug targets. The developed platform also includes powerful visualization tools, such as colon-specific gene filtering and heatmap generation, to provide detailed insights into genomic heterogeneity and tumor foci. The integration and visualization of multimodal single-cell genomic metadata alongside tissue morphology and morphometry offer a promising approach to precision oncology.",
+  "authors": [
+   "Kucarov MD",
+   "Szakállas N",
+   "Molnár B",
+   "Kozlovszky M"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "BioTech Research Center, Óbuda University, 1034 Budapest, Hungary.",
+   "Department of Biological Physics, Faculty of Science, Eötvös Lóránd University, 1053 Budapest, Hungary.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s25144465",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 40,
+  "startup_signals": [
+   "platform",
+   "real-time",
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1002/smll.202410141",
   "doi": "10.1002/smll.202410141",
   "title": "An In Vivo Biostability Evaluation of ALD and Parylene-ALD Multilayers as Micro-Packaging Solutions for Small Single-Chip Implants",
@@ -5767,6 +6188,146 @@
    "implant"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/frobt.2025.1537470",
+  "doi": "10.3389/frobt.2025.1537470",
+  "title": "Learning to suppress tremors: a deep reinforcement learning-enabled soft exoskeleton for Parkinson's patients",
+  "abstract": "IntroductionNeurological tremors, prevalent among a large population, are one of the most rampant movement disorders. Biomechanical loading and exoskeletons show promise in enhancing patient well-being, but traditional control algorithms limit their efficacy in dynamic movements and personalized interventions. Furthermore, a pressing need exists for more comprehensive and robust validation methods to ensure the effectiveness and generalizability of proposed solutions.MethodsThis paper proposes a physical simulation approach modeling multiple arm joints and tremor propagation. This study also introduces a novel adaptable reinforcement learning environment tailored for disorders with tremors. We present a deep reinforcement learning-based encoder-actor controller for Parkinson's tremors in various shoulder and elbow joint axes displayed in dynamic movements.ResultsOur findings suggest that such a control strategy offers a viable solution for tremor suppression in real-world scenarios.DiscussionBy overcoming the limitations of traditional control algorithms, this work takes a new step in adapting biomechanical loading into the everyday life of patients. This work also opens avenues for more adaptive and personalized interventions in managing movement disorders.",
+  "authors": [
+   "Endrei T",
+   "Földi S",
+   "Makk Á",
+   "Cserey G"
+  ],
+  "affiliations": [
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Frontiers in robotics and AI",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3389/frobt.2025.1537470",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s25226830",
+  "doi": "10.3390/s25226830",
+  "title": "Mapping Manual Laboratory Tasks to Robot Movements in Digital Pathology Workflow",
+  "abstract": "This study evaluated and integrated automatic pathology equipment and a collaborative robot to create a fully autonomous workflow. We selected the Gemini AS Automated Slide Stainer, ClearVue Coverslipper, and Pannoramic 1000 digital slide scanner, controlled by a UR5e robotic arm. To perform essential clinical laboratory tasks, we determined that the robotic arm, in combination with a custom manipulator, requires 9 degrees of freedom-5 from the robot and 4 from the manufactured manipulator. The patented manipulator is equipped with a camera, LED lighting, and three specialized grippers for object detection and precise handling of equipment doors, magazines, and slides. It is designed to mount onto a standardized robot flange interface (ISO 9409-1-50-4-M6), making it mechanically compatible with various robot arms. A minimum of 24 distinct laboratory tasks were defined for the training of the robotic arm. This autonomous workflow mitigates labor shortages and accelerates diagnostic processes by offloading repetitive tasks, thereby improving efficiency in pathology laboratories.",
+  "authors": [
+   "Kucarov MD",
+   "Takács M",
+   "Czakó BG",
+   "Molnár B",
+   "Kozlovszky M"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics (IROB), Obuda University, 1034 Budapest, Hungary.",
+   "BioTech Research Center, Obuda University, 1034 Budapest, Hungary.",
+   "Department of Internal Medicine and Oncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s25226830",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "diagnostic",
+   "interface"
+  ],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.colsurfb.2025.114972",
+  "doi": "10.1016/j.colsurfb.2025.114972",
+  "title": "Robotic manipulations of single cells using a large-volume piezoelectric micropipette with nanoliter precision",
+  "abstract": "Single-cell manipulations are a limiting factor in single-cell omics (genomics, transcriptomics, proteomics), in vitro fertilization, and cloning. Cellular adhesion force often plays a pivotal role in various biological contexts, spanning from lower organisms to the human body. Investigating the mechanism of adhesive interactions at the individual cell level holds significant importance. We used a computer-controlled piezoelectric micropipette (NanoPick) built onto an inverted microscope, offering subnanoliter precision liquid handling in the range of 0.1-600 nanoliters with a temporal resolution of 1 millisecond. In contrast to previous pipette-based cell manipulations, in our device, phase contrast and fluorescent imaging of the microscope was not limited by the micropipette. Moreover, this compact setup efficiently enabled single-cell detection, targeting, picking, and isolation without fluidic tubes and syringes. We investigated the integrin-mediated adhesion between an RGD (Arg-Gly-Asp) motif displaying surface and the HeLa Fucci tumor cell line. Using a 70 µm inner diameter micropipette, we found that increasing the pipetting speed (voltage ramp rate applied on the piezoelectric head) improved the cell picking success rate to almost 100 %. Although the more strongly attached unmodified HeLa cells could not be picked up even at the highest flow rates. However, vibrating th",
+  "authors": [
+   "Kovacs B",
+   "Novak S",
+   "Sallai I",
+   "Magyarodi B",
+   "Szekacs I",
+   "Selmeczi D",
+   "Szabo B",
+   "Horvath R"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Colloids and surfaces. B, Biointerfaces",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.colsurfb.2025.114972",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "device",
+   "stimulation"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.slast.2025.100251",
+  "doi": "10.1016/j.slast.2025.100251",
+  "title": "Towards robotic Laboratory Automation Plug &amp; Play: LAPP reference implementation with the TIAGo mobile manipulator",
+  "abstract": "Laboratory automation with mobile manipulators presents a promising avenue for enhancing efficiency and reducing the dependency on human activity in laboratory workflows. To achieve seamless integration, the Laboratory Automation Plag & Play concept has been introduced. This study presents an experimental implementation of the LAPP concept through the development of labware transfer functionality for a mobile manipulator employing the SiLA and ROS frameworks as widely accepted control layers. While validating the feasibility of the LAPP concept, this reference implementation accentuates the need for advancements in both hardware and software environments to fully capitalize on its benefits in contemporary laboratory settings.",
+  "authors": [
+   "Zsoldos P",
+   "Wolf Á",
+   "Széll K",
+   "Galambos P"
+  ],
+  "affiliations": [
+   "Alba Regia Technical Faculty, Obuda University, Székesfehérvár, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary. Electronic address: panna.zsoldos@irob.uni-obuda.hu.",
+   "Baxalta Innovations GmbH, a Takeda company, Wien, Austria; Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Budapest, Hungary. Electronic address: adam.wolf@takeda.com."
+  ],
+  "year": 2025,
+  "journal": "SLAS technology",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.slast.2025.100251",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "software",
+   "framework"
+  ],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
   "budapest_link": "strong"
  },
  {
@@ -6376,6 +6937,36 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.jvscit.2025.101836",
+  "doi": "10.1016/j.jvscit.2025.101836",
+  "title": "Feasibility of a sutureless anastomotic technique in robot-assisted vascular surgery",
+  "abstract": "While other specialties embraced robotic technology, vascular surgery was revolutionized by endovascular techniques. The combination of open surgical techniques with endovascular solutions became standard practice; however, it is considered an unexplored frontier in the evolving field of robotic vascular procedures. One of the criticisms against robotics is the difficulty of vascular anastomosis. Hybrid grafts-although now discontinued-were once used for sutureless vascular anastomosis during open reconstructions. This article evaluates the feasibility of a sutureless anastomotic technique by reincarnating the idea of the hybrid vascular graft: a PTFE graft connected to a self-expanding covered stent.",
+  "authors": [
+   "Lengyel BC",
+   "Bavare CS",
+   "Swann RG",
+   "Chinnadurai P",
+   "Lumsden AB"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "The Bookout Center, Houston Methodist Academic Institute, Houston, TX."
+  ],
+  "year": 2025,
+  "journal": "Journal of vascular surgery cases and innovative techniques",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1016/j.jvscit.2025.101836",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 29,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "PMC12438440",
   "doi": null,
   "title": "Innovation in Suicidology: Artificial Intelligence-Based Risk Assessment",
@@ -6696,6 +7287,67 @@
   "journal": "Neuroscience of consciousness",
   "cited_by": 0,
   "url": "https://doi.org/10.1093/nc/niaf036",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-93809-5",
+  "doi": "10.1038/s41598-025-93809-5",
+  "title": "Author Correction: The influence of emotional states induced by emotion-related auditory stimulus on ankle proprioception performance in healthy individuals",
+  "abstract": "",
+  "authors": [
+   "Yuan K",
+   "Négyesi J",
+   "Okuyama T",
+   "Nagatomi R"
+  ],
+  "affiliations": [
+   "CRU Hungary Kft., Budapest, Hungary.",
+   "Department of Kinesiology, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan. ryoichi.nagatomi.c4@tohoku.ac.jp."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-025-93809-5",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s25113514",
+  "doi": "10.3390/s25113514",
+  "title": "Quantitative Analysis of Situation Awareness During Autonomous Vehicle Handover on the Da Vinci Research Kit",
+  "abstract": "The current trends in the research and development of self-driving technology aim for Level 3+ autonomy, where the vehicle controls both lateral and longitudinal motions of the dynamic driving task, while the driver is permitted to divert their attention, as long as they are able to react properly to a handover request initiated by the vehicle. At this level of autonomy, situation awareness of the human driver has become one of the most important metrics of safety. This paper presents the results of a user study to evaluate handover performance at Level 3 autonomy. The study investigates whether the level of situation awareness during critical handover situations has a direct impact on task performance, with higher situation awareness expected to lead to better outcomes during emergency interventions. The study is performed in a simulated environment, using the CARLA driving simulator and the master console of the da Vinci Surgical System. The test subjects were asked to answer the questions of a questionnaire during the experiment; the answers for those questions and the measured control signals were analyzed to gain further knowledge on the safety of the handover process.",
+  "authors": [
+   "Levendovics T",
+   "Drexler DA",
+   "Ukhrenkov N",
+   "Takács Á",
+   "Haidegger T"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Austrian Center for Medical Innovation and Technology (ACMIT), Viktor-Kaplan-Straße 2/1, 2700 Wiener Neustadt, Austria.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Institute of Biomatics and Applied Artificial Intelligence, John von Neumann Faculty of Informatics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3390/s25113514",
   "source": "Europe PMC",
   "themes": [
    "general"
@@ -7221,6 +7873,37 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.1007/s11701-024-02087-2",
+  "doi": "10.1007/s11701-024-02087-2",
+  "title": "Robot-assisted vascular surgery: literature review, clinical applications, and future perspectives",
+  "abstract": "Although robot-assisted surgical procedures using the da Vinci robotic system (Intuitive Surgical, Sunnyvale, CA) have been performed in more than 13 million procedures worldwide over the last two decades, the vascular surgical community has yet to fully embrace this approach (Intuitive Surgical Investor Presentation Q3 (2023) https://investor.intuitivesurgical.com/static-files/dd0f7e46-db67-4f10-90d9-d826df00554e . Accessed February 22, 2024). In the meantime, endovascular procedures revolutionized vascular care, serving as a minimally invasive alternative to traditional open surgery. In the pursuit of a percutaneous approach, shorter postoperative hospital stay, and fewer perioperative complications, the long-term durability of open surgical vascular reconstruction has been compromised (in Lancet 365:2179-2186, 2005; Patel in Lancet 388:2366-2374, 2016; Wanhainen in Eur J Vasc Endovasc Surg 57:8-93, 2019). The underlying question is whether the robotic-assisted laparoscopic vascular surgical approaches could deliver the robustness and longevity of open vascular surgical reconstruction, but with a minimally invasive delivery system. In the meantime, other surgical specialties have embraced robot-assisted laparoscopic technology and mastered the essential vascular skillsets along with minimally invasive robotic surgery. For example, surgical procedures such as renal transplanta",
+  "authors": [
+   "Lengyel BC",
+   "Chinnadurai P",
+   "Corr SJ",
+   "Lumsden AB",
+   "Bavare CS"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA. lengyel.balazs92@gmail.com.",
+   "Department of Vascular and Endovascular Surgery, Semmelweis University, Budapest, Hungary. lengyel.balazs92@gmail.com."
+  ],
+  "year": 2024,
+  "journal": "Journal of robotic surgery",
+  "cited_by": 21,
+  "url": "https://doi.org/10.1007/s11701-024-02087-2",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "startup_score": 35,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1021/acsami.4c10861",
   "doi": "10.1021/acsami.4c10861",
   "title": "Seeing and Cleaving: Turn-Off Fluorophore Uncaging and Its Application in Hydrogel Photopatterning and Traceable Neurotransmitter Photocages",
@@ -7417,6 +8100,33 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.1088/1748-3190/ad7345",
+  "doi": "10.1088/1748-3190/ad7345",
+  "title": "Comparison of feed-forward control strategies for simplified vertical hopping model with intrinsic muscle properties",
+  "abstract": "To analyse walking, running or hopping motions, models with high degrees of freedom are usually used. However simple reductionist models are advantageous within certain limits. In a simple manner, the hopping motion is generally modelled by a spring-mass system, resulting in piecewise smooth dynamics with marginally stable periodic solutions. For a more realistic behaviour, the spring is replaced by a variety of muscle models due to which asymptotically stable periodic motions may occur. The intrinsic properties of the muscle model, i.e. preflexes, are usually taken into account in three complexities-constant, linear and Hill-type. In this paper, we propose a semi-closed form feed-forward control which represents the muscle activation and results in symmetrical hopping motion. The research question is whether hopping motions with symmetric force-time history have advantages over asymmetric ones in two aspects. The first aspect is its applicability for describing human motion. The second aspect is related to robotics where the efficiency is expressed in term of performance measures. The symmetric systems are compared with each other and with those from the literature using performance measures such as hopping height, energetic efficiency, stability of the periodic orbit, and dynamical robustness estimated by the local integrity measure (LIM). The paper also demonstrates that the",
+  "authors": [
+   "Patkó D",
+   "Zelei A"
+  ],
+  "affiliations": [
+   "Department of Applied Mechanics Faculty of Mechanical Engineering  Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Whole Vehicle Engineering Audi Hungaria Faculty of Automotive Engineering Széchenyi István University, Győr, Hungary.",
+   "MTA-BME Lendület 'Momentum' Global Dynamics Research Group Budapest University of Technology and Economics Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Bioinspiration & biomimetics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1088/1748-3190/ad7345",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/jcm13164845",
   "doi": "10.3390/jcm13164845",
   "title": "Serum Calcium Level at Diagnosis Can Predict Lethal Prostate Cancer Relapse",
@@ -7609,6 +8319,37 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fdgth.2024.1464642",
+  "doi": "10.3389/fdgth.2024.1464642",
+  "title": "Unveiling the digital future: perspectives of Hungarian physicians under 35 years old on eHealth solutions",
+  "abstract": "BackgroundThe COVID-19 pandemic has catalysed the emergence of digital solutions in all areas of medicine. Our prior study on the digital health related experiences and opinions of Hungarian physicians highlights the crucial role of age in shaping attitudes towards digital health solutions among medical doctors. Our aim was to examine how under 35-year-old Hungarian physicians relate to digital technologies, the advantages and disadvantages they perceive, and how they would like to incorporate these technologies into their everyday medical practice.MethodsAs part of the \"E-physicians and E-patients in Hungary\" study, we conducted an online representative survey among medical practitioners in Hungary between July 2021 and May 2022 (n = 1,774). The main target group of our research were physicians under 35 years of age: n = 399 (25.3%). Besides descriptive statistical analyses, cluster analysis and binary logistic regression were applied to analyse the digital health related attitudes of the young age group.ResultsOur cluster analysis confirmed that younger doctors perceived more advantages (on average 7.07 items vs. 8.52 items) and disadvantages (on average 4.06 vs. 4.42) of digital health solutions. They also demonstrated greater familiarity with (8.27 vs. 9.79) and use of (1.94 vs. 2.66) a broader spectrum of technologies. Proficiency and active utilization of diverse technolo",
+  "authors": [
+   "Győrffy Z",
+   "Döbrössy B",
+   "Boros J",
+   "Girasek E"
+  ],
+  "affiliations": [
+   "Department of Family Medicine, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Hungarian Demographic Research Institute, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in digital health",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fdgth.2024.1464642",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  }
 ]

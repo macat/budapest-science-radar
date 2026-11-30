@@ -1144,10 +1144,10 @@
    "imaging"
   ],
   "total_cited_in_set": 10,
-  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors.",
   "s2_paper_count": 3,
   "s2_citation_count": 1,
-  "s2_checked": true
+  "s2_checked": true,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
  },
  {
   "name": "Gombos F",
@@ -1905,6 +1905,41 @@
   "s2_checked": true
  },
  {
+  "name": "Haidegger T",
+  "papers": [
+   "10.3390/s26206460",
+   "10.1007/s10198-026-01903-w",
+   "10.1556/650.2025.33224",
+   "10.3390/s25113514"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "John von Neumann Faculty of Informatics, Obuda University, 1034 Budapest, Hungary.",
+   "Physiological Controls Research Center, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "School of Computing, Queen's University, Kingston, ON K7L 3N6, Canada.",
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K.",
+   "1 Semmelweis Egyetem Budapest, Üllői út 26., 1085 Magyarország.",
+   "2 Gottsegen György Országos Kardiovaszkuláris Intézet Budapest Magyarország.",
+   "3 Budapesti Műszaki és Gazdaságtudományi Egyetem Budapest Magyarország.",
+   "4 Óbudai Egyetem, EKIK Egyetemi Kutató és Innovációs Központ Budapest Magyarország.",
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Austrian Center for Medical Innovation and Technology (ACMIT), Viktor-Kaplan-Straße 2/1, 2700 Wiener Neustadt, Austria.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Institute of Biomatics and Applied Artificial Intelligence, John von Neumann Faculty of Informatics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics",
+   "general"
+  ],
+  "total_cited_in_set": 1,
+  "s2_paper_count": 335,
+  "s2_citation_count": 4912,
+  "s2_checked": true
+ },
+ {
   "name": "Kis A",
   "papers": [
    "10.1007/s12021-026-09810-4",
@@ -1934,7 +1969,10 @@
    "drug-discovery",
    "medtech"
   ],
-  "total_cited_in_set": 5
+  "total_cited_in_set": 5,
+  "s2_paper_count": 16,
+  "s2_citation_count": 711,
+  "s2_checked": true
  },
  {
   "name": "Winkler I",
@@ -1963,7 +2001,10 @@
    "speech",
    "sleep"
   ],
-  "total_cited_in_set": 11
+  "total_cited_in_set": 11,
+  "s2_paper_count": 85,
+  "s2_citation_count": 883,
+  "s2_checked": true
  },
  {
   "name": "Tóth B",
@@ -1992,7 +2033,64 @@
    "speech",
    "sleep"
   ],
-  "total_cited_in_set": 11
+  "total_cited_in_set": 11,
+  "s2_paper_count": 27,
+  "s2_citation_count": 97,
+  "s2_checked": true
+ },
+ {
+  "name": "Lumsden AB",
+  "papers": [
+   "10.1016/j.jvscit.2025.102113",
+   "10.1016/j.ejvs.2026.01.007",
+   "10.1016/j.jvscit.2025.101836",
+   "10.1007/s11701-024-02087-2"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Centre, Semmelweis University, Budapest, Hungary.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA. Electronic address: ablumsden@houstonmethodist.org.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA; Semmelweis University Heart and Vascular Centre, Budapest, Hungary.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "The Bookout Center, Houston Methodist Academic Institute, Houston, TX.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA. lengyel.balazs92@gmail.com.",
+   "Department of Vascular and Endovascular Surgery, Semmelweis University, Budapest, Hungary. lengyel.balazs92@gmail.com."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 25
+ },
+ {
+  "name": "Bavare CS",
+  "papers": [
+   "10.1016/j.jvscit.2025.102113",
+   "10.1016/j.ejvs.2026.01.007",
+   "10.1016/j.jvscit.2025.101836",
+   "10.1007/s11701-024-02087-2"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Centre, Semmelweis University, Budapest, Hungary.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA. Electronic address: ablumsden@houstonmethodist.org.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA; Semmelweis University Heart and Vascular Centre, Budapest, Hungary.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "The Bookout Center, Houston Methodist Academic Institute, Houston, TX.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA. lengyel.balazs92@gmail.com.",
+   "Department of Vascular and Endovascular Surgery, Semmelweis University, Budapest, Hungary. lengyel.balazs92@gmail.com."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 25
  },
  {
   "name": "Nárai Á",
@@ -2864,6 +2962,25 @@
   "total_cited_in_set": 60
  },
  {
+  "name": "Viktor P",
+  "papers": [
+   "10.3390/s26113528",
+   "10.3390/s26072153",
+   "10.3390/s26165316"
+  ],
+  "affiliations": [
+   "Department of Computer Science, J. Selye University, 945 01 Komarno, Slovakia.",
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Óbuda University, Tavaszmező u. 15-17, 1084 Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "materials"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Tamás G",
   "papers": [
    "10.1016/j.neurot.2026.e01059",
@@ -3115,6 +3232,34 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Szabó B",
+  "papers": [
+   "10.3390/jcm15062447",
+   "10.1186/s40635-026-00934-0",
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross u. 22., 1085 Budapest, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó u. 58., 1094 Budapest, Hungary.",
+   "Department of Oral Biology, Semmelweis University, Nagyvárad tér 4., 1089 Budapest, Hungary.",
+   "Department of Prosthodontics, Semmelweis University, Szentkirályi u. 47., 1088 Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. ifjbakospeti@gmail.com.",
+   "Department of Anesthesiology and Intensive Therapy, Csolnoky Ferenc Hospital, Veszprém, Hungary. ifjbakospeti@gmail.com.",
+   "Department of Anesthesiology and Intensive Therapy, Faculty of Medicine, Poznan University of Medical Sciences, Poznan, Poland.",
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Iotchev IB",
   "papers": [
    "10.1007/s12021-026-09810-4",
@@ -3248,6 +3393,29 @@
    "sleep"
   ],
   "total_cited_in_set": 5
+ },
+ {
+  "name": "Chinnadurai P",
+  "papers": [
+   "10.1016/j.jvscit.2025.102113",
+   "10.1016/j.jvscit.2025.101836",
+   "10.1007/s11701-024-02087-2"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Centre, Semmelweis University, Budapest, Hungary.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "The Bookout Center, Houston Methodist Academic Institute, Houston, TX.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA. lengyel.balazs92@gmail.com.",
+   "Department of Vascular and Endovascular Surgery, Semmelweis University, Budapest, Hungary. lengyel.balazs92@gmail.com."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 25
  },
  {
   "name": "Ujma PP",
@@ -4517,6 +4685,22 @@
   "total_cited_in_set": 59
  },
  {
+  "name": "Kiss G",
+  "papers": [
+   "10.3390/s26113528",
+   "10.3390/s26072153"
+  ],
+  "affiliations": [
+   "Department of Computer Science, J. Selye University, 945 01 Komarno, Slovakia.",
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "ai"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Gollhardt A",
   "papers": [
    "10.64898/2026.10.04.755411",
@@ -5233,28 +5417,6 @@
   "total_cited_in_set": 4
  },
  {
-  "name": "Szabó B",
-  "papers": [
-   "10.3390/jcm15062447",
-   "10.1186/s40635-026-00934-0"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Baross u. 22., 1085 Budapest, Hungary.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó u. 58., 1094 Budapest, Hungary.",
-   "Department of Oral Biology, Semmelweis University, Nagyvárad tér 4., 1089 Budapest, Hungary.",
-   "Department of Prosthodontics, Semmelweis University, Szentkirályi u. 47., 1088 Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. ifjbakospeti@gmail.com.",
-   "Department of Anesthesiology and Intensive Therapy, Csolnoky Ferenc Hospital, Veszprém, Hungary. ifjbakospeti@gmail.com.",
-   "Department of Anesthesiology and Intensive Therapy, Faculty of Medicine, Poznan University of Medical Sciences, Poznan, Poland."
-  ],
-  "themes": [
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Merkely B",
   "papers": [
    "10.1016/j.jelectrocard.2026.154194",
@@ -5275,6 +5437,27 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Galambos P",
+  "papers": [
+   "10.3390/s26206460",
+   "10.1016/j.slast.2025.100251"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "John von Neumann Faculty of Informatics, Obuda University, 1034 Budapest, Hungary.",
+   "Physiological Controls Research Center, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "School of Computing, Queen's University, Kingston, ON K7L 3N6, Canada.",
+   "Alba Regia Technical Faculty, Obuda University, Székesfehérvár, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary. Electronic address: panna.zsoldos@irob.uni-obuda.hu.",
+   "Baxalta Innovations GmbH, a Takeda company, Wien, Austria; Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Budapest, Hungary. Electronic address: adam.wolf@takeda.com."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Shen Y",
@@ -5674,6 +5857,26 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Zatyko DZ",
+  "papers": [
+   "10.1016/j.jvscit.2025.102113",
+   "10.1016/j.ejvs.2026.01.007"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Centre, Semmelweis University, Budapest, Hungary.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA. Electronic address: ablumsden@houstonmethodist.org.",
+   "Houston Methodist DeBakey Heart & Vascular Center, Houston, TX, USA; Semmelweis University Heart and Vascular Centre, Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Peigneux P",
   "papers": [
    "10.64898/2026.04.30.721844",
@@ -5691,6 +5894,50 @@
    "medtech"
   ],
   "total_cited_in_set": 5
+ },
+ {
+  "name": "Négyesi J",
+  "papers": [
+   "10.1007/s00421-026-06495-0",
+   "10.1038/s41598-025-93809-5"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia.",
+   "CRU Hungary Kft., Budapest, Hungary.",
+   "Department of Kinesiology, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan. ryoichi.nagatomi.c4@tohoku.ac.jp."
+  ],
+  "themes": [
+   "neuro",
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nagatomi R",
+  "papers": [
+   "10.1007/s00421-026-06495-0",
+   "10.1038/s41598-025-93809-5"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia.",
+   "CRU Hungary Kft., Budapest, Hungary.",
+   "Department of Kinesiology, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan. ryoichi.nagatomi.c4@tohoku.ac.jp."
+  ],
+  "themes": [
+   "neuro",
+   "general"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Kojouharova P",
@@ -5746,6 +5993,27 @@
   "themes": [
    "neuro",
    "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Cserey G",
+  "papers": [
+   "10.1038/s41467-026-76574-5",
+   "10.3389/frobt.2025.1537470"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland.",
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "robotics"
   ],
   "total_cited_in_set": 1
  },
@@ -6131,6 +6399,72 @@
   "total_cited_in_set": 13
  },
  {
+  "name": "Kucarov MD",
+  "papers": [
+   "10.3390/s25144465",
+   "10.3390/s25226830"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "BioTech Research Center, Óbuda University, 1034 Budapest, Hungary.",
+   "Department of Biological Physics, Faculty of Science, Eötvös Lóránd University, 1053 Budapest, Hungary.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Óbuda University, 1034 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics (IROB), Obuda University, 1034 Budapest, Hungary.",
+   "BioTech Research Center, Obuda University, 1034 Budapest, Hungary.",
+   "Department of Internal Medicine and Oncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Molnár B",
+  "papers": [
+   "10.3390/s25144465",
+   "10.3390/s25226830"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "BioTech Research Center, Óbuda University, 1034 Budapest, Hungary.",
+   "Department of Biological Physics, Faculty of Science, Eötvös Lóránd University, 1053 Budapest, Hungary.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Óbuda University, 1034 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics (IROB), Obuda University, 1034 Budapest, Hungary.",
+   "BioTech Research Center, Obuda University, 1034 Budapest, Hungary.",
+   "Department of Internal Medicine and Oncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kozlovszky M",
+  "papers": [
+   "10.3390/s25144465",
+   "10.3390/s25226830"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "BioTech Research Center, Óbuda University, 1034 Budapest, Hungary.",
+   "Department of Biological Physics, Faculty of Science, Eötvös Lóránd University, 1053 Budapest, Hungary.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Óbuda University, 1034 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics (IROB), Obuda University, 1034 Budapest, Hungary.",
+   "BioTech Research Center, Obuda University, 1034 Budapest, Hungary.",
+   "Department of Internal Medicine and Oncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Nicolas J",
   "papers": [
    "10.1093/sleep/zsaf158",
@@ -6467,6 +6801,26 @@
    "medtech"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Lengyel BC",
+  "papers": [
+   "10.1016/j.jvscit.2025.101836",
+   "10.1007/s11701-024-02087-2"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "The Bookout Center, Houston Methodist Academic Institute, Houston, TX.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA. lengyel.balazs92@gmail.com.",
+   "Department of Vascular and Endovascular Surgery, Semmelweis University, Budapest, Hungary. lengyel.balazs92@gmail.com."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 25
  },
  {
   "name": "Matuscsák A",
@@ -9758,6 +10112,22 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Zsebők S",
+  "papers": [
+   "10.1007/s42977-026-00322-5"
+  ],
+  "affiliations": [
+   "Department of Systematic Zoology and Ecology, Eötvös Loránd University, Pázmány Péter Promenade 1/c, Budapest, 1117, Hungary. zsebok.s@gmail.com.",
+   "Institute of Ecology and Botany, HUN-REN Centre for Ecological Research, Alkotmány Road 2-4, Vácrátót, 2163, Hungary. zsebok.s@gmail.com."
+  ],
+  "themes": [
+   "neuro",
+   "robotics",
+   "speech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Krause S",
   "papers": [
    "10.1016/j.euroneuro.2026.113904"
@@ -10138,6 +10508,86 @@
   ],
   "themes": [
    "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kusper G",
+  "papers": [
+   "10.3390/s26123766"
+  ],
+  "affiliations": [
+   "Department of IT Systems and Networks, University of Debrecen, 4028 Debrecen, Hungary.",
+   "Department of IT, Eszterházy Károly Catholic University, 3300 Eger, Hungary.",
+   "InnovITech Ltd., 1037 Budapest, Hungary.",
+   "Institute of Viticulture and Enology, Eszterházy Károly Catholic University, 3300 Eger, Hungary."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Barócsi Z",
+  "papers": [
+   "10.3390/s26123766"
+  ],
+  "affiliations": [
+   "Department of IT Systems and Networks, University of Debrecen, 4028 Debrecen, Hungary.",
+   "Department of IT, Eszterházy Károly Catholic University, 3300 Eger, Hungary.",
+   "InnovITech Ltd., 1037 Budapest, Hungary.",
+   "Institute of Viticulture and Enology, Eszterházy Károly Catholic University, 3300 Eger, Hungary."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Csóka P",
+  "papers": [
+   "10.3390/s26123766"
+  ],
+  "affiliations": [
+   "Department of IT Systems and Networks, University of Debrecen, 4028 Debrecen, Hungary.",
+   "Department of IT, Eszterházy Károly Catholic University, 3300 Eger, Hungary.",
+   "InnovITech Ltd., 1037 Budapest, Hungary.",
+   "Institute of Viticulture and Enology, Eszterházy Károly Catholic University, 3300 Eger, Hungary."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vajda K",
+  "papers": [
+   "10.3390/s26123766"
+  ],
+  "affiliations": [
+   "Department of IT Systems and Networks, University of Debrecen, 4028 Debrecen, Hungary.",
+   "Department of IT, Eszterházy Károly Catholic University, 3300 Eger, Hungary.",
+   "InnovITech Ltd., 1037 Budapest, Hungary.",
+   "Institute of Viticulture and Enology, Eszterházy Károly Catholic University, 3300 Eger, Hungary."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sütő J",
+  "papers": [
+   "10.3390/s26123766"
+  ],
+  "affiliations": [
+   "Department of IT Systems and Networks, University of Debrecen, 4028 Debrecen, Hungary.",
+   "Department of IT, Eszterházy Károly Catholic University, 3300 Eger, Hungary.",
+   "InnovITech Ltd., 1037 Budapest, Hungary.",
+   "Institute of Viticulture and Enology, Eszterházy Károly Catholic University, 3300 Eger, Hungary."
+  ],
+  "themes": [
+   "robotics"
   ],
   "total_cited_in_set": 0
  },
@@ -11540,32 +11990,20 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Viktor P",
+  "name": "Kovács LA",
   "papers": [
-   "10.3390/s26072153"
+   "10.3390/s26206460"
   ],
   "affiliations": [
-   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
-   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "John von Neumann Faculty of Informatics, Obuda University, 1034 Budapest, Hungary.",
+   "Physiological Controls Research Center, University Research and Innovation Center (EKIK), Obuda University, 1034 Budapest, Hungary.",
+   "School of Computing, Queen's University, Kingston, ON K7L 3N6, Canada."
   ],
   "themes": [
-   "ai"
+   "robotics"
   ],
-  "total_cited_in_set": 2
- },
- {
-  "name": "Kiss G",
-  "papers": [
-   "10.3390/s26072153"
-  ],
-  "affiliations": [
-   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
-   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
-  ],
-  "themes": [
-   "ai"
-  ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 0
  },
  {
   "name": "Farkas O",
@@ -13718,6 +14156,50 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Altamimi R",
+  "papers": [
+   "10.1038/s41598-026-47133-1"
+  ],
+  "affiliations": [
+   "Institute of Computer Science, Faculty of Informatics of Eötvös, ELTE, Loránd University, Budapest, Hungary.",
+   "Institute of Computer Science, Faculty of Informatics of Eötvös, ELTE, Loránd University, Budapest, Hungary. uu7bui@inf.elte.hu."
+  ],
+  "themes": [
+   "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Al-Haija'a AA",
+  "papers": [
+   "10.1038/s41598-026-47133-1"
+  ],
+  "affiliations": [
+   "Institute of Computer Science, Faculty of Informatics of Eötvös, ELTE, Loránd University, Budapest, Hungary.",
+   "Institute of Computer Science, Faculty of Informatics of Eötvös, ELTE, Loránd University, Budapest, Hungary. uu7bui@inf.elte.hu."
+  ],
+  "themes": [
+   "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bardoczi A",
+  "papers": [
+   "10.1016/j.jvscit.2025.102113"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Centre, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Land MA",
   "papers": [
    "10.1126/science.aeh9302"
@@ -13958,22 +14440,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Négyesi J",
-  "papers": [
-   "10.1007/s00421-026-06495-0"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
-   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Bolla G",
   "papers": [
    "10.1007/s00421-026-06495-0"
@@ -14055,22 +14521,6 @@
  },
  {
   "name": "Shioiri S",
-  "papers": [
-   "10.1007/s00421-026-06495-0"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
-   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Nagatomi R",
   "papers": [
    "10.1007/s00421-026-06495-0"
   ],
@@ -14436,23 +14886,6 @@
  },
  {
   "name": "Misák E",
-  "papers": [
-   "10.1038/s41467-026-76574-5"
-  ],
-  "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Cserey G",
   "papers": [
    "10.1038/s41467-026-76574-5"
   ],
@@ -15970,6 +16403,182 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Baji P",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Golicki D",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gulácsi L",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Zrubka Z",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Marques EMR",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vágvölgyi A",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kovács L",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Péntek M",
+  "papers": [
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gedai Z",
+  "papers": [
+   "10.1038/s41598-025-26837-w"
+  ],
+  "affiliations": [
+   "Center for Mind/Brain Sciences, University of Trento, Rovereto, Italy.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary. adam.miklosi@ttk.elte.hu.",
+   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest, Hungary. adam.miklosi@ttk.elte.hu."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Miklósi Á",
+  "papers": [
+   "10.1038/s41598-025-26837-w"
+  ],
+  "affiliations": [
+   "Center for Mind/Brain Sciences, University of Trento, Rovereto, Italy.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary. adam.miklosi@ttk.elte.hu.",
+   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest, Hungary. adam.miklosi@ttk.elte.hu."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Abdai J",
+  "papers": [
+   "10.1038/s41598-025-26837-w"
+  ],
+  "affiliations": [
+   "Center for Mind/Brain Sciences, University of Trento, Rovereto, Italy.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary. adam.miklosi@ttk.elte.hu.",
+   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest, Hungary. adam.miklosi@ttk.elte.hu."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Dobos AB",
   "papers": [
    "10.1038/s41434-025-00567-0"
@@ -16492,6 +17101,227 @@
   ],
   "themes": [
    "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szikriszt B",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Németh E",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hosen B",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Krawczyk M",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Martinek R",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Póti Á",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szeltner Z",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Várady G",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sztupinszki Z",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szallasi Z",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Branzei D",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Richardson AL",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szüts D",
+  "papers": [
+   "10.1038/s41467-026-77330-5"
+  ],
+  "affiliations": [
+   "Computational Health Informatics Program, Boston Children's Hospital, Boston, MA, USA.",
+   "Danish Cancer Institute, Copenhagen, Denmark.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Biology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
   ],
   "total_cited_in_set": 0
  },
@@ -18114,6 +18944,54 @@
   "total_cited_in_set": 4
  },
  {
+  "name": "Marton HZ",
+  "papers": [
+   "10.1556/650.2025.33224"
+  ],
+  "affiliations": [
+   "1 Semmelweis Egyetem Budapest, Üllői út 26., 1085 Magyarország.",
+   "2 Gottsegen György Országos Kardiovaszkuláris Intézet Budapest Magyarország.",
+   "3 Budapesti Műszaki és Gazdaságtudományi Egyetem Budapest Magyarország.",
+   "4 Óbudai Egyetem, EKIK Egyetemi Kutató és Innovációs Központ Budapest Magyarország."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Inczeffy PE",
+  "papers": [
+   "10.1556/650.2025.33224"
+  ],
+  "affiliations": [
+   "1 Semmelweis Egyetem Budapest, Üllői út 26., 1085 Magyarország.",
+   "2 Gottsegen György Országos Kardiovaszkuláris Intézet Budapest Magyarország.",
+   "3 Budapesti Műszaki és Gazdaságtudományi Egyetem Budapest Magyarország.",
+   "4 Óbudai Egyetem, EKIK Egyetemi Kutató és Innovációs Központ Budapest Magyarország."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kardos A",
+  "papers": [
+   "10.1556/650.2025.33224"
+  ],
+  "affiliations": [
+   "1 Semmelweis Egyetem Budapest, Üllői út 26., 1085 Magyarország.",
+   "2 Gottsegen György Országos Kardiovaszkuláris Intézet Budapest Magyarország.",
+   "3 Budapesti Műszaki és Gazdaságtudományi Egyetem Budapest Magyarország.",
+   "4 Óbudai Egyetem, EKIK Egyetemi Kutató és Innovációs Központ Budapest Magyarország."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Rozmer K",
   "papers": [
    "10.1101/2025.09.15.676310"
@@ -18447,6 +19325,23 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Szakállas N",
+  "papers": [
+   "10.3390/s25144465"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "BioTech Research Center, Óbuda University, 1034 Budapest, Hungary.",
+   "Department of Biological Physics, Faculty of Science, Eötvös Lóránd University, 1053 Budapest, Hungary.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Van Gompel M",
   "papers": [
    "10.1002/smll.202410141"
@@ -18533,6 +19428,280 @@
    "materials"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Endrei T",
+  "papers": [
+   "10.3389/frobt.2025.1537470"
+  ],
+  "affiliations": [
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Földi S",
+  "papers": [
+   "10.3389/frobt.2025.1537470"
+  ],
+  "affiliations": [
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Makk Á",
+  "papers": [
+   "10.3389/frobt.2025.1537470"
+  ],
+  "affiliations": [
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Takács M",
+  "papers": [
+   "10.3390/s25226830"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics (IROB), Obuda University, 1034 Budapest, Hungary.",
+   "BioTech Research Center, Obuda University, 1034 Budapest, Hungary.",
+   "Department of Internal Medicine and Oncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Czakó BG",
+  "papers": [
+   "10.3390/s25226830"
+  ],
+  "affiliations": [
+   "3DHistech Ltd., 1141 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics (IROB), Obuda University, 1034 Budapest, Hungary.",
+   "BioTech Research Center, Obuda University, 1034 Budapest, Hungary.",
+   "Department of Internal Medicine and Oncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kovacs B",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Novak S",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sallai I",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Magyarodi B",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szekacs I",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Selmeczi D",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabo B",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Horvath R",
+  "papers": [
+   "10.1016/j.colsurfb.2025.114972"
+  ],
+  "affiliations": [
+   "CellSorter Company for Innovations, Budapest, Hungary.",
+   "CellSorter Company for Innovations, Budapest, Hungary; ELTE Eötvös University, Department of Biological Physics, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "Nanobiosensorics Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, Budapest, Hungary; Chemical Engineering and Material Sciences Doctoral School, University of Pannonia, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "robotics",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Zsoldos P",
+  "papers": [
+   "10.1016/j.slast.2025.100251"
+  ],
+  "affiliations": [
+   "Alba Regia Technical Faculty, Obuda University, Székesfehérvár, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary. Electronic address: panna.zsoldos@irob.uni-obuda.hu.",
+   "Baxalta Innovations GmbH, a Takeda company, Wien, Austria; Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Budapest, Hungary. Electronic address: adam.wolf@takeda.com."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Wolf Á",
+  "papers": [
+   "10.1016/j.slast.2025.100251"
+  ],
+  "affiliations": [
+   "Alba Regia Technical Faculty, Obuda University, Székesfehérvár, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary. Electronic address: panna.zsoldos@irob.uni-obuda.hu.",
+   "Baxalta Innovations GmbH, a Takeda company, Wien, Austria; Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Budapest, Hungary. Electronic address: adam.wolf@takeda.com."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Széll K",
+  "papers": [
+   "10.1016/j.slast.2025.100251"
+  ],
+  "affiliations": [
+   "Alba Regia Technical Faculty, Obuda University, Székesfehérvár, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, Obuda University, Budapest, Hungary. Electronic address: panna.zsoldos@irob.uni-obuda.hu.",
+   "Baxalta Innovations GmbH, a Takeda company, Wien, Austria; Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Budapest, Hungary. Electronic address: adam.wolf@takeda.com."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Hermándy-Berencz K",
@@ -18933,6 +20102,21 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Swann RG",
+  "papers": [
+   "10.1016/j.jvscit.2025.101836"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, DeBakey Heart and Vascular Center, Houston Methodist Hospital, Houston, TX.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "The Bookout Center, Houston Methodist Academic Institute, Houston, TX."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Szeifert N",
   "papers": [
    "PMC12438440"
@@ -19320,6 +20504,102 @@
    "general"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Yuan K",
+  "papers": [
+   "10.1038/s41598-025-93809-5"
+  ],
+  "affiliations": [
+   "CRU Hungary Kft., Budapest, Hungary.",
+   "Department of Kinesiology, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan. ryoichi.nagatomi.c4@tohoku.ac.jp."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Okuyama T",
+  "papers": [
+   "10.1038/s41598-025-93809-5"
+  ],
+  "affiliations": [
+   "CRU Hungary Kft., Budapest, Hungary.",
+   "Department of Kinesiology, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan.",
+   "Department of Medicine and Science in Sports and Exercise, Tohoku University Graduate School of Medicine, Sendai, Japan. ryoichi.nagatomi.c4@tohoku.ac.jp."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Levendovics T",
+  "papers": [
+   "10.3390/s25113514"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Austrian Center for Medical Innovation and Technology (ACMIT), Viktor-Kaplan-Straße 2/1, 2700 Wiener Neustadt, Austria.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Institute of Biomatics and Applied Artificial Intelligence, John von Neumann Faculty of Informatics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Drexler DA",
+  "papers": [
+   "10.3390/s25113514"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Austrian Center for Medical Innovation and Technology (ACMIT), Viktor-Kaplan-Straße 2/1, 2700 Wiener Neustadt, Austria.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Institute of Biomatics and Applied Artificial Intelligence, John von Neumann Faculty of Informatics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Ukhrenkov N",
+  "papers": [
+   "10.3390/s25113514"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Austrian Center for Medical Innovation and Technology (ACMIT), Viktor-Kaplan-Straße 2/1, 2700 Wiener Neustadt, Austria.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Institute of Biomatics and Applied Artificial Intelligence, John von Neumann Faculty of Informatics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Takács Á",
+  "papers": [
+   "10.3390/s25113514"
+  ],
+  "affiliations": [
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Austrian Center for Medical Innovation and Technology (ACMIT), Viktor-Kaplan-Straße 2/1, 2700 Wiener Neustadt, Austria.",
+   "Doctoral School of Applied Informatics and Applied Mathematics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary.",
+   "Institute of Biomatics and Applied Artificial Intelligence, John von Neumann Faculty of Informatics, Obuda University, Bécsi út 96/B, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Adolf A",
@@ -19907,6 +21187,22 @@
   "total_cited_in_set": 9
  },
  {
+  "name": "Corr SJ",
+  "papers": [
+   "10.1007/s11701-024-02087-2"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA.",
+   "Department of Cardiovascular Surgery, Houston Methodist Hospital, 6550 Fannin Street, Houston, TX, 77030, USA. lengyel.balazs92@gmail.com.",
+   "Department of Vascular and Endovascular Surgery, Semmelweis University, Budapest, Hungary. lengyel.balazs92@gmail.com."
+  ],
+  "themes": [
+   "robotics",
+   "medtech"
+  ],
+  "total_cited_in_set": 21
+ },
+ {
   "name": "Pantl O",
   "papers": [
    "10.1021/acsami.4c10861"
@@ -20080,6 +21376,36 @@
    "medtech"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Patkó D",
+  "papers": [
+   "10.1088/1748-3190/ad7345"
+  ],
+  "affiliations": [
+   "Department of Applied Mechanics Faculty of Mechanical Engineering  Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Whole Vehicle Engineering Audi Hungaria Faculty of Automotive Engineering Széchenyi István University, Győr, Hungary.",
+   "MTA-BME Lendület 'Momentum' Global Dynamics Research Group Budapest University of Technology and Economics Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Zelei A",
+  "papers": [
+   "10.1088/1748-3190/ad7345"
+  ],
+  "affiliations": [
+   "Department of Applied Mechanics Faculty of Mechanical Engineering  Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Whole Vehicle Engineering Audi Hungaria Faculty of Automotive Engineering Széchenyi István University, Győr, Hungary.",
+   "MTA-BME Lendület 'Momentum' Global Dynamics Research Group Budapest University of Technology and Economics Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "robotics"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Jakab H",
@@ -20343,5 +21669,65 @@
    "imaging"
   ],
   "total_cited_in_set": 2
+ },
+ {
+  "name": "Győrffy Z",
+  "papers": [
+   "10.3389/fdgth.2024.1464642"
+  ],
+  "affiliations": [
+   "Department of Family Medicine, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Hungarian Demographic Research Institute, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Döbrössy B",
+  "papers": [
+   "10.3389/fdgth.2024.1464642"
+  ],
+  "affiliations": [
+   "Department of Family Medicine, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Hungarian Demographic Research Institute, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Boros J",
+  "papers": [
+   "10.3389/fdgth.2024.1464642"
+  ],
+  "affiliations": [
+   "Department of Family Medicine, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Hungarian Demographic Research Institute, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Girasek E",
+  "papers": [
+   "10.3389/fdgth.2024.1464642"
+  ],
+  "affiliations": [
+   "Department of Family Medicine, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Hungarian Demographic Research Institute, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
  }
 ]
