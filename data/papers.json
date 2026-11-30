@@ -466,6 +466,82 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.neuroimage.2026.122178",
+  "doi": "10.1016/j.neuroimage.2026.122178",
+  "title": "Deep learning-guided late-phase dynamic frame prediction for accelerated Patlak analysis in &lt;sup&gt;18&lt;/sup&gt;F-FDG-PET brain imaging",
+  "abstract": "PurposeDynamic 18F-FDG-PET enables the quantitative assessment of cerebral glucose metabolism but requires prolonged acquisition times, which pose challenges to patients presenting with neurodegenerative disorders. This study aims to use deep learning to reduce dynamic FDG-PET scan duration while preserving quantitative kinetic modeling accuracy by predicting late-phase PET frames from intermediate-phase data.MethodsA deep learning framework based on a 3D U-Net was developed to generate the final six late-phase dynamic PET frames (frames 47-52) using intermediate-phase frames (frames 34-46) as input. The proposed DL model was benchmarked against two training-free temporal approaches: linear least-squares (LLS) extrapolation and a Hermite/Pitch-In-based (Hermite) method. The model was trained and evaluated on dynamic brain FDG-PET datasets. Image-level similarity between DL-predicted and reference images was assessed using the structural similarity index (SSIM) and peak signal-to-noise ratio (PSNR). Quantitative reliability was evaluated using Patlak reference tissue modeling with the cerebellum as the reference region and a linear phase start time of 25 min post-injection. The influx rate constant (Ki) and intercept (V₀) were estimated across six predefined brain regions for both DL-predicted and original images, serving as standard of reference.ResultsThe DL-predicted images s",
+  "authors": [
+   "Jahangir R",
+   "Kamali-Asl A",
+   "Arabi H",
+   "Zaidi H"
+  ],
+  "affiliations": [
+   "Department of Medical Radiation Engineering, Shahid Beheshti University, Tehran, Iran.",
+   "Department of Medical Radiation Engineering, Shahid Beheshti University, Tehran, Iran. Electronic address: a_r_kamali@yahoo.com.",
+   "Division of Nuclear Medicine and Molecular Imaging, Geneva University Hospital, Geneva, Switzerland.",
+   "Division of Nuclear Medicine and Molecular Imaging, Geneva University Hospital, Geneva, Switzerland; Department of Nuclear Medicine and Molecular Imaging, University of Groningen, University Medical Center Groningen, Groningen, Netherlands; Department of Nuclear Medicine, University of Southern Denmark, Odense, Denmark; University Research and Innovation Center, Obuda University, Budapest, Hungary. Electronic address: habib.zaidi@hcuge.ch."
+  ],
+  "year": 2026,
+  "journal": "NeuroImage",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neuroimage.2026.122178",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 55,
+  "startup_signals": [
+   "patient",
+   "framework",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.neuroscience.2026.07.029",
+  "doi": "10.1016/j.neuroscience.2026.07.029",
+  "title": "Multimodal neuroimaging fusion with hierarchical structure-function coupling for autism spectrum disorder diagnosis",
+  "abstract": "Multimodal neuroimaging fusion has gained considerable attention in diagnosing autism spectrum disorder (ASD) due to its ability to integrate complementary information across different modalities. However, most existing approaches rely on simple feature concatenation or late fusion strategies without achieving effective cross-modal coupling, failing to capture the intrinsic relationships between functional and structural information. To address these limitations, this study develops the deep multimodal dual-level coupling (DMDC) framework integrating brain functional and structural information to improve model discrimination capability and interpretability. Specifically, the pyramid-inverted graph-attention network is first proposed to dynamically update graph topological structures with the Top-k node filtering algorithm for function-structure network coupling. Second, the skeleton-based white matter projection method maps functional magnetic resonance imaging (fMRI) signals onto diffusion tensor imaging (DTI) derived white matter skeletons, followed by the multi-layered hierarchical convolutional network for representation extraction. Finally, the weighted feature integration mechanism combines both components, and the neural network with cross-entropy loss optimization is employed for ASD identification. Extensive experiments show DMDC outperforms state-of-the-art methods. K",
+  "authors": [
+   "Qiao J",
+   "Zhou Z",
+   "Zhu H",
+   "Szigeti K",
+   "Kellermayer M",
+   "Sun J"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Budapest, Hungary.",
+   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China.",
+   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China. Electronic address: qiaojianping@sdnu.edu.cn.",
+   "School of Information Science and Engineering, Shandong Normal University, Jinan, China. Electronic address: jiandesun@hotmail.com."
+  ],
+  "year": 2026,
+  "journal": "Neuroscience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neuroscience.2026.07.029",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 55,
+  "startup_signals": [
+   "algorithm",
+   "diagnostic",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41378-025-01115-x",
   "doi": "10.1038/s41378-025-01115-x",
   "title": "Optimal inter-electrode distances for maximizing single unit yield per electrode in neural recordings",
@@ -863,6 +939,90 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1186/s12974-026-03992-z",
+  "doi": "10.1186/s12974-026-03992-z",
+  "title": "Characteristic central nervous system fingerprints and related molecular signatures in difficult-to-treat rheumatoid arthritis",
+  "abstract": "BackgroundDespite guideline-recommended treatment, approximately 30% of rheumatoid arthritis (RA) patients remain symptomatic and are classified as difficult-to-treat (D2T), representing an unmet clinical need. D2T RA is a heterogeneous state potentially involving differences across several biological and psychological levels, but the exact underlying mechanisms remain unclear. To capture this complexity, our multimodal cross-sectional study aimed to characterize the contributing factors of the D2T state with a multimodal approach.Methods31 D2T RA (defined by EULAR, 2021), 18 non-D2T RA patients, and 32 healthy controls (HCs) were included. All participants underwent a clinical assessment, psychological analysis (in-depth interviews, the Rorschach test, and questionnaires), two resting-state functional MRI (fMRI) scans with standardized heat pain stimulation in between, and peripheral blood transcriptomic analysis.ResultsThe activity and connectivity of brain regions, especially the somatosensory cortex and the posterior cingulate cortex, one of the main hubs of the default mode network (DMN), showed significant alterations in D2T RA. Furthermore, acute pain stimulation influenced connectivity patterns of D2T patients differently compared to non-D2T patients and HCs. These results are in line with the psychological profiles of D2T patients characterized by cognitive, coping, an",
+  "authors": [
+   "Gunkl-Tóth L",
+   "Orsi G",
+   "Császár-Nagy N",
+   "Duzsik L",
+   "Mátay G",
+   "Csókási K",
+   "Sütő G",
+   "Kumánovics G",
+   "Takács S",
+   "Vidnyánszky Z",
+   "Kun J",
+   "Takács-Lovász K",
+   "Pintér A",
+   "Királyhidi P",
+   "Schett G",
+   "Nagy G",
+   "Helyes Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Genetics, Cell and Immunobiology, Semmelweis University, Budapest, Hungary.",
+   "Department of Genetics, Cell and Immunobiology, Semmelweis University, Budapest, Hungary. nagy.gyorgy2@semmelweis.hu.",
+   "Department of Internal Medicine 3 - Rheumatology and Clinical Immunology, Friedrich-Alexander-University (FAU) Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany."
+  ],
+  "year": 2026,
+  "journal": "Journal of neuroinflammation",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s12974-026-03992-z",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "sensor",
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1556/650.2026.33625",
+  "doi": "10.1556/650.2026.33625",
+  "title": "[Vestibulocochlear infarct: a challenging diagnosis]",
+  "abstract": "Vestibulocochlear infarct, most commonly associated with infarction of a terminal branch of the anterior inferior cerebellar artery, presents with acute vertigo and sensorineural hearing loss. It often mimics peripheral vestibular disorders and may show no abnormal findings on neuroimaging, making the diagnosis particularly challenging. Without appropriate treatment, permanent unilateral hearing loss can significantly impair patients' quality of life. This review synthesizes findings from recent studies regarding the clinical characteristics, diagnostic approach, and therapeutic strategies of this condition. Patients typically present with prolonged vertigo (>24 hours), unilateral hearing loss, tinnitus, and imbalance. On examination, peripheral signs such as a positive head impulse test or horizontal-rotatory nystagmus may be observed, while the only indicator of a central origin is the hearing loss, often subtle or unnoticed even by the patient. Vascular comorbidities, including hypertension and diabetes mellitus, constitute key risk factors. Diagnostic difficulties arise from overlap with idiopathic sudden sensorineural hearing loss and vestibular neuritis; a vascular origin may account for up to 15-20% of acute audio-vestibular syndromes in high-risk populations. Early thrombolysis or antiplatelet therapy may improve outcomes, though thrombolysis is rarely administered due ",
+  "authors": [
+   "Szilágyi A",
+   "Gáborján A",
+   "Bencsik B",
+   "Tamás L",
+   "Szirmai Á",
+   "Polony G"
+  ],
+  "affiliations": [
+   "1 Semmelweis Egyetem, Általános Orvostudományi Kar, Fül-Orr-Gégészeti és Fej-Nyaksebészeti Klinika Budapest, Szigony u. 36., 1083 Magyarország."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/650.2026.33625",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "sensor",
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1111/jopr.70183",
   "doi": "10.1111/jopr.70183",
   "title": "Complete denture soft liners improve bite force, mastication, and life quality: A systematic review and meta-analysis",
@@ -1167,6 +1327,44 @@
   "startup_signals": [
    "sensor",
    "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/ani16111647",
+  "doi": "10.3390/ani16111647",
+  "title": "Glaucoma in a Siberian Tiger (&lt;i&gt;Panthera tigris altaica&lt;/i&gt;) Maintained Under Human Care: A Case Report",
+  "abstract": "Primary open-angle glaucoma (POAG) is rarely recognized in large felids, yet it may cause severe vision loss and chronic pain. This case report presents the ophthalmological evaluation of a four-year-old Siberian tiger (Panthera tigris altaica) maintained under human care that exhibited signs of visual impairment and altered sensorium. Under neuroleptic analgesia, clinical findings included bilateral convergent strabismus, persistent mydriasis, pathologically elevated intraocular pressure (48-52 mmHg), extensive map-like retinopathy, and focal retinal degeneration, supporting a diagnosis of advanced-stage bilateral POAG with irreversible vision loss. Pupillary light reflexes were absent, while fluctuations in pupil size were attributed to ketamine. Although medical and surgical options used in domestic cats may be applicable to non-domestic felids, frequent topical treatment was impracticable and unsafe, vision-preserving surgery was no longer indicated, and advanced diagnostics and specialist ophthalmic surgery were unavailable on site. The therapeutic goal was therefore shifted from vision preservation to long-term pain surveillance and welfare maintenance, including housing adaption and a defined threshold for humane euthanasia. Two types of neurological episodes were also documented as secondary findings; however, their causal relationship with the ocular disease could not ",
+  "authors": [
+   "Lorászkó G",
+   "Dobos A Sr",
+   "Dobos A Jr",
+   "Szekér P",
+   "Tóth-Almási P",
+   "Sótonyi P",
+   "Ózsvári L"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, 1078 Budapest, Hungary.",
+   "Department of Veterinary Forensics and Economics, University of Veterinary Medicine Budapest, 1078 Budapest, Hungary.",
+   "Kiséri Veterinary and Laser Eye Clinic, 6600 Szentes, Hungary.",
+   "Kittenberger Kálmán Zoo & Botanical Garden, 8200 Veszprém, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Animals : an open access journal from MDPI",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/ani16111647",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "sensor",
+   "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
@@ -1676,6 +1874,187 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/nu18203421",
+  "doi": "10.3390/nu18203421",
+  "title": "Gut Microbiome in Sporadic Cerebral Small Vessel Disease: MRI-Defined Phenotypes, Mechanistic Evidence, and Nutritional Implications for Brain Aging",
+  "abstract": "Background/objectivesCerebral small vessel disease (CSVD) is a major vascular component of brain aging, yet potentially modifiable systemic contributors remain incompletely understood. Growing evidence links the gut microbiome to magnetic resonance imaging (MRI)-defined CSVD, but interpretation is complicated by heterogeneity in microbiome profiling, clinical populations, analytical methods, and neuroimaging phenotypes. This review critically integrates the available human evidence with complementary multi-omics, ex vivo, and experimental findings.MethodsPubMed, Embase, Scopus, and Web of Science were searched through 4 August 2026; 12 eligible reports representing eight cohort families were included and evaluated using a structured study-level methodological appraisal.ResultsAcross the available literature, ecological and host-related biological processes show greater qualitative convergence than individual taxa, although this pattern has not been formally quantified across independent cohorts. Among reported alpha diversity measures, Chao/Chao1 showed the same numerical disease-versus-control direction across four cohort families, with statistical significance in two, suggesting a recurrent but still preliminary richness-related signal; Shannon and Simpson indices were less consistent. No single genus or species has been consistently replicated across the available, largely c",
+  "authors": [
+   "Jarecsny T",
+   "Fazekas F",
+   "Al-Muhanna N",
+   "Schwab R",
+   "Hadnagy V",
+   "Laki S",
+   "Varga JT",
+   "Lehoczki A",
+   "Zabo V",
+   "Gorog D",
+   "Fekete M"
+  ],
+  "affiliations": [
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Faculty of International Business Economics, Budapest University of Economics and Business, 1054 Budapest, Hungary.",
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nutrients",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/nu18203421",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1021/acs.jctc.6c01476",
+  "doi": "10.1021/acs.jctc.6c01476",
+  "title": "Multiplicative Error Analysis: A Scale-Invariant View of TDDFT Two-Photon Absorption Benchmarks",
+  "abstract": "Two-photon absorption (2PA) strengths span several orders of magnitude, yet time-dependent density functional theory (TDDFT) benchmark studies have commonly relied on raw-scale mean absolute errors and linear regression statistics. Such statistics can be dominated by the most intense transitions and do not distinguish systematic multiplicative bias, typical fold error, dynamic range reproduction, and rank preservation. Here, published TDDFT 2PA benchmarks based on coupled-cluster references are reanalyzed by using a scale-invariant, multiplicative framework. For the most widely used benchmark set [J. Chem.Theory Comput. 2022, 18, 1046], it is shown that the five strongest transitions, representing only approximately 10% of the data, account for up to 65.5% of the total raw absolute error. Consequently, raw-scale metrics assign disproportionate weight to a small number of intense transitions and may obscure method performance across the remainder of the intensity range. Across several benchmark sets, the analysis further reveals that similar raw-scale errors can arise from qualitatively different error structures. The multiplicative analysis goes beyond previously recognized qualitative trends by resolving them into directly comparable and interpretable components. These results demonstrate that neither individual raw-scale metrics nor their combinations provide a sufficient bas",
+  "authors": [
+   "Mester D",
+   "Kállay M"
+  ],
+  "affiliations": [
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3., BudapestH-1111, Hungary.",
+   "HUN-REN-BME Quantum Chemistry Research Group, Műegyetem rkp. 3., BudapestH-1111, Hungary.",
+   "MTA-BME Lendület Quantum Chemistry Research Group, Műegyetem rkp. 3., BudapestH-1111, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of chemical theory and computation",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1021/acs.jctc.6c01476",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1556/650.2026.33659",
+  "doi": "10.1556/650.2026.33659",
+  "title": "[Post-resuscitation care 2025: neurological prognosis of post-cardiac arrest brain injury]",
+  "abstract": "Post-cardiac arrest brain injury represents a central component of the post-resuscitation syndrome, driven not only by the initial hypoxic-ischemic insult but also by reperfusion injury after the return or start of mechanical circulation. Complex neuronal damage accounts for a substantial proportion of mortality among successfully resuscitated patients, making reliable neurological prognostication a key objective of post-resuscitation care and clinical decision-making. The 2025 European Resuscitation Council guidelines emphasize a structured, multimodal approach to neuroprognostication. Prognosis should not rely on a single parameter; instead, it requires the integrated interpretation of clinical findings, electrophysiological data, neuroimaging results, and circulating biomarkers. This strategy aims to reduce falsely pessimistic predictions, prevent premature withdrawal of life-sustaining therapy, and avoid the unnecessary prolongation of futile intensive care in cases of irreversible brain injury. In the early phase of return of spontaneous circulation, neurological assessment may be confounded by several factors, including residual sedation, neuromuscular blockade, metabolic disturbances, and cardiorespiratory instability. Therefore, accurate prognostication depends on the correction of reversible conditions and stabilization of physiological parameters before definitive con",
+  "authors": [
+   "Vámos Z",
+   "Horváth LL",
+   "Nagy Z",
+   "Kiss D",
+   "Papp Á"
+  ],
+  "affiliations": [
+   "1 Pécsi Tudományegyetem, Klinikai Központ, Aneszteziológiai és Intenzív Terápiás Intézet Pécs, Ifjúság útja 13., 7624 Magyarország.",
+   "2 Országos Mentőszolgálat Budapest Magyarország.",
+   "3 Pécsi Tudományegyetem, Klinikai Központ, Laboratóriumi Medicina Intézet Pécs Magyarország.",
+   "4 Pécsi Tudományegyetem, Klinikai Központ, Orvosi Képalkotó Klinika Pécs Magyarország."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/650.2026.33659",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/diagnostics16193212",
+  "doi": "10.3390/diagnostics16193212",
+  "title": "Preoperative White Matter Disease Severity Predicts Intraoperative Cerebral Desaturation During Carotid Endarterectomy",
+  "abstract": "Objective: Carotid endarterectomy carries the risk of cerebral ischemia during carotid clamping. Traditional risk stratification relies on anatomic factors such as contralateral stenosis, yet these predictors demonstrate limited sensitivity for intraoperative hypoperfusion. White matter hyperintensities (WMH), quantified by the Fazekas scale, reflect chronic cerebral small vessel disease and impaired cerebrovascular reactivity. Whether baseline WMH burden predicts intraoperative cerebral oxygen desaturation during carotid clamping remains unknown. Methods: This prospective, single-center cohort study enrolled patients undergoing carotid endarterectomy with continuous bilateral near-infrared spectroscopy (NIRS) monitoring. The primary outcome was the maximum contralateral regional cerebral oxygen saturation (rSO2) decrease within 2 min after carotid clamp placement compared with the pre-clamp baseline. The primary predictor was the contralateral hemisphere Fazekas score assessed on preoperative brain MRI. Multivariable linear regression adjusted for age, contralateral carotid stenosis, clamping time, and shunt use. Results: Of 173 patients screened, 58 with complete data were included in the final analysis. Th average age was 69. 2 ± 7 years, 37.9% were female, significant contralateral stenosis was present in four cases, and the average exclusion time was 30.1 ± 9.7 min. In mul",
+  "authors": [
+   "Matus M",
+   "Sándor ÁD",
+   "Ziółkiewicz OA",
+   "Brinning MP",
+   "Varga A",
+   "Sótonyi P",
+   "Magyar-Stang R",
+   "Mihály Z"
+  ],
+  "affiliations": [
+   "Cardiovascular Center, Semmelweis University, 1122 Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, 1082 Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Department of Vascular and Endovascular Surgery, Heart and Vascular Center, Semmelweis University, 1122 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Diagnostics (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/diagnostics16193212",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.neuroscience.2026.10.035",
+  "doi": "10.1016/j.neuroscience.2026.10.035",
+  "title": "Dynamic multi-scale topology learning and cross-modal graph fusion for autism spectrum disorder diagnosis",
+  "abstract": "Multi-modal fusion methods have demonstrated potential in integrating complementary information from different data modalities. However, existing methods often rely on static fusion strategies, failing to capture the heterogeneous interactions across modalities. To address this challenge, we propose the dynamic multi-scale topology learning and cross-modal interaction graph fusion network (DMTL-Net) for autism spectrum disorder (ASD) diagnosis. The model is designed to extract distinctive and complementary features from brain functional and structural networks while capturing their dynamic topological organization. Specifically, the structural radiomics similarity network (RSN) and functional connectivity network (FCN) are constructed from structural magnetic resonance imaging (sMRI) and functional magnetic resonance imaging (fMRI), respectively. Multi-modal graph initialization is performed by the cross-modal inclusive integration and consensus filtering to balance sensitivity and specificity. Then we propose the dynamic topology learning mechanism that integrates multi-scale feature extraction with adaptive channel-wise and spatial-wise fusion, effectively capturing complex inter-modal interactions. Additionally, focal loss is used to reduce the contribution of easy-to-classify samples and emphasize hard examples during optimization. Evaluated on the Autism Brain Imaging Data",
+  "authors": [
+   "Zhang H",
+   "Zhao J",
+   "Wu S",
+   "Szigeti K",
+   "Miklós K",
+   "Sun J",
+   "Qiao J"
+  ],
+  "affiliations": [
+   "College of Artificial Intelligence, Nanjing University of Aeronautics and Astronautics, Nanjing, China.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Budapest, Hungary.",
+   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China.",
+   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China. Electronic address: qiaojianping@sdnu.edu.cn."
+  ],
+  "year": 2026,
+  "journal": "Neuroscience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neuroscience.2026.10.035",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1371/journal.pbio.3003600",
   "doi": "10.1371/journal.pbio.3003600",
   "title": "Human newborns form musical predictions based on rhythmic but not melodic structure",
@@ -1741,6 +2120,88 @@
    "sensor"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1136/bmjopen-2026-120474",
+  "doi": "10.1136/bmjopen-2026-120474",
+  "title": "Study protocol of the Speech of children After Neonatal Encephalopathy (SANE): a single-centre prospective cohort study",
+  "abstract": "IntroductionLanguage development is a key determinant of academic achievement and psychosocial outcome. Due to the therapeutic hypothermia procedure, 75% of children diagnosed with moderate to severe neonatal encephalopathy (E) survive without serious neurological sequelae. Several studies have already revealed the overall cognitive deficits of these infants; however, their long-term language developmental specificities and their attendant neonatal risk markers remain under-investigated.Methods and analysesIn our single-centre prospective cohort study (n≈128), we will include only those children with perinatal asphyxia who meet the stepwise criteria of the Total Body Hypothermia (TOBY) study and who survive NE without functional motor deficits and moderate/severe overall cognitive deficits at the second-year follow-up examination. The NE survivors included and cared for in the Level III Neonatal Intensive Care Unit of the Pediatric Center, Semmelweis University, Budapest, Hungary, were born between 2017 and 2022. Clinical, laboratory, electrographic and neuroimaging data will be extracted from their medical records and will be evaluated retrospectively. Patients will be followed up to assess overall cognitive and language development between 4 and 8 years. The association between neonatal biomarkers and developmental language disorder (DLD) will be analysed with binary logistic",
+  "authors": [
+   "Bodócs DL",
+   "Ragó A",
+   "Farkas N",
+   "Lakatos A",
+   "Kas B",
+   "Lukács Á",
+   "Jermendy Á",
+   "Hernádfői M",
+   "Lökkös E",
+   "Kiss N",
+   "Bánvölgyi A",
+   "Major J",
+   "Hegyi P",
+   "Szabó M",
+   "Varga Z"
+  ],
+  "affiliations": [
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "BMJ open",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1136/bmjopen-2026-120474",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1162/imag.a.1088",
+  "doi": "10.1162/imag.a.1088",
+  "title": "fMRI signals of pattern separation in the neocortex and hippocampus to non-meaningful objects and their spatial location",
+  "abstract": "Computational theories of memory posit that the dentate gyrus and CA3 (CA3DG) hippocampal subfields reduce mnemonic interference via a process called pattern separation. While the CA3DG is viewed as a domain-general pattern separator, the parahippocampal and perirhinal cortices may play a role in content-specific (e.g., spatial or object-related) interference reduction. Recent work suggests that frontal and parietal control areas may allocate resources during mnemonic discrimination, but the evidence is still limited. Moreover, mnemonic discrimination tasks designed for humans almost exclusively use everyday items as stimuli, confounding retrieval processes with pattern separation. To address these challenges, we acquired high-resolution structural images of the medial temporal lobe, and full-brain high-resolution functional MRI data of 39 participants while they studied non-meaningful fractals with varying degrees of interference in either their spatial or object features. We found that the parahippocampal cortex contributes to interference reduction in the spatial domain, while the perirhinal cortex contributes to interference reduction in the object domain. The dorsolateral frontal and parietal regions were recruited during the encoding of interfering stimuli in both object and location domains and displayed strengthened within- and cross-network connectivity in response to ",
+  "authors": [
+   "Nemecz Z",
+   "Homolya I",
+   "Ilyés A",
+   "Kis H",
+   "Mező G",
+   "Varga VA",
+   "Werkle-Bergner M",
+   "Keresztes A"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Center for Lifespan Psychology, Max Planck Institute for Human Development, Berlin, Germany.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Imaging neuroscience (Cambridge, Mass.)",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1162/imag.a.1088",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 33,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
  },
  {
@@ -2138,6 +2599,307 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.chembiol.2026.08.001",
+  "doi": "10.1016/j.chembiol.2026.08.001",
+  "title": "Localized covalent targeting of NMDA receptors reprograms behavior",
+  "abstract": "Spatiotemporal control of neuronal activity has largely relied on genetically defined cell populations, limiting the ability to interrogate native biomolecules within intact circuits. Pharmacological approaches with high spatial precision are therefore needed to preserve physiological network architecture. Here, we demonstrate confined neuromodulation through two-photon molecular tattooing (sequential localized photocrosslinking). We introduce AL-701, an aryl azide derivatized photoreactive NMDA receptor antagonist that covalently binds receptors upon two-photon laser irradiation. In zebrafish larvae, molecular tattooing enabled spatially restricted inhibition of NMDA receptors in a hindbrain subregion regulating the acoustic startle reflex. This localized inhibition led to persistent suppression of NMDA receptor-dependent habituation, demonstrating that regionally restricted modulation of receptor function can alter behavior. Our results show the proof-of-concept for localized photocrosslinking within cell clusters in a vertebrate nervous system and thereby establish molecular tattooing as a robust chemical biology tool for circuit modulation and optically controlled reprogramming of behavior in vivo.",
+  "authors": [
+   "Bátora D",
+   "Varga M",
+   "Suthar SK",
+   "Málnási-Csizmadia A"
+  ],
+  "affiliations": [
+   "Department of Genetics, Eötvös Loránd University, Pázmány P. s. 1/c, 1117 Budapest, Hungary.",
+   "HUN-REN-ELTE Motor Pharmacology Research Group, Department of Biochemistry, Eötvös Loránd University, Pázmány P. s. 1/c, 1117 Budapest, Hungary.",
+   "HUN-REN-ELTE Motor Pharmacology Research Group, Department of Biochemistry, Eötvös Loránd University, Pázmány P. s. 1/c, 1117 Budapest, Hungary; Clinch Biosciences LLC, 111 Huntington Ave Suite 2500, Boston, MA 02199, USA; Motorpharma LTD, Batthyány utca 54, 1015 Budapest, Hungary. Electronic address: malnasi.csizmadia@ttk.elte.hu.",
+   "Institute of Biochemistry and Molecular Medicine, University of Bern, Bühlstrasse 28, 3012 Bern, Switzerland; HUN-REN-ELTE Motor Pharmacology Research Group, Department of Biochemistry, Eötvös Loránd University, Pázmány P. s. 1/c, 1117 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cell chemical biology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.chembiol.2026.08.001",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11357-026-02424-3",
+  "doi": "10.1007/s11357-026-02424-3",
+  "title": "Endothelial IGF-1/IGF-1R signaling supports young-blood-induced restoration of blood-brain barrier integrity and microvascular architecture in aged mice: evidence from the heterochronic parabiosis model",
+  "abstract": "Aging is associated with blood-brain barrier (BBB) breakdown and microvascular rarefaction, key contributors to cerebral neuroinflammation, hypoperfusion, and vascular cognitive impairment and dementia (VCID). Exposure to a young systemic milieu through heterochronic parabiosis has been shown to restore BBB integrity and enhance cerebrovascular function in aged mice, suggesting that circulating factors can rejuvenate the aging brain. However, the molecular mediators responsible for these effects remain poorly defined. Circulating insulin-like growth factor-1 (IGF-1) declines markedly with age and has been implicated in endothelial dysfunction and BBB disruption, raising the possibility that IGF-1/IGF-1 receptor (IGF-1R) signaling contributes to the vascular rejuvenation induced by young blood. To test this hypothesis, we combined heterochronic parabiosis with complementary transgenic approaches targeting either endothelial IGF-1R deletion (VE-Cadherin-CreERT2/Igf1rfl/fl) or systemic IGF-1 knockdown (TBG-Cre-AAV8/Igf1fl/fl). BBB permeability to fluorescent tracers and cortical microvascular density were quantified by intravital two-photon microscopy through chronic cranial windows. We found that exposure of aged mice to young circulation markedly reduced BBB leakage and increased cortical capillary density. These beneficial effects were significantly attenuated in aged parabiont",
+  "authors": [
+   "Gulej R",
+   "Kristof R",
+   "Patai R",
+   "Chandragiri SS",
+   "Ekambaram S",
+   "Nagykaldi M",
+   "Brunner E",
+   "Mukli P",
+   "Nyul-Toth A",
+   "Nagy D",
+   "Kordestan KV",
+   "Nagaraja RY",
+   "Shanmugarama S",
+   "Yabluchanskiy A",
+   "Tarantini S",
+   "Ungvari Z",
+   "Csiszar A"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Research, Budapest, Hungary.",
+   "International Training Program in Geroscience, Doctoral College, Health Sciences Division/Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "International Training Program in Geroscience, Doctoral College, Health Sciences Division/Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary. zoltan-ungvari@ou.edu."
+  ],
+  "year": 2026,
+  "journal": "GeroScience",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1007/s11357-026-02424-3",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41467-026-77787-4",
+  "doi": "10.1038/s41467-026-77787-4",
+  "title": "Microglia and border-associated macrophages play opposite roles in cerebrovascular and leukocyte responses under systemic inflammation in male mice",
+  "abstract": "Microglia closely associate with the vasculature, but their roles in leukocyte trafficking and cerebral blood flow (CBF) during systemic inflammation are unclear. We show that sustained systemic inflammation leads to altered microglia-vascular interactions, leukocyte recruitment to cerebral blood vessels and reduced hypercapnia-induced vasodilation. We find that microglia and border-associated macrophages (BAMs) play distinct roles in these processes: while BAM depletion with clodronate increases leukocyte recruitment, microglia/BAM depletion with PLX5622 and the absence of microglia, but not BAMs in CSF1RΔFIRE/ΔFIRE mice, result in markedly reduced leukocyte recruitment. Supporting this, conditional microglial IL-1 deletion inhibits leukocyte recruitment. Unlike BAM depletion, the absence of microglia impairs hypercapnia-induced vasodilation, while in vivo two-photon imaging reveals microglial IL-1α-dependent interactions between leukocytes and penetrating arteries. Accordingly, reduced hypercapnia-induced vasodilation involves endothelial IL-1R1 and microglial IL-1α. Thus, distinct brain macrophage populations exert opposite effects on leukocyte recruitment and CBF through IL-1 dependent mechanisms in given vascular beds in male mice.",
+  "authors": [
+   "Brás AR",
+   "Lénárt N",
+   "Levard D",
+   "Glavan M",
+   "Menyhárt Á",
+   "Cserép C",
+   "Pósfai B",
+   "Császár E",
+   "Samawar SKR",
+   "Pridans C",
+   "Vivien D",
+   "Farkas E",
+   "Sorokin L",
+   "Rubio M",
+   "Dénes Á"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary. denes.adam@koki.hun-ren.hu.",
+   "Cells-in-Motion Interfaculty Centre (CIMIC), University of Münster, Münster, Germany.",
+   "Centre for Inflammation Research Institute for Regeneration and Repair, University of Edinburgh, Edinburgh, UK."
+  ],
+  "year": 2026,
+  "journal": "Nature communications",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41467-026-77787-4",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1117/1.nph.13.3.035001",
+  "doi": "10.1117/1.nph.13.3.035001",
+  "title": "Understanding variability in full-term newborns' fNIRS data: the impact of birth weight and gestational age on infants' speech perception abilities",
+  "abstract": "SignificanceLanguage acquisition is a complex process already influenced by prenatal neural development and auditory experiences. From the onset of the third trimester, fetuses perceive sounds already influencing the fetal brain.AimThe study investigates how the length of intrauterine language exposure, indexed by gestational age (GA), and overall maturation, indexed by birth weight (BW), affect full-term newborns' brain responses to linguistic stimuli.ApproachData from 14 near-infrared spectroscopy studies testing responses to different auditory sound patterns in 192 0- to 7-day-old newborns were pooled together and analyzed to assess the impact of GA and BW on changes in oxygenated hemoglobin (HbO) and deoxygenated hemoglobin (HbR).ResultsResults showed that, for HbO, activations in both considered conditions were larger in the temporal than in the frontal areas, irrespective of BW or GA. A similar spatial pattern was observed for HbR, with stronger responses in the temporal compared with frontal regions across conditions. In contrast, when considering effect sizes and reflecting discrimination abilities, these were more strongly associated with BW in the bilateral frontal regions, whereas in the bilateral temporal regions, they were more strongly associated with GA.ConclusionsThe findings suggest a differential impact of BW and GA on neural measures of linguistic sensitivity",
+  "authors": [
+   "Szeberényi NP",
+   "Gervain J",
+   "Gemignani J"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Cognitive Science, Budapest, Hungary.",
+   "Padova Neuroscience Center, Padua, Italy.",
+   "University of Padua, Department of Developmental Psychology and Socialisation, Padua, Italy.",
+   "Université Paris Cité & CNRS, Integrative Neuroscience and Cognition Center, Paris, France."
+  ],
+  "year": 2026,
+  "journal": "Neurophotonics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1117/1.nph.13.3.035001",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "speech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1073/pnas.2603114123",
+  "doi": "10.1073/pnas.2603114123",
+  "title": "The human hippocampus can pattern separate memories by meaning",
+  "abstract": "Hippocampal pattern separation is a neural operation supporting mnemonic discrimination of highly similar memories by orthogonalizing neural inputs into nonoverlapping representations. In humans, pattern separation is thought to support the specificity of episodic memories. Recent neuroimaging studies suggest that the hippocampus can also access and manipulate semantic information. However, it is unclear whether the hippocampus can pattern separate highly similar semantic representations. Here, we tested multiple neural and behavioral signatures of pattern separation using high-resolution functional MRI during a well-established memory discrimination task where we manipulated semantic similarity in a multidimensional conceptual space using word-embeddings. Thirty young adults (Mage = 21.1, 16 females) saw adjective-noun phrases (e.g., \"exotic zoo\") that were later repeated exactly as before or modified with semantically similar adjectives (e.g., \"strange zoo\"). Crucially, we presented exact and modified repeats both during an incidental encoding and a two-choice recognition phase, where mnemonic discrimination was assessed. Consistent with pattern separation, we found attenuated repetition suppression for modified repeats in repetition sensitive clusters of the hippocampal head, which was evident at both high and low levels of similarity with no difference between two a priori ",
+  "authors": [
+   "Ilyés A",
+   "Brosig BM",
+   "Mező G",
+   "Keresztes A"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, Hungarian Research Network, Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
+   "Hungarian Academy of Sciences Centre of Excellence, Hungarian Research Network, Research Centre for Astronomy and Earth Sciences, Budapest 1121, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest 1064, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1073/pnas.2603114123",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1126/sciadv.aej3501",
+  "doi": "10.1126/sciadv.aej3501",
+  "title": "Incomplete synaptic vesicle priming functionally disconnects CA1 pyramidal cells",
+  "abstract": "The hippocampal CA1 area is perceived as a nonrecurrent neuronal network, i.e., CA1 pyramidal cells (CA1PCs) within the CA1 area innervate mainly γ-aminobutyric acid-releasing interneurons but not each other. Here, we performed an unbiased examination of the functional properties of local CA1PC output synapses using in vitro two-photon glutamate imaging. Fluorescent transients measured with iGluSnFR3 in individual boutons displayed extraordinary heterogeneity in their amplitudes and short-term plasticity patterns upon a complex train of presynaptic action potential firing. Post hoc electron microscopy of the imaged boutons demonstrated that distinct postsynaptic structure-innervating boutons display different functional properties. Approximately 25% of the boutons innervate CA1PC spines, which either release glutamate with very low release probability or completely fail to release. Phorbol 12,13-dibutyrate and elevated calcium (2+) concentration, manipulations that enhance synaptic vesicle priming and fusion, convert these silent into properly functioning synapses. Our results provide evidence that CA1PCs are interconnected with structurally and molecularly intact glutamatergic synapses, but incomplete synaptic vesicle (SV) priming precludes SV release.",
+  "authors": [
+   "Holderith N",
+   "Nusser Z"
+  ],
+  "affiliations": [
+   "Laboratory of Cellular Neurophysiology, HUN-REN Institute of Experimental Medicine, Budapest 1083, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Science advances",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1126/sciadv.aej3501",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1111/psyp.70333",
+  "doi": "10.1111/psyp.70333",
+  "title": "Alpha and Theta Oscillations Differentiate Escalating Risk Levels During Reward Anticipation in Sequential Decision Making",
+  "abstract": "Reward anticipation potentially guides sequential decision making, yet its underlying neural dynamics remain unclear. In this study, we investigated how within-trial escalating risk and contextual uncertainty modulate oscillatory brain activity during reward anticipation. EEG was recorded while participants (N = 44) performed a modified version of the Balloon Analogue Risk Task in which balloon burst probabilities changed across task phases, introducing contextual uncertainty. Spectral power was analyzed time-locked to three within-trial risk levels: early no-risk pumps, final successful pumps (preceding cash out), and unsuccessful pumps (preceding balloon burst). Time-frequency decomposition using Morlet wavelets revealed a parieto-occipital alpha power increase following early no-risk pumps, consistent with reduced deliberative engagement when anticipating certain rewards. In contrast, centroparietal alpha suppression emerged following final successful pumps, suggesting increased attentional engagement and reward expectancy at high within-trial risk levels. Frontocentral theta power also decreased following final successful pumps, with the strongest reduction observed when the burst probability function was shallower. Rather than reflecting simple reward encoding, this pattern may index reduced monitoring demands following commitment to the selected action. Overall, both alph",
+  "authors": [
+   "Tóth-Fáber E",
+   "Kóbor A"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Psychophysiology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/psyp.70333",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.18071/isz.79.0266",
+  "doi": "10.18071/isz.79.0266",
+  "title": "Dissociating the processing of operatic and natural vocal sounds through interference effects on working memory",
+  "abstract": "Background and purposeMastering the operatic voice requires many years of intensive training and leads to a widespread, global impact on the structural and functional organization of the human brain. However, whether training and experience in producing operatic style singing develops differential neural representation for operatic and natural voices in opera singers remains unexplored.MethodsWe addressed this question by investigating the representation of short melodies sung in two distinct styles - a full operatic voice with vibrato (operatic style) and a straight voice without vibrato (natural style) - in working memory (WM) of professionally trained opera singers and amateur choir singers, using a distractor interference paradigm.ResultsThe results revealed that distractor effects on WM performance for operatic, but not for natural voices significantly differed depending on the type of delay distractors (P=0.0011). WM performance for operatic voices was significantly higher in the case of congruent, operatic voice distractor stimuli as compared to incongruent, natural voice distractor stimuli (P=0.0043).ConclusionOur findings that operatic and natural voice distractors have differential effects on WM performance of both opera and choir singers for operatic voices imply that partially separate neural resources might be involved in maintaining natural and operatic voices in ",
+  "authors": [
+   "Bihari A",
+   "Nárai Á",
+   "Kleber B",
+   "Zsuga J",
+   "Hermann P",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen."
+  ],
+  "year": 2026,
+  "journal": "Ideggyogyaszati szemle",
+  "cited_by": 0,
+  "url": "https://doi.org/10.18071/isz.79.0266",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.cccb.2026.100567",
+  "doi": "10.1016/j.cccb.2026.100567",
+  "title": "The Hungarian version of the oxford cognitive screen (OCS-HU): Normative data and comparison of mild stroke to neurologically healthy adults",
+  "abstract": "BackgroundPost-stroke cognitive impairment drives long-term disability, yet cognitive deficits are rarely systematically screened in clinical practice or trials. The Oxford Cognitive Screen (OCS) is an established, brief, stroke-specific bedside tool. We present the Hungarian version (OCS-HU) to establish normative data and characterise performance in acute stroke survivors, to enable routine screening.MethodsIn a prospective, multicenter cross-sectional study, 106 healthy controls and 124 acute stroke survivors completed the OCS-HU within three weeks post-stroke. Normative 5th/95th percentile cut-offs derived from controls were compared with UK normative data. OCS-HU performance was subsequently compared between Hungarian controls and acute stroke survivors.ResultsThe stroke cohort (68.21 ± 12.41 years) presented with a predominantly mild clinical profile (mean NIHSS: 5.15 ± 3.96; mRS: 2.47 ± 1.49). Hungarian controls (59.61 ± 12.30 years) were younger (p = 0.013) and had lower educational attainment (p ConclusionsWe establishes local normative reference data and characterised OCS-HU performance in acute stroke survivors, providing a foundation for its clinical and research application to improve deficit recognition, highlight unmet rehabilitation needs, and complement standard functional outcome measures.",
+  "authors": [
+   "Takács TT",
+   "Szabó E",
+   "Webb S",
+   "Kárpáti J",
+   "Pálvölgyi K",
+   "Pálinkás P",
+   "Antal O",
+   "Baross J",
+   "Bruckner B",
+   "Demeyere N",
+   "Gunda B"
+  ],
+  "affiliations": [
+   "Bajcsy-Zsilinszky Hospital and Clinic, Department of Musculoskeletal Rehabilitation, Budapest, Hungary.",
+   "Department of Neurology, Bajcsy-Zsilinszky Hospital, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cerebral circulation - cognition and behavior",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.cccb.2026.100567",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41434-025-00567-0",
   "doi": "10.1038/s41434-025-00567-0",
   "title": "Overcoming matrix effects in AAV neutralization assays with a constant serum concentration approach",
@@ -2235,6 +2997,39 @@
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
   "budapest_link": "author"
+ },
+ {
+  "id": "10.1007/s10103-026-05018-9",
+  "doi": "10.1007/s10103-026-05018-9",
+  "title": "Tumor border delineation in basal cell carcinoma using Fourier analysis",
+  "abstract": "Basal cell carcinoma (BCC) is the most common malignancy in Caucasians. Surgical excision is the gold standard for treating BCC; however, poorly defined borders often challenge complete removal. Therefore, there is a need for efficient imaging techniques to enable visual and quantitative evaluation of BCC tumor borders before and during surgery. In this study, we aimed to develop a mathematical algorithm for tumor border delineation using nonlinear optical microscopy. Two-photon excitation auto-fluorescence (2PEF) and second-harmonic generation (SHG) images were acquired from nodular, micronodular, and infiltrative BCC skin sections. Fast Fourier transform (FFT) analysis was executed on two-dimensional SHG images, to characterize the collagen fibre structure. Based on differences in the collagen fiber network between healthy tissue and the tumor microenvironment, a heatmap was generated to visualize the predicted tumor borders of BCC skin sections. Spatial grid resolution proved to be a critical parameter for FFT analysis, with the highest border delineation accuracy achieved using a unit cell size of 0.14 × 0.14 mm². Smaller unit cells led to the omission of small tumor nests, whereas larger unit cells reduced sensitivity by including normal anatomical structures, such as hair follicles, within the predicted tumor border.",
+  "authors": [
+   "Fésűs L",
+   "Meznerics F",
+   "Bánvölgyi A",
+   "Wikonkál N",
+   "Szipőcs R"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary. fesus.luca@semmelweis.hu.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP, Budapest, Hungary. fesus.luca@semmelweis.hu.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP, Budapest, Hungary. szipocs.robert@wigner.hu."
+  ],
+  "year": 2026,
+  "journal": "Lasers in medical science",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10103-026-05018-9",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "algorithm"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
  },
  {
   "id": "10.1016/j.transproceed.2026.10.004",
