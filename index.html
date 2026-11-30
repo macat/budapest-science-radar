@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budapest Science Radar — Papers, Labs & People</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e8eaf0;--muted:#9aa3b2;--accent:#6ee7a8;--accent2:#7dd3fc}
+@media(prefers-color-scheme:light){:root{--bg:#f6f7f9;--card:#fff;--line:#e2e5ea;--text:#14171c;--muted:#5b6472}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:28px 20px 10px;max-width:1180px;margin:auto}h1{margin:0 0 6px;font-size:30px}.sub{color:var(--muted);max-width:760px;line-height:1.5}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}.stat b{font-size:20px;display:block}
+main{max-width:1180px;margin:auto;padding:10px 20px 60px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:12px 0;z-index:5}
+input,select{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}input{flex:1;min-width:220px}
+.tabs{display:flex;gap:8px;margin:8px 0 16px}.tab{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}.tab.on{border-color:var(--accent);color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.card h3{margin:0 0 8px;font-size:17px;line-height:1.35}.card h3 a{color:var(--text);text-decoration:none}.card h3 a:hover{color:var(--accent2)}
+.meta{color:var(--muted);font-size:13px;line-height:1.5}.abs{font-size:14px;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.chip{font-size:12px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.score{font-weight:700;color:var(--accent)}.hint{font-size:13px;border-left:3px solid var(--accent);padding-left:10px;line-height:1.5}
+.authors a{color:var(--accent2);cursor:pointer;text-decoration:none}.authors a:hover{text-decoration:underline}
+.hidden{display:none}dialog{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:16px;max-width:640px;width:92%;padding:22px}dialog::backdrop{background:rgba(0,0,0,.6)}
+footer{color:var(--muted);font-size:13px;max-width:1180px;margin:auto;padding:0 20px 40px;line-height:1.6}
+</style></head><body>
+<header><h1>🔬 Budapest Science Radar</h1>
+<p class="sub">Recent papers (2024–2026) from Budapest science labs — browsable by lab, theme and author, with a startup-relevance score and a scout hint on each paper. Built for Attila Maczak's startup scouting: neuro / BCI / EMG first, then AI, quantum, robotics, imaging and medtech. Sources: Europe PMC, Crossref, Semantic Scholar. Scores are heuristics, not investment advice — the “hint” is a hypothesis, not a claim by the paper.</p>
+<div class="stats" id="stats"></div></header>
+<main>
+<div class="controls">
+<input id="q" placeholder="Search title, abstract, author, journal…">
+<select id="theme"><option value="">All themes</option></select>
+<select id="lab"><option value="">All labs / affiliations</option></select>
+<select id="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select>
+<select id="sort"><option value="score">Sort: startup score</option><option value="new">Sort: newest</option><option value="cited">Sort: most cited</option></select>
+</div>
+<div class="tabs"><button class="tab on" data-v="papers">Papers</button><button class="tab" data-v="authors">Authors</button><button class="tab" data-v="labs">Labs</button></div>
+<section id="view-papers" class="grid"></section>
+<section id="view-authors" class="grid hidden"></section>
+<section id="view-labs" class="grid hidden"></section>
+</main>
+<dialog id="dlg"><div id="dlg-body"></div><p><button class="tab" onclick="document.getElementById('dlg').close()">Close</button></p></dialog>
+<footer id="foot"></footer>
+<script>
+let PAPERS=[],AUTHORS=[],LABS=[],STATE={};
+const $=s=>document.querySelector(s);
+Promise.all([fetch('data/papers.json').then(r=>r.json()),fetch('data/authors.json').then(r=>r.json()),fetch('data/labs.json').then(r=>r.json()),fetch('data/state.json').then(r=>r.json()).catch(()=>({}))]).then(([p,a,l,s])=>{PAPERS=p;AUTHORS=a;LABS=l;STATE=s;init()});
+function init(){
+ $('#stats').innerHTML=`<div class="stat"><b>${PAPERS.length}</b>papers</div><div class="stat"><b>${AUTHORS.length}</b>authors</div><div class="stat"><b>${LABS.length}</b>labs tracked</div><div class="stat"><b>${STATE.runs_completed||0} / 50</b>enrichment runs</div><div class="stat"><b>${STATE.last_run?new Date(STATE.last_run).toLocaleString():'—'}</b>last update</div>`;
+ const themes=[...new Set(PAPERS.flatMap(p=>p.themes))].sort(); themes.forEach(t=>$('#theme').insertAdjacentHTML('beforeend',`<option>${t}</option>`));
+ const labs=[...new Set(PAPERS.flatMap(p=>p.affiliations.map(a=>a.split(',')[0])))].sort().slice(0,80); labs.forEach(t=>$('#lab').insertAdjacentHTML('beforeend',`<option>${t}</option>`));
+ ['q','theme','lab','year','sort'].forEach(id=>$('#'+id).addEventListener('input',renderPapers));
+ document.querySelectorAll('.tab[data-v]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab[data-v]').forEach(x=>x.classList.remove('on'));b.classList.add('on');['papers','authors','labs'].forEach(v=>$('#view-'+v).classList.toggle('hidden',v!==b.dataset.v))});
+ renderPapers();renderAuthors();renderLabs();
+ $('#foot').textContent=`Enrichment runs every 30 minutes, batch by batch through the lab/author queue, for about 50 runs. Each run adds new papers, refreshes author profiles and re-scores. Repo: github.com/macat/budapest-science-radar`;
+}
+function authorLink(n){return `<a onclick="showAuthor('${n.replace(/'/g,"\\'")}')">${n}</a>`}
+function renderPapers(){
+ const q=$('#q').value.toLowerCase(),th=$('#theme').value,lb=$('#lab').value,yr=$('#year').value,so=$('#sort').value;
+ let list=PAPERS.filter(p=>(!th||p.themes.includes(th))&&(!yr||String(p.year)===yr)&&(!lb||p.affiliations.join(' ').includes(lb))&&(!q||(p.title+' '+p.abstract+' '+p.authors.join(' ')+' '+p.journal).toLowerCase().includes(q)));
+ list.sort((a,b)=>so==='new'?b.year-a.year||b.startup_score-a.startup_score:so==='cited'?(b.cited_by||0)-(a.cited_by||0):b.startup_score-a.startup_score);
+ $('#view-papers').innerHTML=list.map(p=>`<article class="card"><div class="meta"><span class="score">★ ${p.startup_score} startup score</span> · ${p.year} · cited ${p.cited_by||0}</div><h3><a href="${p.url}" target="_blank" rel="noopener">${p.title}</a></h3><p class="meta authors">${p.authors.map(authorLink).join(', ')}</p><p class="meta">${p.journal||''} · ${p.affiliations[0]||''}</p><div class="chips">${p.themes.map(t=>`<span class="chip">${t}</span>`).join('')}</div><p class="abs">${p.abstract||'No abstract available yet — enrichment pending.'}</p><p class="hint">${p.startup_hint}</p></article>`).join('')||'<p>No papers match — try clearing filters.</p>';
+}
+function renderAuthors(){
+ $('#view-authors').innerHTML=AUTHORS.map(a=>`<article class="card"><h3>${a.name}</h3>${a.notes?`<p class="hint">${a.notes}</p>`:''}<p class="meta">${a.affiliations[0]||''}</p><div class="chips">${(a.themes||[]).map(t=>`<span class="chip">${t}</span>`).join('')}</div><p class="meta"><b>${a.papers.length}</b> papers in this set · cited ${a.total_cited_in_set||0} in-set${a.s2_paper_count?` · Semantic Scholar: ${a.s2_paper_count} papers, ${a.s2_citation_count} citations`:''}</p><p><span class="authors"><a onclick="showAuthor('${a.name.replace(/'/g,"\\'")}')">View papers →</a></span></p></article>`).join('');
+}
+function renderLabs(){
+ $('#view-labs').innerHTML=LABS.map(l=>`<article class="card"><h3>${l.name}</h3><p class="meta">${l.parent}</p><p class="abs" style="-webkit-line-clamp:6">${l.focus}</p><p class="hint">${l.startup_relevance}</p><p class="meta">Key people: ${l.key_people.join(', ')||'—'}<br><a href="${l.website}" target="_blank" rel="noopener" style="color:var(--accent2)">${l.website}</a></p></article>`).join('');
+}
+function showAuthor(name){
+ const a=AUTHORS.find(x=>x.name===name); if(!a)return;
+ const ps=PAPERS.filter(p=>a.papers.includes(p.id));
+ $('#dlg-body').innerHTML=`<h2>${a.name}</h2>${a.notes?`<p class="hint">${a.notes}</p>`:''}<p class="meta">${a.affiliations.join('<br>')}</p>${a.s2_paper_count?`<p class="meta">Semantic Scholar: ${a.s2_paper_count} papers · ${a.s2_citation_count} citations</p>`:''}<h3>Papers in this set (${ps.length})</h3>`+ps.map(p=>`<p><a href="${p.url}" target="_blank" style="color:var(--accent2)">${p.title}</a> <span class="meta">(${p.year}, ★${p.startup_score})</span></p>`).join('');
+ $('#dlg').showModal();
+}
+</script></body></html>
