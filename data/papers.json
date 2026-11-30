@@ -1508,6 +1508,43 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.sbi.2026.103380",
+  "doi": "10.1016/j.sbi.2026.103380",
+  "title": "Functional disorder and phase separation in cellular compartmentalization",
+  "abstract": "Ever since the discovery of structural disorder, the functional merits of intrinsically disordered proteins/regions (IDPs/IDRs) are increasingly appreciated, yet the recognition that disordered proteins are key to assembling biomolecular condensates (BCs) has been a gamechanger in both fields. Recently, the study of their roles in the underlying process of liquid-liquid phase separation (LLPS) has become a central pillar of cell biology, material science, drug development, and biotechnology. Here, we discuss in detail artificial intelligence (AI)-driven integrative modeling and prediction of structural ensembles of IDPs and condensates, the role of the organization of cellular material into condensates in serving as electrochemical hubs, and the paradigm of condensate aging in disease. We also elucidate the prospects of creating synthetic organelles as programmable platforms for bio-inspired materials.",
+  "authors": [
+   "Lazar T",
+   "Meszaros A",
+   "Pestell RG",
+   "Nagy P",
+   "Tompa P"
+  ],
+  "affiliations": [
+   "Department of Bioengineering, Faculty of Sciences and Bioengineering Sciences, Vrije Universiteit Brussel (VUB), Pleinlaan 2, 1050 Elsene, Belgium; Interuniversity Institute of Bioinformatics in Brussels (IB)(2), ULB-VUB, Triomflaan, 1050 Elsene, Belgium.",
+   "HUN-REN Office for Supported Research Groups (TKI) Cell Cycle Laboratory, National Institute of Oncology, 1122 Budapest, Hungary.",
+   "HUN-REN Office for Supported Research Groups (TKI) Cell Cycle Laboratory, National Institute of Oncology, 1122 Budapest, Hungary; Department of Molecular Immunology and Toxicology and the National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary; Department of Oncology, Semmelweis University, Budapest, Hungary; Department of Anatomy and Histology, HUN-REN-UVMB Laboratory of Redox Biology Research Group, University of Veterinary Medicine, Budapest, Hungary.",
+   "HUN-REN Office for Supported Research Groups (TKI) Cell Cycle Laboratory, National Institute of Oncology, 1122 Budapest, Hungary; Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary. Electronic address: peter.tompa@oncol.hu."
+  ],
+  "year": 2026,
+  "journal": "Current opinion in structural biology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.sbi.2026.103380",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -1968,6 +2005,47 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1111/his.70289",
+  "doi": "10.1111/his.70289",
+  "title": "Stroma AReactive Invasion Front Areas (SARIFA) is a negative prognostic factor for overall survival in non-intestinal gastric adenocarcinomas",
+  "abstract": "BackgroundThe Stroma AReactive Invasion Front Areas (SARIFA) is a novel histological phenomenon characterized by direct tumour cell-adipocyte interaction without intervening stroma or inflammatory cells and easily identifiable in routine haematoxylin-eosin-stained sections.MethodsThis study evaluated the prognostic significance of SARIFA in a cohort consisting of 333 gastric cancer patients, including 171 intestinal and 162 non-intestinal adenocarcinoma cases. Associations between SARIFA and various well-known histopathological tumour parameters, including lymphovascular invasion, perineural invasion, tumour budding and poorly differentiated clusters (PDCs), were investigated and the prognostic value of these features for survival was determined.ResultsSARIFA was more frequently observed in non-intestinal carcinomas but was significantly associated with lymphovascular and perineural invasion in both gastric cancer subtypes. Number of SARIFA foci showed a weak positive correlation with the number of tumour buds and PDCs. SARIFA was identified as an independent negative prognostic factor for overall survival in non-intestinal gastric cancers. According to time-dependent ROC curve analysis, quantification of SARIFA foci did not increase the prognostic accuracy beyond detecting their absence or presence in both gastric cancer subtypes. In addition, the lymph node ratio in both subc",
+  "authors": [
+   "Jakab Á",
+   "Szalai L",
+   "Zengő B",
+   "Kocsmár I",
+   "Várkonyi T",
+   "Kenessey I",
+   "Szijártó A",
+   "Kiss A",
+   "Vass T",
+   "Lotz G",
+   "Kocsmár É"
+  ],
+  "affiliations": [
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary.",
+   "Department of Surgical and Molecular Pathology, Centre of Tumour Pathology, National Institute of Oncology, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Histopathology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/his.70289",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/2060.2026.00745",
   "doi": "10.1556/2060.2026.00745",
   "title": "Effects of resistance on spatiotemporal variables and electromyographic activity of the hamstrings during maximal sprint acceleration",
@@ -2068,6 +2146,40 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.drudis.2026.104637",
+  "doi": "10.1016/j.drudis.2026.104637",
+  "title": "Digital twin approaches for interpretable side effect prediction in drug discovery",
+  "abstract": "Artificial intelligence increasingly supports preclinical drug development although accurate, early prediction of side effects remains limited. Leading approaches rely on expert-derived features, unavailable in early discovery, or on chemical similarity-based graph neural networks functioning as 'black boxes' and lacking actionable insight. We propose a paradigm shift: instead of directly mapping chemical features to side effects, derive biologically meaningful intermediate representations, such as predicted off-target proteins and their downstream effects simulated in a cellular digital twin. Simple models trained on these representations are interpretable and therefore actionable. Beyond safety assessment, this approach could inform rational polypharmacology strategies and guide the amendment of secondary pharmacology assays.",
+  "authors": [
+   "Ecker A",
+   "Szabó G",
+   "Szalma J",
+   "Fichó E",
+   "Reguly I",
+   "Csikász-Nagy A"
+  ],
+  "affiliations": [
+   "Cytocast Hungary, Budapest, Hungary.",
+   "Cytocast Hungary, Budapest, Hungary; Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Cytocast Hungary, Budapest, Hungary; Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary. Electronic address: a.csikasz-nagy@cytocast.com."
+  ],
+  "year": 2026,
+  "journal": "Drug discovery today",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1016/j.drudis.2026.104637",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 40,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
  },
  {
@@ -3112,6 +3224,44 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s42000-026-00839-3",
+  "doi": "10.1007/s42000-026-00839-3",
+  "title": "Denosumab treatment of giant cell tumour of the sphenoid bone: case report and literature review",
+  "abstract": "IntroductionGiant cell tumour of bone (GCTB) is a rare neoplasm that predominantly arises from the epiphysis of long bones. Surgical excision remains the gold standard for the management of GCTB. However, when GCTB originates from the sphenoid bone, complete surgical resection may be precluded due to the proximity of critical neural and vascular structures. The introduction of denosumab, a monoclonal antibody targeting RANKL, has provided an alternative therapeutic option for unresectable or surgically challenging cases. Given the rarity of sphenoid GCTB and the limited evidence regarding long-term medical management, detailed reports of prolonged treatment courses are essential to inform clinical practice.Case presentation and literature reviewIn May 2018, a 16-year-old female patient presented with severe headache, dizziness, vomiting, double vision, and right-sided retrobulbar pain. Magnetic resonance imaging (MRI) of the brain revealed a large sellar mass invading the right cavernous sinus. Endocrine assessment confirmed severe panhypopituitarism, for which appropriate hormone replacement therapy was initiated. Four months later, a follow-up MRI demonstrated significant tumour progression, prompting surgical intervention. Histopathological evaluation confirmed the diagnosis of GCTB. Postopera-tively, denosumab was commenced, resulting in a 40% volume regression within 5 mon",
+  "authors": [
+   "Stempler M",
+   "Sápi Z",
+   "Nyilas N",
+   "Barsi P",
+   "Garami M",
+   "Korbonits M",
+   "Tóth M",
+   "Tőke J"
+  ],
+  "affiliations": [
+   "Department of Endocrinology, Barts and the London School of Medicine and Dentistry, William Harvey Research Institute, Queen Mary University of London, London, UK.",
+   "Department of Internal Medicine and Oncology, Semmelweis University, Korányi Sándor u. 2/a, Budapest, H-1083, Hungary.",
+   "Department of Internal Medicine and Oncology, Semmelweis University, Korányi Sándor u. 2/a, Budapest, H-1083, Hungary. toth.miklos@semmelweis.hu.",
+   "Department of Neuroradiology, Medical Imaging Centre, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Hormones (Athens, Greece)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s42000-026-00839-3",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1371/journal.pbio.3003600",
   "doi": "10.1371/journal.pbio.3003600",
   "title": "Human newborns form musical predictions based on rhythmic but not melodic structure",
@@ -3592,6 +3742,72 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1556/650.2026.33705",
+  "doi": "10.1556/650.2026.33705",
+  "title": "[Low-intensity psychological interventions aimed at reducing anxiety in patients with breast cancer]",
+  "abstract": "Breast cancer is one of the most prevalent malignant diseases worldwide, imposing a substantial psychological burden on affected patients. The prevalence of anxiety and depression is high within this population, and these symptoms are associated with impaired quality of life and various aspects of the treatment process. This narrative literature review examines the role of low-intensity psychological and digital interventions in reducing anxiety among patients with breast cancer. The review encompasses relaxation- and creative-based approaches, mindfulness- and cognitive behavioral therapy-based interventions, as well as technology-assisted solutions, including mobile applications and virtual reality tools. The findings suggest that low-intensity interventions may serve as effective adjunctive strategies for reducing psychological distress, particularly within stepped-care models. However, the current evidence base for digital and artificial intelligence-based interventions remains limited; therefore, further methodologically rigorous studies are required to evaluate their long-term effectiveness. The results highlight the importance of integrating psychosocial interventions into oncology care to improve patients' quality of life. Orv Hetil. 2026; 167(48): 1927-1933.",
+  "authors": [
+   "Szabó R",
+   "Szekeres T"
+  ],
+  "affiliations": [
+   "1 Eötvös Loránd Tudományegyetem, Pedagógiai és Pszichológiai Kar Budapest Magyarország.",
+   "2 Országos Onkológiai Intézet, Pszichoonkológiai Részleg Budapest Magyarország."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/650.2026.33705",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/pore.2026.1612560",
+  "doi": "10.3389/pore.2026.1612560",
+  "title": "A retrospective analysis of cetuximab efficacy based on the comprehensive RAS/RAF mutation profiles of colorectal cancer",
+  "abstract": "BackgroundIn colorectal cancer the most frequently analyzed markers are RAS/RAF mutations which have negative predictive role for anti-EGFR antibody therapy. Although the hotspot mutations of the K- and NRAS exon 2-4 are well defined, the predictive role of rare mutations of other codons are questionable and the current guidelines are less precise in this respect.MethodsWe have retrospectively re-analyzed the full spectrum of RAS/RAF mutations by next-generation sequencing (NGS) in a small cohort of nineteen cetuximab treated metastatic colorectal cancer patients whose enrollment was based on KRAS exon 2 mutation analysis.ResultsWe have detected 13 rare RAS/RAF mutations where 5 occurred together with hotspot (HSP) mutations. In the five non-HSP mutant cases we have detected 8 rare/non-HSP RAS/RAF mutations: KRAS-E37.,C51Y, NRAS-D57N,E62K,G60E/V14I, HRAS-P34L and BRAF-G464R. Kaplan-Meier analysis indicated that the progression free survival (PFS) of non-HSP cases ran parallel with wild type (WT) cases separately from the HSP mutant cases without statistical significance (p = 0.156). However, the combination of WT group with non-HSP cases resulted in a near significant survival difference from HSP cases (p = 0.057, HR = 3.501). Kaplan-Meier analysis of the overall survival (OS) again demonstrated that the survival curve of WT cases ran parallel with non-HSP cases, clearly separa",
+  "authors": [
+   "Tímár J",
+   "Rásó E",
+   "Barbai T",
+   "Baranyi M",
+   "Kenessey I",
+   "Pápai Z",
+   "Uhlyarik A"
+  ],
+  "affiliations": [
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Institute of Pancreatic Diseases, Semmelweis University, Budapest, Hungary.",
+   "Medical Center, Hungarian Defense Forces, Budapest, Hungary.",
+   "National Cancer Registry, National Institute of Oncology, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Pathology oncology research : POR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/pore.2026.1612560",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -4375,6 +4591,41 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s11912-026-01854-8",
+  "doi": "10.1007/s11912-026-01854-8",
+  "title": "Pathomechanisms of Dermatologic Adverse Effects of Targeted Therapies in Pediatric Solid Tumors: A Narrative Review",
+  "abstract": "Purpose of reviewTargeted anticancer therapies have transformed the treatment of pediatric solid tumors but are associated with a distinct spectrum of dermatologic adverse effects that may impair quality of life and compromise treatment adherence. This review summarizes the molecular and cellular mechanisms underlying these toxicities and integrates current mechanistic evidence with their clinical manifestations, prevention, and management.Recent findingsRecent mechanistic and clinical evidence indicates that targeted therapy-related cutaneous toxicities arise from pathway-specific disruption of epidermal, vascular, and immune homeostasis. Major mechanisms include paradoxical MAPK activation during BRAF inhibition; impaired keratinocyte proliferation, differentiation, and barrier function during MEK, EGFR, and mTOR inhibition; endothelial and epidermal injury associated with VEGFR-targeting multikinase inhibitors; and loss of immune tolerance during immune checkpoint blockade. These mechanisms contribute to characteristic phenotypes including papulopustular eruptions, xerosis, paronychia, hand-foot skin reaction, pigmentary alterations, and immune-mediated dermatoses. Pediatric-specific mechanistic and prospective dermatologic data remain limited, and evidence for several newer targeted agents is largely extrapolated from adult studies. Dermatologic toxicities of targeted thera",
+  "authors": [
+   "Klaus L",
+   "Brückner E",
+   "Botos PB",
+   "Medvecz M",
+   "Holló P",
+   "Szabó AJ",
+   "Kárpáti S",
+   "Garami M"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, H-1085, Hungary.",
+   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary.",
+   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary. garami.miklos@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Current oncology reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11912-026-01854-8",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/medsci14070706",
   "doi": "10.3390/medsci14070706",
   "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
@@ -4427,6 +4678,226 @@
    "dataset"
   ],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.5603/rpor.113323",
+  "doi": "10.5603/rpor.113323",
+  "title": "Comparison of extended kV-CBCT image quality between conventional and O-ring linear accelerators",
+  "abstract": "BackgroundIn cases of non-central or large tumours, the use of an extended field of view is important for patient positioning or adaptive treatment. The aim of our study was to investigate the longitudinal and lateral consistency of extended kilovoltage cone-beam CT (kV-CBCT) image quality over the entire scan length.Materials and methodsThe study compared extended kV-CBCT image quality between conventional and O-ring linear accelerators (LINACs) using image quality phantoms. The impact of lateral and longitudinal phantom offsets was analysed across the reconstruction algorithms [filtered back projection - Feldkamp-Davis-Kress (FDK) and iterative cone-beam computed tomography (iCBCT)] and imaging protocols.ResultsThe CT calibration curves showed consistent alignment across LINACs, imaging protocols, longitudinal displacements, and reconstruction algorithms. The average mean difference in the CT numbers measured during longitudinal shifts, averaged over the other material inserts, was 37 ± 15 Hounsfield units (HU). In the homogeneity examination, the lateral inserts displayed signal reductions as they moved away from the isocentre. For an imaging protocol on a ring accelerator, the central insert remained near 8 HU, while the signal of lateral inserts located 20 cm from the isocentre decreased from 0 HU to -160 HU.ConclusionsOur results show that the longitudinal extension does ",
+  "authors": [
+   "Gazdag-Hegyesi S",
+   "Gáldi Á",
+   "Major T",
+   "Pesznyák C"
+  ],
+  "affiliations": [
+   "Center of Radiotherapy, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Molecular Immunology and Toxicology, National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Oncology, Semmelweis University, Budapest, Hungary.",
+   "Doctoral College, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Reports of practical oncology and radiotherapy : journal of Greatpoland Cancer Center in Poznan and Polish Society of Radiation Oncology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.5603/rpor.113323",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/cancers18142187",
+  "doi": "10.3390/cancers18142187",
+  "title": "Importance of Patient-Derived Xenograft Models in Battling Cancer Therapy Resistance",
+  "abstract": "Cancer accounts for approximately ten million deaths annually. The majority of these are attributable to resistance-driven tumor progression and metastasis. Although increasingly effective, precise, and selective therapeutic strategies are being developed, cancer cells retain the capacity to dynamically alter their phenotype and evade treatment. Traditional in vitro approaches rely heavily on cell line monocultures; however, their limited clinical translatability has driven the development of more advanced model systems. Three-dimensional in vitro models, including spheroids, organoids, and bioprinted tissues, provide more physiologically relevant and rapid insights, but fail to capture systemic pharmacodynamics and anatomical complexity. Emerging in vivo models, such as genetically engineered mouse models (GEMMs) of carcinogenesis and patient-derived xenografts (PDXs), as well as their derived organoids, provide a more comprehensive understanding of tumor biology. The preservation of tumor heterogeneity, microenvironment, and drug sensitivity profiles has positioned PDX models as widely used platforms in both drug development and therapy response prediction. Despite limitations-including variable engraftment rates, genetic drift, lack of fully functional immune systems, ethical concerns, and high costs-PDX models, when integrated with complementary techniques, contribute signi",
+  "authors": [
+   "Juhász Á",
+   "Surguta SE",
+   "Svajda L",
+   "Ranđelović I",
+   "Ladányi A",
+   "Tóvári J",
+   "Cserepes M"
+  ],
+  "affiliations": [
+   "Department of Experimental Pharmacology and the National Tumor Biology Laboratory, National Institute of Oncology, 1122 Budapest, Hungary.",
+   "Department of Surgical and Molecular Pathology and the National Tumor Biology Laboratory, National Institute of Oncology, 1122 Budapest, Hungary.",
+   "Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "KINETO Lab Ltd., 1037 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cancers",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/cancers18142187",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "platform",
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/jbmr/zjag156",
+  "doi": "10.1093/jbmr/zjag156",
+  "title": "Investigating Factors Influencing the Long-Term Outcome of Teriparatide Treatment on the Risk of Hip Fracture. Is sequential treatment essential?",
+  "abstract": "IntroductionTeriparatide (TPTD) is an anabolic therapy for severe osteoporosis. Clinical trials have shown its efficacy in reducing vertebral and non-vertebral fractures, data on hip fracture prevention in real-world settings and the impact of sequential antiresorptive (AR) therapy remain limited.MethodsWe conducted a retrospective cohort study using the Hungarian National Health Insurance Database, which covers the entire population (~9.7 million). Patients with osteoporosis who received TPTD between 2010 and 2023, with treatment initiated by January 1, 2022. Hip fractures were tracked from day 180 after TPTD initiation for up to five years. Adherence was assessed via medication possession ratio. Post-TPTD AR therapy (bisphosphonate or denosumab) and the timing of its initiation were evaluated as factors influencing hip fracture risk. Poisson regression models were applied, adjusting for demographics, prior fractures, and healthcare utilization.ResultsAmong 8,893 eligible patients, 574 hip fractures occurred during follow-up. High adherence was associated with reduced hip fracture risk by 20% (pConclusionsThe efficacy of teriparatide treatment was associated with patient adherence and the number of prior fractures. Neglecting to initiate AR treatment following teriparatide therapy, or starting it late, was strongly linked to an increased risk of hip fractures. Our findings pro",
+  "authors": [
+   "Meszaros S",
+   "Szili B",
+   "Szabo B",
+   "Nemeth Z",
+   "Mazzag B",
+   "Frigyesy R",
+   "Jokai E",
+   "Lakatos P",
+   "Takacs I"
+  ],
+  "affiliations": [
+   "Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary.",
+   "Research Flow Kft., Budapest, Hungary.",
+   "Richter Gedeon Nyrt., Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/jbmr/zjag156",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "clinical trial",
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/cancers18193127",
+  "doi": "10.3390/cancers18193127",
+  "title": "Pancreatic Cancer-Associated Pain Management Beyond Opioids: Integrating Oncological Treatment, Palliative Care, and Interventional Pain Medicine",
+  "abstract": "Pain is one of the most frequent and burdensome symptoms of pancreatic cancer and may substantially impair quality of life throughout the disease trajectory. Its complex and evolving etiology, involving visceral, neuropathic, somatic, and treatment-related mechanisms, frequently makes adequate pain control challenging. This critical narrative review provides a multidisciplinary overview of pancreatic cancer-associated pain management, integrating oncological treatment, palliative and pharmacological care, and interventional pain management into a practical clinical framework. Anticancer therapies, including chemotherapy and radiotherapy, may provide clinically meaningful analgesia in addition to their disease-controlling effect. Early integration of palliative care enables repeated symptom assessment, individualized pharmacological treatment, and management of the psychological, social, and spiritual dimensions of total pain. When conventional analgesic strategies provide insufficient relief or cause intolerable adverse effects, interventional techniques such as coeliac plexus neurolysis, splanchnic neurolysis, or intrathecal drug delivery can complement ongoing oncological and palliative treatment. Rather than following a rigid stepwise analgesic approach, pancreatic cancer-associated pain management should be individualized according to pain mechanism, disease stage and anato",
+  "authors": [
+   "Zelenai F",
+   "Bakos E",
+   "Süller-Torma V",
+   "Dank M",
+   "Madurka I",
+   "Horváth O"
+  ],
+  "affiliations": [
+   "Department of Anesthesiology and Intensive Care, Pain Unit, National Institute of Oncology, 1122 Budapest, Hungary.",
+   "National Institute of Oncology, 1122 Budapest, Hungary.",
+   "Palliative Care Unit, National Institute of Oncology, 1122 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cancers",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/cancers18193127",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.slast.2026.100450",
+  "doi": "10.1016/j.slast.2026.100450",
+  "title": "An adaptable microplate-integrated purification workflow tailored for high-throughput automated parallel amide syntheses",
+  "abstract": "High-throughput automated parallel amide synthesis is essential in early-phase medicinal chemistry; yet, purification of milligram-scale reaction mixtures remains to be a major operational bottleneck. Conventional approaches, including miniaturized preparative HPLC, provide challenges in scaling for extensive libraries and are limited by sample dilution, analyte-dependent method development, off-plate transfers, and high solvent consumption. Herein, we report a microplate-integrated purification workflow that seamlessly interfaces with automated synthesis platforms using readily available laboratory components. The method employs two consecutively applied, custom slurry-packed hydrophilic PVDF filter plates containing mixed-bed ion-exchange resins and normal-phase silica, facilitating vacuum-assisted cleanup directly from reaction wells. Independent optimization and benchmarking against a recently commercialized single-step alternative demonstrated superior purification efficiency at identical sorbent loadings. Validation across a 24-member amide matrix delivered product purities above 90% in the majority of cases without reaction-specific adjustment of purification conditions. By decoupling ionic scavenging and chromatographic polishing into orthogonal stages, the platform establishes a robust, scalable, and automation-ready purification strategy. This instrument-light approac",
+  "authors": [
+   "Orosz SM",
+   "Kis-Tót B",
+   "Eged AL",
+   "Havasi D",
+   "Balogh GT",
+   "Golcs Á"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rakpart 3, Budapest 1111, Hungary; Mcule.com Kft, Bartók Béla út 105-113, Budapest, 1115, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary; Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rakpart 3, Budapest 1111, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary; Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "SLAS technology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.slast.2026.100450",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "platform",
+   "interface"
+  ],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s10006-026-01616-7",
+  "doi": "10.1007/s10006-026-01616-7",
+  "title": "Our experience with super-thin anterolateral thigh flap for intraoral reconstruction",
+  "abstract": "PurposeAccording to the literature, in our country, the first choice for the reconstruction of extensive defects after the removal of locally advanced oral tumors is free flap reconstruction, which achieves the best functional outcome. We investigated whether the anterolateral thigh flap, which can be closed primarily at the donor site and is usually indicated for large or complex defects, can be adapted for thin defects, as well.Materials and methodsWithin the framework of a pilot study, 10 patients who underwent radical ablative surgery for oral squamous cell carcinoma were reconstructed with an anterolateral thigh flap harvested in the superficial fascia plane. We compared our results with those of 42 oral cavity radial forearm flap reconstruction procedures.ResultsOf the 10 patients who underwent reconstruction with a thinned anterolateral thigh flap seven underwent surgery for sublingual tumor and three for tongue tumors. All the flaps healed uneventfully. The average flap thickness was 9.25 mm and the average pedicle length was 11.7 cm, which was similar to that of the radial forearm flap (8.6 mm and 12.1 cm). No complications were observed at the donor site, and in every case, we were able to close the donor site primary.ConclusionThe anterolateral free thigh flap harvested in the superficial fascia plane could be an appropriate choice for functional preservation and clo",
+  "authors": [
+   "Füzes A",
+   "Szanyi S",
+   "Kovács B",
+   "Tarczali A",
+   "Huszák M",
+   "Sahin-Tóth T",
+   "Csizmazia D",
+   "Szanyi M",
+   "Végh D",
+   "Tamás L",
+   "Oberna F"
+  ],
+  "affiliations": [
+   "Department of Morphology and Physiology, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
+   "Department of Otorhinolaryngology, Head and Neck Surgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Prosthodontics, Semmelweis University, Budapest, Hungary.",
+   "Multidisciplinary Head and Neck Cancer Center, National Institute of Oncology, 1122 Ráth György Utca 7-9, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Oral and maxillofacial surgery",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10006-026-01616-7",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -4653,6 +5124,45 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/ardp.70342",
+  "doi": "10.1002/ardp.70342",
+  "title": "Fragment-Based Screening of Heterocyclic Electrophiles Identified Acrylamide Bioisoteres for Covalent KRas&lt;sup&gt;G12C&lt;/sup&gt; Inhibitors",
+  "abstract": "Covalent fragment approaches gained increasing attention in medicinal chemistry. Our covalent heterocyclic fragment library (Covalent MiniFrags) consisting of five and six membered heterocycles was screened against the oncogenic target KRasG12C. First, we detected the labeling of cysteine residues by Ellman's free thiol assay. Primary hits were characterized in a GSH reactivity assay and next we confirmed covalent labeling by RapidFire MS. Fragment hits with the best potential and selectivity were combined in silico with the quinazoline core of ARS-1620, and the best candidate was chosen for synthesis. Binding of the heterocyclic ARS derivative was confirmed via intact MS and HSQC NMR measurements. Its functional activity was characterized by nucleotide exchange assay and cell viability assay on cell lines expressing KRasG12C. Our results support that screening of the heterocyclic electrophilic fragment library could provide viable chemical starting points for the development of targeted covalent inhibitors.",
+  "authors": [
+   "Péczka N",
+   "Keeley A",
+   "Ábrányi-Balogh P",
+   "Orgován Z",
+   "Petri L",
+   "Grant EK",
+   "Quinn C",
+   "Csanády S",
+   "Randelovic I",
+   "Tóvári J",
+   "Bush J",
+   "Keserű GM"
+  ],
+  "affiliations": [
+   "Department of Experimental Pharmacology and the National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "GlaxoSmithKline, Stevenage, UK.",
+   "Medicinal Chemistry Research Group and National Drug Discovery and Development Laboratory, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Archiv der Pharmazie",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/ardp.70342",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "drug-discovery"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -4994,6 +5504,353 @@
   "themes": [
    "medtech",
    "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.5603/rpor.113351",
+  "doi": "10.5603/rpor.113351",
+  "title": "Comparison of different solutions for applying patient-specific beam quality in treatment planning CT imaging",
+  "abstract": "BackgroundFor radiotherapy treatment planning, it is necessary to convert Hounsfield units from CT images to electron density. This conversion can be performed using separate calibration curves for each beam quality. Another available solution is to use an Artificial 120 kVp reconstruction, allowing the use of a single calibration curve. The Direct Density kernel is a more modern approach that directly reconstructs electron density and requires no calibration measurements.Materials and methodsThe Gammex RMI 467 phantom was measured at different positions: the central axis and an anterior offset from it. The patient-size dependence was tested by measuring the Gammex inserts in two in-house-made phantoms with variable water-equivalent diameters.ResultsIt was found that the standard reconstruction with separate calibration curves is the most accurate solution. The Artificial 120 kVp reconstruction introduces slightly greater uncertainty in the reconstructed electron density (ED), increasing the tube potential dependence of the reconstructed ED. The Direct Density reconstruction is less accurate; however, its performance can be improved by calibration.ConclusionsA traditional kernel with calibration curves for different energies results in more accurate electron density determination than the Artificial 120 kVp or the Direct Density reconstruction. One of the most widely used treat",
+  "authors": [
+   "Sudár Á",
+   "Pócza T",
+   "Szegedi D",
+   "Major T",
+   "Tárnoki ÁD",
+   "Tárnoki DL",
+   "Pesznyák C"
+  ],
+  "affiliations": [
+   "Center of Radiotherapy, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Oncology, Semmelweis University, Budapest, Hungary.",
+   "Institute of Nuclear Techniques, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Reports of practical oncology and radiotherapy : journal of Greatpoland Cancer Center in Poznan and Polish Society of Radiation Oncology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.5603/rpor.113351",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/icvts/ivag283",
+  "doi": "10.1093/icvts/ivag283",
+  "title": "Electromagnetic bronchoscopy versus computed tomography for pulmonary nodule localization",
+  "abstract": "ObjectiveElectromagnetic navigational bronchoscopy (NAVIB) and CT-guided transthoracic marking (CTI) are two possible methods for preoperative marking. We have conducted a study to determine whether one technique performs better in a selected patient population.MethodsIn a single-center, 1:1 randomized controlled trial we compared NAVIB using indocyanine green and CTI with Technetium-99m during uniportal wedge resections of lung nodules. Primary endpoint was the duration of surgery. Secondary endpoints included wedge resection time, complication rates, surgical margin, and surgeon satisfaction questionnaires.Results63 patients were randomized, with 32 assigned to the NAVIB and 31 to the CTI group. Surgeries' duration was similar, with a median of 52.5 minutes (IQR:40-70) for NAVIB and 45 minutes for CTI (IQR:30-60;p= 0.664). The median wedge time for NAVIB was 15.5 minutes (IQR: 13-20), while for CTI it was 12 minutes (IQR: 9-15;p=0.0007). Grade II or higher complication rates were 9.4% for NAVIB vs 12.9% for CTI; (p = 0.144) and lesion's distance to staple line was 5.7mm (CI:4.2-7.2) vs. 7.0mm (CI:4.3-9.9) respectively (p = 0.355). In the questionnaire from 0 (not helpful) to 3 (very helpful), CTI received a median score of 3 (IQR;3-3), while NAVIB's was 2.5 (IQR;2-3;p = 0.045). After Bonferroni correction, questionnaire differences were not significant.ConclusionsThe randomiz",
+  "authors": [
+   "Csaba M",
+   "Megyesfalvi Z",
+   "Salamon A",
+   "Andi J",
+   "Olajos M",
+   "Tihanyi H",
+   "Kocsis Á",
+   "Agócs L",
+   "Tárnoki DL",
+   "Tárnoki ÁD",
+   "Döme B",
+   "Rényi-Vámos F",
+   "Radeczky P",
+   "Ghimessy ÁK"
+  ],
+  "affiliations": [
+   "Department of Nuclear Medicine, Budapest National Institute of Oncology, Oncologic Imaging and Invasive Diagnostic Center, Budapest, Hungary.",
+   "Department of Thoracic Surgery, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria.",
+   "Department of Thoracic Surgery, National Institute of Oncology-Semmelweis University, Budapest, Hungary.",
+   "Department of Thoracic Surgery, National Korányi Institute of Pulmonology, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Interdisciplinary cardiovascular and thoracic surgery",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/icvts/ivag283",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ejca.2026.117820",
+  "doi": "10.1016/j.ejca.2026.117820",
+  "title": "Efficacy and safety of chimeric antigen receptor T-cell therapy versus standard treatment in hemato-oncology: A systematic review and meta-analysis",
+  "abstract": "BackgroundChimeric antigen receptor (CAR) T-cell therapy has been compared with established non-CAR T treatments in several hematological malignancies, but the magnitude and consistency of benefit across diseases and comparators remain unclear. We conducted a systematic review and meta-analysis of comparative studies in non-Hodgkin lymphoma (NHL), acute lymphoblastic leukemia (ALL), and multiple myeloma (MM).Methods71 comparative studies evaluating CAR T-cell therapy versus standard chemoimmunotherapy (SOC), targeted therapy (TAT), transplantation, chemotherapy or donor lymphocyte infusion (DLI) comparators were included. Outcomes were analyzed separately by disease entity. Treatment effects were summarized using odds ratios (ORs) for response and hazard ratios (HRs) for survival with random-effects models.ResultsIn NHL, largely driven by large B-cell lymphoma (LBCL), CAR T-cell therapy increased response compared with SOC (OR=2.48, 95% CI=1.35-4.57) and improved overall survival (OS) (HR=0.61, 95% CI=0.48-0.78). Progression-free survival (PFS) was longer with CAR T-cells therapy than SOC in second-line LBCL, whereas no clinical advantage was observed over TAT or transplantation. In follicular lymphoma, CAR T-cells prolonged PFS versus SOC, while OS differences varied across comparators. In MM, CAR T-cells increased PFS compared with SOC or TAT (HR=0.30, 95% CI=0.11-0.77) and O",
+  "authors": [
+   "Szilágyi Á",
+   "Varga P",
+   "Agócs G",
+   "Kói T",
+   "Hernádfői M",
+   "Li X",
+   "Kovács A",
+   "Váncsa S",
+   "Ocskay K",
+   "Hegyi P",
+   "Garami M"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Bethesda Children's Hospital, Bethesda utca 3, Budapest 1146, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, Budapest 1094, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Egry József utca 1, Budapest 1111, Hungary."
+  ],
+  "year": 2026,
+  "journal": "European journal of cancer (Oxford, England : 1990)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ejca.2026.117820",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/cancers18203263",
+  "doi": "10.3390/cancers18203263",
+  "title": "Management Strategies for Cutaneous Adverse Events Caused by Kinase Inhibitors in Oncology: A Systematic Review and Meta-Analysis",
+  "abstract": "BackgroundThe use of targeted therapies in oncology has increased significantly, but associated cutaneous adverse events often impair quality of life and adherence. Despite numerous available interventions, there is no unified protocol, and many patients discontinue therapy due to adverse events. This systematic review and meta-analysis aimed to evaluate preventive and reactive interventions for cutaneous adverse events in adult cancer patients receiving kinase inhibitors.MethodsA search was performed in MEDLINE (via PubMed), EMBASE, and CENTRAL (The Cochrane Central Register of Controlled Trials), using predefined search terms. Outcomes were incidence, severity of cutaneous adverse events (grades 1-4 and 3-4), quality of life and adherence to oncologic therapy.ResultsAfter screening 35,072 records, 9 studies (1853 patients, per protocol) met the inclusion criteria for the meta-analysis, while 52 were included in the systematic review. Preventive topical agents significantly reduced the incidence of grade 1-4 cutaneous adverse events (OR, 0.55; 95% CI, 0.38-0.80; p = 0.012; I2 = 16%), whereas systemic interventions showed no significant benefit in this category. Conversely, for grade 3-4 events, systemic interventions were associated with a significantly reduced incidence (OR, 0.24; 95% CI, 0.14-0.41; p = 0.002, I2 = 0%), while topical agents had no significant effect. For reac",
+  "authors": [
+   "Árok R",
+   "Meznerics FA",
+   "Lancz A",
+   "Lengyel AS",
+   "Walter A",
+   "Hegyi P",
+   "Bánvölgyi A",
+   "Kiss N"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
+   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cancers",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/cancers18203263",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.tipsro.2026.100421",
+  "doi": "10.1016/j.tipsro.2026.100421",
+  "title": "The Mission of Brave: a person-centred educational program to transform paediatric radiotherapy into an empowering adventure",
+  "abstract": "The Mission of Brave - Let's turn radiotherapy into an adventure! is a person-focused preparation and education programme developed to reduce anxiety and improve engagement among paediatric patients (aged 0-18) across seven Hungarian radiotherapy centres. From May 2023 to May 2026, 256 children participated in this nationwide initiative. The programme integrates storytelling, play-based education, and environmental transformation. Core elements include a themed gift box with a LEGO linear accelerator model, storybooks, interactive activities, personalised immobilisation mask decoration, comfort objects, and symbolic milestones. By framing radiotherapy as a heroic mission with the character 'Brave', the programme enhances understanding, reduces fear, and promotes cooperation through multidisciplinary staff collaboration. Notably, in 5 cases, improved procedural familiarity directly eliminated the need for general anaesthesia. Integrated into routine clinical preparation and supported by charitable donations, this programme provides a practical model for improving patient experience in paediatric radiation oncology.",
+  "authors": [
+   "Fröhlich G",
+   "Vízkeleti J",
+   "Kovács P",
+   "Takácsi-Nagy Z"
+  ],
+  "affiliations": [
+   "Eötvös Loránd University, Faculty of Natural Sciences, Department of Biophysics, Budapest, Hungary.",
+   "National Institute of Oncology, Centre of Radiotherapy, Budapest, Hungary.",
+   "National Institute of Oncology, Rehabilitation Department, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Faculty of Humanities and Social Sciences, Institute of Psychology, Department of Personality Psychology, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Technical innovations & patient support in radiation oncology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.tipsro.2026.100421",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1111/aogs.70338",
+  "doi": "10.1111/aogs.70338",
+  "title": "The predictive value of early-pregnancy mean platelet volume for preeclampsia: A meta-analysis",
+  "abstract": "IntroductionPreeclampsia is a hypertensive disorder of pregnancy that affects 3-7% of pregnancies globally and is a leading cause of maternal mortality worldwide. Early prediction is crucial for improving maternal and fetal outcomes, but it remains a significant challenge. During pregnancy, hormonal and immunological changes create a hypercoagulable, pro-inflammatory state that leads to endothelial injury, increased platelet consumption, and the release of larger, newly produced and activated platelets, resulting in elevated mean platelet volume (MPV).Material and methodsThis meta-analysis aimed to quantify the association between MPV measured in early pregnancy and the subsequent development of preeclampsia, differentiating between its subtypes. A systematic search was conducted in five databases, namely: PubMed, Cochrane Library, Scopus, Embase, and Web of Science up to July 2025. The study was registered in PROSPERO (CRD420251091010). Eligible studies included data on MPV measurements in pregnant women before 20 weeks of gestation who were later diagnosed with or without preeclampsia. Following data extraction, random effects (network) meta-analysis models were performed to calculate the pooled mean difference (MD) and ratio of means (ROM) in MPV between women who developed preeclampsia and normotensive controls. Subgroup analyses were performed for early-onset vs. late-onse",
+  "authors": [
+   "Erdélyi ZR",
+   "Mészáros B",
+   "Herold Z",
+   "Marton T",
+   "Hargitai B",
+   "Ács N",
+   "Kukor Z",
+   "Valent S"
+  ],
+  "affiliations": [
+   "Department of Clinical Oncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Molecular Biology, Institute of Biochemistry and Molecular Biology, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Division of Oncology, Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Acta obstetricia et gynecologica Scandinavica",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/aogs.70338",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ejphar.2026.179293",
+  "doi": "10.1016/j.ejphar.2026.179293",
+  "title": "Comparative assessment of intratumoral sunitinib distribution and therapeutic response in matched primary and metastatic tumor models",
+  "abstract": "Patients with lung metastases frequently receive anti-angiogenic (AA) therapies based on the histological characteristics of the primary tumor. However, clinical benefit remains limited, suggesting the presence of therapeutic resistance. The contribution of intratumoral drug distribution to this limited therapeutic benefit remains insufficiently understood. We aimed to determine whether differences in therapeutic response are associated with differences in intratumoral drug distribution in matched primary and lung metastasis models of breast and renal cell carcinoma. Matched primary and lung metastasis models were established using 4T1, MDA-MB-231, and RENCA cells. Mice received sunitinib or vehicle, and therapeutic response was evaluated by complementary histopathological analyses of tumor growth, microvessel area (MVA), hypoxia, and necrosis, together with matrix-assisted laser desorption/ionization mass spectrometry imaging (MALDI-MSI) assessment of intratumoral sunitinib distribution. Sunitinib significantly inhibited tumor growth and reduced MVA in all primary tumor models. In metastasis models, MVA was also significantly reduced, whereas therapeutic response varied between tumor types. MALDI-MSI demonstrated higher normalized intratumoral sunitinib signal in metastases than in corresponding primary tumors, particularly in the breast cancer models. Drug signal also differe",
+  "authors": [
+   "Sólyom-Tisza A",
+   "Török S",
+   "Sugihara Y",
+   "Horváth Z",
+   "Gellért Á",
+   "Bugyik E",
+   "Berta J",
+   "Kovács I",
+   "Bárány N",
+   "Marko-Varga G",
+   "Tóvári J",
+   "Szőke J",
+   "Paku S",
+   "Döme B",
+   "Dezső K",
+   "László V",
+   "Rezeli M"
+  ],
+  "affiliations": [
+   "Department of Biomedical Engineering, Lund University, Lund, Sweden.",
+   "Department of Biomedical Engineering, Lund University, Lund, Sweden; BioMS-Swedish National Infrastructure for Biological Mass Spectrometry, Lund University, Lund, Sweden. Electronic address: melinda.rezeli@bme.lth.se.",
+   "Department of Experimental Pharmacology and the National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "European journal of pharmacology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ejphar.2026.179293",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1177/10406387261493977",
+  "doi": "10.1177/10406387261493977",
+  "title": "Presumed myofibroblastic hepatic sarcoma associated with a retained surgical swab in a 3.5-year-old dog",
+  "abstract": "A 3.5-y-old spayed female Labrador Retriever was presented with inappetence, weakness, vomiting, and a tense abdomen. Via abdominal ultrasonography, radiography, and diagnostic laparotomy, we identified a hepatic mass. Thereafter, we performed a lobectomy and sent the resected specimen for histologic examination. The dog was euthanized given the lack of clinical improvement and the formation of an intrathoracic soft-tissue mass identified with radiography. Histologically, the thoracic mass was an infiltrative, highly cellular mesenchymal neoplasm. Its spindle cells were arranged in interwoven fascicles and bundles with marked anisocytosis, anisokaryosis, and nuclear atypia, and a high mitotic count. The tumor tissue surrounded large necrotic areas with numerous cotton fibers originating from a retained surgical swab, which had elicited a marked granulomatous inflammatory response. The neoplastic cells uniformly expressed strong cytoplasmic vimentin immunolabeling. Approximately 50% of the neoplastic cells had strong cytoplasmic \"tram-track\" α-SMA and moderate cytoplasmic calponin immunolabeling. Tumor cells did not have desmin, S100, CD31, factor VIII-related antigen (von Willebrand factor), HepPar1, or IBA1 immunolabeling. The microscopic and immunohistochemical features were consistent with a soft-tissue sarcoma, most likely a myofibroblastic sarcoma. Hepatic myofibroblastic ",
+  "authors": [
+   "Horváth DG",
+   "Tráj P",
+   "Virág Z",
+   "Márialigeti M",
+   "Vrabély F",
+   "Jakab C",
+   "Balka G"
+  ],
+  "affiliations": [
+   "Department of Pathobiology and Population Sciences, Royal Veterinary College, Hawkshead Lane, North Mymms, Hatfield, Hertfordshire, UK.",
+   "Departments of Clinical Pathology and Oncology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Karos-Vet KFT Veterinary Clinic, Keszthely, Hungary.",
+   "National Laboratory of Infectious Animal Diseases, Antimicrobial Resistance, Veterinary Public Health and Food Chain Safety, University of Veterinary Medicine, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1177/10406387261493977",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.jacadv.2026.103279",
+  "doi": "10.1016/j.jacadv.2026.103279",
+  "title": "Cardio-Oncological Sequelae of Autologous Stem Cell Transplantation: Role of Clonal Hematopoiesis in Cardiovascular Risk",
+  "abstract": "Autologous hematopoietic stem cell transplantation is a major milestone in modern oncohematological therapies; however, both in the peritransplant and post-transplant phase, the incidence of cardiovascular (CV) events is markedly higher than in the general population. The pathomechanism of CV complications is multifactorial, determined by complex interactions between patient-specific, transplant-related, and oncological risk factors. In recent years, clonal hematopoiesis has emerged as a clinically relevant determinant of adverse CV outcomes. Patients undergoing autologous hematopoietic stem cell transplantation represent a high-risk CV population due to cumulative cytotoxic exposure, treatment-driven clonal selection, and increasing long-term survival. These factors highlight the need for future development of clonal hematopoiesis-based risk stratification models that combine gene-specific alterations, clonal expansion magnitude, and mutational burden with conventional CV risk factors. Novel risk stratification approaches may enable tailored patient follow-up, individualized preventive interventions, and the early detection and prevention of CV complications in this sensitive patient population.",
+  "authors": [
+   "Sándor Z",
+   "Varga ZV",
+   "Gergely TG",
+   "Horváth L",
+   "Masszi T",
+   "Drobni ZD",
+   "Fuster JJ",
+   "Pozsonyi Z"
+  ],
+  "affiliations": [
+   "Centro Nacional de Investigaciones Cardiovasculares (CNIC), Madrid, Spain; CIBER en Enfermedades Cardiovasculares (CIBER-CV), Madrid, Spain.",
+   "Department of Cardiology, Heart and Vascular Center, Semmelweis University, Budapest, Hungary.",
+   "Department of Internal Medicine and Haematology, Semmelweis University, Budapest, Hungary.",
+   "Department of Internal Medicine and Haematology, Semmelweis University, Budapest, Hungary; Department of Cardiology, Heart and Vascular Center, Semmelweis University, Budapest, Hungary. Electronic address: sandor.zsofia@stud.semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "JACC. Advances",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.jacadv.2026.103279",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
   ],
   "startup_score": 25,
   "startup_signals": [
@@ -5410,6 +6267,41 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s00253-026-14010-w",
+  "doi": "10.1007/s00253-026-14010-w",
+  "title": "Flexible ring N-heterocyclic alcohols for drug discovery by enantiocomplementary ketoreductases",
+  "abstract": "Bioreduction of prochiral N-(3-oxobutyl)- and N-(2-oxopropyl)heterocycles-comprising (partially) saturated, flexible rings-was explored, using microbial whole-cell ketoreductases, including selected wild-type yeast strains and enantiocomplementary recombinant alcohol dehydrogenases (ADHs). Initial screening reactions with yeast strains resulted in (S)-alcohols with low to moderate conversions. Optimization of the reaction conditions (substrate and cosubstrate concentration) of the yeast-catalyzed bioreductions was performed using design of experiments (DOE), resulting in significant increases of conversion for most substrate-yeast strain combinations. Thus, several substrates could be fully or almost fully converted to the corresponding enantiopure (S)-alcohols with wild-type yeasts. Extending the scope of biocatalysts to recombinant ADHs [two (S)-selective ADHs from Candida parapsilosis (CpADH) and Rhodococcus aetherivorans (RaADH) and an (R)-selective one from Lactobacillus kefir (LkADH)] resulted in further improvements. Of the investigated biocatalysts, CpADH proved to be the most versatile, converting the more challenging shorter sidechain N-(2-oxopropyl)heterocycles as well. The (R)-selective Lactobacillus kefir ADH provided enantiopure (R)-alcohols, enabling the efficient enantiocomplementary synthesis of the target alcohols. The preparative-scale bioreductions under opt",
+  "authors": [
+   "Honvári MG",
+   "Mócza LA",
+   "Laurinyecz M",
+   "Csuka P",
+   "Bódai V",
+   "Barabás LE",
+   "Poppe L",
+   "Hornyánszky G"
+  ],
+  "affiliations": [
+   "Biocatalysis and Biotransformation Research Centre, Faculty of Chemistry and Chemical Engineering, Babeș-Bolyai University, Arany János str. 11. 400028, Cluj-Napoca, Romania.",
+   "Biocatalysis and Biotransformation Research Centre, Faculty of Chemistry and Chemical Engineering, Babeș-Bolyai University, Arany János str. 11. 400028, Cluj-Napoca, Romania. poppe.laszlo@vbk.bme.hu.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111, Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111, Budapest, Hungary. hornyanszky.gabor@vbk.bme.hu."
+  ],
+  "year": 2026,
+  "journal": "Applied microbiology and biotechnology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s00253-026-14010-w",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
   "budapest_link": "strong"
  },
  {
