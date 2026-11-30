@@ -3262,6 +3262,39 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s00426-026-02302-9",
+  "doi": "10.1007/s00426-026-02302-9",
+  "title": "Linking spontaneous speech synchronization and cognitive abilities: evidence from a syllable-timed language",
+  "abstract": "Sensorimotor synchronization (SMS) refers to the coordination of audio and motor areas with external rhythmic stimuli, such as music or speech. The Speech-to-Speech Synchronization test (SSST) has been found to be a reliable measure of spontaneous synchronization to speech, and it has shown a bimodal distribution (high and low synchronizers) in stress-time and syllable-timed languages. Nonetheless it is unclear whether this pattern generalizes to other languages such as Hungarian, a syllable-timed language that possesses a fixed-stress pattern. This study aimed to replicate the bimodal distribution of the SSST in native Hungarian speakers and to explore associations between speech sensorimotor synchronization, finger tapping to music, musical background, and working memory. Thirty-one native Hungarian speakers completed the SSST (implicit version), a finger-tapping task, a working memory task (counting span), and a musical background questionnaire. We confirmed the bimodal distribution of SSST in our Hungarian sample. To examine the associations between SSST and other measures in covariate-adjusted analyses, we modeled SSST as a continuous variable to avoid information loss from dichotomization. We found that counting span was the only reliable positive predictor of SSST, whereas indices of tapping performance (consistency and asynchrony) and musical background (playing instrum",
+  "authors": [
+   "Noboa ML",
+   "Kertész C",
+   "Slosar NM",
+   "Honbolygó F"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary. noboa.maria@ppk.elte.hu.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary. noboa.maria@ppk.elte.hu.",
+   "Institute of Psychology of the Faculty of Education and Psychology, ELTE Eötvös Loránd University, Izabella u. 46, Budapest, 1064, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Psychological research",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1007/s00426-026-02302-9",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "speech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1371/journal.pbio.3003600",
   "doi": "10.1371/journal.pbio.3003600",
   "title": "Human newborns form musical predictions based on rhythmic but not melodic structure",
@@ -3806,6 +3839,34 @@
   "startup_score": 33,
   "startup_signals": [
    "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s26020748",
+  "doi": "10.3390/s26020748",
+  "title": "Artificial Intelligence-Based Depression Detection",
+  "abstract": "Decisions made by pilots and drivers suffering from depression can endanger the lives of hundreds of people, as demonstrated by the tragedies of Germanwings flight 9525 and Air India flight 171. Since the detection of depression is currently based largely on subjective self-reporting, there is an urgent need for fast, objective, and reliable detection methods. In our study, we present an artificial intelligence-based system that combines iris-based identification with the analysis of pupillometric and eye movement biomarkers, enabling the real-time detection of physiological signs of depression before driving or flying. The two-module model was evaluated based on data from 242 participants: the iris identification module operated with an Equal Error Rate of less than 0.5%, while the depression-detecting CNN-LSTM network achieved 89% accuracy and an AUC value of 0.94. Compared to the neutral state, depressed individuals responded to negative news with significantly greater pupil dilation (+27.9% vs. +18.4%), while showing a reduced or minimal response to positive stimuli (-1.3% vs. +6.2%). This was complemented by slower saccadic movement and longer fixation time, which is consistent with the cognitive distortions characteristic of depression. Our results indicate that pupillometric deviations relative to individual baselines can be reliably detected and used with high accuracy ",
+  "authors": [
+   "Kiss G",
+   "Viktor P"
+  ],
+  "affiliations": [
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26020748",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "real-time"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
@@ -4626,6 +4687,74 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1126/science.adw7709",
+  "doi": "10.1126/science.adw7709",
+  "title": "Neural evidence that dogs segment the speech they hear with a humanlike consonant bias",
+  "abstract": "Across many human languages, consonants carry more lexical information than vowels. During speech segmentation, humans, unlike nonhuman primates, rely more on consonant than vowel patterns, despite vowels' greater acoustic saliency. To investigate whether this consonant bias is specific to humans or could also emerge in other species exposed to human speech, we performed noninvasive electroencephalography in humans and dogs. Intertrial coherence measures of neural entrainment and event-related potentials revealed enhanced word-level tracking for consonant- compared with vowel-structured streams in both species. This suggests that dogs, similar to humans, exhibit consonant bias when segmenting the speech they hear. Linguistic regularity-based processing biases can thus also emerge in a nonspeaking species exposed to speech.",
+  "authors": [
+   "Morvai B",
+   "Tóth KG",
+   "Boros M",
+   "Rácz DS",
+   "Iotchev I",
+   "Szabó K",
+   "Andics A"
+  ],
+  "affiliations": [
+   "Cooperative Doctoral Program 2023, National Research, Development and Innovation Office, The Ministry of Culture and Innovation, Budapest, Hungary.",
+   "Department of Psychology, University of Oslo, Oslo, Norway.",
+   "Doctoral School of Biology, Institute of Biology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "ELTE NAP Canine Brain Research Group, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Science (New York, N.Y.)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1126/science.adw7709",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "speech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/dneu.70027",
+  "doi": "10.1002/dneu.70027",
+  "title": "The Intriguingly Social N400 of Preverbal Infants",
+  "abstract": "Recent investigations have shown that the neural processing of linguistic content may interact with social cognition. Specifically, semantic processing, as reflected by the N400 event-related potential, appears to be sensitive to manipulations of Theory of Mind (ToM), the ability to attribute mental content to social partners. In this study, we labeled objects for 14-month-old infants either correctly or incorrectly (an N400 manipulation), ehiter in the presence or absence of an observer. We found that the N400 response was enhanced in the presence (relative to the absence) of the social partner, but only for the incongruent labels. ToM's role in language comprehension has long been proposed, but the outcome that ToM may impact not solely pragmatic but also semantic level computations-already at the developmental onset of the N400 response-may warrant a reevaluation of the functional organization of the language system. Although a large body of developmental research suggests that language may be a prerequisite for ToM, our findings raise the possibility that ToM may play a fundamental role in language acquisition. Linguistic content may be processed by a semantic system functioning mentalistically, recovering meaning as intended by communicative partners, which could hold the key to the rapid word learning of infants.",
+  "authors": [
+   "Forgács B",
+   "Parise E",
+   "Gervain J",
+   "Berkes N",
+   "Szigeti A",
+   "Feride BB",
+   "Király I"
+  ],
+  "affiliations": [
+   "CIMeC-Center for Mind/Brain Sciences, Università di Trento, Trento, Italy.",
+   "Department of Cognitive Psychology, Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Experimental and Neurocognitive Psychology, Freie Universität, Berlin, Germany.",
+   "Dipartimento di Psicologia dello Sviluppo e della Socializzazione-DPSS, Università di Padova, Padua, Italy."
+  ],
+  "year": 2026,
+  "journal": "Developmental neurobiology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/dneu.70027",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "speech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/medsci14070706",
   "doi": "10.3390/medsci14070706",
   "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
@@ -4896,6 +5025,45 @@
   "startup_signals": [
    "patient",
    "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcm15031092",
+  "doi": "10.3390/jcm15031092",
+  "title": "Temporal Parameters of Spontaneous Speech as Early Indicators of Alcohol-Related Cognitive Impairment",
+  "abstract": "Background/Objectives: Most patients with alcohol use disorder (AUD) suffer from mild cognitive decline, which does not meet the diagnostic criteria of the severe form of alcohol-related cognitive impairment (ARCI). ARCI is associated with executive abnormalities in addictive behaviors and therefore influences relapse and daily functioning. Abnormalities in speech production reflect cognitive disturbances. The aim of this study was to examine the temporal speech parameters (TSPs) in ARCI. Methods: The TSPs were measured with the S-GAP Test® on 34 AUD patients with intact cognitive functions and 31 age- and gender-matched control participants. Results: Ten out of fifteen parameters of TSPs were significantly different between the AUD and healthy groups. Speech tempo and the total pause duration rate have significant classification potential. Conclusions: Our exploratory study revealed that filled pause-related temporal parameters appear to be particularly altered in ARCI and indicated that marked TSP alterations could serve as early indicators of cognitive deficits.",
+  "authors": [
+   "Farkas FF",
+   "Hoffmann I",
+   "Bagi O",
+   "Gajdics J",
+   "Andó B",
+   "Gosztolya G",
+   "Kovács I",
+   "Lázár BA",
+   "Kálmán J"
+  ],
+  "affiliations": [
+   "Department of Psychiatry, Albert Szent-Györgyi Medical School, University of Szeged, 6720 Szeged, Hungary.",
+   "HUN-REN Research Centre for Hungarian Linguistics, 1068 Budapest, Hungary.",
+   "HUN-REN-SZTE Research Group on Artificial Intelligence, 6720 Szeged, Hungary.",
+   "Institute of Informatics, University of Szeged, 6720 Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcm15031092",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "speech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
@@ -5860,6 +6028,36 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1111/cogs.70261",
+  "doi": "10.1111/cogs.70261",
+  "title": "Re-Evaluating the Role of Statistical Learning: Domain-General Predictors of Language in Typical and Atypical Development",
+  "abstract": "The ability to detect statistical regularities in the input is widely assumed to support language acquisition, but its unique contribution to individual differences in language outcomes remains uncertain, especially in neurodevelopmental conditions. This study tested whether statistical learning predicts expressive vocabulary and grammatical skills in children with typical development and in groups with developmental language disorder, autism spectrum disorder or attention deficit hyperactivity disorder. A total of 102 Hungarian-speaking children aged 8 to 15 years completed tasks assessing statistical learning, auditory and visual perceptual speed, short-term and working memory, sentence repetition, and expressive vocabulary. Statistical learning showed modest associations with language measures, but the effects of perceptual speed and working memory were stronger. Verbal working memory consistently emerged as the strongest predictor of vocabulary and sentence repetition across all groups. At the same time, the relatively low reliability of the statistical learning measures may have attenuated the observed associations, potentially leading to an underestimation of the strength of their relationship with language. The pattern of associations did not differ systematically between diagnostic groups, consistent with the idea that variation in language outcomes reflects general cog",
+  "authors": [
+   "Lukics KS",
+   "Dobó D",
+   "Rácz P",
+   "Lukács Á"
+  ],
+  "affiliations": [
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Muegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cognitive science",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/cogs.70261",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "speech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -6305,6 +6503,101 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3389/fpsyg.2026.1655164",
+  "doi": "10.3389/fpsyg.2026.1655164",
+  "title": "Interpersonal coordination in communication: effects of alignment in multiple modalities on objective and subjective task outcomes",
+  "abstract": "IntroductionPrevious research has shown that during interactions, partners adapt to (imitate, synchronize, complement) each other's behavior: a phenomenon often termed interpersonal coordination (IC). Approaches focusing on shared conceptual space suggested that the presence of synchronous or coordinated behaviors indicates the extent of conceptual alignment and thus, predicts communication success, while dynamical systems theory regards IC emerging from general coupling principles assuming no mechanistic role in the outcome of the interaction. Contrasting these two approaches, we tested whether IC appears in a wide variety of behaviors and how well various forms of IC predict the outcome of the interaction.MethodsPairs of participants solved a computer-mediated communicative task involving verbal negotiation, while data of head motion, pupil size, and gaze direction were collected, and measures of prosody and structural speech characteristics were extracted from the recorded verbal interactions. Communication success was assessed using objective task performance measures and subjective evaluations from the participants.Results(1) Interlocutors coordinated multiple aspects of their behavior, (2) some of the objective measures of task performance were predicted by gaze pattern coordination, and (3) some forms of IC were positively, while other forms of IC were negatively associa",
+  "authors": [
+   "Béres L",
+   "Nagy P",
+   "Pólya T",
+   "Weiss B",
+   "Boncz Á",
+   "Winkler I"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Social and Intercultural Psychology, Faculty of Social Sciences and Humanities, Károli Gáspár University of the Reformed Church in Hungary, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in psychology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fpsyg.2026.1655164",
+  "source": "Europe PMC",
+  "themes": [
+   "speech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Speech-interface play: silent/alternative speech input product angle.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41597-026-08335-4",
+  "doi": "10.1038/s41597-026-08335-4",
+  "title": "The ParlLawSpeech Parliamentary Text Data Collection &gt; 3 Million Parliamentary Bills, Laws, and Speeches from 8 Legislatures",
+  "abstract": "Parliamentary texts are central sources for studying democratic representation, policy-making, and institutional decision-making, and they also constitute a highly valuable domain for natural language processing research. Despite their importance, access to comprehensive, clean, and machine-readable parliamentary corpora remains limited. This paper introduces the ParlLawSpeech (PLS) collection, a large-scale, curated corpus comprising more than three million documents from eight European parliaments, each covering over two decades. PLS extends existing parliamentary text resources in two key ways. First, it integrates full texts and metadata not only for parliamentary speeches but also for legislative bills and finally adopted laws. Second, it provides systematic data linkage across these document types, enabling researchers to trace the full parliamentary decision-making process from draft legislation through debate to adoption. Covering seven national parliaments and the European Parliament, PLS offers a uniquely rich resource for political science and advanced NLP research.",
+  "authors": [
+   "Schwalbach J",
+   "Hetzer L",
+   "Proksch SO",
+   "Rauh C",
+   "Sebők M"
+  ],
+  "affiliations": [
+   "Democracy Institute, Central European University, Budapest, Hungary.",
+   "GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany. jan.schwalbach@gesis.org.",
+   "Syracuse University, Syracuse, NY, USA.",
+   "University of Cologne, Cologne, Germany."
+  ],
+  "year": 2026,
+  "journal": "Scientific data",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41597-026-08335-4",
+  "source": "Europe PMC",
+  "themes": [
+   "speech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Speech-interface play: silent/alternative speech input product angle.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s10071-026-02074-0",
+  "doi": "10.1007/s10071-026-02074-0",
+  "title": "Dogs tuned to conspecific vocalizations: behavioral evidence for a voice processing preference",
+  "abstract": "In many species, conspecific vocalizations are processed preferentially over other sounds. However, it is unknown whether this reflects sensitivity to voiceness (acoustic relevance), conspecificity (biological relevance), or socially significant species' vocalizations (social relevance). Dogs provide a unique model to disentangle biological, social, and acoustic relevance on mammalian voice perception, as both conspecific and human vocalizations are highly relevant for them. Previous behavioral research relied on highly salient distress calls, potentially masking finer perceptual differences. Here, we used a habituation-dishabituation paradigm to test dogs' sensitivity to different test sounds, including socially relevant vocalizations (dogs and humans), socially irrelevant vocalizations (chimpanzees), and non-vocal sounds (violin music), with pink noise as the habituating sound. Dogs' behavioral responses were analyzed using a Bayesian approach. Dogs showed dishabituation to all test sounds. Dogs' reactions to dog, human, and music sounds were above chance, whereas reactions to chimpanzee vocalizations were not. Additionally, dog vocalizations elicited stronger dishabituation responses than either human or chimpanzee vocalizations. In contrast, there was no difference in dishabituation responses to human vs. chimpanzee vocalizations. These results provide behavioral evidence i",
+  "authors": [
+   "Faragó T",
+   "Surányi K",
+   "Bensaali-Nemes F",
+   "Ferrando E",
+   "Szatlószki Z",
+   "Andics A"
+  ],
+  "affiliations": [
+   "BARKS Lab, Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary. kingablanka08@gmail.com.",
+   "Department of Zoology, Hungarian National Museum Public Collection Centre - Hungarian Natural History Museum, Budapest, Hungary. kingablanka08@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "Animal cognition",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10071-026-02074-0",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41592-025-02614-5",
   "doi": "10.1038/s41592-025-02614-5",
   "title": "DREDge: robust motion correction for high-density extracellular recordings across species",
@@ -6587,6 +6880,47 @@
    "platform"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.brainres.2025.149892",
+  "doi": "10.1016/j.brainres.2025.149892",
+  "title": "Predicting infant vocabulary from neural connectivity and maternal speech: A machine learning approach",
+  "abstract": "Identifying early predictors of language development is essential for understanding how infants acquire vocabulary during the first years of life. While previous studies have established the importance of infant-directed speech (IDS) and neural speech processing, this longitudinal study introduces a novel approach by combining EEG-based functional connectivity analysis and machine learning to assess the joint contribution of maternal and infant neural factors to language outcomes. Data were collected at birth and nine months, including maternal personality and speech characteristics, alongside infant EEG responses during speech processing. Language comprehension and production were assessed at 18 months using a standardized measure. A machine learning framework was used to model the predictive contribution of these variables, revealing that maternal speech prosody and EEG network properties were among the strongest predictors of later vocabulary. These findings highlight the value of integrating neural and environmental data using data-driven approaches and suggest targeted directions for future research on early language acquisition.",
+  "authors": [
+   "Tóth B",
+   "Háden GP",
+   "Tóth I",
+   "Lakatos K",
+   "Kohári A",
+   "Mády K",
+   "Kas B",
+   "Tóth D",
+   "Szalontai Á",
+   "Reichel UD",
+   "Winkler I"
+  ],
+  "affiliations": [
+   "Institute for General and Hungarian Linguistics, HUN-REN Hungarian Research Centre for Linguistics, Hungary.",
+   "Institute for General and Hungarian Linguistics, HUN-REN Hungarian Research Centre for Linguistics, Hungary; MTA-ELTE Language-Learning Disorders Research Group, Eötvös Loránd University, Bárczi Gusztáv Faculty of Special Needs Education, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Hungary. Electronic address: toth.brigitta@ttk.hu."
+  ],
+  "year": 2025,
+  "journal": "Brain research",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.brainres.2025.149892",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "speech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
  },
  {
@@ -7223,6 +7557,37 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1038/s41598-025-93948-9",
+  "doi": "10.1038/s41598-025-93948-9",
+  "title": "Neural entrainment to the beat and working memory predict sensorimotor synchronization skills",
+  "abstract": "Neural entrainment to rhythmic patterns has been proposed as a mechanism that underlies beat perception and could explain individual differences in sensorimotor synchronization abilities. Nevertheless, the neural and cognitive mechanisms behind beat perception remain an active research area. Our study examined whether neural entrainment to rhythmic patterns, cognitive resources, specifically working memory and musical background predict sensorimotor synchronization skills in adults. Using electroencephalogram (EEG), we recorded steady-state evoked potentials (SS-EPs) while participants passively listened to short tone sequences featuring syncopated (tones missing from certain beats) and unsyncopated (tones present on every beat) rhythms. Participants also completed a finger-tapping task, measuring tapping consistency and asynchrony, and a counting span task to assess working memory. Results showed increased steady-state evoked potentials (SS-EPs) at beat-related frequencies (1.25 Hz and its harmonics, 2.10/2.50 Hz, 5 Hz), indicating faithful neural tracking of the rhythms. Contrary to expectations, stronger neural entrainment to unsyncopated rhythms was associated with greater tapping variability and lower synchronization accuracy. In contrast, working memory capacity positively predicted tapping consistency, suggesting that automatic beat-based predictions as reflected in neur",
+  "authors": [
+   "Noboa ML",
+   "Kertész C",
+   "Honbolygó F"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary. noboa.maria@ppk.elte.hu.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary. noboa.maria@ppk.elte.hu.",
+   "Institute of Psychology of the Faculty of Education and Psychology, ELTE Eötvös Loránd University, Izabella u. 46, Budapest, 1064, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1038/s41598-025-93948-9",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1111/psyp.70183",
   "doi": "10.1111/psyp.70183",
   "title": "Can Any Procedure Be Hypnosis? Exploring the Effect of Framing on Hypnotic Depth and Electrophysiological Correlates of Hypnosis in a Balanced Placebo Design",
@@ -7358,6 +7723,42 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s11325-025-03492-z",
+  "doi": "10.1007/s11325-025-03492-z",
+  "title": "Brain localization and morphological changes in NREM parasomnias. A systematic review study",
+  "abstract": "BackgroundIndividuals with NREM parasomnias exhibit abnormal slow-wave activity and fragmented sleep. Sleep-state dissociation is the prevailing concept of NREM parasomnia-episodes; typically emerging from N3/N2 stages of NREM sleep's first cycle at the turning-point of deep sleep and arousal. While these relations provide a frame to understand these conditions, their mechanism and brain-topography remain unclear.MethodsWe performed a systematic search of the literature (1/01/2015-20/06/2024) on brain-topographies and morphological changes based on neurophysiological and imaging studies in patients with NREM parasomnias.ResultsIt was shown that immediately preceding clinical episodes, the EEG spectral power of delta and theta frequency-bands increased in parallel with its reduction in the cingulate, motor, and premotor/supplementary motor cortices. Far from clinical episodes, in NREM and REM sleep as well as in wakefulness, a cortico-cortical sleep-state dissociation occurred, too. In addition, the partial arousals of episodes evolved from 'deeper' sleep with lower-amplitude slow waves, compared to episode-free arousals of the same people with NREM parasomnias. A single MR-morphology study revealed decreased grey-matter volume in the left dorsal posterior cingulate and mid-cingulate cortices in patients with mixed NREM parasomnias.ConclusionBased on recent research, the state-d",
+  "authors": [
+   "Biresaw MS",
+   "Vitrai J",
+   "Halász P",
+   "Correa VM",
+   "Szűcs A"
+  ],
+  "affiliations": [
+   "Department of Obstetrics and Gynaecology, Széchenyi István University, Győr, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. biresaw.mengesha@phd.semmelweis.hu.",
+   "Szentágothai Doctoral School, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Sleep & breathing = Schlaf & Atmung",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11325-025-03492-z",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1523/jneurosci.1421-24.2025",
   "doi": "10.1523/jneurosci.1421-24.2025",
   "title": "Mind Wandering during Implicit Learning Is Associated with Increased Periodic EEG Activity and Improved Extraction of Hidden Probabilistic Patterns",
@@ -7484,6 +7885,37 @@
   "source": "Europe PMC",
   "themes": [
    "neuro"
+  ],
+  "startup_score": 33,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1111/psyp.70125",
+  "doi": "10.1111/psyp.70125",
+  "title": "Individual Differences in Statistical Learning and Semantic Adaptation: An N400 Study",
+  "abstract": "Recent empirical results have linked the N400 ERP with predictive language comprehension processes based on statistical learning (SL). However, links between SL abilities and N400 on the level of individual differences have so far been underexplored. The present study tested SL performance in 29 participants using speech segmentation and artificial grammar learning tasks, followed by EEG recordings of their N400 responses to sentences varying in cloze probability (high, intermediate, low). Mixed-effects models revealed that better online SL performance (SL-ON) was associated with larger N400 amplitudes across conditions. Additionally, working memory showed a significant main effect and interacted with SL-ON in modulating N400 amplitude, while cloze probability also had a robust, independent effect on it. These results demonstrate that individual differences in SL abilities contribute to N400 response variability, supporting the view that the semantic operations reflected by the N400 may involve some form of statistical learning as well. Our findings also raise the possibility that SL and CP tap into distinct levels of predictive mechanisms in language comprehension.",
+  "authors": [
+   "Munding M",
+   "Forgács B",
+   "Lukics KS",
+   "Lukács Á"
+  ],
+  "affiliations": [
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
+   "Department of Cognitive Psychology, Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Experimental and Neurocognitive Psychology, Freie Universität Berlin, Berlin, Germany."
+  ],
+  "year": 2025,
+  "journal": "Psychophysiology",
+  "cited_by": 5,
+  "url": "https://doi.org/10.1111/psyp.70125",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "speech"
   ],
   "startup_score": 33,
   "startup_signals": [],
@@ -7718,6 +8150,39 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1186/s40479-025-00324-0",
+  "doi": "10.1186/s40479-025-00324-0",
+  "title": "Increased self-focus and diminished informativity: referential and structural properties of narrative speech production in borderline personality disorder",
+  "abstract": "BackgroundNarrative speech production (NSP), i.e., the conceptualization, linguistic formulation, and articulation of a story, is a multifaceted process underpinned by cognitive functions and mentalization ability, often impaired in individuals with borderline personality disorder (BPD). This study examines differences in linguistic formulation between individuals with BPD and healthy controls (HCs), and explores how task type influences linguistic formulation, as well as how linguistic formulation relates to temporal parameters of speech uniquely in BPD.MethodsSpeech of 33 BPD and 31 HC individuals was recorded in three task types: telling their previous day, retelling a story, and picture sequences. Features of linguistic formulation were extracted with natural language processing methods, while temporal parameters were extracted using automatic speech recognition. Hypothesis-driven generalized linear mixed-effects models (GLMMs) were applied to test predefined group differences in four linguistic features (content words, first- and third-person singular verbs, and syntactic complexity). Additional exploratory GLMMs examined other linguistic features and task effects. Within-group Spearman correlations assessed associations between linguistic and temporal measures, controlling for task.ResultsHypothesis testing showed that the NSP in BPD is characterized by fewer content word",
+  "authors": [
+   "Felletár F",
+   "Vincze V",
+   "Gosztolya G",
+   "Hoffmann I",
+   "Babarczy A",
+   "Unoka ZS"
+  ],
+  "affiliations": [
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary. unoka.zsolt@semmelweis.hu.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, 6 Balassa Street, Budapest, 1083, Hungary. unoka.zsolt@semmelweis.hu.",
+   "Department of Psychiatry, Albert Szent-Györgyi Medical School, University of Szeged, Szeged, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Borderline personality disorder and emotion dysregulation",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1186/s40479-025-00324-0",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "speech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3389/fimmu.2025.1623848",
   "doi": "10.3389/fimmu.2025.1623848",
   "title": "CoreTIA: a modular, statistically robust transduction inhibition assay for AAV neutralization",
@@ -7940,6 +8405,36 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s42977-025-00276-0",
+  "doi": "10.1007/s42977-025-00276-0",
+  "title": "Let's talk about \"talking\" dogs! Reviewing the science behind a bold idea",
+  "abstract": "The concept of a \"talking\" dog has long fascinated humans, as presented throughout history in pieces of folklore, literature, and other fields of culture. While speech, as we know, is a uniquely human trait, the evolution of dogs in close proximity to humans has allowed them to develop strategies that facilitate heterospecific communication with us. In this work, we explore the scientific plausibility of enhancing canine vocalisation towards speech-like communication, as Csányi (Bukfenc és Jeromos: hogyan gondolkodnak a kutyák? Vince K, 2001) suggested. Our approach involves a comprehensive overview of the anatomical, cognitive, and evolutionary features of dogs that may relate to speech, as well as describing their role in popular culture and examining novel technological aspects. We also provide an outlook on hypothetical possibilities of a \"talking\" dog and its possible implications. We conclude that while dogs have acquired remarkable human-directed social and communicative skills, the feasibility and desirability of spoken language in dogs remain questionable. Instead, understanding canine vocal and non-vocal communication within the context of human-animal interaction provides valuable insights into both language evolution and the mechanisms underpinning interspecies cooperation, also providing practical tools for the novel field of ethorobotics.",
+  "authors": [
+   "Lenkei R",
+   "Pérez Fraga P",
+   "Zsiros LR",
+   "Szigeti B",
+   "Faragó T"
+  ],
+  "affiliations": [
+   "BARKS Lab, Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "BARKS Lab, Department of Ethology, Eötvös Loránd University, Budapest, Hungary. pauliperezfraga@gmail.com."
+  ],
+  "year": 2025,
+  "journal": "Biologia futura",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1007/s42977-025-00276-0",
+  "source": "Europe PMC",
+  "themes": [
+   "robotics",
+   "speech"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
   "budapest_link": "strong"
  },
  {
@@ -8413,6 +8908,44 @@
    "implant",
    "electrode",
    "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.jpsychires.2024.08.002",
+  "doi": "10.1016/j.jpsychires.2024.08.002",
+  "title": "EEG based depression detection by machine learning: Does inner or overt speech condition provide better biomarkers when using emotion words as experimental cues?",
+  "abstract": "BackgroundObjective diagnostic approaches need to be tested to enhance the efficacy of depression detection. Non-invasive EEG-based identification represents a promising area.AimsThe present EEG study addresses two central questions: 1) whether inner or overt speech condition result in higher diagnositc accuracy of depression detection; and 2) does the affective nature of the presented emotion words count in such diagnostic approach.MethodsA matched case-control sample consisting of 10 depressed subjects and 10 healthy controls was assessed. An EEG headcap containing 64 electrodes measured neural responses to experimental cues presented in the form of 15 different words that belonged to three emotional categories: neutral, positive, and negative. 120 experimental cues was presented for every participant, each containing an \"inner speech\" and an \"overt speech\" segment. An EEGNet neural network was utilized.ResultsThe highest diagnostic accuracy of the EEGNet model was observed in the case of the overt speech condition (i.e. 69.5%), while a an overall subject-wise accuracy of 80% was achieved by the model. Only a negligible difference in diagnostic accuracy could be found between aggregated emotion word categories, with the highest accuracy (i.e. 70.2%) associated with the presentation of positive emotion words. Model decision was primarily influenced by electrodes representing t",
+  "authors": [
+   "Kapitány-Fövény M",
+   "Vetró M",
+   "Révy G",
+   "Fabó D",
+   "Szirmai D",
+   "Hullám G"
+  ],
+  "affiliations": [
+   "Department of Measurement and Information Systems, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Magyar Tudósok körútja 2., H-1117, Hungary.",
+   "Department of Measurement and Information Systems, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Magyar Tudósok körútja 2., H-1117, Hungary. Electronic address: m.gabrilovics@gmail.com.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Amerikai út 57., H-1145, Hungary.",
+   "Nyírő Gyula National Institute of Psychiatry and Addictology, Budapest, Lehel utca 59., H-1135, Hungary; Faculty of Health Sciences, Semmelweis University, Budapest, Vas utca 17., H-1088, Hungary. Electronic address: kapitany-foveny.mate@semmelweis.hu."
+  ],
+  "year": 2024,
+  "journal": "Journal of psychiatric research",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1016/j.jpsychires.2024.08.002",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "speech"
+  ],
+  "startup_score": 51,
+  "startup_signals": [
+   "electrode",
+   "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
