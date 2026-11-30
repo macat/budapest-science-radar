@@ -721,8 +721,7 @@
    "speech"
   ],
   "total_cited_in_set": 5,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Hermann P",
@@ -866,6 +865,58 @@
   "total_cited_in_set": 11,
   "s2_paper_count": 2,
   "s2_citation_count": 415,
+  "s2_checked": true
+ },
+ {
+  "name": "Mucsi Z",
+  "papers": [
+   "10.1039/d6ra01589a",
+   "10.1039/d5ra04750a",
+   "10.1021/acs.orglett.5c00284",
+   "10.1021/acsami.4c10861",
+   "10.1002/chem.202400009",
+   "10.1186/s11658-024-00619-0",
+   "10.3390/ijms25063504"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary.",
+   "BrainVisionCenter Liliom utca 43-45 H-1094 Budapest Hungary kovacs.ervin@ttk.hu.",
+   "Faculty of Material and Chemical Sciences, University of Miskolc H-3515 Miskolc Hungary.",
+   "Hevesy György PhD School of Chemistry, Eötvös Loránd University Pázmány Péter sétány 1/A H-1117 Budapest Hungary.",
+   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences Magyar tudósok körútja 2 H-1117 Budapest Hungary.",
+   "BrainVisionCenter, H-1094 Budapest, Hungary.",
+   "ELTE Hevesy György PhD School of Chemistry, H-1117 Budapest, Hungary.",
+   "Femtonics Ltd., H-1087 Budapest, Hungary.",
+   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, H-1117 Budapest, Hungary.",
+   "BrainVisionCenter, 43-45 Liliom Str., H-1094 Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, 3 Műegyetem rakpart, H-1111 Budapest, Hungary.",
+   "Institute of Chemistry, Faculty of Materials Science and Engineering, University of Miskolc, H-3515 Miskolc, Hungary.",
+   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 2 Magyar tudósok körútja, H-1117 Budapest, Hungary.",
+   "Analytical and BioNMR Laboratory, Institute of Chemistry, Eötvös Loránd University, Pázmány Péter sétány 1/A, H-1117, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, H-1094, Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, Műegyetem rakpart 3, H-1111, Budapest, Hungary.",
+   "Faculty of Materials and Chemical Sciences, University of Miskolc, H-3515, Miskolc, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. rozsa.balazs@koki.hu.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. zmucsi@femtonics.eu.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, 1094, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43, H-1094 Budapest, Hungary.",
+   "Department of Chemistry, Femtonics Ltd., Tűzoltó utca 59, H-1094 Budapest, Hungary.",
+   "Department of Organic Chemistry & Technology, Budapest University of Technology & Economics, 3. Muegyetem rakpart, H-1111 Budapest, Hungary.",
+   "Faculty of Materials and Chemical Sciences, University of Miskolc, H-3515 Miskolc, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "neuro"
+  ],
+  "total_cited_in_set": 11,
+  "s2_paper_count": 167,
+  "s2_citation_count": 1730,
   "s2_checked": true
  },
  {
@@ -1053,6 +1104,49 @@
   "total_cited_in_set": 4,
   "s2_paper_count": 5,
   "s2_citation_count": 4,
+  "s2_checked": true
+ },
+ {
+  "name": "Gali A",
+  "papers": [
+   "10.1021/acsomega.6c06903",
+   "10.1002/advs.76933",
+   "10.3390/nano16100627",
+   "10.1038/s41563-025-02382-9",
+   "10.1038/s41467-025-64771-7",
+   "10.1038/s41467-025-61388-8"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn."
+  ],
+  "themes": [
+   "quantum",
+   "materials",
+   "imaging"
+  ],
+  "total_cited_in_set": 10,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors.",
+  "s2_paper_count": 3,
+  "s2_citation_count": 1,
   "s2_checked": true
  },
  {
@@ -1308,53 +1402,6 @@
   "s2_checked": true
  },
  {
-  "name": "Mucsi Z",
-  "papers": [
-   "10.1039/d5ra04750a",
-   "10.1021/acs.orglett.5c00284",
-   "10.1021/acsami.4c10861",
-   "10.1002/chem.202400009",
-   "10.1186/s11658-024-00619-0",
-   "10.3390/ijms25063504"
-  ],
-  "affiliations": [
-   "BrainVisionCenter Liliom utca 43-45 H-1094 Budapest Hungary kovacs.ervin@ttk.hu.",
-   "Faculty of Material and Chemical Sciences, University of Miskolc H-3515 Miskolc Hungary.",
-   "Hevesy György PhD School of Chemistry, Eötvös Loránd University Pázmány Péter sétány 1/A H-1117 Budapest Hungary.",
-   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences Magyar tudósok körútja 2 H-1117 Budapest Hungary.",
-   "BrainVisionCenter, H-1094 Budapest, Hungary.",
-   "ELTE Hevesy György PhD School of Chemistry, H-1117 Budapest, Hungary.",
-   "Femtonics Ltd., H-1087 Budapest, Hungary.",
-   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, H-1117 Budapest, Hungary.",
-   "BrainVisionCenter, 43-45 Liliom Str., H-1094 Budapest, Hungary.",
-   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, 3 Műegyetem rakpart, H-1111 Budapest, Hungary.",
-   "Institute of Chemistry, Faculty of Materials Science and Engineering, University of Miskolc, H-3515 Miskolc, Hungary.",
-   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 2 Magyar tudósok körútja, H-1117 Budapest, Hungary.",
-   "Analytical and BioNMR Laboratory, Institute of Chemistry, Eötvös Loránd University, Pázmány Péter sétány 1/A, H-1117, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, H-1094, Budapest, Hungary.",
-   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, Műegyetem rakpart 3, H-1111, Budapest, Hungary.",
-   "Faculty of Materials and Chemical Sciences, University of Miskolc, H-3515, Miskolc, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. rozsa.balazs@koki.hu.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. zmucsi@femtonics.eu.",
-   "Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, 1094, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43, H-1094 Budapest, Hungary.",
-   "Department of Chemistry, Femtonics Ltd., Tűzoltó utca 59, H-1094 Budapest, Hungary.",
-   "Department of Organic Chemistry & Technology, Budapest University of Technology & Economics, 3. Muegyetem rakpart, H-1111 Budapest, Hungary.",
-   "Faculty of Materials and Chemical Sciences, University of Miskolc, H-3515 Miskolc, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "imaging",
-   "drug-discovery",
-   "neuro"
-  ],
-  "total_cited_in_set": 11,
-  "s2_paper_count": 167,
-  "s2_citation_count": 1730,
-  "s2_checked": true
- },
- {
   "name": "Zhou Z",
   "papers": [
    "10.1002/advs.77212",
@@ -1395,6 +1442,43 @@
   "total_cited_in_set": 0,
   "s2_paper_count": 12,
   "s2_citation_count": 20,
+  "s2_checked": true
+ },
+ {
+  "name": "Kiss T",
+  "papers": [
+   "10.1038/s41378-025-01115-x",
+   "10.1016/j.lpm.2026.104376",
+   "10.1063/5.0320372",
+   "10.1101/2025.04.11.648355",
+   "10.1103/rcx1-w6j7"
+  ],
+  "affiliations": [
+   "Axoncord LLC., Budapest, Hungary.",
+   "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
+   "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
+   "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary.",
+   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
+   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA.",
+   "Doctoral School of Physics, Eötvös Loránd University, P.O. Box 32, H-1518 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary.",
+   "Qutility @ Faulhorn Labs, H-1117 Budapest, Hungary.",
+   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech",
+   "quantum"
+  ],
+  "total_cited_in_set": 1,
+  "s2_paper_count": 16,
+  "s2_citation_count": 90,
   "s2_checked": true
  },
  {
@@ -1641,6 +1725,41 @@
   "s2_checked": true
  },
  {
+  "name": "Máthé D",
+  "papers": [
+   "10.3390/bios16030157",
+   "10.3390/bios16070394",
+   "10.1039/d6ra01589a",
+   "10.1186/s11658-024-00619-0"
+  ],
+  "affiliations": [
+   "Cognitive Neuroimaging Centre, Experimental Medicine, Nanyang Technological University, Singapore 636921, Singapore.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Clinical Neuroscience, Karolinska Institute, 17176 Stockholm, Sweden.",
+   "Department of Integrative Biology, Vellore Institute of Technology, Vellore 632014, India.",
+   "Department of Artificial Intelligence and Data Science, Panimalar Engineering College, Chennai 600123, India.",
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. rozsa.balazs@koki.hu.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. zmucsi@femtonics.eu.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, 1094, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "bci",
+   "ai",
+   "emg",
+   "imaging"
+  ],
+  "total_cited_in_set": 3,
+  "s2_paper_count": 174,
+  "s2_citation_count": 2647,
+  "s2_checked": true
+ },
+ {
   "name": "Giagka V",
   "papers": [
    "10.64898/2026.10.04.755411",
@@ -1697,8 +1816,7 @@
    "sleep"
   ],
   "total_cited_in_set": 5,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Somogyi F",
@@ -1755,8 +1873,7 @@
    "sleep"
   ],
   "total_cited_in_set": 0,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Entz L",
@@ -1782,7 +1899,10 @@
    "drug-discovery",
    "sleep"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 9,
+  "s2_citation_count": 47,
+  "s2_checked": true
  },
  {
   "name": "Kis A",
@@ -2186,33 +2306,6 @@
   "total_cited_in_set": 9
  },
  {
-  "name": "Máthé D",
-  "papers": [
-   "10.3390/bios16030157",
-   "10.3390/bios16070394",
-   "10.1186/s11658-024-00619-0"
-  ],
-  "affiliations": [
-   "Cognitive Neuroimaging Centre, Experimental Medicine, Nanyang Technological University, Singapore 636921, Singapore.",
-   "Department of Biophysics and Radiation Biology, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Clinical Neuroscience, Karolinska Institute, 17176 Stockholm, Sweden.",
-   "Department of Integrative Biology, Vellore Institute of Technology, Vellore 632014, India.",
-   "Department of Artificial Intelligence and Data Science, Panimalar Engineering College, Chennai 600123, India.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. rozsa.balazs@koki.hu.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. zmucsi@femtonics.eu.",
-   "Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, 1094, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "bci",
-   "ai",
-   "emg",
-   "imaging"
-  ],
-  "total_cited_in_set": 3
- },
- {
   "name": "Horváth AA",
   "papers": [
    "10.3390/s26216710",
@@ -2607,33 +2700,6 @@
    "neuro"
   ],
   "total_cited_in_set": 31
- },
- {
-  "name": "Kiss T",
-  "papers": [
-   "10.1038/s41378-025-01115-x",
-   "10.1016/j.lpm.2026.104376",
-   "10.1101/2025.04.11.648355"
-  ],
-  "affiliations": [
-   "Axoncord LLC., Budapest, Hungary.",
-   "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
-   "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
-   "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary.",
-   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
-   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "imaging",
-   "medtech",
-   "drug-discovery",
-   "speech"
-  ],
-  "total_cited_in_set": 1
  },
  {
   "name": "Szabó Á",
@@ -5524,6 +5590,90 @@
   "total_cited_in_set": 5
  },
  {
+  "name": "Verkhovlyuk V",
+  "papers": [
+   "10.1021/acsomega.6c06903",
+   "10.1038/s41467-025-64771-7"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Kollarics S",
+  "papers": [
+   "10.1021/acsomega.6c06903",
+   "10.3390/nano16100627"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Beke D",
+  "papers": [
+   "10.1021/acsomega.6c06903",
+   "10.3390/nano16100627"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kálmán O",
+  "papers": [
+   "10.1063/5.0320372",
+   "10.1103/rcx1-w6j7"
+  ],
+  "affiliations": [
+   "Doctoral School of Physics, Eötvös Loránd University, P.O. Box 32, H-1518 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary.",
+   "Qutility @ Faulhorn Labs, H-1117 Budapest, Hungary.",
+   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic."
+  ],
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Peigneux P",
   "papers": [
    "10.64898/2026.04.30.721844",
@@ -5614,6 +5764,27 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Kelemen Z",
+  "papers": [
+   "10.3389/pore.2026.1612448",
+   "10.1002/open.70334"
+  ],
+  "affiliations": [
+   "Department of Oro-Maxillofacial Surgery and Stomatology, Faculty of Dentistry, Semmelweis University, Budapest, Hungary.",
+   "Department of Otorhinolaryngology, Head and Neck Surgery, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Schneider B",
   "papers": [
    "10.3390/jcm15114317",
@@ -5657,6 +5828,30 @@
    "neuro"
   ],
   "total_cited_in_set": 15
+ },
+ {
+  "name": "Volk B",
+  "papers": [
+   "10.1002/open.70334",
+   "10.1021/acsmedchemlett.4c00592"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, H-1083 Budapest, Hungary.",
+   "Department of Internal Medicine and Haematology, Semmelweis University, H-1088 Budapest, Hungary.",
+   "Department of Neurology, Center for Neurotechnology and Neurorecovery, Massachusetts General Hospital, Harvard Medical School, Boston, Massachusetts 02114, United States.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, H-1145 Budapest, Hungary."
+  ],
+  "themes": [
+   "materials",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Kaszás A",
@@ -5714,6 +5909,29 @@
    "imaging"
   ],
   "total_cited_in_set": 67
+ },
+ {
+  "name": "Li S",
+  "papers": [
+   "10.1038/s41563-025-02382-9",
+   "10.1038/s41467-025-61388-8"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 7
  },
  {
   "name": "Shah Idil A",
@@ -6063,6 +6281,26 @@
    "medtech"
   ],
   "total_cited_in_set": 9
+ },
+ {
+  "name": "Pershin A",
+  "papers": [
+   "10.1038/s41467-025-64771-7",
+   "10.1038/s41467-025-61388-8"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn."
+  ],
+  "themes": [
+   "quantum",
+   "materials",
+   "imaging"
+  ],
+  "total_cited_in_set": 6
  },
  {
   "name": "Weisz F",
@@ -9503,6 +9741,23 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Sonkodi B",
+  "papers": [
+   "10.3390/ijms27094129"
+  ],
+  "affiliations": [
+   "Department of Health Sciences and Sport Medicine, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
+   "Faculty of Health Sciences, Institute of Physiotherapy and Sport Science, University of Pécs, 7624 Pécs, Hungary.",
+   "Physical Activity Research Group, Szentágothai Research Centre, 7624 Pécs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Krause S",
   "papers": [
    "10.1016/j.euroneuro.2026.113904"
@@ -9773,6 +10028,118 @@
    "medtech"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Svastits D",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hetényi B",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Széchenyi G",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Wootton J",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Loss D",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bosco S",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pályi A",
+  "papers": [
+   "10.1103/4x97-np1f"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Körei A",
@@ -11171,6 +11538,34 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Viktor P",
+  "papers": [
+   "10.3390/s26072153"
+  ],
+  "affiliations": [
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "ai"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Kiss G",
+  "papers": [
+   "10.3390/s26072153"
+  ],
+  "affiliations": [
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "ai"
+  ],
+  "total_cited_in_set": 2
  },
  {
   "name": "Farkas O",
@@ -12682,6 +13077,645 @@
    "imaging"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Jegenyes N",
+  "papers": [
+   "10.1021/acsomega.6c06903"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Czene S",
+  "papers": [
+   "10.1021/acsomega.6c06903"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Csáki A",
+  "papers": [
+   "10.1021/acsomega.6c06903"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Krafcsik O",
+  "papers": [
+   "10.1021/acsomega.6c06903"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Czigány Z",
+  "papers": [
+   "10.1021/acsomega.6c06903"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Chuprina I",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Thiering G",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bourgeois E",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ermakova A",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Budker D",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nesladek M",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Siyushev P",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Jelezko F",
+  "papers": [
+   "10.1002/advs.76933"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Portik A",
+  "papers": [
+   "10.1063/5.0320372"
+  ],
+  "affiliations": [
+   "Doctoral School of Physics, Eötvös Loránd University, P.O. Box 32, H-1518 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary.",
+   "Qutility @ Faulhorn Labs, H-1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bezerra SM",
+  "papers": [
+   "10.3390/nano16100627"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bortel G",
+  "papers": [
+   "10.3390/nano16100627"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Németh I",
+  "papers": [
+   "10.3390/e28020162"
+  ],
+  "affiliations": [
+   "Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Zsóka S",
+  "papers": [
+   "10.3390/e28020162"
+  ],
+  "affiliations": [
+   "Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bencze A",
+  "papers": [
+   "10.3390/e28020162"
+  ],
+  "affiliations": [
+   "Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "McArdle S",
+  "papers": [
+   "10.1103/ntvs-c48s"
+  ],
+  "affiliations": [
+   "AWS Center for Quantum Computing, Pasadena, California 91125, USA.",
+   "Alfréd Rényi Institute of Mathematics, HUN-REN , Budapest, Hungary.",
+   "Imperial College London, Department of Computing, London, United Kingdom.",
+   "RWTH Aachen University, Institute for Quantum Information, Aachen, Germany."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gilyén A",
+  "papers": [
+   "10.1103/ntvs-c48s"
+  ],
+  "affiliations": [
+   "AWS Center for Quantum Computing, Pasadena, California 91125, USA.",
+   "Alfréd Rényi Institute of Mathematics, HUN-REN , Budapest, Hungary.",
+   "Imperial College London, Department of Computing, London, United Kingdom.",
+   "RWTH Aachen University, Institute for Quantum Information, Aachen, Germany."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Berta M",
+  "papers": [
+   "10.1103/ntvs-c48s"
+  ],
+  "affiliations": [
+   "AWS Center for Quantum Computing, Pasadena, California 91125, USA.",
+   "Alfréd Rényi Institute of Mathematics, HUN-REN , Budapest, Hungary.",
+   "Imperial College London, Department of Computing, London, United Kingdom.",
+   "RWTH Aachen University, Institute for Quantum Information, Aachen, Germany."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Larson TFQ",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Jones SG",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Kalmár T",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Sanchez PA",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Chitta SP",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Verma V",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Genter KL",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Gill ST",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Cicak K",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Nam SW",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Fülöp G",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Koch J",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Simmonds RW",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Gyenis A",
+  "papers": [
+   "10.1038/s41467-026-69709-1"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Mihály A",
+  "papers": [
+   "10.3390/e28070805"
+  ],
+  "affiliations": [
+   "Department of Networked Systems and Services, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bacsárdi L",
+  "papers": [
+   "10.3390/e28070805"
+  ],
+  "affiliations": [
+   "Department of Networked Systems and Services, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Land MA",
@@ -14504,6 +15538,20 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Hren R",
+  "papers": [
+   "10.3390/medsci14070706"
+  ],
+  "affiliations": [
+   "Institute of Mathematics, Physics and Mechanics, 1000 Ljubljana, Slovenia.",
+   "Syreon Research Institute, 1142 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Bánfai-Csonka H",
   "papers": [
    "10.1556/650.2026.33668"
@@ -14890,6 +15938,38 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Lötstedt E",
+  "papers": [
+   "10.1063/5.0333947"
+  ],
+  "affiliations": [
+   "Computational Condensed Matter Physics Laboratory, RIKEN Pioneering Research Institute (PRI), Wako, Saitama 351-0198, Japan.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter Sétány 1/A, H-1117 Budapest, Hungary.",
+   "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), Wako, Saitama 351-0198, Japan.",
+   "Trapped Ion Quantum Computer Team, TRIP Headquarters, RIKEN, Wako, Saitama 351-0198, Japan."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szidarovszky T",
+  "papers": [
+   "10.1063/5.0333947"
+  ],
+  "affiliations": [
+   "Computational Condensed Matter Physics Laboratory, RIKEN Pioneering Research Institute (PRI), Wako, Saitama 351-0198, Japan.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter Sétány 1/A, H-1117 Budapest, Hungary.",
+   "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), Wako, Saitama 351-0198, Japan.",
+   "Trapped Ion Quantum Computer Team, TRIP Headquarters, RIKEN, Wako, Saitama 351-0198, Japan."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Dobos AB",
   "papers": [
    "10.1038/s41434-025-00567-0"
@@ -15243,21 +16323,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Kelemen Z",
-  "papers": [
-   "10.3389/pore.2026.1612448"
-  ],
-  "affiliations": [
-   "Department of Oro-Maxillofacial Surgery and Stomatology, Faculty of Dentistry, Semmelweis University, Budapest, Hungary.",
-   "Department of Otorhinolaryngology, Head and Neck Surgery, Semmelweis University, Budapest, Hungary.",
-   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Tamas L",
   "papers": [
    "10.3389/pore.2026.1612448"
@@ -15299,6 +16364,134 @@
   ],
   "themes": [
    "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Riszter G",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Forgách L",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Molnár L",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bogdán D",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Heydari F",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mándity I",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gömöry Á",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kaleta Z",
+  "papers": [
+   "10.1039/d6ra01589a"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "themes": [
+   "imaging"
   ],
   "total_cited_in_set": 0
  },
@@ -15838,6 +17031,274 @@
   ],
   "themes": [
    "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pusztai G",
+  "papers": [
+   "10.1002/open.70334"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Poszávácz L",
+  "papers": [
+   "10.1002/open.70334"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Dancsó A",
+  "papers": [
+   "10.1002/open.70334"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Simig G",
+  "papers": [
+   "10.1002/open.70334"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Šoltić M",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Baran N",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Peter R",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Dražić G",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Štefanić G",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Klencsár Z",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gracheva M",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Marciuš M",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "van Spronsen MA",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Jurkin T",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ivanda M",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gotić M",
+  "papers": [
+   "10.3390/nano16221497"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials"
   ],
   "total_cited_in_set": 0
  },
@@ -16498,6 +17959,125 @@
   "total_cited_in_set": 2
  },
  {
+  "name": "Li P",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Zhou JY",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Udvarhelyi P",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Xu JS",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Li CF",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Huang B",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Guo GC",
+  "papers": [
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Lilla RZ",
   "papers": [
    "10.1113/jp287802"
@@ -16919,6 +18499,40 @@
    "medtech"
   ],
   "total_cited_in_set": 8
+ },
+ {
+  "name": "Tárkányi A",
+  "papers": [
+   "10.1038/s41467-025-64771-7"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Ivády V",
+  "papers": [
+   "10.1038/s41467-025-64771-7"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
  },
  {
   "name": "Hermándy-Berencz K",
@@ -17351,6 +18965,64 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Almaameri I",
+  "papers": [
+   "10.1038/s41598-025-25863-y"
+  ],
+  "affiliations": [
+   "Department of Automation and Applied Informatics, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3., H-1111, Budapest, Hungary.",
+   "Department of Automation and Applied Informatics, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3., H-1111, Budapest, Hungary. al-mammerii@edu.bme.hu."
+  ],
+  "themes": [
+   "quantum",
+   "robotics"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Blázovics L",
+  "papers": [
+   "10.1038/s41598-025-25863-y"
+  ],
+  "affiliations": [
+   "Department of Automation and Applied Informatics, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3., H-1111, Budapest, Hungary.",
+   "Department of Automation and Applied Informatics, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3., H-1111, Budapest, Hungary. al-mammerii@edu.bme.hu."
+  ],
+  "themes": [
+   "quantum",
+   "robotics"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Gábris A",
+  "papers": [
+   "10.1103/rcx1-w6j7"
+  ],
+  "affiliations": [
+   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Jex I",
+  "papers": [
+   "10.1103/rcx1-w6j7"
+  ],
+  "affiliations": [
+   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Petrilla B",
   "papers": [
    "10.1021/acs.orglett.5c00284"
@@ -17581,24 +19253,6 @@
  },
  {
   "name": "Loza MI",
-  "papers": [
-   "10.1021/acsmedchemlett.4c00592"
-  ],
-  "affiliations": [
-   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, H-1083 Budapest, Hungary.",
-   "Department of Internal Medicine and Haematology, Semmelweis University, H-1088 Budapest, Hungary.",
-   "Department of Neurology, Center for Neurotechnology and Neurorecovery, Massachusetts General Hospital, Harvard Medical School, Boston, Massachusetts 02114, United States.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, H-1145 Budapest, Hungary."
-  ],
-  "themes": [
-   "imaging",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 1
- },
- {
-  "name": "Volk B",
   "papers": [
    "10.1021/acsmedchemlett.4c00592"
   ],

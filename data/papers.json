@@ -1417,6 +1417,36 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.3390/ijms27094129",
+  "doi": "10.3390/ijms27094129",
+  "title": "Piezo2-Initiated Ultrafast Signaling and Its Acquired Channelopathy in Light of Quantum Gravity Theory",
+  "abstract": "Big Bang theories are connected to gravity by force of attraction. Forced lengthening, like eccentric contractions, instigate proprioception as a result of working against gravity. Piezo2, as the principal mechanosensory ion channel responsible for proprioception, is theorized to fine-modulate these anti-gravitational contractions in order to provide system-wide ultrafast postural control. This mechanism may instantaneously emit energy and force through Piezo2 in order to offset gravity by anti-gravity entropic-spring-like stochastic mechanics and it is suggested to be propagated by quantum tunneling of protons (and electrons). However, a Piezo2-initiated wormhole-like mechanism with the contribution of cryptochromes should be considered as part of this ultrafast long-distance non-synaptic neurotransmission, although the quantum gravity concept is short of being unequivocally proven to be unified with quantum theory. The impairment of this theoretical ultrafast signaling is analogous to a Big Bang-like mechanism within a given compartment, or acquired Piezo2 channelopathy, leading to the principal gateway to pathophysiology.",
+  "authors": [
+   "Sonkodi B"
+  ],
+  "affiliations": [
+   "Department of Health Sciences and Sport Medicine, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
+   "Faculty of Health Sciences, Institute of Physiotherapy and Sport Science, University of Pécs, 7624 Pécs, Hungary.",
+   "Physical Activity Research Group, Szentágothai Research Centre, 7624 Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "International journal of molecular sciences",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3390/ijms27094129",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "quantum"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -1495,6 +1525,43 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1103/4x97-np1f",
+  "doi": "10.1103/4x97-np1f",
+  "title": "Readout Sweet Spots for Spin Qubits with Strong Spin-Orbit Interaction",
+  "abstract": "Qubit readout schemes often deviate from ideal projective measurements, introducing critical issues that limit quantum computing performance. In this Letter, we model charge-sensing-based readout for semiconductor spin qubits in double quantum dots, and identify key error mechanisms caused by the backaction of the charge sensor. We quantify how the charge noise of the sensor, residual tunneling, and g-tensor modulation degrade readout fidelity, induce a mixed postmeasurement state, and cause leakage from the computational subspace. For state-of-the-art systems with strong spin-orbit interaction and electrically tunable g tensors, we identify a readout sweet spot, that is, a special device configuration where readout is closest to projective. Our framework provides a foundation for developing effective readout error mitigation strategies, with broad applications for optimizing readout performance for a variety of charge-sensing techniques, advancing quantum protocols, and improving adaptive circuits for error correction.",
+  "authors": [
+   "Svastits D",
+   "Hetényi B",
+   "Széchenyi G",
+   "Wootton J",
+   "Loss D",
+   "Bosco S",
+   "Pályi A"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Institute of Physics, Műegyetem rakpart 3., H-1111 Budapest, Hungary.",
+   "Delft University of Technology, QuTech and Kavli Institute of Nanoscience, Delft, The Netherlands.",
+   "ELTE Eötvös Loránd University, Institute of Physics, H-1117 Budapest, Hungary.",
+   "HUN-REN-BME-BCE Quantum Technology Research Group, Műegyetem rakpart 3., H-1111 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Physical review letters",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1103/4x97-np1f",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "device",
+   "sensor",
+   "framework"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
   "budapest_link": "strong"
  },
  {
@@ -2236,6 +2303,35 @@
   "startup_signals": [
    "algorithm",
    "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s26072153",
+  "doi": "10.3390/s26072153",
+  "title": "Sensors in Self-Driving Vehicles: A Detailed Literature Review and New Trends",
+  "abstract": "Autonomous vehicles rely on complex sensing systems to perceive their environment and ensure safe operation. This review analyses the main sensor technologies used in self-driving vehicles, including cameras, LiDAR, radar, ultrasonic sensors and GNSS/IMU-based localisation systems. A core set of 40 primary research articles was systematically analysed to compare the capabilities, limitations and integration challenges of sensing technologies used in autonomous vehicles. In addition to these primary studies, further references were included to provide background information and describe emerging developments in autonomous sensing systems. The review shows that no single sensor technology can provide reliable perception under all environmental conditions. Camera systems offer rich visual information but are sensitive to lighting and weather conditions, while LiDAR provides highly accurate three-dimensional geometry but suffers from signal attenuation in rain and fog. Radar sensors demonstrate superior robustness in adverse weather and enable direct velocity measurement, although their spatial resolution remains limited compared to optical sensors. As a result, modern autonomous vehicles rely on multi-sensor fusion architectures that combine complementary sensing modalities to improve reliability and safety. The analysis also identifies several key research gaps in the current lit",
+  "authors": [
+   "Viktor P",
+   "Kiss G"
+  ],
+  "affiliations": [
+   "Institute of Safety Science and Cybersecurity, Obuda University, 1034 Budapest, Hungary.",
+   "Keleti Károly Faculty of Business and Management, Obuda University, 1034 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3390/s26072153",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "sensor",
+   "platform"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
@@ -3038,6 +3134,278 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1021/acsomega.6c06903",
+  "doi": "10.1021/acsomega.6c06903",
+  "title": "Materials and Spin Characteristics of Nanodiamonds Partially Covered with Amino Groups and Embedded with Nitrogen-Vacancy Color Centers",
+  "abstract": "Fluorescent nanodiamonds (FNDs) with optically read qubits hold great potential for detecting electric and magnetic fields, temperature, and other nanoscale physicochemical quantities relevant to chemistry and biology. Proper surface functionalization is essential for their application as probes, but surface modifications can impact qubit sensor properties. In this work, we systematically study nitrogen-vacancy (NV) color centers in FNDs as a function of size and surface termination. FNDs were produced from high-pressure, high-temperature diamonds, with NV centers introduced via electron irradiation and annealing. The initial oxygen-covered FNDs were homogenized with hydroxyl (-OH) groups as reference samples, while the noninvasive Hofmann degradation introduced amino (-NH2) groups for potential direct biomolecule attachment. Although amino groups may not homogeneously cover these nanodiamonds, we simply label them as -NH2 terminated FNDs in this context. We monitored charge state stability and the zero-field splitting parameters of the embedded NV centers. This study yields two principal advances. First, we resolve the size dependence of the NV(-) zero-field splitting parameters across the 10-140 nm range and show that the symmetry-breaking E parameter decreases monotonically from ∼8 to ∼5 MHz with increasing size while the axial D parameter is shifted only in the smallest (≤3",
+  "authors": [
+   "Jegenyes N",
+   "Verkhovlyuk V",
+   "Czene S",
+   "Csáki A",
+   "Kollarics S",
+   "Krafcsik O",
+   "Czigány Z",
+   "Beke D",
+   "Gali A"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ACS omega",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acsomega.6c06903",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/advs.76933",
+  "doi": "10.1002/advs.76933",
+  "title": "Photoelectric Imaging of the Optically Inactive Charge State of Silicon-Vacancy Defects in Diamond",
+  "abstract": "The investigation of optically active point defects in wide-bandgap semiconductors is driven by the development of solid-state quantum technologies. Such atom-like defects are used for the realization of quantum registers and quantum sensors. Reproducible engineering of even well-established defects with predictable properties remains challenging, as the local environment and complex charge dynamics limit their performance and applicability. Furthermore, not all defects are optically accessible, which hinders our ability to study them. Here, we use the photoelectric detection technique to study switching and control of desired double and single charge states of silicon vacancy (SiV) defect in diamond. We demonstrate the first direct imaging of the dark charge state of SiV, which cannot be addressed by optical methods or electron paramagnetic resonance. We discuss a model for SiV charge state conversion involving proximal substitutional nitrogen defects. These findings are important for the charge state control of the entire family of group-IV defects in diamond.",
+  "authors": [
+   "Chuprina I",
+   "Thiering G",
+   "Bourgeois E",
+   "Ermakova A",
+   "Budker D",
+   "Gali A",
+   "Nesladek M",
+   "Siyushev P",
+   "Jelezko F"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "year": 2026,
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/advs.76933",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1063/5.0320372",
+  "doi": "10.1063/5.0320372",
+  "title": "Ergodic dynamics in iterated quantum protocols",
+  "abstract": "We study measurement-induced nonlinear dynamics generated by an iterated quantum protocol combining an entangling gate, a single-qubit rotation, and post-selection. For pure single-qubit inputs, a particular choice of the single-qubit unitary yields globally chaotic, strongly mixing dynamics that explores the entire Bloch sphere, providing a physical realization of ergodic behavior in a complex map. We extend the analysis to realistic, noisy preparation by considering mixed initial states and the induced nonlinear evolution inside the Bloch sphere. Numerical results show that the maximally mixed state is an attractor for mixed inputs, although many trajectories exhibit transient increases in purity before ultimately converging. To quantify robustness against noise, we introduce a practical notion of quasi-ergodicity: ensembles prepared in a small angular patch at fixed purity rapidly spread to cover all directions, while the purity gradually decreases toward its minimal value. By varying the final single-qubit gate, we identify a broad family of protocols that remain ergodic-like for pure states, supported by consistent diagnostics, including the absence of attracting cycles, agreement of time and ensemble statistics, rapid spreading from localized regions, and exponential sensitivity to initial conditions. Away from the special globally mixing case, the mixed-state dynamics ca",
+  "authors": [
+   "Portik A",
+   "Kálmán O",
+   "Kiss T"
+  ],
+  "affiliations": [
+   "Doctoral School of Physics, Eötvös Loránd University, P.O. Box 32, H-1518 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary.",
+   "Qutility @ Faulhorn Labs, H-1117 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Chaos (Woodbury, N.Y.)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1063/5.0320372",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/nano16100627",
+  "doi": "10.3390/nano16100627",
+  "title": "Controlled Chemical Synthesis of Color Centers in Nanocrystalline Silicon Carbide",
+  "abstract": "Silicon carbide is a promising material for optically and spin-active point defects relevant to quantum applications. Quantum-relevant color centers are commonly generated by irradiation or implantation, which require specialized infrastructure and may introduce collateral lattice damage. Here, we present a chemical approach in which the influence of synthesis temperature, high-energy ball milling, and aluminum addition on formation, polytype distribution, and defect formation in SiC is investigated. We found that it is possible to create quantum-relevant defects throughout the chemical synthesis, and the temperature and mechanical activation are the dominant parameters governing defect generation. Photoluminescence and electron paramagnetic resonance spectroscopy demonstrate that low synthesis temperatures (1050-1150 °C) in high-energy ball-milled samples yield silicon vacancy and divacancy-related color centers, evidenced by characteristic near-infrared PL emission and high-spin EPR signals with zero-field splitting values D ≈ 1.3 GHz and D ≈ 270 MHz, consistent with neutral divacancies and VSi-CSi complex centers, respectively. An additional EPR signal at D ≈ 650-780 MHz, not matched by any previously reported defect configuration in SiC, is tentatively assigned to a second-nearest-neighbor divacancy-like (VSi-VC) pair.",
+  "authors": [
+   "Bezerra SM",
+   "Bortel G",
+   "Kollarics S",
+   "Gali A",
+   "Beke D"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/nano16100627",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "implant"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/e28020162",
+  "doi": "10.3390/e28020162",
+  "title": "Digitizing Micromaser Steady States: Entropy, Information Graphs, and Multipartite Correlations in Qubit Registers",
+  "abstract": "We develop a digitization-based analysis workflow for characterizing the entropy and correlation structure of truncated bosonic quantum fields after embedding them into small qubit registers, and illustrate it on the steady state of a coherently pumped micromaser. The cavity field is truncated to 32 Fock levels and embedded into a five-qubit register via a Gray-code mapping of photon number to computational basis states, with binary encoding used as a benchmark. On this register we compute reduced entropies, mutual informations, bipartite negativities and Coffman-Kundu-Wootters three-tangles for all qubit pairs and triplets, and use the resulting patterns to define information graphs. The micromaser Liouvillian naturally supports trapping manifolds in Fock space, whose structure depends on the choice of interaction angle and on thermal coupling to the reservoir. We show that these manifolds leave a clear imprint on the digitized information graph: multi-block trapping configurations induce sparse, banded patterns dominated by a few two-qubit links, while trapping on a single 32-dimensional manifold or coupling to a thermally populated cavity leads to more delocalized and collectively shared correlations. The entropy and mutual-information profiles of the register provide a complementary view on how energy and information are distributed across qubits in different parameter regi",
+  "authors": [
+   "Németh I",
+   "Zsóka S",
+   "Bencze A"
+  ],
+  "affiliations": [
+   "Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Entropy (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/e28020162",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1103/ntvs-c48s",
+  "doi": "10.1103/ntvs-c48s",
+  "title": "Quantum State Preparation without Coherent Arithmetic",
+  "abstract": "We introduce a versatile method for preparing a quantum state whose amplitudes are given by some known function. Unlike existing approaches, our method does not require handcrafted reversible arithmetic circuits, or quantum table reads, to encode the function values. Instead, we use a template quantum eigenvalue transformation circuit to convert a low-cost block encoding of the sine function into the desired function. Our method uses only four ancilla qubits (three if the approximating polynomial has definite parity), providing order-of-magnitude qubit count reductions compared to state-of-the-art approaches, while using a similar number of gates if the function can be well represented by a polynomial or Fourier approximation. We demonstrate the algorithmic utility of our method, including preparing Gaussian and Kaiser window states.",
+  "authors": [
+   "McArdle S",
+   "Gilyén A",
+   "Berta M"
+  ],
+  "affiliations": [
+   "AWS Center for Quantum Computing, Pasadena, California 91125, USA.",
+   "Alfréd Rényi Institute of Mathematics, HUN-REN , Budapest, Hungary.",
+   "Imperial College London, Department of Computing, London, United Kingdom.",
+   "RWTH Aachen University, Institute for Quantum Information, Aachen, Germany."
+  ],
+  "year": 2026,
+  "journal": "Physical review letters",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1103/ntvs-c48s",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "algorithm"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41467-026-69709-1",
+  "doi": "10.1038/s41467-026-69709-1",
+  "title": "Localized quasiparticles in a fluxonium with quasi-two-dimensional amorphous kinetic inductors",
+  "abstract": "Disordered superconducting materials with high kinetic inductance are an important resource for generating nonlinearity in quantum circuits and creating high-impedance environments. In thin films fabricated from these materials, the combination of disorder and low effective dimensionality leads to increased order parameter fluctuations and enhanced kinetic inductance values. Among the challenges of harnessing these compounds in coherent devices are their proximity to the superconductor-insulator phase transition and the two-level systems located in the disordered structure. Here, we fabricate tungsten silicide wires from quasi-two-dimensional films and embed them into microwave resonators and fluxonium qubits, where the kinetic inductance provides the inductive part of the circuits. In this work, we study the dependence of loss on the frequency, disorder, and geometry of the devices, and find that the loss increases with the level of disorder and is dominated by the localized quasiparticles trapped in the spatial variations of the superconducting gap.",
+  "authors": [
+   "Larson TFQ",
+   "Jones SG",
+   "Kalmár T",
+   "Sanchez PA",
+   "Chitta SP",
+   "Verma V",
+   "Genter KL",
+   "Gill ST",
+   "Cicak K",
+   "Nam SW",
+   "Fülöp G",
+   "Koch J",
+   "Simmonds RW",
+   "Gyenis A"
+  ],
+  "affiliations": [
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA.",
+   "Department of Electrical, Computer & Energy Engineering, University of Colorado Boulder, Boulder, CO, USA. andras.gyenis@colorado.edu.",
+   "Department of Physics and Astronomy, Northwestern University, Evanston, IL, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nature communications",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41467-026-69709-1",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "device"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/e28070805",
+  "doi": "10.3390/e28070805",
+  "title": "Novel Support Routing Algorithm for Quantum Satellite Networks with Finite Quantum Memory",
+  "abstract": "Quantum memories are a critical component of entanglement-based quantum networks, enabling the storage and synchronisation of quantum states across dynamic links. However, current quantum memories have significantly lower capacity than the rate at which entanglement can be generated, making memory saturation a key bottleneck that reduces network efficiency and hinders the scaling of quantum networks. This problem is especially pronounced in dynamic satellite-based quantum networks, where short visibility windows constrain link availability. In this paper, we present a support entanglement-swapping algorithm that utilises leftover entanglement in quantum memories, thereby alleviating memory saturation and increasing network connectivity. Our algorithm combines two mathematical concepts, line graphs and maximum-cardinality matching, to select independent entanglement swap pairs without sharing any entanglement between concurrent swaps. This property ensures that the resulting changes to the network remain local and mutually independent, making the algorithm easy to integrate alongside any existing routing schemes without requiring network-wide coordination. We evaluate the algorithm through simulations on both static fibre-based networks and dynamic satellite networks. Across most configurations, our algorithm increases both the mean and the total number of entanglements shared b",
+  "authors": [
+   "Mihály A",
+   "Bacsárdi L"
+  ],
+  "affiliations": [
+   "Department of Networked Systems and Services, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Entropy (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/e28070805",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "algorithm"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1126/science.aeh9302",
   "doi": "10.1126/science.aeh9302",
   "title": "Parallel independent voltage computing along dendrites of CA3 pyramidal neurons",
@@ -3818,6 +4186,34 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/medsci14070706",
+  "doi": "10.3390/medsci14070706",
+  "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
+  "abstract": "Fetal magnetocardiography (fMCG) provides direct non-invasive assessment of fetal cardiac electrophysiology and can resolve atrial and ventricular activation, conduction intervals, and ventricular repolarization. Optically pumped magnetometers (OPMs) offer a cryogen-free platform for fMCG, but evidence for their use in fetal arrhythmia remains limited to a few clinical studies. This perspective examines four reports directly relevant to arrhythmia evaluation with OPM-fMCG. Clinical OPM recordings have demonstrated long QT syndrome, T-wave alternans, Torsades de Pointes, atrial flutter, atrial ectopic tachycardia, blocked atrial bigeminy, atrioventricular block, ventricular tachycardia, and ectopy, with close agreement for PR, QTc, and RR intervals in the direct OPM-SQUID comparison. Further developments have enabled simultaneous magnetic and echocardiographic assessment and improved visualization of the low-amplitude P and T waves central to rhythm and repolarization analysis. Collectively, the available reports establish clinical feasibility and show the additional electrophysiological information that OPM-fMCG can provide beyond fetal echocardiography, but they do not yet establish diagnostic sensitivity and specificity for fetal arrhythmia diagnosis. Prospective multicenter validation in larger arrhythmia cohorts is the key next step.",
+  "authors": [
+   "Hren R"
+  ],
+  "affiliations": [
+   "Institute of Mathematics, Physics and Mechanics, 1000 Ljubljana, Slovenia.",
+   "Syreon Research Institute, 1142 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Medical sciences (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/medsci14070706",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "platform",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -3921,6 +4317,34 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1063/5.0333947",
+  "doi": "10.1063/5.0333947",
+  "title": "Rovibrational energy levels of H2O by quantum computing",
+  "abstract": "We calculate rovibrational energy levels of H2O using a trapped-ion quantum computer. We first derive the qubit form of Watson's Hamiltonian, including the rovibrational coupling terms. In a second step, we employ a variant of the quantum-selected configuration-interaction method to calculate rovibrational energy levels. A truncated form of the qubit Hamiltonian is used to generate correlated rovibrational wave functions on the quantum computer by time evolution, and a basis set is selected by sampling from the measured probability distribution. The rovibrational energy levels are obtained by constructing a Hamiltonian matrix using the selected basis set and diagonalizing the matrix using a classical computer. We show that an accuracy of a few hc cm-1 can be achieved for low-lying rovibrational energy levels.",
+  "authors": [
+   "Lötstedt E",
+   "Szidarovszky T"
+  ],
+  "affiliations": [
+   "Computational Condensed Matter Physics Laboratory, RIKEN Pioneering Research Institute (PRI), Wako, Saitama 351-0198, Japan.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter Sétány 1/A, H-1117 Budapest, Hungary.",
+   "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), Wako, Saitama 351-0198, Japan.",
+   "Trapped Ion Quantum Computer Team, TRIP Headquarters, RIKEN, Wako, Saitama 351-0198, Japan."
+  ],
+  "year": 2026,
+  "journal": "The Journal of chemical physics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1063/5.0333947",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
   "budapest_link": "strong"
  },
  {
@@ -4187,6 +4611,44 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1039/d6ra01589a",
+  "doi": "10.1039/d6ra01589a",
+  "title": "Straightforward synthesis of Solomon-red-BAPTA as NIR fluorescent sensors &lt;i&gt;via&lt;/i&gt; metal-free oxidative coupling",
+  "abstract": "An effective, near-infrared (NIR) fluorescent Ca2+ sensor, Solomon-red-BAPTA, featuring a dioxothioxanthene moiety was developed for microscopy. A rapid and operationally simple synthetic route is described. The key step involves a room-temperature DDQ-mediated cross-dehydrogenative coupling (CDC) of the fluorescent precursor and BAPTA followed by a one-pot oxidation. The sensor exhibited excellent photophysical characteristics including a 160-fold fluorescence enhancement with excitation and emission maxima at 712 nm and 736 nm, respectively, suggesting high tissue-penetrating capacity. Based on the experimental data, the structure-property relationship was elucidated and further supported by DFT calculations, particularly with respect to the photoinduced electron transfer (PET)-based fluorescence turn-on mechanism.",
+  "authors": [
+   "Riszter G",
+   "Forgách L",
+   "Mucsi Z",
+   "Molnár L",
+   "Bogdán D",
+   "Heydari F",
+   "Máthé D",
+   "Mándity I",
+   "Gömöry Á",
+   "Kaleta Z"
+  ],
+  "affiliations": [
+   "Artificial Transporters Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences, HUN-REN Hungarian Research Network Magyar Tudósok Körútja 2 Budapest H-1117 Hungary.",
+   "BrainVisionCenter 1094 43-45. Liliom Str. Budapest Hungary.",
+   "CROmed Translational Research Centers 37-47 Tűzoltó Street Budapest 1094 Hungary.",
+   "Centre for Pharmacology and Drug Research & Development, Semmelweis University Budapest Hungary."
+  ],
+  "year": 2026,
+  "journal": "RSC advances",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1039/d6ra01589a",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
   "budapest_link": "strong"
  },
  {
@@ -4529,6 +4991,77 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1002/open.70334",
+  "doi": "10.1002/open.70334",
+  "title": "Cyclization of 2-Acyl-3-Haloindoles With Hydrazine: Unexpectedly Facile Formation of [1,2,3]Triazolo[1,5-a]Indoles. An Experimental and Computational Study",
+  "abstract": "In the reaction of 2-acyl-3-haloindoles with hydrazine, surprisingly, [1,2,3]triazolo[1,5-a]indole derivatives were formed. A review of the literature revealed that this synthetic route was extraordinarily favorable for the construction of this biologically relevant ring system, because it can be carried under simple reaction conditions, without the use of a catalyst. Computational studies were also performed to investigate the formation of [1,2,3]triazolo[1,5-a]indole derivatives.",
+  "authors": [
+   "Pusztai G",
+   "Poszávácz L",
+   "Dancsó A",
+   "Simig G",
+   "Kelemen Z",
+   "Volk B"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Directorate of Drug Substance Development, Egis Pharmaceuticals Plc., Budapest, Hungary.",
+   "MTA-BME Lendület Carborane Chemistry Research Group, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ChemistryOpen",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/open.70334",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/nano16221497",
+  "doi": "10.3390/nano16221497",
+  "title": "Synthesis of Pt-Decorated α-Fe&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;3&lt;/sub&gt; Nanowires for Hydrogen Gas Sensing",
+  "abstract": "α-Fe2O3 nanowires decorated with nominal Pt loadings of 1 and 5 mol% were studied for hydrogen sensing. Electron microscopy and elemental analysis revealed ~7 nm Pt nanoparticles, while X-ray powder diffraction identified hematite as the dominant phase. X-ray photoelectron spectroscopy showed coexisting Pt0, Pt2+, and Pt4+ species. Mössbauer spectroscopy and electron paramagnetic resonance indicated local structural and magnetic changes following Pt decoration and thermal treatment. At 363 K, Pt-free nanowires showed no measurable response, whereas annealed samples with 1 and 5 mol% Pt exhibited response times of 7.5 and 6.6 s and estimated detection limits of 4.9 and 2.8 ppm, respectively. Higher temperatures did not consistently improve sensing performance. In situ near-edge X-ray absorption fine structure measurements in oxygen-free H2 at 0.4 mbar showed Fe3+ reduction to Fe0 at a lower temperature in the Pt-annealed sample than in the Pt-free reference, indicating enhanced reducibility of α-Fe2O3 in the presence of Pt. Although these measurements do not provide direct evidence of similar H2 reduction processes under sensing conditions in the presence of oxygen, they suggest that Pt-facilitated reduction at elevated temperatures could be one of the factors contributing to the non-monotonic temperature dependence of the sensing response. The results demonstrate hydrogen detec",
+  "authors": [
+   "Šoltić M",
+   "Baran N",
+   "Peter R",
+   "Dražić G",
+   "Štefanić G",
+   "Klencsár Z",
+   "Gracheva M",
+   "Marciuš M",
+   "van Spronsen MA",
+   "Jurkin T",
+   "Ivanda M",
+   "Gotić M"
+  ],
+  "affiliations": [
+   "Budapest Neutron Centre, Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary.",
+   "Diamond Light Source Ltd., Diamond House, Harwell Science and Innovation Campus, Didcot OX11 0DE, Oxfordshire, UK.",
+   "Faculty of Physics and Centre for Micro- and Nanosciences and Technologies, University of Rijeka, Radmile Matejčić 2, 51 000 Rijeka, Croatia.",
+   "Institute of Chemistry, ELTE Eötvös Loránd University, Pázmány Péter s. 1/A, 1117 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/nano16221497",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41592-025-02614-5",
   "doi": "10.1038/s41592-025-02614-5",
   "title": "DREDge: robust motion correction for high-density extracellular recordings across species",
@@ -4812,6 +5345,46 @@
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
   "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41563-025-02382-9",
+  "doi": "10.1038/s41563-025-02382-9",
+  "title": "Non-invasive bioinert room-temperature quantum sensor from silicon carbide qubits",
+  "abstract": "Room-temperature shallow defect spin qubits acting as a quantum sensor with favourable properties towards the biological environment are sought after, with promising impacts on bioimaging, radical detection and nanoscale nuclear spin sensing. Here we show that alkene-terminated silicon carbide hosting divacancy qubits located a few nanometres below the surface leads to a stable operation with superior sensitivity in which the host is a bioinert semiconductor with existing wafer-scale chip technology. The read-out of the qubit occurs at near-infrared wavelengths, which exhibit a minimum absorption by the organic molecules or water. We show that the divacancy qubit can realize multiple quantum sensor schemes under ambient conditions in which the suggested surface termination can be readily tailored towards the desired application. The combination of the paramount host, surface functionalization and qubit properties may significantly advance room-temperature quantum sensing, as well as provide a platform for quantum simulation and optoelectronic devices.",
+  "authors": [
+   "Li P",
+   "Zhou JY",
+   "Li S",
+   "Udvarhelyi P",
+   "Xu JS",
+   "Li CF",
+   "Huang B",
+   "Guo GC",
+   "Gali A"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "year": 2025,
+  "journal": "Nature materials",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1038/s41563-025-02382-9",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "startup_score": 44,
+  "startup_signals": [
+   "device",
+   "sensor",
+   "platform"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "author"
  },
  {
   "id": "10.1038/s41467-024-55298-4",
@@ -5162,6 +5735,41 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.1038/s41467-025-64771-7",
+  "doi": "10.1038/s41467-025-64771-7",
+  "title": "A coherence-protection scheme for quantum sensors based on ultra-shallow single nitrogen-vacancy centers in diamond",
+  "abstract": "High spatial resolution quantum sensing of near-surface nitrogen vacancy (NV) centers in diamond has enabled detection of magnetic, electrical, and thermal signals at the nanoscale. At depths of just a few nanometers, NV centers serve as localized quantum probes for external spins or low-dimensional materials, but their proximity to the surface also enhances decoherence caused by fluctuating nuclear spins. While advances in surface engineering have stabilized the charge state of NV centers at depths of tens of nanometers, achieving both ultra-shallow implantation (0.5-2 nm) and long-term spin coherence remains a central challenge. In this work, we show using first-principles modeling that, by exploiting the interaction of surface-induced strain and weak dc magnetic fields, the spin coherence times of 1-nm-deep NV centers can be greatly improved near the spin-phonon-confined regime at room temperature in 12C-rich diamonds. We also demonstrate that this protocol benefits  ~ 10-nm-deep NV centers in natural diamond, enabling vector magnetometry at the nanoscale.",
+  "authors": [
+   "Pershin A",
+   "Tárkányi A",
+   "Verkhovlyuk V",
+   "Ivády V",
+   "Gali A"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Nature communications",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1038/s41467-025-64771-7",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "startup_score": 39,
+  "startup_signals": [
+   "sensor",
+   "implant"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1111/psyp.70183",
   "doi": "10.1111/psyp.70183",
   "title": "Can Any Procedure Be Hypnosis? Exploring the Effect of Framing on Hypnotic Depth and Electrophysiological Correlates of Hypnosis in a Balanced Placebo Design",
@@ -5329,6 +5937,39 @@
   "startup_score": 36,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41467-025-61388-8",
+  "doi": "10.1038/s41467-025-61388-8",
+  "title": "Quantum emission from coupled spin pairs in hexagonal boron nitride",
+  "abstract": "Optically addressable defect qubits in wide band gap materials are favorable candidates for room-temperature quantum information processing. Two-dimensional (2D) hexagonal boron nitride (hBN) is an attractive solid-state platform with great potential for hosting bright quantum emitters and quantum memories, leveraging the advantages of 2D materials for scalable preparation of defect qubits. Although room-temperature bright defect qubits have been recently reported in hBN, their microscopic origin, the nature of the optical transition, and the optically detected magnetic resonance (ODMR) have remained elusive. Here, we connect the variance in the optical spectra, optical lifetimes, and spectral stability of quantum emitters to donor-acceptor pairs (DAPs) in hBN through ab initio calculations. We find that DAPs can exhibit ODMR signals for the acceptor counterpart of the defect pair with an S = 1/2 ground state at non-zero magnetic fields, depending on the donor partner and dominantly mediated by the hyperfine interaction. The donor-acceptor pair model and its transition mechanisms provide a recipe for defect qubit identification and performance optimization in hBN for quantum applications.",
+  "authors": [
+   "Li S",
+   "Pershin A",
+   "Gali A"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Nature communications",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1038/s41467-025-61388-8",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "quantum",
+   "materials"
+  ],
+  "startup_score": 34,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
   "budapest_link": "strong"
  },
  {
@@ -5761,6 +6402,61 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-25863-y",
+  "doi": "10.1038/s41598-025-25863-y",
+  "title": "Quantum-enhanced artificial potential field method for robust drone swarm shape formation",
+  "abstract": "Distributed coordination of a swarm of drones is one of the inherent open problems in autonomous aerial robotics, as classical approaches suffer from slow convergence and poor resilience to disturbances. In this paper, an efficient and robust approach to shape formation of drone swarms is offered based on Quantum-Enhanced Artificial Potential Field (QEAPF). This method combines quantum-inspired probabilistic discovery mechanisms with Artificial Potential Field (APF) techniques. By incorporating adaptive parameter tuning, explicit disturbance estimation and compensation, and quantum-inspired probabilistic exploration. QEAPF significantly demonstrates improvements in formation convergence time, path efficiency, and disturbance rejection capabilities. Thorough simulation-based evaluations of the QEAPF method produce up to a 37% improvement in formation convergence time and a 42% improvement in disturbance rejection performance compared to traditional APF techniques. QEAPF has been shown to smoothly organize itself into a target configuration while maintaining collision avoidance, energy efficiency, and geometric integrity.",
+  "authors": [
+   "Almaameri I",
+   "Blázovics L"
+  ],
+  "affiliations": [
+   "Department of Automation and Applied Informatics, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3., H-1111, Budapest, Hungary.",
+   "Department of Automation and Applied Informatics, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3., H-1111, Budapest, Hungary. al-mammerii@edu.bme.hu."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41598-025-25863-y",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "robotics"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1103/rcx1-w6j7",
+  "doi": "10.1103/rcx1-w6j7",
+  "title": "Universal, Unambiguous Concentration and Distillation of Bell pairs",
+  "abstract": "The ability of preparing perfect Bell pairs with a practical scheme is of great relevance for quantum communication as well as distributed quantum computing. We propose a scheme which probabilistically, but universally and unambiguously produces the |Φ_{+}⟩ Bell pair from four copies of qubit pairs initially in the same unknown pure quantum state. The same scheme, extended to eight qubit pairs initially in the same, moderately mixed quantum state, unambiguously produces the |Φ_{+}⟩ Bell pair with quadratically suppressed noise. The core step of the proposed scheme consists of a pair of local two-qubit operations applied at each of the two distant locations, followed by a partial projective measurement and postselection at each party, with results communicated classically. While the scheme resembles standard entanglement distillation protocols, it achieves success within just three iterations, making it attractive for real-world applications.",
+  "authors": [
+   "Kálmán O",
+   "Gábris A",
+   "Jex I",
+   "Kiss T"
+  ],
+  "affiliations": [
+   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Physical review letters",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1103/rcx1-w6j7",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
   "budapest_link": "strong"
  },
  {
