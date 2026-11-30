@@ -270,6 +270,43 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s12311-026-01995-3",
+  "doi": "10.1007/s12311-026-01995-3",
+  "title": "Cerebellar Time and Relative Time: A Comparator-Based Dynamical Timing Model and its Relevance to Psychopathology and Therapies",
+  "abstract": "Time perception is fundamental to adaptive behavior, providing the scaffold for prediction, coordination, and learning. The cerebellum has long been recognized as a core hub for interval timing, yet its role extends beyond motor control to perceptual chronometry, reinforcement learning, and affective regulation. Here we introduce a novel framework, a Comparator-Based Dynamical Timing (CDT) model which describes distortions of subjective time as transformations that yield compression, dilation, and changes in temporal precision. In this account, subjective time is scaled by a gain factor κ. When κ > 1, subjective time dilates; when κ < 1, subjective time compresses. We synthesize convergent evidence from cerebellar anatomy, physiology, and computational modeling, and show how time distortions in psychiatric, neurodegenerative and neurodevelopmental disorders can be interpreted in the context of altered cerebellar temporal processing. We argue that cerebellar circuits operate in concert with cortical and basal ganglia oscillators in a comparator role, minimizing temporal deviation and maximizing precision. We propose that dysfunction across these interconnected networks contributes to distortions in subjective time perception observed in schizophrenia, bipolar disorder, depression, anxiety, post-traumatic stress disorder, autism spectrum disorder), and motor and movement disorder",
+  "authors": [
+   "Hajnal A",
+   "Levenberg K",
+   "Adam P",
+   "Chen CH"
+  ],
+  "affiliations": [
+   "Department of Neuroscience and Experimental Therapeutics, PennState College of Medicine, Hershey, PA, USA.",
+   "Department of Neuroscience and Experimental Therapeutics, PennState College of Medicine, Hershey, PA, USA. ahajnal@psu.edu.",
+   "Department of Psychiatry, Johns Hopkins School of Medicine, Baltimore, MD, USA.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cerebellum (London, England)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s12311-026-01995-3",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 60,
+  "startup_signals": [
+   "platform",
+   "diagnostic",
+   "framework",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/s26123942",
   "doi": "10.3390/s26123942",
   "title": "Explainable Machine Learning Using Sensor-Derived Biomechanical Features to Classify Elevated VALR-Related Loading Across Midsole Hardness Conditions in School-Aged Boys",
@@ -1370,6 +1407,77 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3389/fnhum.2026.1977941",
+  "doi": "10.3389/fnhum.2026.1977941",
+  "title": "A thalamus-centered network model of restless legs syndrome: an integrative hypothesis illustrated by three clinical phenotypes",
+  "abstract": "Restless legs syndrome (RLS) is a clinically heterogeneous sensorimotor disorder whose pathophysiology reflects interacting biological mechanisms rather than a single causal pathway. Established influences-including brain iron biology, dopaminergic regulation, glutamatergic and GABAergic balance, adenosinergic inhibition, and abnormal afferent processing-have typically been studied in isolation, leaving their systems-level relationships insufficiently integrated. To motivate a network-based interpretation, we present three illustrative clinical phenotypes: dopamine-agonist augmentation, sensory-predominant RLS with inadequate response to pregabalin, and persistent symptoms despite partial correction of peripheral iron deficiency. These cases highlight how distinct upstream contexts can converge on similar sensory and sleep-physiological endpoints. Human neuroimaging and neurochemical studies provide convergent evidence for thalamic involvement in RLS, including altered thalamic connectivity, differences in thalamic nuclei and network organization, and increased thalamic glutamate/glutamine signal associated with disturbed sleep. Because the thalamus integrates sensory gating, motor modulation, arousal regulation, and sleep-wake stability, it represents a plausible convergence hub for upstream biological influences. We therefore propose a thalamus-centered convergence model in w",
+  "authors": [
+   "Vághy B",
+   "Komoly S",
+   "Várbíró S"
+  ],
+  "affiliations": [
+   "Department of Neurology, The University of Pécs, Pécs, Hungary.",
+   "Department of Obstetrics and Gynecology, University of Szeged, Szeged, Hungary.",
+   "Doctoral School, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in human neuroscience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fnhum.2026.1977941",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "sensor",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/cercor/bhag173",
+  "doi": "10.1093/cercor/bhag173",
+  "title": "Sleep neurophysiology as a biological correlate of infant temperament",
+  "abstract": "Temperament, characterized as individual differences in reactivity and self-regulation, influences our behavior in everyday situations. It is apparent as early as infancy and shaped by genetic and environmental factors. A neurophysiological marker of temperament has been quantified during the waking state; however, it remains unknown how these associations manifest in sleep. To address this gap, we assessed nighttime sleep in 29 6-month-old infants (Mage = 6.145 months, SD = 0.399, 48% males) using a portable high-density electroencephalography. Temperament was assessed using a parent-rated questionnaire, focusing on 2 scales: negative affectivity and orienting/regulatory capacity. The correlation analyses included: (i) frontal asymmetry and (ii) whole-brain, electrode-wise correlations with temperament. The predefined frontal asymmetry correlation revealed that increased left-hemispheric slow-wave activity (SWA) corresponded to higher orienting/regulatory capacity scores. The whole-brain correlation showed that higher theta power across an array of electrodes over the prefrontal regions was associated with decreased negative affectivity scores. Local sleep depth over frontal and temporal brain areas, as reflected by SWA asymmetry and theta power, serves as a marker of self-regulatory abilities and affective traits, which, in turn, reflect differences in temperament. Our findin",
+  "authors": [
+   "Reicher V",
+   "Markovic A",
+   "Beaugrand M",
+   "Mühlematter C",
+   "Schoch SF",
+   "Gácsi M",
+   "Kurth S"
+  ],
+  "affiliations": [
+   "Child Development Center, University Children's Hospital Zurich, Lenggstrasse 30, 8008 Zurich, Switzerland.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Pázmány Péter sétány 1/C, 1117 Budapest, 1117 Budapest, Hungary.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa utca 6, 1083 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cerebral cortex (New York, N.Y. : 1991)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/cercor/bhag173",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "electrode",
+   "portable"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/2060.2026.00745",
   "doi": "10.1556/2060.2026.00745",
   "title": "Effects of resistance on spatiotemporal variables and electromyographic activity of the hamstrings during maximal sprint acceleration",
@@ -1470,6 +1578,41 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1212/cpj.0000000000200589",
+  "doi": "10.1212/cpj.0000000000200589",
+  "title": "Epilepsy and Alzheimer Disease: Epidemiologic, Clinical, Molecular, and Neuropathologic Convergences and Divergences",
+  "abstract": "Purpose of reviewAlzheimer disease (AD) and epilepsy are major causes of neurologic disability and are reciprocally related: epileptiform discharges, subclinical seizures, and epilepsy are more prevalent in patients with AD compared with controls; progressive cognitive impairment commonly afflicts epilepsy patients; and late-onset epilepsy patients have higher rates of new-onset dementia.Recent findingsEpidemiologic studies support shared risk factors (e.g., genetic variants, vascular disease, sleep disorders, microbiome) with notable divergences. AD and epilepsy have some overlapping anatomic (e.g., hippocampus, entorhinal, and association cortex), clinical (e.g., memory, attentional, and executive) impairments, and neuropathologic (e.g., amyloid, tau, neurofibrillary tangles) features. Shared clinical and translational challenges include underlying mechanisms (e.g., genetic variants, neuroinflammation, metabolic and mitochondrial dysfunction, excitatory/inhibitory imbalance, microbiome, and sociodemographic factors) and identifying valid and reliable biomarkers (e.g., total tau and phosphorylated tau (p-tau), amyloid deposition, Aβ42/Aβ40 ratio) to assess disease progression, predict outcomes, and assess potentially disease-modifying interventions.SummaryIdentifying convergences and divergences between epilepsy and AD may inform our understanding. The clinical, neurophysiolog",
+  "authors": [
+   "Devinsky O",
+   "Leitner DF",
+   "Kamondi A",
+   "Wisniewski T"
+  ],
+  "affiliations": [
+   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
+   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
+   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
+   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and."
+  ],
+  "year": 2026,
+  "journal": "Neurology. Clinical practice",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1212/cpj.0000000000200589",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
  },
  {
@@ -2050,6 +2193,71 @@
   "startup_score": 37,
   "startup_signals": [
    "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s44323-026-00071-7",
+  "doi": "10.1038/s44323-026-00071-7",
+  "title": "Tracing infant sleep neurophysiology longitudinally from 3 to 6 months: EEG insights into brain development",
+  "abstract": "Sleep is critical for brain plasticity during early development, yet individual maturation of sleep neurophysiology in infancy remains poorly characterized. Slow wave activity (SWA) is a key marker of cortical maturation and experience-dependent plasticity, making early regional sleep dynamics highly relevant for neurodevelopmental health. We conducted a longitudinal high-density EEG study in 11 healthy infants, of whom 9 contributed analyzable EEG data at both 3 and 6 months. We assessed non-rapid eye movement (NREM) sleep and analyzed the maturation of SWA (0.75-4.25 Hz), theta power (4.5-7.5 Hz), and sigma power (9.75-14.75 Hz) across scalp regions and their associations with behavioral development. From 3 to 6 months, SWA increased maximally in occipital regions, while theta power exhibited a global increase. Sigma power, initially concentrated centrally, dispersed towards frontal regions. Greater frontal power increases correlated with higher motor (theta) and personal-social skill scores (sigma) at 6 months. These findings establish a framework for typical infant sleep EEG maturation, highlighting frequency-specific and regionally distinct developmental patterns. This study provides the first longitudinal evidence that early changes in sleep EEG topography reflect individual developmental trajectories, supporting its utility as a non-invasive and yet precise biomarker for",
+  "authors": [
+   "Beaugrand M",
+   "Jaramillo V",
+   "Mühlematter C",
+   "Schoch SF",
+   "Reicher V",
+   "Markovic A",
+   "Kurth S"
+  ],
+  "affiliations": [
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Donders Institute for Brain, Cognition and Behaviour, Radboud University Medical Centre, Nijmegen, Netherlands.",
+   "Faculty of Health Sciences and Medicine, University of Lucerne, Lucerne, Switzerland.",
+   "Research Centre for Natural Sciences Institute of Cognitive Neuroscience and Psychology, Clinical and Developmental Neuropsychology Research Group, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Npj biological timing and sleep",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1038/s44323-026-00071-7",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fpsyt.2026.1911221",
+  "doi": "10.3389/fpsyt.2026.1911221",
+  "title": "The integrated bioenergetic-interoceptive model of schizophrenia-spectrum disorders",
+  "abstract": "Schizophrenia has traditionally been conceptualized as a heterogeneous neurodevelopmental disorder involving neurotransmitter dysregulation, synaptic dysfunction, and large-scale brain network abnormalities. However, a growing body of convergent evidence indicates that schizophrenia is embedded in broader, system-level physiological dysregulation involving metabolic, immune, endocrine, gastrointestinal, autonomic, and interoceptive alterations. This article proposes an integrated bioenergetic-interoceptive model of schizophrenia-spectrum disorders, in which the disorder is understood as a disturbance of predictive allostatic regulation under energetic constraint. According to the model, reduced metabolic flexibility, altered cerebral bioenergetics, cumulative allostatic load, microbiome-gut-brain axis dysregulation, and disturbed interoceptive timing converge on late-maturing, energetically demanding association networks that support salience attribution, self-referential processing, cognitive control, social cognition, and embodied self-experience. Within this framework, the mismatch between energy demand and available capacity constitutes a functionally proximal energetic constraint on adaptive brain-body regulation, whereas impaired metabolic flexibility represents one possible dynamic mechanism underlying this constraint. Gut-immune-metabolite signaling is interpreted as a ",
+  "authors": [
+   "Szendi I",
+   "Treuer T"
+  ],
+  "affiliations": [
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Psychiatry, Kiskunhalas Semmelweis University Teaching Hospital, Kiskunhalas, Hungary.",
+   "Institute of Psychology, University of Szeged, Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in psychiatry",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fpsyt.2026.1911221",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
@@ -2900,6 +3108,91 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1093/abm/kaag003",
+  "doi": "10.1093/abm/kaag003",
+  "title": "Daily experiences affect the timing rather than the structure of sleep",
+  "abstract": "BackgroundSleep characteristics may be affected by daytime experiences, a fact that can be leveraged by nonpharmacological interventions to improve sleep.PurposeTo investigate the effect of daily experiences on sleep in an ecologically valid within-participant design.MethodWe leverage the Budapest Sleep, Traits and Experiences Study, a large multiday observational study (N = 1901 nights in total) with extensive daily diaries and mobile electroencephalogram (EEG) recordings conducted for at least 7 days per participant to investigate how naturally occurring daily experiences such as social activity, emotional involvement, or mental strain affect sleep during the subsequent night.ResultsThe strongest influence was on the timing of sleep onset: Even after controlling for day of the week, sleep onset occurred later after more experience-rich days and pleasurable activities (B = 0.05-0.89 hours, Pmax = .002). After statistically accounting for this extended wakefulness, we found limited evidence that daily experiences influence sleep characteristics. Only 4 effects survived correction for multiple comparisons: Sleep (B = 23 minutes, P = .002) and N3 duration (B = 6 minutes, P = .003) were longer after days with time at the workplace, rapid eye movement (REM) latency was increased after social activity (B = 8.6 minutes, P ConclusionsOur work shows that, aside from homeostatic effects",
+  "authors": [
+   "Ujma PP",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Annals of behavioral medicine : a publication of the Society of Behavioral Medicine",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1093/abm/kaag003",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1111/jsr.70068",
+  "doi": "10.1111/jsr.70068",
+  "title": "Visual Training Induced Temporo-Occipital Fast Sleep Spindle Clustering in Humans Revealed by Full-Night HD-EEG Recordings",
+  "abstract": "This study investigates the impact of extensive visual procedural training on the temporal organisation of sleep spindles in healthy young adults. We selected 39 participants aged 16-20 and employed high-density electroencephalography to assess spindle characteristics during two full nights of sleep, with daytime practising in a contour integration task in between the two nights. We utilised linear mixed models (LMM) to comprehensively analyse the effects of age and training on basic, clustering- and rhythmicity-related spindle parameters. Our findings indicate no significant age effects in this age range, and no significant change between the two nights with respect to slow spindles. Fast spindles demonstrated a significant increase in density after training, and we observed significant changes in spindle clustering and rhythmicity parameters as well. Local spindle density, train density, the number of spindles within trains, the ratio of clustered spindles, and spindle duration in trains have increased, and inter-train interval decreased by the second night within the task-related temporo-occipital regions. These results might be interpreted in the context of sleep-dependent memory consolidation or potentially by homeostatic-related processes following extensive training. Moreover, here we illustrate that spindle reorganisation occurs not only in motor tasks but also in visua",
+  "authors": [
+   "Gerván P",
+   "Bocskai G",
+   "Berencsi A",
+   "Gombos F",
+   "Kovács I"
+  ],
+  "affiliations": [
+   "Division of Mental Health Sciences, Semmelweis University Doctoral School, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary.",
+   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of sleep research",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1111/jsr.70068",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1111/nyas.70386",
+  "doi": "10.1111/nyas.70386",
+  "title": "Critical Review on the Development and Evolution of Beat Perception",
+  "abstract": "Beat perception-the ability to extract a regular pulse from rhythmic sequences-is a foundational component of human musicality and a key mechanism supporting synchronization, dance, and collective music-making. Research across neuroscience, developmental psychology, and comparative cognition demonstrates that beat processing exhibits four defining characteristics: it is near-universal across human cultures, emerges spontaneously in early development, engages domain-specific predictive timing mechanisms, and appears rare across species. Neurophysiological evidence indicates that newborns respond to rhythmic regularities using predictive neural processes that cannot be explained by simple interval timing or statistical learning alone. Across infancy and childhood, these early predispositions are progressively refined through auditory experience, motor development, and musical enculturation. Comparative studies show-although the evidence is still sparse-that several species (including humans) share this ability, but also that nonhuman primates, while able to match the tempo of an auditory sequence, typically do not show robust beat synchronization. Together, findings from phylogeny and ontogeny suggest that beat perception reflects an early-emerging, biologically prepared capacity that is further shaped by experience. Understanding its developmental and evolutionary bases offers c",
+  "authors": [
+   "Háden G",
+   "Honing H"
+  ],
+  "affiliations": [
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Music Cognition Group, Institute for Logic, Language, and Computation, Amsterdam Brain and Cognition, University of Amsterdam, Amsterdam, the Netherlands."
+  ],
+  "year": 2026,
+  "journal": "Annals of the New York Academy of Sciences",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/nyas.70386",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41434-025-00567-0",
   "doi": "10.1038/s41434-025-00567-0",
   "title": "Overcoming matrix effects in AAV neutralization assays with a constant serum concentration approach",
@@ -3029,6 +3322,103 @@
    "algorithm"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11136-026-04451-1",
+  "doi": "10.1007/s11136-026-04451-1",
+  "title": "Exploring the content validity of EQ-5D-5L Bolt-Ons in a caregiver population",
+  "abstract": "The EQ-5D-5L is widely used among caregiver populations but may have limited content validity for capturing the full impact of caregiving. We aimed to assess the content validity of the EQ-5D-5L with potentially relevant bolt-on items (social relationships, sleep, tiredness, cognition, and happiness) in caregivers of children and adolescents with autism spectrum disorder (ASD). Semi-structured interviews were conducted among 31 parental caregivers of ASD children and adolescents. Caregivers were quota-sampled based on caregiver gender, and the child's age and gender to achieve a heterogeneous sample. Interviews included a think-aloud completion of the EQ-5D-5L and bolt-on items, cognitive debriefing, and bolt-on preference ordering tasks. Interviews were audio-recorded, transcribed verbatim, and analyzed using framework analysis informed by COSMIN guidance. Most participants considered the five bolt-on items relevant and understandable. Compared with the EQ-5D-5L alone, the EQ-5D-5L plus bolt-on items was seen as more comprehensive, although gaps in content coverage remained, particularly regarding social support and financial concerns. Participants made suggestions to improve the wording of cognition and social relationships bolt-on items, and the response options for the happiness bolt-on. Based on perceived relevance and importance, the priority order was sleep, happiness, t",
+  "authors": [
+   "Xu Y",
+   "Rencz F",
+   "Lau SCL",
+   "Wang P",
+   "Xu RH"
+  ],
+  "affiliations": [
+   "Department of Rehabilitation Sciences, Faculty of Health and Social Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+   "Department of Rehabilitation Sciences, Faculty of Health and Social Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China. richard.xu@polyu.edu.hk.",
+   "EuroQol Research Foundation, Rotterdam, The Netherlands.",
+   "Institute of Social and Political Sciences, Corvinus University of Budapest, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11136-026-04451-1",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s10198-026-02009-z",
+  "doi": "10.1007/s10198-026-02009-z",
+  "title": "A consistency criterion for EQ-5D-5L bolt-on valuation",
+  "abstract": "ObjectiveEuroQol is developing the EQ-5D Bolt-on Toolbox, an experimental set of bolt-ons designed to improve the sensitivity of EQ-5D-5L in specific populations. For use in cost-utility analyses, EQ-5D-5L+bolt-on value sets should be consistent with EQ-5D-5L value sets. This study proposes a method to define and maintain such consistency and examines its properties.MethodsWe developed a novel contraction method that defines consistency using the distribution of disutilities in measurement data and estimates a contraction parameter from the conditional distribution of bolt-on levels given the core EQ-5D-5L profile to account for information overlap. The method was tested for nine bolt-ons: breathing, cognition, hearing, self-confidence, skin irritation, sleep, social relationships, tiredness, and vision. We used general-population samples from 14 countries, with 10,395-42,206 observations per bolt-on, and patient samples from six disease areas, with 312-2,486 observations. Core-dimension disutilities were based on the UK EQ-5D-5L value set, and bolt-on disutilities were taken from published studies. Associations of the contraction parameter with bolt-on disutilities and core-dimension correlations were assessed using linear regression.ResultsAchieving consistency required contraction factors ranging from 0.871 for breathing to 0.989 for sleep. Stronger contraction was required ",
+  "authors": [
+   "Jakubczyk M",
+   "Rencz F",
+   "Rand K"
+  ],
+  "affiliations": [
+   "Akershus University Hospital, Lørenskog, Norway.",
+   "Department of Health Policy, Corvinus University of Budapest, Budapest, Hungary.",
+   "EuroQol Research Foundation, Rotterdam, The Netherlands.",
+   "Maths in Health B.V., Klimmen, The Netherlands."
+  ],
+  "year": 2026,
+  "journal": "The European journal of health economics : HEPAC : health economics in prevention and care",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10198-026-02009-z",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s40359-026-05531-0",
+  "doi": "10.1186/s40359-026-05531-0",
+  "title": "Self-rated cognitive failures in young adults are associated with depression and sleep disturbances, not objective cognitive performance",
+  "abstract": "BackgroundAlthough older age is dominantly associated with cognitive complaints or mistakes, such failures are also prevalent but much less studied in the young population. Importantly, they might impact academic or occupational performance, sleep, or general affect and well-being. Therefore, the aim of the present study was to identify variables potentially contributing to cognitive failures in healthy young adults, including objective cognitive performance, sleep, and affective factors.Methods125 young adults (mean age: 21 years, SD = 2.29) completed a series of self-report questionnaires and performed neurocognitive tasks targeting memory and executive functions. Variables associated with cognitive failures were identified by correlation analysis and hierarchical multiple linear regression.ResultsWe demonstrated that although the amount of self-reported cognitive failures was not associated with objective cognitive performance, it was significantly related to subjective sleep quality and depression.ConclusionsOur results indicate the importance of examining affective and sleep-related factors in the case of subjective cognitive complaints, as cognitive failures reflect worries about one's cognitive ability rather than actual cognitive functioning, even at a younger age.Clinical trial numberNot applicable.",
+  "authors": [
+   "Volosin M",
+   "Kovács FM",
+   "Csábi E"
+  ],
+  "affiliations": [
+   "Department of Cognitive and Neuropsychology, Institute of Psychology, University of Szeged, Egyetem utca 2, Szeged, H-6722, Hungary.",
+   "Department of Cognitive and Neuropsychology, Institute of Psychology, University of Szeged, Egyetem utca 2, Szeged, H-6722, Hungary. volosin.marta@szte.hu.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa utca 6, Budapest, H-1083, Hungary.",
+   "Metacognition and Behavior Analysis Lab, University of Szeged, Egyetem utca 2, Szeged, H-6722, Hungary."
+  ],
+  "year": 2026,
+  "journal": "BMC psychology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s40359-026-05531-0",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "clinical trial"
+  ],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
   "budapest_link": "strong"
  },
  {
@@ -3222,6 +3612,127 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcm15114317",
+  "doi": "10.3390/jcm15114317",
+  "title": "Spectral Features of Heart Rate Variability in Williams Syndrome During Sleep",
+  "abstract": "Background: This study analyzed spectral alterations of heart rate variability (HRV) in Williams syndrome (WS) during sleep, taking into account the multi-fractal properties of RR-interval spectra, including effects of aging and sleep structure. Methods: Using ECG recordings of 20 subjects with WS and matched typically developing (TD) controls, fractal and oscillatory spectral components of RR-intervals were computed. The fractal component was parametrized with a piecewise-linear function, allowing a breakpoint and separate slope and intercept values in the lower- and higher-frequency domains. The dominant peak frequency and prominence were extracted from the LF (0.04-0.15 Hz) and HF (0.15-0.4 Hz) bands. Results: Strong WS/TD group differences were found in the breakpoint frequency, high domain slope, intercept and HF peak prominence. The LF peak frequency showed a slight age-dependent decrease only in TD, and reduced values in WS independent of age. Principal component analysis identified a main fractal component describing typical alterations in the spectrum in WS, which exhibited sleep-structure associations. Conclusions: The broken power-law model successfully characterized the fractal component of RR-interval spectra, capturing altered cardiac regulation in WS, while suggesting the fractal parameters as possible biomarkers of the degree of general autonomic deregulation.",
+  "authors": [
+   "Schneider B",
+   "Gombos F",
+   "Kovács I",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcm15114317",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/abm/kaag025",
+  "doi": "10.1093/abm/kaag025",
+  "title": "Effects of physical activity on sleep in an ecologically valid design",
+  "abstract": "BackgroundBoth sleep and physical activity (PA) are essential for health. Previous studies found inconsistent effects of PA, including evening PA (EPA), on sleep.PurposeTo examine the effects of PA and its timing on objectively and subjectively measured sleep in predominantly healthy, young adults.MethodsIn the Budapest Sleep, Experiences and Traits Study, a highly ecologically valid multiday observational study, 267 participants tracked their natural sleep and reported PA for at least 1 week, including mobile electroencephalography recordings. We estimated the effects of PA and its timing, quantifying it as the time elapsed between activity initiation and sleep onset.ResultsOur findings showed no substantial main effect of PA on sleep (all P ≥ .19). However, PA temporally close to sleep had a rapid eye movement (REM) sleep-suppressing effect: each additional hour between PA and sleep onset decreased REM latency by 1.8 minutes (B = -1.82, SE = 0.58, P = .002) and increased REM percentage by 0.30 percentage points (B = 0.30, SE = 0.11, P = .008), but no other timing effect was found. Results were robust across multiple analytical specifications.ConclusionsOur results support neither a general sleep-promoting effect of PA nor a sleep-suppressing effect of EPA and suggest that for healthy young individuals, habitual, relatively low-intensity EPA is safe to perform and is a good al",
+  "authors": [
+   "Wolf S",
+   "Bódizs R",
+   "Ujma PP"
+  ],
+  "affiliations": [
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Annals of behavioral medicine : a publication of the Society of Behavioral Medicine",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1093/abm/kaag025",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11136-026-04328-3",
+  "doi": "10.1007/s11136-026-04328-3",
+  "title": "Comparative performance of EQ-5D-5L bolt-ons in China and the Netherlands: results from the EQ-DAPHNIE project",
+  "abstract": "PurposeThis study compares the psychometric properties of eight EQ-5D-5L bolt-ons in the general populations from two culturally distinct countries: China (CN) and the Netherlands (NL).MethodsAs part of the EQ-DAPHNIE project, cross-sectional online surveys were conducted in 2024 with quota-based samples approximating the adult population from CN and the NL. Participants completed EQ-5D-5L, eight bolt-ons (vision, hearing, breathing, sleep, tiredness, social relationships, self-confidence, and cognition/memory), and sociodemographic and health-related questions. Psychometric assessments included ceiling, convergent/divergent validity, structural validity, known-groups validity, and explanatory power.ResultsThe ceiling of the EQ-5D-5L was higher in CN (45%) than NL (32%). In both countries, vision, tiredness, and sleep bolt-ons reduced the ceiling the most, while breathing had the least effect. Tiredness and self-confidence bolt-ons demonstrated stronger associations with the core dimensions. Several bolt-ons significantly improved known-groups validity. In CN, hearing showed stronger known-groups discrimination across age groups, while self-confidence had the greatest impact in NL. The core dimensions explained more variance in EQ VAS in NL (37%) than CN (25%). In both countries, tiredness and self-confidence contributed most to increasing the variance explained. Principal comp",
+  "authors": [
+   "Cho SH",
+   "Janssen MF",
+   "Al Sayah F",
+   "Mao Z",
+   "Feng YS",
+   "Kemény LV",
+   "Rencz F"
+  ],
+  "affiliations": [
+   "Alberta PROMs and EQ-5D Research and Support Unit (APERSU), School of Public Health, University of Alberta, Edmonton, AB, Canada.",
+   "Centre for Health Economics Research and Modelling Infectious Diseases (CHERMID), University of Antwerp, Antwerpen, Belgium.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Physiology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11136-026-04328-3",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.compbiomed.2026.111853",
+  "doi": "10.1016/j.compbiomed.2026.111853",
+  "title": "A broken power-law model of heart rate variability spectra in sleep",
+  "abstract": "A parametric description of RR-interval spectra was introduced in the study, using a broken power-law model in addition to the parametrization of oscillatory peaks. Then, the model was used to evaluate effects of age, sex and sleep architecture on heart rate variability (HRV) in healthy subjects. From a polysomnography database, 215 whole-night electrocardiograms (ECGs) were extracted. The fractal and oscillatory power-spectral densities (PSDs) were calculated from RR-intervals, then a broken power-law model was fitted using piecewise linear regression to the double-logarithmic PSD, determining a breaking point in the fractal component, and allowing for two independent spectral slopes in the lower and higher frequency domains. The two-slope model provided a more optimal description compared to linear regression, even when penalizing increased model complexity. Peak detection was applied to the oscillatory component in the LF (0.04-0.15 Hz) and HF (0.15-0.4 Hz) bands, extracting the frequency and prominence of the dominant peak from each. The high frequency domain intercept, the breaking point frequency and the LF peak frequency decreased significantly with age. Both slopes were flatter in females, while the high domain intercept and the HF peak prominence were significantly increased. Waking after sleep onset and lightest sleep (N1) were associated with lower intercept values, ",
+  "authors": [
+   "Schneider B",
+   "Dresler M",
+   "Gombos F",
+   "Kovács I",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "Computers in biology and medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.compbiomed.2026.111853",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
   "budapest_link": "strong"
  },
  {
@@ -3929,6 +4440,70 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.3390/vetsci12080758",
+  "doi": "10.3390/vetsci12080758",
+  "title": "Non-Invasive EEG Recordings in Epileptic Dogs (&lt;i&gt;Canis familiaris&lt;/i&gt;)",
+  "abstract": "In addition to characteristic and easily identifiable behavioural signs-namely epileptic seizures-electroencephalography (EEG) has long been a standard component of epilepsy diagnosis protocols. In veterinary practice, EEG is typically performed in a semi-invasive manner, using subcutaneous electrodes and sedation. Here, we propose that the non-invasive polysomnography protocol, originally developed for basic research, can serve as a more welfare-friendly yet informative alternative for assessing epileptic brain activity in dogs. In this study, N = 11 family dogs diagnosed with epilepsy underwent a single non-invasive polysomnography session. EEG-based evidence for epileptic activity was detected in two cases. Polysomnography data from these 11 epileptic dogs were further analysed to evaluate sleep structure parameters. Compared to a matched control group of N = 11 clinically healthy dogs, the epileptic group exhibited reduced sleep efficiency, increased sleep latency, more wakings after sleep onset, and less time spent in drowsiness and non-REM sleep. These findings support the potential utility of non-invasive brain monitoring techniques, such as polysomnography, in the diagnosis and management of epilepsy in veterinary medicine.",
+  "authors": [
+   "Hermándy-Berencz K",
+   "Kis L",
+   "Gombos F",
+   "Paulina A",
+   "Kis A"
+  ],
+  "affiliations": [
+   "ELTE-HUNREN NAP Comparative Ethology Research Group, 1117 Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "HUNREN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, 1117 Budapest, Hungary.",
+   "Klapka Animal Health Centre, 2092 Budakeszi, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Veterinary sciences",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3390/vetsci12080758",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "electrode"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.neuroimage.2025.121260",
+  "doi": "10.1016/j.neuroimage.2025.121260",
+  "title": "Effect of sleep deprivation on fractal and oscillatory spectral measures of the sleep EEG: A window on basic regulatory processes",
+  "abstract": "Sleep is vital for sustaining life; therefore, reliable measurement of its regulatory processes is of significant importance in research and medicine. Here we examine the effect of extended wakefulness on the putative indicators of fundamental sleep regulatory processes (spectral slope and spindle frequency) proposed by the Fractal and Oscillatory Adjustment model of sleep regulation by involving a healthy young adult sample in a 35-hour long sleep deprivation protocol. Wearable headband EEG-derived results revealed that NREM sleep electroencephalogram (EEG) spectral slope estimated in the 2-48 Hz range is an accurate indicator of the predicted changes in sleep depth induced by sleep deprivation (steepened slopes in recovery sleep) or by the overnight dissipation of sleep pressure (flattening slopes during successive sleep cycles). While the baseline overnight dynamics of the center frequency of the sleep spindle oscillations followed a U-shaped curve, and the timing of its minimum (the presumed phase indicator) correlated with questionnaire-based chronotype metrics as predicted, a different picture emerged during recovery sleep. Advanced recovery sleep advanced the timing of the minima of the oscillatory spindle frequency, reduced considerably its relationship with chronotype, but retained partially its U-shaped overnight evolution. Overall, our study supports the use of the s",
+  "authors": [
+   "G Horváth C",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu."
+  ],
+  "year": 2025,
+  "journal": "NeuroImage",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1016/j.neuroimage.2025.121260",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "wearable"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1523/jneurosci.1421-24.2025",
   "doi": "10.1523/jneurosci.1421-24.2025",
   "title": "Mind Wandering during Implicit Learning Is Associated with Increased Periodic EEG Activity and Improved Extraction of Hidden Probabilistic Patterns",
@@ -4507,6 +5082,39 @@
   "startup_signals": [],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
   "budapest_link": "author"
+ },
+ {
+  "id": "10.1523/eneuro.0304-20.2024",
+  "doi": "10.1523/eneuro.0304-20.2024",
+  "title": "The Effect of Targeted Memory Reactivation on Dogs' Visuospatial Memory",
+  "abstract": "The role of sleep in memory consolidation is a widely discussed but still debated area of research. In light of the fact that memory consolidation during sleep is an evolutionary adaptive function, investigating the same phenomenon in nonhuman model species is highly relevant for its understanding. One such species, which has acquired human-analog sociocognitive skills through convergent evolution, is the domestic dog. Family dogs have surfaced as an outstanding animal model in sleep research, and their learning skills (in a social context) are subject to sleep-dependent memory consolidation. These results, however, are correlational, and the next challenge is to establish causality. In the present study, we aimed to adapt a TMR (targeted memory reactivation) paradigm in dogs and investigate its effect on sleep parameters. Dogs (N = 16) learned new commands associated with different locations and afterward took part in a sleep polysomnography recording when they were re-exposed to one of the previously learned commands. The results did not indicate a cueing benefit on choice performance. However, there was evidence for a decrease in choice latency after sleep, while the density (occurrence/minute) of fast sleep spindles was also notably higher during TMR recordings than adaptation recordings from the same animals and even compared with a larger reference sample from a previous ",
+  "authors": [
+   "Bolló H",
+   "Carreiro C",
+   "Iotchev IB",
+   "Gombos F",
+   "Gácsi M",
+   "Topál J",
+   "Kis A"
+  ],
+  "affiliations": [
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest 1117, Hungary.",
+   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest 1117, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group Budapest, Budapest 1075, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, Research Centre for Natural Sciences, Budapest 1117, Hungary bollo.henrietta@ttk.mta.hu."
+  ],
+  "year": 2025,
+  "journal": "eNeuro",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1523/eneuro.0304-20.2024",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
  },
  {
   "id": "10.1021/acsmedchemlett.4c00592",
