@@ -1,7 +1,7 @@
 {
- "runs_completed": 21,
- "next_batch": 4,
- "total_papers": 461,
+ "runs_completed": 22,
+ "next_batch": 5,
+ "total_papers": 471,
  "history": [
   {
    "batch": 0,
@@ -176,7 +176,13 @@
    "query": "AUTH:\"Rozsa B\" AND (two-photon OR imaging OR brain) AND PUB_YEAR:[2024 TO 2026]",
    "added": 0,
    "at": "2026-12-01T06:51:07.213418+00:00"
+  },
+  {
+   "batch": 4,
+   "query": "AUTH:\"Hangya B\" AND PUB_YEAR:[2024 TO 2026]",
+   "added": 10,
+   "at": "2026-12-01T07:20:46.997833+00:00"
   }
  ],
- "last_run": "2026-12-01T06:51:07.213418+00:00"
+ "last_run": "2026-12-01T07:20:46.997833+00:00"
 }

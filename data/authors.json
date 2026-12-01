@@ -509,6 +509,129 @@
   "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
+  "name": "Hangya B",
+  "papers": [
+   "10.1038/s41467-026-71502-z",
+   "10.1523/jneurosci.0941-25.2026",
+   "10.64898/2026.02.19.706866",
+   "10.1523/jneurosci.0415-25.2026",
+   "10.64898/2026.09.03.749177",
+   "10.1016/j.cell.2026.05.046",
+   "10.1523/jneurosci.0500-25.2025",
+   "10.1371/journal.pbio.3002962",
+   "10.7554/elife.90905",
+   "10.1101/2025.02.23.639747",
+   "10.1101/2024.12.02.24318298",
+   "10.1101/2024.07.22.604711",
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
+   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,",
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at.",
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu.",
+   "HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "MTA-HUN-REN Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary.",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 34,
+  "notes": "HUN-REN KOKI systems neuroscience — FLAG (Nov 2026 research): 2025-26 papers give a Medical University of Vienna present address; treat as Vienna/Budapest split, not a clean Budapest cold-email.",
+  "s2_paper_count": 84,
+  "s2_citation_count": 5108,
+  "s2_checked": true
+ },
+ {
+  "name": "Király B",
+  "papers": [
+   "10.1038/s41467-026-71502-z",
+   "10.1523/jneurosci.0941-25.2026",
+   "10.64898/2026.02.19.706866",
+   "10.1523/jneurosci.0415-25.2026",
+   "10.34133/csbj.0019",
+   "10.64898/2026.09.03.749177",
+   "10.1371/journal.pbio.3002962",
+   "10.7554/elife.90905",
+   "10.1101/2025.02.23.639747",
+   "10.1101/2024.12.02.24318298",
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
+   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,",
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at.",
+   "HUN-REN-SZTAKI-SU Rejuvenation Research Group, Office for Supported Research Groups (TKI), Hungarian Research Network (HUN-REN), Budapest, Hungary.",
+   "Institute for Computer Science and Control (SZTAKI), Hungarian Research Network (HUN-REN), Budapest, Hungary.",
+   "Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary.",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 31,
+  "s2_paper_count": 53,
+  "s2_citation_count": 870,
+  "s2_checked": true
+ },
+ {
   "name": "Meszéna D",
   "papers": [
    "10.1038/s41378-025-01115-x",
@@ -916,6 +1039,55 @@
   "s2_checked": true
  },
  {
+  "name": "Bódizs R",
+  "papers": [
+   "10.1093/abm/kaag003",
+   "10.3390/jcm15114317",
+   "10.1093/abm/kaag025",
+   "10.1016/j.compbiomed.2026.111853",
+   "10.1113/jp287802",
+   "10.1111/jsr.14439",
+   "10.1016/j.neuroimage.2025.121260",
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "drug-discovery",
+   "medtech"
+  ],
+  "total_cited_in_set": 33,
+  "s2_paper_count": 223,
+  "s2_citation_count": 4548,
+  "s2_checked": true,
+  "notes": "Semmelweis sleep EEG — Attila emailed him in the Nov 2026 networking wave."
+ },
+ {
   "name": "Gombos F",
   "papers": [
    "10.1111/jsr.70068",
@@ -1162,50 +1334,6 @@
   "s2_paper_count": 7,
   "s2_citation_count": 383,
   "s2_checked": true
- },
- {
-  "name": "Bódizs R",
-  "papers": [
-   "10.1093/abm/kaag003",
-   "10.3390/jcm15114317",
-   "10.1093/abm/kaag025",
-   "10.1016/j.compbiomed.2026.111853",
-   "10.1113/jp287802",
-   "10.1111/jsr.14439",
-   "10.1016/j.neuroimage.2025.121260"
-  ],
-  "affiliations": [
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "drug-discovery",
-   "medtech"
-  ],
-  "total_cited_in_set": 23,
-  "s2_paper_count": 223,
-  "s2_citation_count": 4548,
-  "s2_checked": true,
-  "notes": "Semmelweis sleep EEG — Attila emailed him in the Nov 2026 networking wave."
  },
  {
   "name": "Kovács I",
@@ -1626,6 +1754,84 @@
   "total_cited_in_set": 44,
   "s2_paper_count": 65,
   "s2_citation_count": 627,
+  "s2_checked": true
+ },
+ {
+  "name": "Schlingloff D",
+  "papers": [
+   "10.64898/2026.02.19.706866",
+   "10.1523/jneurosci.0415-25.2026",
+   "10.64898/2026.09.03.749177",
+   "10.1523/jneurosci.0500-25.2025",
+   "10.1101/2025.02.23.639747",
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,",
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at.",
+   "HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "MTA-HUN-REN Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 22,
+  "s2_paper_count": 32,
+  "s2_citation_count": 99,
+  "s2_checked": true
+ },
+ {
+  "name": "Kovács T",
+  "papers": [
+   "10.1016/j.ejps.2026.107620",
+   "10.1016/j.biopha.2026.120002",
+   "10.1016/j.psyneuen.2026.107839",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.7554/elife.90905",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
+   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 3,
   "s2_checked": true
  },
  {
@@ -2193,6 +2399,38 @@
   "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
+  "name": "Hegedüs P",
+  "papers": [
+   "10.1038/s41467-026-71502-z",
+   "10.64898/2026.02.19.706866",
+   "10.64898/2026.09.03.749177",
+   "10.1101/2024.12.02.24318298",
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 12,
+  "s2_paper_count": 12,
+  "s2_citation_count": 40,
+  "s2_checked": true
+ },
+ {
   "name": "Szabó B",
   "papers": [
    "10.3390/jcm15062447",
@@ -2346,42 +2584,6 @@
   "total_cited_in_set": 12,
   "s2_paper_count": 27,
   "s2_citation_count": 97,
-  "s2_checked": true
- },
- {
-  "name": "Kovács T",
-  "papers": [
-   "10.1016/j.ejps.2026.107620",
-   "10.1016/j.biopha.2026.120002",
-   "10.1016/j.psyneuen.2026.107839",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1101/2024.10.25.620231"
-  ],
-  "affiliations": [
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
-   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
-   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
-   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
-   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
-   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
-   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery",
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 2,
   "s2_checked": true
  },
  {
@@ -2807,6 +3009,35 @@
   "s2_checked": true
  },
  {
+  "name": "Losonczy A",
+  "papers": [
+   "10.1016/j.neuron.2026.01.004",
+   "10.1126/science.aeh9302",
+   "10.64898/2026.09.03.749177",
+   "10.1038/s41586-024-08325-9"
+  ],
+  "affiliations": [
+   "BrainVisionCenter, Budapest, Hungary.",
+   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary.",
+   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary; Pázmány Péter University, Faculty of Information Technology and Bionics, Budapest, Hungary. Electronic address: rozsabal@koki.hu.",
+   "Department of Neuroscience, Baylor College of Medicine, Houston, TX, USA; Department of Biochemistry and Molecular Pharmacology, Baylor College of Medicine, Houston, TX, USA; Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA.",
+   "Department of Biochemistry and Molecular Pharmacology, Baylor College of Medicine; Houston, TX, USA.",
+   "Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA.",
+   "Department of Neuroscience, Baylor College of Medicine, Houston, TX, USA.",
+   "Allen Brain Institute, Seattle, WA, USA.",
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Bioengineering, Stanford University, Stanford, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 60,
+  "s2_checked": true,
+  "s2_error": "Remote end closed connection without response"
+ },
+ {
   "name": "Viktor P",
   "papers": [
    "10.3390/s26113528",
@@ -3009,38 +3240,6 @@
    "sleep"
   ],
   "total_cited_in_set": 0,
-  "s2_checked": true
- },
- {
-  "name": "Király B",
-  "papers": [
-   "10.1038/s41467-026-71502-z",
-   "10.1523/jneurosci.0941-25.2026",
-   "10.34133/csbj.0019",
-   "10.1101/2024.12.02.24318298"
-  ],
-  "affiliations": [
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
-   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
-   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
-   "HUN-REN-SZTAKI-SU Rejuvenation Research Group, Office for Supported Research Groups (TKI), Hungarian Research Network (HUN-REN), Budapest, Hungary.",
-   "Institute for Computer Science and Control (SZTAKI), Hungarian Research Network (HUN-REN), Budapest, Hungary.",
-   "Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery",
-   "ai"
-  ],
-  "total_cited_in_set": 1,
-  "s2_paper_count": 53,
-  "s2_citation_count": 870,
   "s2_checked": true
  },
  {
@@ -3282,6 +3481,39 @@
   "s2_checked": true
  },
  {
+  "name": "Szalárdy O",
+  "papers": [
+   "10.3389/fnins.2026.1739294",
+   "10.1113/jp287802",
+   "10.1523/jneurosci.1421-24.2025",
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Acoustics Research Institute, Austrian Academy of Sciences, Vienna, Austria.",
+   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute of Behavioral Sciences, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
+   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 29
+ },
+ {
   "name": "Kovács A",
   "papers": [
    "10.3389/fnhum.2026.1968866",
@@ -3340,6 +3572,34 @@
   ],
   "total_cited_in_set": 1,
   "s2_checked": true
+ },
+ {
+  "name": "Szabó Í",
+  "papers": [
+   "10.64898/2026.02.19.706866",
+   "10.1523/jneurosci.0415-25.2026",
+   "10.1101/2025.02.23.639747",
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,",
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at.",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 19
  },
  {
   "name": "Háden GP",
@@ -4415,8 +4675,7 @@
    "medtech"
   ],
   "total_cited_in_set": 0,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Horváth C",
@@ -4444,6 +4703,32 @@
   "s2_paper_count": 5,
   "s2_citation_count": 0,
   "s2_checked": true
+ },
+ {
+  "name": "Szigeti K",
+  "papers": [
+   "10.1016/j.neuroscience.2026.07.029",
+   "10.1016/j.neuroscience.2026.10.035",
+   "10.64898/2026.02.19.706866"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Budapest, Hungary.",
+   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China.",
+   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China. Electronic address: qiaojianping@sdnu.edu.cn.",
+   "School of Information Science and Engineering, Shandong Normal University, Jinan, China. Electronic address: jiandesun@hotmail.com.",
+   "College of Artificial Intelligence, Nanjing University of Aeronautics and Astronautics, Nanjing, China.",
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Fadel W",
@@ -4632,31 +4917,6 @@
  },
  {
   "name": "Terada S",
-  "papers": [
-   "10.1016/j.neuron.2026.01.004",
-   "10.1126/science.aeh9302",
-   "10.1038/s41586-024-08325-9"
-  ],
-  "affiliations": [
-   "BrainVisionCenter, Budapest, Hungary.",
-   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary.",
-   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary; Pázmány Péter University, Faculty of Information Technology and Bionics, Budapest, Hungary. Electronic address: rozsabal@koki.hu.",
-   "Department of Neuroscience, Baylor College of Medicine, Houston, TX, USA; Department of Biochemistry and Molecular Pharmacology, Baylor College of Medicine, Houston, TX, USA; Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA.",
-   "Department of Biochemistry and Molecular Pharmacology, Baylor College of Medicine; Houston, TX, USA.",
-   "Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA.",
-   "Department of Neuroscience, Baylor College of Medicine, Houston, TX, USA.",
-   "Allen Brain Institute, Seattle, WA, USA.",
-   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Bioengineering, Stanford University, Stanford, CA, USA."
-  ],
-  "themes": [
-   "neuro",
-   "imaging"
-  ],
-  "total_cited_in_set": 60
- },
- {
-  "name": "Losonczy A",
   "papers": [
    "10.1016/j.neuron.2026.01.004",
    "10.1126/science.aeh9302",
@@ -5009,31 +5269,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Hangya B",
-  "papers": [
-   "10.1038/s41467-026-71502-z",
-   "10.1523/jneurosci.0941-25.2026",
-   "10.1101/2024.12.02.24318298"
-  ],
-  "affiliations": [
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
-   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
-   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 1,
-  "notes": "HUN-REN KOKI systems neuroscience — FLAG (Nov 2026 research): 2025-26 papers give a Medical University of Vienna present address; treat as Vienna/Budapest split, not a clean Budapest cold-email."
- },
- {
   "name": "Fullajtár M",
   "papers": [
    "10.3389/fpsyt.2026.1922640",
@@ -5321,34 +5556,6 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 1
- },
- {
-  "name": "Szalárdy O",
-  "papers": [
-   "10.3389/fnins.2026.1739294",
-   "10.1113/jp287802",
-   "10.1523/jneurosci.1421-24.2025"
-  ],
-  "affiliations": [
-   "Acoustics Research Institute, Austrian Academy of Sciences, Vienna, Austria.",
-   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute of Behavioral Sciences, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
-   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
-   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 19
  },
  {
   "name": "Kádár K",
@@ -5769,6 +5976,30 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Papp E",
+  "papers": [
+   "10.64898/2026.09.03.749177",
+   "39657040",
+   "10.3390/sports12110296"
+  ],
+  "affiliations": [
+   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, Budapest, Hungary. rokusz.andras@semmelweis.hu.",
+   "Patológiai, Igazságügyi és Biztosítási Orvostani Intézet, Semmelweis Egyetem, Budapest, Hungary.",
+   "Sebészeti és Molekuláris Patológiai Osztály, Országos Onkológiai Intézet, Budapest, Hungary.",
+   "Department of Sports Surgery, National Institute for Sports Medicine, 1113 Budapest, Hungary.",
+   "Department of Traumatology, St. John Hospital, 1125 Budapest, Hungary.",
+   "Doctoral School, Semmelweis University, 1085 Budapest, Hungary.",
+   "Faculty of Physiotherapy, Semmelweis University, 1088 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery",
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Major T",
   "papers": [
    "10.5603/rpor.113323",
@@ -6131,6 +6362,32 @@
    "general"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Li S",
+  "papers": [
+   "10.1038/s41563-025-02382-9",
+   "10.1038/s41467-025-61388-8",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "quantum",
+   "materials",
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 7
  },
  {
   "name": "Nanbakhsh K",
@@ -6752,6 +7009,30 @@
   "total_cited_in_set": 31
  },
  {
+  "name": "Li Y",
+  "papers": [
+   "10.1152/japplphysiol.00274.2026",
+   "10.64898/2026.02.19.706866"
+  ],
+  "affiliations": [
+   "ANTA kids, ANTA (China) Co., Ltd, Xiamen, People's Republic of China.",
+   "Department of Physical Education and Sport, Faculty of Sport Sciences, University of Granada, Granada, Spain.",
+   "Department of Radiology, Ningbo No.2 Hospital, Ningbo, People's Republic of China.",
+   "Doctoral School on Safety and Security Sciences, Óbuda University, Budapest, Hungary.",
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,"
+  ],
+  "themes": [
+   "emg",
+   "ai",
+   "medtech",
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Judák L",
   "papers": [
    "10.64898/2026.02.09.704741",
@@ -6772,27 +7053,6 @@
  },
  {
   "name": "Qiao J",
-  "papers": [
-   "10.1016/j.neuroscience.2026.07.029",
-   "10.1016/j.neuroscience.2026.10.035"
-  ],
-  "affiliations": [
-   "Department of Biophysics and Radiation Biology, Semmelweis University, Budapest, Hungary.",
-   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China.",
-   "School of Communication and Electronic Engineering, Shandong Normal University, Jinan, China. Electronic address: qiaojianping@sdnu.edu.cn.",
-   "School of Information Science and Engineering, Shandong Normal University, Jinan, China. Electronic address: jiandesun@hotmail.com.",
-   "College of Artificial Intelligence, Nanjing University of Aeronautics and Astronautics, Nanjing, China."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "imaging",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Szigeti K",
   "papers": [
    "10.1016/j.neuroscience.2026.07.029",
    "10.1016/j.neuroscience.2026.10.035"
@@ -7206,6 +7466,29 @@
    "imaging"
   ],
   "total_cited_in_set": 5
+ },
+ {
+  "name": "Jász A",
+  "papers": [
+   "10.1016/j.neuron.2026.01.004",
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "BrainVisionCenter, Budapest, Hungary.",
+   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary.",
+   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary; Pázmány Péter University, Faculty of Information Technology and Bionics, Budapest, Hungary. Electronic address: rozsabal@koki.hu.",
+   "Department of Neuroscience, Baylor College of Medicine, Houston, TX, USA; Department of Biochemistry and Molecular Pharmacology, Baylor College of Medicine, Houston, TX, USA; Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 14
  },
  {
   "name": "Szadai Z",
@@ -7905,25 +8188,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Hegedüs P",
-  "papers": [
-   "10.1038/s41467-026-71502-z",
-   "10.1101/2024.12.02.24318298"
-  ],
-  "affiliations": [
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Laszlovszky T",
   "papers": [
    "10.1038/s41467-026-71502-z",
@@ -8066,6 +8330,50 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Balázsfi D",
+  "papers": [
+   "10.1523/jneurosci.0941-25.2026",
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
+   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Sviatkó K",
+  "papers": [
+   "10.1523/jneurosci.0941-25.2026",
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
+   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Pósfai B",
   "papers": [
    "10.1523/jneurosci.0941-25.2026",
@@ -8084,6 +8392,24 @@
   "themes": [
    "neuro",
    "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Domonkos A",
+  "papers": [
+   "10.1523/jneurosci.0941-25.2026",
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
+   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
   ],
   "total_cited_in_set": 0
  },
@@ -9167,6 +9493,50 @@
   "total_cited_in_set": 4
  },
  {
+  "name": "Horváth K",
+  "papers": [
+   "10.3390/nu18071091",
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 12
+ },
+ {
+  "name": "Pillár V",
+  "papers": [
+   "10.64898/2026.02.19.706866",
+   "10.1111/acel.70110"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,",
+   "Department of Anesthesiology, University of Michigan, Ann Arbor, Michigan, USA.",
+   "Department of Bioengineering, Sapientia Hungarian University of Transylvania, Miercurea Ciuc, Romania.",
+   "Department of Physiology and Pharmacology, The University of Toledo College of Medicine and Life Sciences, Toledo, Ohio, USA.",
+   "Doctoral School of Informatics, Faculty of Informatics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
   "name": "Sziller I",
   "papers": [
    "10.1371/journal.pbio.3003600",
@@ -9227,6 +9597,57 @@
    "robotics"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Gulyás É",
+  "papers": [
+   "10.1523/jneurosci.0415-25.2026",
+   "10.1101/2025.02.23.639747"
+  ],
+  "affiliations": [
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Kispál R",
+  "papers": [
+   "10.1523/jneurosci.0415-25.2026",
+   "10.1101/2025.02.23.639747"
+  ],
+  "affiliations": [
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Stephenson-Jones M",
+  "papers": [
+   "10.1523/jneurosci.0415-25.2026",
+   "10.1101/2025.02.23.639747"
+  ],
+  "affiliations": [
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 8
  },
  {
   "name": "Farkas N",
@@ -9558,6 +9979,25 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Jelitai M",
+  "papers": [
+   "10.1038/s41467-026-76574-5",
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Sipos E",
   "papers": [
    "10.1038/s41467-026-76574-5",
@@ -9578,6 +10018,47 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Varga V",
+  "papers": [
+   "10.1038/s41467-026-76574-5",
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nyiri G",
+  "papers": [
+   "10.1038/s41467-026-76574-5",
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland.",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 11
  },
  {
   "name": "Nagy D",
@@ -9908,6 +10389,115 @@
    "general"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Freund TF",
+  "papers": [
+   "10.64898/2026.09.03.749177",
+   "10.1523/jneurosci.0500-25.2025"
+  ],
+  "affiliations": [
+   "HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "MTA-HUN-REN Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Gupta U",
+  "papers": [
+   "10.1016/j.cell.2026.05.046",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fischer KB",
+  "papers": [
+   "10.1016/j.cell.2026.05.046",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sturgill JF",
+  "papers": [
+   "10.1016/j.cell.2026.05.046",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Callaway EM",
+  "papers": [
+   "10.1016/j.cell.2026.05.046",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kepecs A",
+  "papers": [
+   "10.1016/j.cell.2026.05.046",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Ladányi A",
@@ -11157,29 +11747,6 @@
   "total_cited_in_set": 67
  },
  {
-  "name": "Li S",
-  "papers": [
-   "10.1038/s41563-025-02382-9",
-   "10.1038/s41467-025-61388-8"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
-   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
-   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
-  ],
-  "themes": [
-   "imaging",
-   "quantum",
-   "materials"
-  ],
-  "total_cited_in_set": 7
- },
- {
   "name": "Shah Idil A",
   "papers": [
    "10.1038/s41467-024-55298-4",
@@ -12215,28 +12782,6 @@
   "total_cited_in_set": 8
  },
  {
-  "name": "Papp E",
-  "papers": [
-   "39657040",
-   "10.3390/sports12110296"
-  ],
-  "affiliations": [
-   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, Budapest, Hungary. rokusz.andras@semmelweis.hu.",
-   "Patológiai, Igazságügyi és Biztosítási Orvostani Intézet, Semmelweis Egyetem, Budapest, Hungary.",
-   "Sebészeti és Molekuláris Patológiai Osztály, Országos Onkológiai Intézet, Budapest, Hungary.",
-   "Department of Sports Surgery, National Institute for Sports Medicine, 1113 Budapest, Hungary.",
-   "Department of Traumatology, St. John Hospital, 1125 Budapest, Hungary.",
-   "Doctoral School, Semmelweis University, 1085 Budapest, Hungary.",
-   "Faculty of Physiotherapy, Semmelweis University, 1088 Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery",
-   "general"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Bhuvanakantham R",
   "papers": [
    "10.3390/bios16030157"
@@ -12860,24 +13405,6 @@
   "themes": [
    "emg",
    "ai"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Li Y",
-  "papers": [
-   "10.1152/japplphysiol.00274.2026"
-  ],
-  "affiliations": [
-   "ANTA kids, ANTA (China) Co., Ltd, Xiamen, People's Republic of China.",
-   "Department of Physical Education and Sport, Faculty of Sport Sciences, University of Granada, Granada, Spain.",
-   "Department of Radiology, Ningbo No.2 Hospital, Ningbo, People's Republic of China.",
-   "Doctoral School on Safety and Security Sciences, Óbuda University, Budapest, Hungary."
-  ],
-  "themes": [
-   "emg",
-   "ai",
-   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -13922,23 +14449,6 @@
  },
  {
   "name": "Bilbao G",
-  "papers": [
-   "10.1016/j.neuron.2026.01.004"
-  ],
-  "affiliations": [
-   "BrainVisionCenter, Budapest, Hungary.",
-   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary.",
-   "BrainVisionCenter, Budapest, Hungary; Laboratory of 3D Functional Network and Dendritic Imaging, Institute of ExperimentalMedicine, Budapest, Hungary; Pázmány Péter University, Faculty of Information Technology and Bionics, Budapest, Hungary. Electronic address: rozsabal@koki.hu.",
-   "Department of Neuroscience, Baylor College of Medicine, Houston, TX, USA; Department of Biochemistry and Molecular Pharmacology, Baylor College of Medicine, Houston, TX, USA; Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA."
-  ],
-  "themes": [
-   "neuro",
-   "imaging"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Jász A",
   "papers": [
    "10.1016/j.neuron.2026.01.004"
   ],
@@ -17065,55 +17575,7 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Balázsfi D",
-  "papers": [
-   "10.1523/jneurosci.0941-25.2026"
-  ],
-  "affiliations": [
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
-   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
-   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "de Badts CH",
-  "papers": [
-   "10.1523/jneurosci.0941-25.2026"
-  ],
-  "affiliations": [
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
-   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
-   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Sviatkó K",
-  "papers": [
-   "10.1523/jneurosci.0941-25.2026"
-  ],
-  "affiliations": [
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
-   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
-   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Domonkos A",
   "papers": [
    "10.1523/jneurosci.0941-25.2026"
   ],
@@ -20893,23 +21355,6 @@
   "total_cited_in_set": 2
  },
  {
-  "name": "Horváth K",
-  "papers": [
-   "10.3390/nu18071091"
-  ],
-  "affiliations": [
-   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
-   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Bianco R",
   "papers": [
    "10.1371/journal.pbio.3003600"
@@ -22770,23 +23215,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Jelitai M",
-  "papers": [
-   "10.1038/s41467-026-76574-5"
-  ],
-  "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Sos KE",
   "papers": [
    "10.1038/s41467-026-76574-5"
@@ -22906,23 +23334,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Varga V",
-  "papers": [
-   "10.1038/s41467-026-76574-5"
-  ],
-  "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Földy C",
   "papers": [
    "10.1038/s41467-026-76574-5"
@@ -22941,23 +23352,6 @@
  },
  {
   "name": "Szabadics J",
-  "papers": [
-   "10.1038/s41467-026-76574-5"
-  ],
-  "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Nyiri G",
   "papers": [
    "10.1038/s41467-026-76574-5"
   ],
@@ -24581,6 +24975,112 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Ledri L",
+  "papers": [
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Turi G",
+  "papers": [
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Karlocai MR",
+  "papers": [
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nyíri G",
+  "papers": [
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gulyás AI",
+  "papers": [
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Deisseroth K",
+  "papers": [
+   "10.64898/2026.09.03.749177"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Li SJ",
+  "papers": [
+   "10.1016/j.cell.2026.05.046"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Singh H",
+  "papers": [
+   "10.1016/j.cell.2026.05.046"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Hren R",
@@ -35718,6 +36218,24 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Gulyás A",
+  "papers": [
+   "10.1523/jneurosci.0500-25.2025"
+  ],
+  "affiliations": [
+   "HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "MTA-HUN-REN Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Hermándy-Berencz K",
   "papers": [
    "10.3390/vetsci12080758"
@@ -35863,6 +36381,109 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Biró L",
+  "papers": [
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 10
+ },
+ {
+  "name": "Buday Z",
+  "papers": [
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 10
+ },
+ {
+  "name": "Komlósi G",
+  "papers": [
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 10,
+  "notes": "HUN-REN KOKI — ex-Buzsáki lab (NYU)."
+ },
+ {
+  "name": "Kovács KJ",
+  "papers": [
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 10
+ },
+ {
+  "name": "Diana MA",
+  "papers": [
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 10
+ },
+ {
+  "name": "Acsády L",
+  "papers": [
+   "10.1371/journal.pbio.3002962"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 10
+ },
+ {
   "name": "Kawamura T",
   "papers": [
    "10.1111/acel.70110"
@@ -35983,23 +36604,6 @@
  },
  {
   "name": "Balogh L",
-  "papers": [
-   "10.1111/acel.70110"
-  ],
-  "affiliations": [
-   "Department of Anesthesiology, University of Michigan, Ann Arbor, Michigan, USA.",
-   "Department of Bioengineering, Sapientia Hungarian University of Transylvania, Miercurea Ciuc, Romania.",
-   "Department of Physiology and Pharmacology, The University of Toledo College of Medicine and Life Sciences, Toledo, Ohio, USA.",
-   "Doctoral School of Informatics, Faculty of Informatics, Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 8
- },
- {
-  "name": "Pillár V",
   "papers": [
    "10.1111/acel.70110"
   ],
@@ -36599,6 +37203,159 @@
    "materials"
   ],
   "total_cited_in_set": 8
+ },
+ {
+  "name": "Kajtor M",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Billes VA",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Karkusova P",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Stabb H",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Vizi A",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Ujvári E",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Seidenbecher SE",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Kvitsiani D",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Vellai T",
+  "papers": [
+   "10.7554/elife.90905"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Ágoston KC",
@@ -39426,6 +40183,70 @@
    "medtech"
   ],
   "total_cited_in_set": 21
+ },
+ {
+  "name": "Lyakhova V",
+  "papers": [
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 11
+ },
+ {
+  "name": "Velencei A",
+  "papers": [
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 11
+ },
+ {
+  "name": "Mayer MI",
+  "papers": [
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 11
+ },
+ {
+  "name": "Zelenak Z",
+  "papers": [
+   "10.1038/s41467-024-48755-7"
+  ],
+  "affiliations": [
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 11
  },
  {
   "name": "Obeidat M",

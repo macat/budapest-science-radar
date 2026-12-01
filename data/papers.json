@@ -5293,6 +5293,49 @@
   }
  },
  {
+  "id": "10.64898/2026.02.19.706866",
+  "doi": "10.64898/2026.02.19.706866",
+  "title": "Cholinergic–dopaminergic synergy and antagonism shape prediction-error broadcasting",
+  "abstract": "Cholinergic and dopaminergic pathways control reinforcement learning, yet how their basal forebrain and midbrain populations interact remains unresolved. We simultaneously monitored both systems using dual-cell-type optogenetic tagging and neurotransmitter measurements in mice engaged in psychometric learning. Their activity contributed synergistically to reward prediction-error signaling. However, punishment-inhibited dopaminergic neurons showed antagonistic interactions with cholinergic neurons as well. Optogenetic stimulation and channelrhodopsin-assisted circuit mapping revealed a cholinergic-to-dopaminergic disynaptic inhibitory pathway through basal forebrain GABAergic neurons consistent with this antagonism. Chemogenetic suppression of cholinergic activity reduced dopaminergic responses to reward-predicting stimuli, attenuated punishment-induced dopamine suppression, and impaired learning. These findings reveal how a common underlying circuit architecture can flexibly shape prediction-error signaling through synergistic and antagonistic interactions, with implications for adaptive learning and neuropsychiatric disease.",
+  "authors": [
+   "Király B",
+   "Pillár V",
+   "Szabó Í",
+   "Schlingloff D",
+   "Hegedüs P",
+   "Szigeti K",
+   "Li Y",
+   "Hangya B"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, , ,",
+   "MTA–HUN-REN KOKI Lendület Momentum” Laboratory of Systems Neuroscience, , , ,",
+   "Peking-Tsinghua Center for Life Sciences, New Cornerstone Science Laboratory, Academy for Advanced Interdisciplinary Studies, , ,"
+  ],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.02.19.706866",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 6,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1371/journal.pbio.3003600",
   "doi": "10.1371/journal.pbio.3003600",
   "title": "Human newborns form musical predictions based on rhythmic but not melodic structure",
@@ -5447,6 +5490,45 @@
    "innovation": 5,
    "importance": 3,
    "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1523/jneurosci.0415-25.2026",
+  "doi": "10.1523/jneurosci.0415-25.2026",
+  "title": "Most Ventral Pallidal Cholinergic Neurons Are Bursting Basal Forebrain Cholinergic Neurons with Mesocorticolimbic Connectivity",
+  "abstract": "The ventral pallidum (VP) lies at the intersection of basal ganglia and basal forebrain circuitry, possessing attributes of both major subcortical systems. Basal forebrain cholinergic neurons (BFCNs) are rapidly recruited by reinforcement feedback and project to cortical and subcortical forebrain targets; in contrast, striatal cholinergic cells are local interneurons exhibiting classical \"pause-burst\" responses to rewards. However, VP cholinergic neurons (VPCNs) are less characterized, and it is unclear whether basal forebrain and striatal-type cholinergic neurons mix in the VP. Therefore, we performed anterograde and monotranssynaptic retrograde labeling, in vitro acute slice recordings and bulk calcium recordings of VPCNs in mice of either sex. We found that VPCNs broadly interact with the mesocorticolimbic circuit that processes rewards and punishments, targeting the basolateral amygdala, the medial prefrontal cortex, and the lateral habenula while receiving inputs from the nucleus accumbens, hypothalamus, central amygdala, bed nucleus of stria terminalis, and ventral tegmental area. Bulk calcium recordings revealed that VPCNs responded to rewards, punishments, and reward-predicting cues. Acute slice recordings showed that most VPCNs resembled the bursting type of BFCNs, while a few of them were of the regular rhythmic type, which differentiated most VPCNs from striatal chol",
+  "authors": [
+   "Schlingloff D",
+   "Szabó Í",
+   "Gulyás É",
+   "Király B",
+   "Kispál R",
+   "Stephenson-Jones M",
+   "Hangya B"
+  ],
+  "affiliations": [
+   "Department of Neuroscience, University of Copenhagen, Copenhagen DK-2200, Denmark.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna 1090, Austria.",
+   "Institute of Artificial Intelligence, Medical University of Vienna, Vienna 1090, Austria.",
+   "MTA-HUN-REN KOKI Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary balazs.hangya@meduniwien.ac.at."
+  ],
+  "year": 2026,
+  "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+  "cited_by": 7,
+  "url": "https://doi.org/10.1523/jneurosci.0415-25.2026",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 34,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -7517,6 +7599,91 @@
    "importance": 3,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.64898/2026.09.03.749177",
+  "doi": "10.64898/2026.09.03.749177",
+  "title": "Hippocampo-septal inhibitory feedback controls the medial septal circuit as a function of brain state, pyramidal cell activity and movement speed",
+  "abstract": "ABSTRACT  Encoding novel experiences and retrieving stored information rely on the hippocampal theta rhythm in several mammalian species. Coordination of putative pacemakers in the medial septum (MS) by the GABAergic hippocampo-septal (HS) feedback is hypothesized to be essential for theta genesis. In order to reveal how the HS-feedback controls the MS circuit, and through it hippocampal oscillations in general, we set out to uncover the behavior-related activity of HS neurons as well as how different components of the MS network are regulated by the HS-feedback. Utilizing computational modelling and in vivo optogenetic manipulation of the HS pathway, we show that the HS feedback is not required for theta generation, which is primarily governed by intra-MS connections. HS blockade did not alter the phase coupling of MS neurons to hippocampal theta rhythm nor the synchrony between rhythmic MS neurons but augmented ongoing theta and coupled mid-gamma oscillations in the hippocampus. By contrast, correlated activity between non-rhythmic MS neurons was sensitive to HS blockade. Moreover, the HS feedback scaled with hippocampal activity and running speed. In turn, modulation of MS neurons by running and ripples was diminished by the transient suppression of HS terminals. These findings suggest that the HS feedback exerts inhibitory control of the MS depending upon hippocampal output",
+  "authors": [
+   "Domonkos A",
+   "Schlingloff D",
+   "Király B",
+   "Ledri L",
+   "Jelitai M",
+   "Turi G",
+   "Karlocai MR",
+   "Papp E",
+   "Hegedüs P",
+   "Nyíri G",
+   "Gulyás AI",
+   "Freund TF",
+   "Deisseroth K",
+   "Losonczy A",
+   "Hangya B",
+   "Varga V"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.09.03.749177",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
+ },
+ {
+  "id": "10.1016/j.cell.2026.05.046",
+  "doi": "10.1016/j.cell.2026.05.046",
+  "title": "A disinhibitory basal forebrain-to-cortex projection supports sustained attention",
+  "abstract": "The ability to maintain focus wavers over time, impacting performance, yet the neural circuits governing fluctuations in sustained attention remain unclear. The basal forebrain is integral to attention by modulating cortical activity, but recent evidence challenges the role of its signature cholinergic neurons in sustaining attention. Here, we demonstrate that another cortex-projecting basal forebrain cell type, parvalbumin-expressing (BF-PV) inhibitory neurons, mediates sustained attention. In mice performing an attention-demanding task, BF-PV activity predicts trial-by-trial fluctuations in attentional performance metrics-reaction time and accuracy. Bidirectional optogenetic manipulations confirm causality: activation enhances, and inhibition impairs, attention. BF-PV neurons also respond to motivationally salient events-predictive cues, outcomes, and surprises-regardless of valence. A computational model bridges these observations and demonstrates how this signal guides attention allocation. Mechanistically, BF-PV neurons target cortical PV+ interneurons, producing disinhibitory cortical amplification to improve detection sensitivity. These findings reveal a disinhibitory BF-to-cortex projection that regulates cortical gain based on motivational salience, thereby promoting sustained attention.",
+  "authors": [
+   "Li SJ",
+   "Hangya B",
+   "Gupta U",
+   "Singh H",
+   "Fischer KB",
+   "Sturgill JF",
+   "Callaway EM",
+   "Kepecs A"
+  ],
+  "affiliations": [
+   "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA. Electronic address: shujing@wustl.edu.",
+   "Departments of Neuroscience, Washington University School of Medicine, St. Louis, MO, USA; Department of Psychiatry, Washington University School of Medicine, St. Louis, MO, USA. Electronic address: akepecs@wustl.edu."
+  ],
+  "year": 2026,
+  "journal": "Cell",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.cell.2026.05.046",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
   }
  },
  {
@@ -13930,6 +14097,46 @@
   }
  },
  {
+  "id": "10.1523/jneurosci.0500-25.2025",
+  "doi": "10.1523/jneurosci.0500-25.2025",
+  "title": "Collapsing Perisomatic Inhibition Leads to Epileptic Fast-Ripple Oscillations Caused by Pseudosynchronous Firing of CA3 Pyramidal Neurons",
+  "abstract": "Diverse network oscillations, thought to represent different information processing modes of cortical networks, are accompanied by synchronous neuronal activity at various temporal scales. Sharp wave-associated ripple oscillations, supporting memory consolidation in the hippocampus, are among the fastest physiological oscillations characterized by strong interneuronal synchrony. In contrast, when hippocampal activity turns epileptic, pathological fast-ripple oscillations appear. The distinction of the two oscillations is diagnostically relevant; however, how differential mechanisms of the same network generate the two activities is not well understood. Here we addressed this question using an in vitro hippocampal model that allowed targeted recording of cell types and local pharmacological manipulations in mice of either sex. We showed that inhibition did not contribute to current and rhythm generation of fast-ripples, unlike physiological ripple oscillations. Instead, pathological fast-ripples emerged when perisomatic inhibition from parvalbumin-expressing basket cells collapsed and depended on the quasi-simultaneous onset of stereotypical pyramidal cell (PC) bursts leading to pseudosynchrony. This was accompanied by a loss of spatial coherence. In epileptogenic conditions, deep CA3 PCs selectively ramped up their burst activity before fast-ripple onset, while normally nonburs",
+  "authors": [
+   "Schlingloff D",
+   "Freund TF",
+   "Hangya B",
+   "Gulyás A"
+  ],
+  "affiliations": [
+   "HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "MTA-HUN-REN Lendület \"Momentum\" Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary schlingloff.daniel@koki.hun-ren.hu hangya.balazs@koki.hun-ren.hu."
+  ],
+  "year": 2025,
+  "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1523/jneurosci.0500-25.2025",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1111/psyp.70183",
   "doi": "10.1111/psyp.70183",
   "title": "Can Any Procedure Be Hypnosis? Exploring the Effect of Framing on Hypnotic Depth and Electrophysiological Correlates of Hypnosis in a Balanced Placebo Design",
@@ -14168,6 +14375,51 @@
    "innovation": 3,
    "importance": 4,
    "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1371/journal.pbio.3002962",
+  "doi": "10.1371/journal.pbio.3002962",
+  "title": "Persistently increased post-stress activity of paraventricular thalamic neurons is essential for the emergence of stress-induced alterations in behaviour",
+  "abstract": "A single exposure to a stressful event can result in enduring changes in behaviour. Long-term modifications in neuronal networks induced by stress are well explored but the initial steps leading to these alterations remain incompletely understood. In this study, we found that acute stress exposure triggers an immediate increase in the firing activity of calretinin-positive neurons in the paraventricular thalamic nucleus (PVT/CR+) that persists for several days in mice. This increase in activity had a causal role in stress-induced changes in spontaneous behaviour. Attenuating PVT/CR+ neuronal activity for only 1 h after the stress event rescued both the protracted increase in PVT/CR+ firing rate and the stress-induced behavioural alterations. Activation of the key forebrain targets (basolateral amygdala, prelimbic cortex, and nucleus accumbens) that mediate defensive behaviour has also been reduced by this post-stress inhibition. Reduction of PVT/CR+ cell activity 5 days later remained still effective in ameliorating stress-induced changes in spontaneous behaviour. The results demonstrate a critical role of the prolonged, post-stress changes in firing activity of PVT/CR+ neurons in shaping the behavioural changes associated with stress. Our data proposes a therapeutic window for intervention in acute stress-related disorders, offering potential avenues for targeted treatment str",
+  "authors": [
+   "Jász A",
+   "Biró L",
+   "Buday Z",
+   "Király B",
+   "Szalárdy O",
+   "Horváth K",
+   "Komlósi G",
+   "Bódizs R",
+   "Kovács KJ",
+   "Diana MA",
+   "Hangya B",
+   "Acsády L"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "PLoS biology",
+  "cited_by": 10,
+  "url": "https://doi.org/10.1371/journal.pbio.3002962",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 35,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -14799,6 +15051,87 @@
   "ratings": {
    "innovation": 3,
    "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.7554/elife.90905",
+  "doi": "10.7554/elife.90905",
+  "title": "Altered reactivity to threatening stimuli in &lt;i&gt;Drosophila&lt;/i&gt; models of Parkinson's disease, revealed by a trial-based assay",
+  "abstract": "The fruit fly Drosophila melanogaster emerges as an affordable, genetically tractable model of behavior and brain diseases. However, despite the surprising level of evolutionary conservation from flies to humans, significant genetic, circuit-level, and behavioral differences hinder the interpretability of fruit fly models for human disease. Therefore, to allow a more direct fly-versus-human comparison, we surveyed the rarely exploited, rich behavioral repertoire of fruit flies with genetic alterations relevant to Parkinson's disease (PD), including overexpression of human mutant Parkin or α-synuclein proteins and mutations in dopamine receptors. Flies with different genetic backgrounds displayed variable behaviors, including freezing, slowing, and running, in response to predator-mimicking passing shadows used as threatening stimuli in a single-animal trial-based assay. We found that the expression of human mutant Parkin in flies resulted in reduced walking speed and decreased reactivity to passing shadows. Flies with dopamine receptor mutations showed similar alterations, consistent with the motor and cognitive deficits typical in humans with PD. We also found age-dependent trends in behavioral choice during the fly lifespan, while dopamine receptor mutant flies maintained their decreased general reactivity throughout all age groups. Our data demonstrate that single-trial beha",
+  "authors": [
+   "Kajtor M",
+   "Billes VA",
+   "Király B",
+   "Karkusova P",
+   "Kovács T",
+   "Stabb H",
+   "Sviatkó K",
+   "Vizi A",
+   "Ujvári E",
+   "Balázsfi D",
+   "Seidenbecher SE",
+   "Kvitsiani D",
+   "Vellai T",
+   "Hangya B"
+  ],
+  "affiliations": [
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "eLife",
+  "cited_by": 1,
+  "url": "https://doi.org/10.7554/elife.90905",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2025.02.23.639747",
+  "doi": "10.1101/2025.02.23.639747",
+  "title": "Most ventral pallidal cholinergic neurons are cortically projecting bursting basal forebrain cholinergic neurons",
+  "abstract": "Summary  The ventral pallidum (VP) lies at the intersection of basal ganglia and basal forebrain circuitry, possessing attributes of both major subcortical systems. Basal forebrain cholinergic neurons are rapidly recruited by reinforcement feedback and project to cortical and subcortical forebrain targets; in contrast, striatal cholinergic cells are local interneurons exhibiting classical ‘pause-burst’ responses to rewards. However, VP cholinergic neurons (VPCNs) are less characterized, and it is unclear whether basal forebrain and striatal type cholinergic neurons mix in the VP. Therefore, we performed anterograde and mono-transsynaptic retrograde labeling, in vitro acute slice recordings and bulk calcium recordings of VPCNs. We found that VPCNs broadly interact with the affective circuitry that processes rewards and punishments, targeting the basolateral amygdala, the nucleus accumbens, the medial prefrontal cortex and the lateral habenula, while receiving inputs from the nucleus accumbens, hypothalamus, central amygdala, bed nucleus of stria terminalis and the ventral tegmental area. Bulk calcium recordings revealed VPCN responses to rewards, punishments and reward-predicting cues, like those of the horizontal diagonal band of Broca of the basal forebrain. Acute slice recordings showed that most VPCNs resembled the bursting type of basal forebrain cholinergic neurons (BFCNs)",
+  "authors": [
+   "Schlingloff D",
+   "Szabó Í",
+   "Gulyás É",
+   "Király B",
+   "Kispál R",
+   "Stephenson-Jones M",
+   "Hangya B"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1101/2025.02.23.639747",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
    "speciality": 3,
    "compute": 2
   }
@@ -17147,6 +17480,43 @@
   }
  },
  {
+  "id": "10.1101/2024.07.22.604711",
+  "doi": "10.1101/2024.07.22.604711",
+  "title": "A disinhibitory basal forebrain to cortex projection supports sustained attention",
+  "abstract": "ABSTRACT  Sustained attention, as an essential cognitive faculty governing selective sensory processing, exhibits remarkable temporal fluctuations. However, the underlying neural circuits and computational mechanisms driving moment-to-moment attention fluctuations remain elusive. Here we demonstrate that cortex-projecting basal forebrain parvalbumin-expressing inhibitory neurons (BF-PV) mediate sustained attention in mice performing an attention task. BF-PV activity predicts the fluctuations of attentional performance metrics ― reaction time and accuracy ― trial-by-trial, and optogenetic activation of these neurons enhances performance. BF-PV neurons also respond to motivationally salient events, such as predictive cues, rewards, punishments, and surprises, which a computational model explains as representing motivational salience for allocating attention over time. Furthermore, we found that BF-PV neurons produce cortical disinhibition by inhibiting cortical PV+ inhibitory neurons, potentially underpinning the observed attentional gain modulation in the cortex. These findings reveal a disinhibitory BF-to-cortex projection that regulates cortical gain based on motivational salience, thereby promoting sustained attention. HIGHLIGHTS  BF-PV activity predicts attentional performance metrics: reaction time and accuracy BF-PV responses reflect the computation of motivational salienc",
+  "authors": [
+   "Li S",
+   "Hangya B",
+   "Gupta U",
+   "Fischer KB",
+   "Sturgill JF",
+   "Callaway EM",
+   "Kepecs A"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2024.07.22.604711",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
+ },
+ {
   "id": "10.3390/cancers16173111",
   "doi": "10.3390/cancers16173111",
   "title": "The Role of Predictive and Prognostic MRI-Based Biomarkers in the Era of Total Neoadjuvant Treatment in Rectal Cancer",
@@ -17261,6 +17631,48 @@
   "ratings": {
    "innovation": 3,
    "importance": 7,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41467-024-48755-7",
+  "doi": "10.1038/s41467-024-48755-7",
+  "title": "Parvalbumin-expressing basal forebrain neurons mediate learning from negative experience",
+  "abstract": "Parvalbumin (PV)-expressing GABAergic neurons of the basal forebrain (BFPVNs) were proposed to serve as a rapid and transient arousal system, yet their exact role in awake behaviors remains unclear. We performed bulk calcium measurements and electrophysiology with optogenetic tagging from the horizontal limb of the diagonal band of Broca (HDB) while male mice were performing an associative learning task. BFPVNs responded with a distinctive, phasic activation to punishment, but showed slower and delayed responses to reward and outcome-predicting stimuli. Optogenetic inhibition during punishment impaired the formation of cue-outcome associations, suggesting a causal role of BFPVNs in associative learning. BFPVNs received strong inputs from the hypothalamus, the septal complex and the median raphe region, while they synapsed on diverse cell types in key limbic structures, where they broadcasted information about aversive stimuli. We propose that the arousing effect of BFPVNs is recruited by aversive stimuli to serve crucial associative learning functions.",
+  "authors": [
+   "Hegedüs P",
+   "Király B",
+   "Schlingloff D",
+   "Lyakhova V",
+   "Velencei A",
+   "Szabó Í",
+   "Mayer MI",
+   "Zelenak Z",
+   "Nyiri G",
+   "Hangya B"
+  ],
+  "affiliations": [
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, H-1085, Budapest, Hungary.",
+   "Laboratory of Cerebral Cortex Research, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, H-1083, Budapest, Hungary. hangya.balazs@koki.hun-ren.hu."
+  ],
+  "year": 2024,
+  "journal": "Nature communications",
+  "cited_by": 11,
+  "url": "https://doi.org/10.1038/s41467-024-48755-7",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 35,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
    "speciality": 4,
    "compute": 2
   }
