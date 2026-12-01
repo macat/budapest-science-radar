@@ -1808,6 +1808,43 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1093/brain/awag212",
+  "doi": "10.1093/brain/awag212",
+  "title": "Aggression in epilepsy and sleep: from historical accounts to brain networks and human behaviour",
+  "abstract": "For a long time, epilepsy has been associated with violent behaviour, acquiring a highly stigmatizing reputation, shaped mainly by 19th century medical theories that postulated a direct connection between epilepsy and the criminal personality. Such stigma exerts a negative effect on the quality of life of people with epilepsy and remains a significant concern in forensic settings. This narrative review aims to provide a thorough exploration of the relationship between epilepsy and aggression, highlighting the misconceptions that contribute to this stigma. The evidence presented in this review draws on the authors' experience and a PubMed search conducted in December 2024. The manuscript is organized into five sections, addressing: (i) the historical and cultural background of epilepsy and violence; (ii) the clinical features of aggression as a peri-ictal manifestation; (iii) the neural networks underlying aggression in epilepsy; (iv) aggression in sleep-related disorders, an area closely related to epilepsy, where clinical interest and reports of sleep-related violent episodes have increased progressively in recent years; and (v) forensic considerations. In total, 326 records were identified through the PubMed search. Only papers relevant to the topics were included. Relevant publications were also added manually from the authors' own files. One hundred and thirty-two studies w",
+  "authors": [
+   "Villani F",
+   "Mattioli P",
+   "Bartolomei F",
+   "Gyimesi J",
+   "Mula M",
+   "Nobili L"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Brain : a journal of neurology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/brain/awag212",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -2411,6 +2448,47 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1159/sfn/aeuag006",
+  "doi": "10.1159/sfn/aeuag006",
+  "title": "The Pallidothalamic Tract in Functional Neurosurgery: A Systematic Review",
+  "abstract": "IntroductionThe pallidothalamic tract (PTT), formed by convergence of the ansa lenticularis and fasciculus lenticularis at Forel's field H1, is a major basal ganglia efferent pathway and an emerging functional neurosurgical target. No systematic review has previously synthesised outcomes across PTT-targeted interventions.MethodsThis PRISMA 2020-compliant systematic review was registered on PROSPERO (CRD420251248260). PubMed, OVID, and Web of Science were searched for studies reporting functional neurosurgical outcomes targeting the PTT or Forel's fields. Prospective and retrospective studies, case series, and case reports were eligible. Methodological quality was assessed using design-appropriate risk-of-bias tools.ResultsForty studies encompassing 483 patients (1966-2025) were included across five modalities: MR-guided focused ultrasound (n = 143), radiofrequency ablation (n = 167), deep brain stimulation (n = 40), cryogenic lesioning (n = 82), and oil-wax injection (n = 52). Mean follow-up was 21 months. In Parkinson disease (PD; 11 studies; n = 135), mean Unified Parkinson's Disease Rating Scale-III improvement was 39%, with reductions in dyskinesia (Unified Dyskinesia Ratings Scale 90%) and tremor (75%). In dystonia (12 studies; n = 87), Burke Fahn Marsden Dystonia Rating Scale and TWSTRS improved by 57% and 47%, respectively. Dual-target strategies, particularly PTT-VIM co",
+  "authors": [
+   "Al-Smadi MW",
+   "Al-Khafaji YQ",
+   "Aslan S",
+   "Giampiccolo D",
+   "San Xu S",
+   "Akram H",
+   "Limousin P",
+   "Foltynie T",
+   "Zrinzo L",
+   "Krueger MT"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Stereotactic and functional neurosurgery",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1159/sfn/aeuag006",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/2060.2026.00745",
   "doi": "10.1556/2060.2026.00745",
   "title": "Effects of resistance on spatiotemporal variables and electromyographic activity of the hamstrings during maximal sprint acceleration",
@@ -2584,6 +2662,38 @@
    "real-time"
   ],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.neuron.2026.09.028",
+  "doi": "10.1016/j.neuron.2026.09.028",
+  "title": "Hypothalamus-driven brain health through metabolic flexibility",
+  "abstract": "Organismal physiology depends on continuous, non-hierarchical communication among cells, tissues, and organs. We argue that this communication rests on metabolic flexibility-the capacity of cells and tissues to adapt substrate use to changing energetic demands-and that the hypothalamus serves as the central hub coordinating this flexibility across the body. Using hypothalamic agouti-related protein (AgRP) and pro-opiomelanocortin (POMC) neurons as a model, we show these melanocortin neurons do more than regulate hunger and satiety: by integrating metabolic, hormonal, and immune signals, they shape reward, learning, executive function, and social behavior, while imposing coordinated metabolic states on peripheral tissues. When this flexibility is lost, as with aging or overnutrition, body-brain communication becomes rigid, driving cognitive decline, chronic inflammation, and neurodegenerative disease. We propose that signals from the body are not peripheral modifiers of brain function but fundamental determinants of it, with direct implications for hypothalamus-centered strategies to preserve brain health across the lifespan.",
+  "authors": [
+   "Horvath TL",
+   "Romanov R",
+   "Matarese G",
+   "Cota D"
+  ],
+  "affiliations": [
+   "Department of Comparative Medicine, Yale University School of Medicine, New Haven, CT 06520, USA; Yale Center for Molecular and Systems Metabolism, Yale University School of Medicine, New Haven, CT 06520, USA; Department of Anatomy and Histology, University of Veterinary Medicine, Budapest 1078, Hungary. Electronic address: tamas.horvath@yale.edu.",
+   "Department of Molecular Neurosciences, Center for Brain Research, Medical University of Vienna, Vienna, Austria.",
+   "Treg Cell Lab, Dipartimento di Medicina Molecolare e Biotecnologie Mediche (DMMBM), Università degli Studi di Napoli \"Federico II,\" Naples, Italy.",
+   "University of Bordeaux, INSERM, Neurocentre Magendie, U1215, F-33000 Bordeaux, France. Electronic address: daniela.cota@inserm.fr."
+  ],
+  "year": 2026,
+  "journal": "Neuron",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neuron.2026.09.028",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 40,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
  },
  {
@@ -4038,6 +4148,160 @@
   "startup_score": 37,
   "startup_signals": [
    "sensor"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s10143-026-04561-x",
+  "doi": "10.1007/s10143-026-04561-x",
+  "title": "Subsequent epilepsy surgery after SEEG-guided radiofrequency thermocoagulation: Outcomes and prognostic value of treatment response-a systematic review and meta-analysis",
+  "abstract": "Stereoelectroencephalography-guided radiofrequency thermocoagulation (SEEG-RFTC) is used not only as a minimally invasive treatment for drug-resistant focal epilepsy, but also as an in vivo test of an SEEG-defined epileptogenic network. Whether response to RFTC is associated with the outcome of subsequent surgery remains uncertain. We evaluated seizure outcomes after later resective, disconnective, or ablative surgery and the association between RFTC response and later surgical outcome. PubMed/MEDLINE, Embase, Scopus, and Web of Science were searched from inception to June 1, 2026. Eligible studies included patients treated with SEEG-RFTC and reporting therapeutic, safety, downstream-treatment, or postsurgical outcomes. Single-arm outcomes were pooled using random-effects logit models. Sparse permanent-complication data were analyzed with a random-intercept logistic model, and responder-versus-nonresponder comparisons with random-effects odds ratios; Hartung-Knapp inference was examined as a small-sample sensitivity analysis. Risk of bias was assessed using Joanna Briggs Institute tools, with additional Quality In Prognosis Studies assessment of the three studies contributing to the prognostic meta-analysis. Twenty-nine original clinical studies met the eligibility criteria. Six studies comprising 194 patients reported extractable outcomes after qualifying subsequent resective,",
+  "authors": [
+   "Mojtahedzadeh A",
+   "Moghimnejadhosseini S",
+   "Fahim F",
+   "Beliuk D",
+   "Sharifi G",
+   "Zali A"
+  ],
+  "affiliations": [
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Neurosurgical review",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10143-026-04561-x",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.isci.2026.117228",
+  "doi": "10.1016/j.isci.2026.117228",
+  "title": "Single-nucleus transcriptomics reveals cell type-specific remodeling and epilepsy-associated microglia",
+  "abstract": "Temporal lobe epilepsy (TLE) is the most common acquired epilepsy, causing refractory seizures and cognitive deficits. We performed single-nucleus RNA sequencing on hippocampal tissue from mice 3 and 6 weeks following pilocarpine-induced status epilepticus, a robust model of TLE. Epilepsy samples showed reductions in Cck and Lamp5-Lhx6 interneuron subclusters, alongside increases in Cajal-Retzius cells, dentate granule (DG) cell precursors, and a mature DG cell subcluster. Among glia, an astrocyte subcluster and a markedly expanded microglia sublcuster were increased. We term this microglia population epilepsy-associated microglia (EAM). The transcriptomic profile of EAM overlaps with microglia described in models of Alzheimer's disease and traumatic brain injury, including enrichment of Myo1e and Igf1. EAM display amoeboid morphology, can be found in clumps around pyramidal and granule cell body layers, and exhibit enlarged vesicles and mitochondria. Cell-cell interaction analysis predicts DG cells as their primary interaction partners. This dataset defines transcriptomic programs underlying key cellular alterations in TLE, enabling mechanistic dissection of epileptogenesis.",
+  "authors": [
+   "Ho V",
+   "Tjondropurnomo R",
+   "Nguyen J",
+   "Balkó E",
+   "Depew S",
+   "Chen X",
+   "Singh R",
+   "van Veen JE",
+   "Rácz B",
+   "Golshani P"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "year": 2026,
+  "journal": "iScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.isci.2026.117228",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/ijms27146326",
+  "doi": "10.3390/ijms27146326",
+  "title": "Increased Cannabinoid Receptor 1-Immunopositive Perisomatic Input of Principal Cells in Human Epileptic Patients in Focal Cortical Dysplasia Type IIB",
+  "abstract": "Drug-resistant epilepsy is often associated with a neurodevelopmental disorder, focal cortical dysplasia (FCD). As demonstrated by numerous studies, defects in perisomatic inhibition may play a role in the formation of seizures. In our previous study, we observed an increase in parvalbumin-immunopositive perisomatic input. It has been observed that other perisomatic inhibitory cells expressing cannabinoid receptor type-1 (CB1R) and containing cholecystokinin (CCK) sprout in epileptic hippocampi. Therefore, we have investigated whether CB1R-immunopositive innervation has also changed in FCD. FCDIIB surgical samples were compared to controls with short post-mortem delay. The perisomatic input contacting principal cells was examined by NeuN-CB1R double immunostaining. Quantification in 3D was performed using a confocal fluorescence microscope. The results show that the CB1R-immunopositive synaptic input of principal cells is significantly larger in FCD cases. This condition may be an adaptive response to abnormal activity, or it may be a pre-existing pathology that is exacerbated by seizures. The reorganisation of the perisomatic inhibitory system has the potential to further increase the seizure probability in both cases. It should be noted that alterations in both PV- and CCK-CB1R-expressing basket cells may be implicated in seizure generation.",
+  "authors": [
+   "Szekeres-Paraczky C",
+   "Szocsics P",
+   "Erőss L",
+   "Mihály OS",
+   "Maglóczky Z"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "International journal of molecular sciences",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/ijms27146326",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/nu18071091",
+  "doi": "10.3390/nu18071091",
+  "title": "Ketogenic Diet and Brain Health: Cerebrovascular Mechanisms, Neuroprotection, and Translational Implications",
+  "abstract": "BackgroundKetogenic dietary therapies (KDTs), characterized by substantial carbohydrate restriction and increased dietary fat intake, were originally developed for the treatment of drug-resistant epilepsy but have recently attracted broader scientific interest. In the context of population aging and the increasing prevalence of cognitive impairment and dementia, their potential relevance for brain health has received growing attention. Experimental and emerging clinical evidence suggests that ketogenic metabolism may influence biological processes involved in brain aging, including cerebrovascular regulation, neuroinflammatory signaling, and cerebral energy metabolism.ObjectiveThis narrative review aims to synthesize current evidence on the relationship between ketogenic dietary therapies and brain health, with particular emphasis on cerebrovascular mechanisms, neuroinflammatory pathways, and neuroprotective processes relevant to aging. The review also briefly introduces the Semmelweis Study as an example of a translational research framework for evaluating nutrition-related interventions in real-world preventive settings.MethodsA narrative literature review was conducted using structured searches of major scientific databases to identify experimental and human studies investigating ketogenic dietary interventions, cerebrovascular mechanisms, and neuroprotective outcomes. Publi",
+  "authors": [
+   "Mózes N",
+   "Fehér Á",
+   "Csípő T",
+   "Fazekas-Pongor V",
+   "Lipécz Á",
+   "Major D",
+   "Lehoczki A",
+   "Dósa N",
+   "Pártos K",
+   "Csík B",
+   "Yi HW",
+   "Kaposvári C",
+   "Horváth K",
+   "Fekete M"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nutrients",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3390/nu18071091",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
@@ -5801,6 +6065,133 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3389/fspor.2026.1840595",
+  "doi": "10.3389/fspor.2026.1840595",
+  "title": "Karate interventions in children and adolescents: a scoping review of psychosocial and cognitive outcomes",
+  "abstract": "Karate is one of the most widely practiced forms of martial arts among children and adolescents worldwide. Although its potential psychological benefits are recognized, empirical evidence remains limited and heterogeneous. The present scoping review aimed to map the existing literature on karate interventions targeting psychosocial and cognitive outcomes in school-aged children and adolescents. Four electronic databases (ERIC, PubMed, Scopus, and APA PsycINFO) were searched between March and April 2025, and the search was updated in July 2026. Thirteen studies met the inclusion criteria. Included studies consisted of randomized controlled trials, two pre-post studies, and one single-subject study. Risk of bias was assessed using the Cochrane Risk of Bias tools (RoB 2.0, ROBINS-I) to provide contextual information on study quality. Findings were synthesized descriptively and organized according to population type and psychosocial and cognitive outcome domains. The included studies reported a range of outcomes, including resilience, stress, behavioral problems and executive functioning. However, the available evidence is heterogeneous and characterized by methodological limitations. In addition, a substantial proportion of studies focused on clinical or special populations, which should be considered when interpreting the findings. Although several studies reported improvements a",
+  "authors": [
+   "Torzsa T",
+   "Cseh R",
+   "Futo J",
+   "Balazs J"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Institute of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Lumos Child-, Adolescent and Adult Psychiatry Outpatient Clinic, Budapest, Hungary.",
+   "Oslo New University College, Oslo, Norway."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in sports and active living",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fspor.2026.1840595",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/biom16091329",
+  "doi": "10.3390/biom16091329",
+  "title": "Controlling Epileptic Activity by Modulating Putrescine Metabolism",
+  "abstract": "Glial mechanisms regulate neuronal excitability through multiple mechanisms, including the control of extracellular inhibitory signaling. One such mechanism is the Glu/GABA exchange process, in which glutamate uptake is coupled to GABA release, with GABA being synthesized from the polyamine putrescine, placing putrescine at a central position in metabolic pathways that may influence epileptiform activity. Here, we examined how pharmacological manipulation of key enzymes of putrescine metabolism affects seizure-like activity in the low-[Mg2+] in vitro model of frontotemporal epilepsy, complemented by in vivo recordings in the non-convulsive absence epilepsy model Wistar Albino Glaxo/Rijswijk (WAG/Rij) rats. Increasing putrescine availability by inhibiting spermidine synthase with trans-4-methylcyclohexylamine significantly reduced both the duration and appearance of seizure-like events. Strikingly, simultaneous inhibition of monoamine oxidase B (MAO-B) and diamine oxidase (DAO) with deprenyl and aminoguanidine almost completely abolished seizure-like events in vitro and markedly suppressed spike-wave discharges in WAG/Rij rats. This effect was largely reversed by blockade of GAT-2/3 transporters with SNAP-5114, suggesting the presence and significant anti-epileptic potential of a MAO-B- and DAO-independent putrescine-GABA synthesis pathway. Together, these findings indicate that",
+  "authors": [
+   "Qahtan S",
+   "Kovács Z",
+   "Rauch E",
+   "Szabó P",
+   "Héja L"
+  ],
+  "affiliations": [
+   "Centre for Structural Science, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "College of Science, University of Al-Qadisiyah, Al-Diwaniyah 58001, Iraq.",
+   "Department of Biology, ELTE Eötvös Loránd University, BDTTC, Károlyi Gáspár tér 4, 9700 Szombathely, Hungary.",
+   "Hevesy György PhD School of Chemistry, ELTE Eötvös Loránd University, 1117 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Biomolecules",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/biom16091329",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.pharmr.2026.100157",
+  "doi": "10.1016/j.pharmr.2026.100157",
+  "title": "Application of human liver cell models in drug development and toxicity studies: The role of membrane transporters",
+  "abstract": "The critical involvement of hepatic transporters in both physiological and pathological processes, including metabolic diseases, drug metabolism, and toxicity, represents a key issue in pharmacology. The expression and localization of transporters involved in hepatic functions are especially important in new drug development and toxicology studies. Because of major species differences in transporter expression, localization, and substrate recognition, the value of animal experiments is limited in this regard, and human liver cell preparations are already available to allow relevant in vitro studies. Currently, the gold standard for in vitro studies is the primary human liver cell preparation. However, the interindividual heterogeneity, low reproducibility, and high price of such preparations are prohibiting their widespread use. Hepatocytes derived from liver tumors are widely used in toxicology studies, but each of these cell lines has specific advantages and shortcomings. Stem cell-based liver cell preparations, especially spheroids and organoids derived from human induced pluripotent stem cells, may serve as a new toolbox for studying a variety of membrane transporters and complex metabolic interactions in human hepatocytes. These advanced preparations, although currently somewhat premature, should provide an excellent basis for comprehensive in vitro functional assays. The ",
+  "authors": [
+   "Szabó E",
+   "Telbisz Á",
+   "Erdei Z",
+   "Farkas KG",
+   "Homolya L",
+   "Sarkadi B",
+   "Apáti Á"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "year": 2026,
+  "journal": "Pharmacological reviews",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.pharmr.2026.100157",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.31083/fbl52555",
+  "doi": "10.31083/fbl52555",
+  "title": "Alzheimer's Disease, Piezo2 Channelopathy, Piezo1 Channelopathy, and the Body-Wide Piezo2 System",
+  "abstract": "Alzheimer's disease initiates pathophysiology in the 10 to 20 years prior to detectable clinical symptoms. A recent genetic analysis implicated the critical role of Piezo2 in Alzheimer's disease pathophysiology. A recent genetic study, involving PIEZO1 manipulation, showed that phosphatidylinositol 4,5-bisphosphate (PIP2) rectified brain capillary endothelial Piezo1 channelopathy in a mouse model of Alzheimer's disease. However, the present opinion paper posits that the initiating microdamage is in the prefrontal cortex, further upstream of pathophysiology, namely an irreversible Piezo2 channelopathy of glutamatergic terminals that is proposed to finely regulate oxytocin release resulting from stressful ultradian events, leading to impaired ultradian rhythm. The involvement of Piezo2 in the defensive arousal response reveals an underlying body-wide Piezo2 system of which the proposed prefrontal Piezo2 channelopathy is possibly a critical locus. PIP2 is emerging as a potential treatment method for Piezo channelopathy in Alzheimer's disease. However, the challenge of its more precise administration to target affected regions of the brain still remains.",
+  "authors": [
+   "Sonkodi B"
+  ],
+  "affiliations": [
+   "Department of Health Sciences and Sport Medicine, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
+   "Faculty of Health Sciences, Institute of Physiotherapy and Sport Science, University of Pécs, 7624 Pécs, Hungary.",
+   "Physical Activity Research Group, Szentágothai Research Centre, University of Pécs, 7624 Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in bioscience (Landmark edition)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.31083/fbl52555",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/medsci14070706",
   "doi": "10.3390/medsci14070706",
   "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
@@ -6325,6 +6716,123 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-026-44201-4",
+  "doi": "10.1038/s41598-026-44201-4",
+  "title": "The epidemiology of neurocognitive disorders in Hungary",
+  "abstract": "There is a lack of data on the epidemiological characteristics of NCD (neurocognitive. disorder) in Hungary. We aimed to assess the prevalence and incidence of NCD in Hungary, by sex and age groups, and to determine the proportion of diagnostic procedures performed on patients, the prevalence of comorbidities within this population, and the medication used to treat these patients. Descriptive statistical analysis based on data from the National Health Insurance Fund and the Central Statistical Office. Data are for the years 2016 to 2021. The prevalence of NCD in people over 65 in 2016 was 6.64%, decreasing to 5.58% in 2021. The annual incidence in 2016 was 65,505, which decreased to 42,668 in 2021. 40% of incident. patients received a CT scan of the skull. Around 80% of patients were diagnosed with hypertension. 75% had cerebrovascular disease in 2016, which decreased to 59.3% in 2021. A third of patients were diagnosed with type 2 diabetes. In 2016, 8.99% of patients filled their prescriptions for NCD, this figure did not change significantly by 2021. The prevalence of NCD in Hungary decreased significantly after 2019, presumably due to the decreased use of healthcare facilities during the COVID-19 pandemic.",
+  "authors": [
+   "Váraljai C",
+   "Horváth AA",
+   "Kamondi A"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó utca 58, Budapest, 1094, Hungary.",
+   "Department of Neurology, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary. christophervaraljai@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-026-44201-4",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fmedt.2026.1940940",
+  "doi": "10.3389/fmedt.2026.1940940",
+  "title": "A mechanism-oriented immersive virtual reality intervention for psychological distress and helplessness-related processes in hospitalized older adults: study protocol for a multicenter randomized controlled trial",
+  "abstract": "BackgroundProlonged hospitalization in older adults may contribute to reduced autonomy, passivity, diminished perceived control, and psychological distress. Although hospitalization does not necessarily lead to learned helplessness, it may create conditions that increase vulnerability to helplessness-related processes in some patients, particularly when opportunities for self-directed action and visible action-outcome contingencies are limited. Immersive virtual reality (VR) may offer opportunities for safe, accessible, and meaningful interaction in otherwise constrained hospital environments; however, the added value of interactive, agency-supporting VR components remains insufficiently studied in hospitalized older adults.ObjectiveThis study aims to evaluate the effectiveness of Zenctuary VR+, a mechanism-oriented, nature-based immersive VR intervention, in reducing psychological distress among hospitalized older adults compared with a passive VR control condition. Secondary aims are to explore changes in helplessness-related constructs, including self-efficacy, self-esteem, hopelessness, depressive symptoms, and learned helplessness.Methods and analysisThis is a multicenter, parallel-group, assessor-blinded randomized controlled trial conducted in inpatient hospital settings in Hungary. A total of 100 hospitalized adults aged 60 years or older will be randomly assigned in a ",
+  "authors": [
+   "Szabó PT",
+   "Vásárhelyi BR",
+   "Lajkó P",
+   "Stankovic M",
+   "Fekete M",
+   "Pintérné Sosity B",
+   "Chovanec S",
+   "Bakk ÁK"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in medical technology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fmedt.2026.1940940",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "clinical trial",
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s40348-026-00236-1",
+  "doi": "10.1186/s40348-026-00236-1",
+  "title": "Phenocopies of 22q11.2DS: revealing genetic diversity in clinically suspected 22q11.2 deletion syndrome",
+  "abstract": "BackgroundAlthough 22q11.2 deletion syndrome (22q11.2DS) is one of the most common microdeletion syndromes, a substantial proportion of patients with clinically suspected 22q11.2DS (clin22q11.2) remain without a definitive diagnosis. While CNVs other than the typical 22q11.2 deletion have been identified in patients with clin22q11.2 (defined here as phenocopies of 22q11.2DS, or phen22q11.2), SNVs associated with phen22q11.2 are less well defined.ResultsWe aimed to investigate genetic variants associated with phen22q11.2 to achieve definitive diagnoses and improve clinical management in the clin22q11.2 cohort, while also comparing the phenotypic features of 22q11.2DS and phen22q11.2 to guide optimal diagnostic approaches. We assessed 336 consecutive pediatric patients from three centers presenting with clin22q11.2 according to Tobias criteria. Diagnostic testing included fluorescence in situ hybridization or multiplex ligation-dependent probe amplification in all patients. In subsets of patients, additional investigations were performed as clinically indicated, including but not limited to karyotyping, chromosomal microarray analysis, and/or exome sequencing (ES) with CNV detection. To identify phenotypic differences, Fisher's exact test and Chi-squared test were performed. Genetic abnormalities were identified in 127 patients, including 88 patients diagnosed with 22q11.2DS. Phe",
+  "authors": [
+   "Szumutku F",
+   "Lengyel A",
+   "Pinti É",
+   "Kun I",
+   "Németh K",
+   "Abonyi T",
+   "Gál F",
+   "Ryu SW",
+   "Song Y",
+   "Ujfalusi A",
+   "Kádár K",
+   "Jávorszky E",
+   "Tory K",
+   "Kis É",
+   "Goda V",
+   "Kriván G",
+   "Kovács ÁF",
+   "Haltrich I"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Molecular and cellular pediatrics",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1186/s40348-026-00236-1",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -8044,6 +8552,106 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.eplepsyres.2026.107892",
+  "doi": "10.1016/j.eplepsyres.2026.107892",
+  "title": "Healthcare providers' prescribing practices and emergency management planning for pre-hospital seizure emergencies: A comparison of Hungary to Norway and the United Kingdom",
+  "abstract": "BackgroundSeizure emergencies, include prolonged seizures and status epilepticus (SE). Benzodiazepines are recommended as first-line rescue therapy. We investigate prescribing practices, emergency planning, and clinician experiences regarding rescue medication in Hungary and compare findings with those from the United Kingdom and Norway.MethodsA cross-sectional online survey (CHERRIES-compliant) was conducted between March and October 2025 among neurologists and pediatric neurologists in Hungary. The questionnaire explored demographics, prescribing behaviours, emergency management planning, and training practices. Descriptive statistics were used for Hungarian data, and comparative analyses with the combined UK and Norwegian cohorts were performed using chi-squared, Fisher's exact, and Mann-Whitney U tests with Bonferroni correction.ResultsFifty-six clinicians participated in Hungary, predominantly neurologists (67.9%), with 60.7% having over 10 years' experience. Midazolam was prescribed by 69% of respondents, significantly lower than in the UK and Norway (100%, p ConclusionWhile midazolam was widely prescribed, significant international differences were observed in prescribing patterns, administration routes, and training practices. Further research is needed to determine whether guidelines standardisation, training frameworks, and improved access to rescue therapies could re",
+  "authors": [
+   "Ravichandra N",
+   "Dale M",
+   "Woodhouse AA",
+   "Jordán Z",
+   "Kelemen A",
+   "McBride A",
+   "Henning OJ",
+   "Shankar R"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "year": 2026,
+  "journal": "Epilepsy research",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.eplepsyres.2026.107892",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1155/vmi/1075604",
+  "doi": "10.1155/vmi/1075604",
+  "title": "Association Between the nt230(del4) Mutation and c.-6-180T&gt;G Polymorphism in the Canine ABCB1 Gene",
+  "abstract": "A 4-base pair deletion in the ABCB1 (MDR1) gene, resulting in a frameshift and truncated, nonfunctional P-glycoprotein, is frequently observed in certain dog breeds and is known to cause drug sensitivity. Another variant, a single nucleotide substitution (c.-6-180T > G) located near the gene's promoter region, has also been identified; however, its clinical significance remains unclear. This study aimed to determine the genotype distribution of the nt230(del4) deletion and the c.-6-180T > G substitution across various dog breeds and to evaluate whether an association exists between these variants. A total of 263 client-owned dogs from 17 breeds were genotyped for both mutations. Genomic DNA was extracted using a spin column-based method. The deletion was detected using a modified allele-specific real-time PCR assay, and the SNP was assessed via PCR followed by RFLP analysis. The nt230(del4) mutation was identified exclusively in collie-lineage breeds, including collie, Shetland sheepdog, Australian shepherd, bobtail, and white Swiss shepherd. The c.-6-180T > G SNP was widespread across all breeds, with a G allele frequency of 35%. Genotype distribution included 111 T/T homozygotes, 119 T/G heterozygotes, and 33 G/G homozygotes. Notably, all individuals carrying the deletion also possessed at least one G allele, suggesting a co-occurrence between the two variants. The observed a",
+  "authors": [
+   "Palócz O",
+   "Wágner R",
+   "Csikó G"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Toxicology, University of Veterinary Medicine, Budapest, Hungary, univet.hu."
+  ],
+  "year": 2026,
+  "journal": "Veterinary medicine international",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1155/vmi/1075604",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "real-time"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.2340/actadv.v106.adv-2025-0004",
+  "doi": "10.2340/actadv.v106.adv-2025-0004",
+  "title": "Cross-sectional Study of Dermatitis Herpetiformis with Focus on Neurological Comorbidities",
+  "abstract": "Dermatitis herpetiformis (DH) is a chronic autoimmune blistering skin disease strongly associated with coeliac disease. This cross-sectional study investigated the clinical, serological, and neurological characteristics of 114 DH patients (70 males, 44 females; mean age: 50.2 years; 13 newly, 101 previously diagnosed) at Semmelweis University, Budapest, between 2020 and 2023. Diagnosis was confirmed by direct immunofluorescence microscopy. Serum autoantibodies against transglutaminase 2 (TG2), 3 (TG3), and 6 (TG6) were quantified using immunoassays. While at the time of evaluation, 65.8% of patients adhered to a strict gluten-free diet (GFD), 34.2% followed an incomplete or no GFD. Autoantibodies against TG2 and TG3 were each detected in 24.6% of patients, while TG6 autoantibodies were detected in 53.5%. Neurological comorbidities were reported in 43.9%, with headache and radiculopathy being the most prevalent. Hashimoto's thyroiditis was present in 19.3%, and anaemia in 32.5% of patients. These findings, derived from a globally relevant patient cohort, underscore the systemic nature of DH and its strong association with transglutaminase autoimmunity, neurological and autoimmune comorbidities, emphasizing the need for early diagnosis, strict adherence to a GFD, and a multidisciplinary approach to optimize patient outcomes.",
+  "authors": [
+   "Malkovics T",
+   "Csák Z",
+   "Sodbuyan E",
+   "Lambertus I",
+   "Kárpáti S",
+   "Sárdy M"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Acta dermato-venereologica",
+  "cited_by": 0,
+  "url": "https://doi.org/10.2340/actadv.v106.adv-2025-0004",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -9328,6 +9936,76 @@
   "journal": "Journal of applied microbiology",
   "cited_by": 0,
   "url": "https://doi.org/10.1093/jambio/lxag231",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fpubh.2026.1979568",
+  "doi": "10.3389/fpubh.2026.1979568",
+  "title": "First-trimester maternal exposures and offspring congenital heart defects: a Hungarian population-based case-control study, 1980-2009",
+  "abstract": "BackgroundCongenital heart defects (CHDs) are a major cause of infant morbidity and mortality. Identifying modifiable maternal exposures during early pregnancy is important for CHD prevention and maternal and child health.ObjectivesTo examine associations between first-trimester maternal active smoking and alcohol consumption and offspring CHDs, and to explore associations of selected maternal diseases and related treatments with CHD outcomes.MethodsThis population-based case-control study used data from the Hungarian Case-Control Surveillance of Congenital Abnormalities (1980-2009), including 7,362 CHD cases and 56,894 controls. Overall CHDs were the primary outcome, with ventricular septal defect (VSD) and atrial septal defect (ASD) examined as secondary outcomes. Complete-case multivariable logistic regression estimated odds ratios (ORs) for smoking and alcohol consumption, with mutual adjustment and additional adjustment for maternal age, socioeconomic status, and offspring sex. Multiple imputation was performed as a sensitivity analysis. Maternal disease and treatment analyses were crude and exploratory.ResultsFirst-trimester maternal smoking was associated with higher odds of overall CHDs (adjusted OR 1.50, 95% confidence interval [CI] 1.30-1.71), VSD (1.36, 1.11-1.66) and ASD (1.62, 1.35-1.93). Multiple-imputation estimates were similar to the complete-case estimates. No",
+  "authors": [
+   "Suo Z",
+   "Váradi A",
+   "Hegyi P",
+   "Rancz A",
+   "Ács N"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fpubh.2026.1979568",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.psyneuen.2026.107839",
+  "doi": "10.1016/j.psyneuen.2026.107839",
+  "title": "Metabolic insights into the 3xTg-AD Alzheimer model mice: Unraveling the hypothalamic-pituitary-thyroid axis and beyond",
+  "abstract": "The 3xTg-AD mouse model is widely used to study the pathomechanisms of Alzheimer's disease (AD) and to test potential therapies. During food-motivated cognitive tasks, however, increased food-directed behavior was observed in these animals, raising the possibility that metabolic factors may influence task performance. This prompted us to investigate the metabolic background of AD, with a focus on the hypothalamic-pituitary-thyroid (HPT) axis. Testing of food-motivated behavior (single pellet reaching, radial arm maze, staircase, and operant conditioning tests) started at 6 months of age in male mice and confirmed increased motivation for food in 3xTg-AD animals. The molecular background was examined at 8 months of age. Separate cohorts of 4- and 8-month-old male mice underwent metabolic measurements. Transgenic mice showed increased food and water intake, reduced fat mass, elevated lean mass, and a stable respiratory exchange ratio (RER), in contrast to the age-related decline in RER observed in controls. Free T4 levels were higher in 3xTg-AD than control animals, and molecular profiling revealed elevated thyrotropin-releasing hormone (TRH) and thyroid hormone-activating deiodinases DIO1 and DIO2 mRNA, alongside reduced expression of the thyroid hormone receptor beta 2 (THRB2) in the paraventricular nucleus (PVN) and pituitary. Expression levels of key appetite-regulating neuro",
+  "authors": [
+   "Szabó A",
+   "Farkas S",
+   "Kádár A",
+   "Török B",
+   "Fazekas CL",
+   "Sipos E",
+   "Bánrévi K",
+   "Correia P",
+   "Chaves T",
+   "Kovács T",
+   "Penksza V",
+   "Fekete C",
+   "Zelena D"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Psychoneuroendocrinology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.psyneuen.2026.107839",
   "source": "Europe PMC",
   "themes": [
    "medtech"

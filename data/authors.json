@@ -211,6 +211,7 @@
    "10.1007/s11357-026-02615-y",
    "10.1016/j.ejca.2026.117820",
    "10.3390/cancers18203263",
+   "10.3389/fpubh.2026.1979568",
    "10.1038/s41598-025-95282-6",
    "10.1038/s41598-025-30062-w",
    "10.1038/s41598-025-33243-9",
@@ -257,11 +258,12 @@
    "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
    "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
    "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary.",
    "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
    "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
    "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. klarik.zoltan@semmelweis.hu.",
    "Department of Biostatistics, University of Veterinary Medicine, Budapest, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
    "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. garami.miklos@semmelweis.hu.",
    "Institute of Bioanalysis, University of Pécs, Pécs, Hungary.",
    "Department of Anesthesiology and Intensive Therapy, Poznan University of Medical Sciences, Poznan, Poland.",
@@ -610,6 +612,57 @@
   "s2_checked": true
  },
  {
+  "name": "Erőss L",
+  "papers": [
+   "10.1016/j.neurot.2026.e01059",
+   "10.64898/2026.05.08.723812",
+   "10.1038/s41467-026-71502-z",
+   "10.1002/advs.77795",
+   "10.64898/2026.09.02.748777",
+   "10.3390/ijms27146326",
+   "10.1113/jp287802",
+   "10.1101/2024.12.02.24318298",
+   "10.1038/s41598-024-76651-z"
+  ],
+  "affiliations": [
+   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
+   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Functional Neurosurgery, Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, 1145, Hungary.",
+   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, 1083, Hungary.",
+   "Department of Neuroscience, Albert Einstein College of Medicine, Bronx, NY, 10461, USA.",
+   "Department of Neuroscience, Psychiatry and Behavioral Sciences, Stanford University, Palo Alto, CA, 94304, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "imaging",
+   "drug-discovery",
+   "sleep"
+  ],
+  "total_cited_in_set": 5,
+  "s2_paper_count": 165,
+  "s2_citation_count": 4252,
+  "s2_checked": true
+ },
+ {
   "name": "Kovács B",
   "papers": [
    "10.1152/japplphysiol.00274.2026",
@@ -698,52 +751,6 @@
   "total_cited_in_set": 1,
   "s2_paper_count": 16,
   "s2_citation_count": 6,
-  "s2_checked": true
- },
- {
-  "name": "Erőss L",
-  "papers": [
-   "10.1016/j.neurot.2026.e01059",
-   "10.64898/2026.05.08.723812",
-   "10.1038/s41467-026-71502-z",
-   "10.1002/advs.77795",
-   "10.64898/2026.09.02.748777",
-   "10.1113/jp287802",
-   "10.1101/2024.12.02.24318298",
-   "10.1038/s41598-024-76651-z"
-  ],
-  "affiliations": [
-   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
-   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Functional Neurosurgery, Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, 1145, Hungary.",
-   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, 1083, Hungary.",
-   "Department of Neuroscience, Albert Einstein College of Medicine, Bronx, NY, 10461, USA.",
-   "Department of Neuroscience, Psychiatry and Behavioral Sciences, Stanford University, Palo Alto, CA, 94304, USA."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "imaging",
-   "drug-discovery",
-   "sleep"
-  ],
-  "total_cited_in_set": 5,
-  "s2_paper_count": 165,
-  "s2_citation_count": 4252,
   "s2_checked": true
  },
  {
@@ -855,6 +862,53 @@
   "total_cited_in_set": 26,
   "s2_paper_count": 208,
   "s2_citation_count": 2590,
+  "s2_checked": true
+ },
+ {
+  "name": "Horváth AA",
+  "papers": [
+   "10.3390/s26216710",
+   "10.3389/fnagi.2026.1809381",
+   "10.3389/fnhum.2026.1968866",
+   "10.1007/s00421-026-06495-0",
+   "10.1007/s11357-026-02615-y",
+   "10.3390/s26196047",
+   "10.1038/s41598-026-44201-4"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Basic Sciences, Faculty of Physical Therapy, Kafrelsheikh University, Kafrelsheikh 33516, Egypt.",
+   "Department of Electronics and Communication Engineering, Higher Technological Institute (HTI), 10th of Ramadan City 44634, Egypt.",
+   "Department of Physical Therapy and Health Rehabilitation, Jouf University, Sakaka 72341, Saudi Arabia.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Lisbon, Lisbon, Portugal.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Neurocognitive Research Centre, Nyírõ Gyula National Institute of Psychiatry and Addictology, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary.",
+   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia.",
+   "Centre for Translational Medicine, Semmelweis University, 1085, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, 1085, Budapest, Hungary. horvath.andras1@semmelweis.hu.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, 1094, Budapest, Hungary. horvath.andras1@semmelweis.hu.",
+   "Department of Physiology, Albert-Szent Györgyi Medical School, University of Szeged, 6720, Szeged, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó utca 58, Budapest, 1094, Hungary.",
+   "Department of Neurology, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary. christophervaraljai@gmail.com."
+  ],
+  "themes": [
+   "emg",
+   "ai",
+   "medtech",
+   "neuro",
+   "imaging",
+   "sleep",
+   "materials"
+  ],
+  "total_cited_in_set": 0,
   "s2_checked": true
  },
  {
@@ -1244,48 +1298,6 @@
   "s2_checked": true
  },
  {
-  "name": "Horváth AA",
-  "papers": [
-   "10.3390/s26216710",
-   "10.3389/fnagi.2026.1809381",
-   "10.3389/fnhum.2026.1968866",
-   "10.1007/s00421-026-06495-0",
-   "10.1007/s11357-026-02615-y",
-   "10.3390/s26196047"
-  ],
-  "affiliations": [
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Basic Sciences, Faculty of Physical Therapy, Kafrelsheikh University, Kafrelsheikh 33516, Egypt.",
-   "Department of Electronics and Communication Engineering, Higher Technological Institute (HTI), 10th of Ramadan City 44634, Egypt.",
-   "Department of Physical Therapy and Health Rehabilitation, Jouf University, Sakaka 72341, Saudi Arabia.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Faculty of Medicine, University of Lisbon, Lisbon, Portugal.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Neurocognitive Research Centre, Nyírõ Gyula National Institute of Psychiatry and Addictology, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
-   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary.",
-   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
-   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia.",
-   "Centre for Translational Medicine, Semmelweis University, 1085, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, 1085, Budapest, Hungary. horvath.andras1@semmelweis.hu.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, 1094, Budapest, Hungary. horvath.andras1@semmelweis.hu.",
-   "Department of Physiology, Albert-Szent Györgyi Medical School, University of Szeged, 6720, Szeged, Hungary."
-  ],
-  "themes": [
-   "emg",
-   "ai",
-   "medtech",
-   "neuro",
-   "imaging",
-   "sleep",
-   "materials"
-  ],
-  "total_cited_in_set": 0,
-  "s2_checked": true
- },
- {
   "name": "Bánvölgyi A",
   "papers": [
    "10.1016/j.lpm.2026.104376",
@@ -1641,6 +1653,51 @@
   "s2_citation_count": 1,
   "s2_checked": true,
   "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
+ },
+ {
+  "name": "Szabó A",
+  "papers": [
+   "10.1016/j.biopha.2026.120002",
+   "10.1016/j.psyneuen.2026.107839",
+   "10.1038/s41598-025-24569-5",
+   "10.3390/nu17223532",
+   "10.1186/s12915-025-02410-9",
+   "39657042"
+  ],
+  "affiliations": [
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. majoros.attila@semmelweis.hu.",
+   "Department of Biostatistics, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Department of Interventional Radiology, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Dietetics and Nutrition Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Family Care Methodology, Faculty of Health Science, Semmelweis University, 1085 Budapest, Hungary.",
+   "Heim Pál National Pediatric Institute, 1089 Budapest, Hungary.",
+   "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary. dr.attila.salamon@gmail.com.",
+   "Department of Microbiology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Gottsegen György Országos Kardiovaszkuláris Intézet, Budapest, Hungary.",
+   "Gyermekgyógyászati Klinika, Semmelweis Egyetem, Tűzoltó utcai Részleg, Budapest, Hungary. kovacs.arpad@semmelweis.hu.",
+   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, MTA-SE Lendület Molekuláris Onkohematológia Kutatócsoport, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "general"
+  ],
+  "total_cited_in_set": 5,
+  "s2_paper_count": 2,
+  "s2_citation_count": 1,
+  "s2_checked": true
  },
  {
   "name": "Kekecs Z",
@@ -2123,6 +2180,43 @@
   "s2_checked": true
  },
  {
+  "name": "Kovács T",
+  "papers": [
+   "10.1016/j.ejps.2026.107620",
+   "10.1016/j.biopha.2026.120002",
+   "10.1016/j.psyneuen.2026.107839",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
+   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 2,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Rózsa BJ",
   "papers": [
    "10.1126/science.aeh9302",
@@ -2163,6 +2257,42 @@
   "notes": "Femtonics / BrainVisionCenter / HUN-REN KOKI — two-photon imaging founder-scientist. Replied warmly Nov 29, 2026; visit in planning."
  },
  {
+  "name": "Ács N",
+  "papers": [
+   "10.1111/aogs.70338",
+   "10.3389/fpubh.2026.1979568",
+   "10.1038/s41598-025-30062-w",
+   "10.1038/s41598-025-24569-5",
+   "10.1007/s11684-025-1170-2"
+  ],
+  "affiliations": [
+   "Department of Clinical Oncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Molecular Biology, Institute of Biochemistry and Molecular Biology, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Division of Oncology, Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. klarik.zoltan@semmelweis.hu.",
+   "Department of Biostatistics, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. majoros.attila@semmelweis.hu.",
+   "Department of Biostatistics, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Department of Interventional Radiology, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
+   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 4,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Tomacsek V",
   "papers": [
    "10.1111/jsr.70300",
@@ -2194,46 +2324,6 @@
   "total_cited_in_set": 4,
   "s2_paper_count": 10,
   "s2_citation_count": 23,
-  "s2_checked": true
- },
- {
-  "name": "Szabó A",
-  "papers": [
-   "10.1016/j.biopha.2026.120002",
-   "10.1038/s41598-025-24569-5",
-   "10.3390/nu17223532",
-   "10.1186/s12915-025-02410-9",
-   "39657042"
-  ],
-  "affiliations": [
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
-   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. majoros.attila@semmelweis.hu.",
-   "Department of Biostatistics, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Department of Interventional Radiology, Semmelweis University, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Dietetics and Nutrition Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Family Care Methodology, Faculty of Health Science, Semmelweis University, 1085 Budapest, Hungary.",
-   "Heim Pál National Pediatric Institute, 1089 Budapest, Hungary.",
-   "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden.",
-   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary. dr.attila.salamon@gmail.com.",
-   "Department of Microbiology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Gottsegen György Országos Kardiovaszkuláris Intézet, Budapest, Hungary.",
-   "Gyermekgyógyászati Klinika, Semmelweis Egyetem, Tűzoltó utcai Részleg, Budapest, Hungary. kovacs.arpad@semmelweis.hu.",
-   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, MTA-SE Lendület Molekuláris Onkohematológia Kutatócsoport, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery",
-   "general"
-  ],
-  "total_cited_in_set": 5,
-  "s2_paper_count": 2,
-  "s2_citation_count": 1,
   "s2_checked": true
  },
  {
@@ -2372,6 +2462,39 @@
   "total_cited_in_set": 3,
   "s2_paper_count": 174,
   "s2_citation_count": 2647,
+  "s2_checked": true
+ },
+ {
+  "name": "Song Y",
+  "papers": [
+   "10.1152/japplphysiol.00274.2026",
+   "10.52082/jssm.2026.807",
+   "10.1186/s40348-026-00236-1",
+   "10.37190/abb/215509"
+  ],
+  "affiliations": [
+   "ANTA kids, ANTA (China) Co., Ltd, Xiamen, People's Republic of China.",
+   "Department of Physical Education and Sport, Faculty of Sport Sciences, University of Granada, Granada, Spain.",
+   "Department of Radiology, Ningbo No.2 Hospital, Ningbo, People's Republic of China.",
+   "Doctoral School on Safety and Security Sciences, Óbuda University, Budapest, Hungary.",
+   "Cardiff School of Sport & Health Sciences, Cardiff Metropolitan University, Cardiff, United Kingdom.",
+   "Centre for Health and Exercise Science Research, Department of Sport, Physical Education and Health, Hong Kong Baptist University, Hong Kong, China.",
+   "Centre for Mental Health Research in Association with the University of Cambridge, Cambridge, United Kingdom.",
+   "Department of Biomedical Engineering, Faculty of Engineering, The Hong Kong Polytechnic University, Hong Kong, China.",
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Sports Science, Ningbo University, Ningbo, China."
+  ],
+  "themes": [
+   "emg",
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 1,
+  "s2_paper_count": 17,
+  "s2_citation_count": 34,
   "s2_checked": true
  },
  {
@@ -2751,6 +2874,42 @@
   "s2_checked": true
  },
  {
+  "name": "Kamondi A",
+  "papers": [
+   "10.1212/cpj.0000000000200589",
+   "10.3389/fnhum.2026.1968866",
+   "10.1038/s41598-026-44201-4",
+   "10.1016/j.cnp.2026.03.002"
+  ],
+  "affiliations": [
+   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
+   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
+   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
+   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó utca 58, Budapest, 1094, Hungary.",
+   "Department of Neurology, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary. christophervaraljai@gmail.com.",
+   "Department of Clinical Neurophysiology, Aarhus University Hospital, Aarhus, Denmark.",
+   "Department of Clinical Neurosphysiology, Royal Free London Hospital, London, UK.",
+   "Department of Neurology, University Medical Center Göttingen, Germany.",
+   "Department of Neurology, and Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 4,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Merkely B",
   "papers": [
    "10.1016/j.jelectrocard.2026.154194",
@@ -2850,8 +3009,7 @@
    "speech"
   ],
   "total_cited_in_set": 3,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Engh MA",
@@ -2921,6 +3079,38 @@
   "s2_paper_count": 16,
   "s2_citation_count": 711,
   "s2_checked": true
+ },
+ {
+  "name": "Fekete M",
+  "papers": [
+   "10.3390/nu18203421",
+   "10.3390/nu18071091",
+   "10.3389/fmedt.2026.1940940",
+   "10.3390/nu17243929"
+  ],
+  "affiliations": [
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Faculty of International Business Economics, Budapest University of Economics and Business, 1054 Budapest, Hungary.",
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 24,
+  "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
   "name": "Kovács A",
@@ -3012,36 +3202,6 @@
   ],
   "total_cited_in_set": 11,
   "s2_checked": true
- },
- {
-  "name": "Kovács T",
-  "papers": [
-   "10.1016/j.ejps.2026.107620",
-   "10.1016/j.biopha.2026.120002",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1101/2024.10.25.620231"
-  ],
-  "affiliations": [
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
-   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
-   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery",
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 2
  },
  {
   "name": "Sipos L",
@@ -3384,37 +3544,6 @@
   "s2_paper_count": 5,
   "s2_citation_count": 0,
   "s2_checked": true
- },
- {
-  "name": "Ács N",
-  "papers": [
-   "10.1111/aogs.70338",
-   "10.1038/s41598-025-30062-w",
-   "10.1038/s41598-025-24569-5",
-   "10.1007/s11684-025-1170-2"
-  ],
-  "affiliations": [
-   "Department of Clinical Oncology, Semmelweis University, Budapest, Hungary.",
-   "Department of Molecular Biology, Institute of Biochemistry and Molecular Biology, Semmelweis University, Budapest, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
-   "Division of Oncology, Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. klarik.zoltan@semmelweis.hu.",
-   "Department of Biostatistics, University of Veterinary Medicine, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. majoros.attila@semmelweis.hu.",
-   "Department of Biostatistics, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Department of Interventional Radiology, Semmelweis University, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
-   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "materials",
-   "general"
-  ],
-  "total_cited_in_set": 4
  },
  {
   "name": "Géczi R",
@@ -4033,31 +4162,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Song Y",
-  "papers": [
-   "10.1152/japplphysiol.00274.2026",
-   "10.52082/jssm.2026.807",
-   "10.37190/abb/215509"
-  ],
-  "affiliations": [
-   "ANTA kids, ANTA (China) Co., Ltd, Xiamen, People's Republic of China.",
-   "Department of Physical Education and Sport, Faculty of Sport Sciences, University of Granada, Granada, Spain.",
-   "Department of Radiology, Ningbo No.2 Hospital, Ningbo, People's Republic of China.",
-   "Doctoral School on Safety and Security Sciences, Óbuda University, Budapest, Hungary.",
-   "Cardiff School of Sport & Health Sciences, Cardiff Metropolitan University, Cardiff, United Kingdom.",
-   "Centre for Health and Exercise Science Research, Department of Sport, Physical Education and Health, Hong Kong Baptist University, Hong Kong, China.",
-   "Centre for Mental Health Research in Association with the University of Cambridge, Cambridge, United Kingdom.",
-   "Department of Biomedical Engineering, Faculty of Engineering, The Hong Kong Polytechnic University, Hong Kong, China.",
-   "Faculty of Sports Science, Ningbo University, Ningbo, China."
-  ],
-  "themes": [
-   "emg",
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Cen X",
   "papers": [
    "10.1152/japplphysiol.00274.2026",
@@ -4566,6 +4670,56 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Mojtahedzadeh A",
+  "papers": [
+   "10.64898/2026.05.08.723812",
+   "10.1002/advs.77795",
+   "10.1007/s10143-026-04561-x"
+  ],
+  "affiliations": [
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Rácz B",
+  "papers": [
+   "10.64898/2026.05.08.723812",
+   "10.1002/advs.77795",
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Hangya B",
   "papers": [
    "10.1038/s41467-026-71502-z",
@@ -4750,35 +4904,6 @@
   "total_cited_in_set": 2
  },
  {
-  "name": "Kamondi A",
-  "papers": [
-   "10.1212/cpj.0000000000200589",
-   "10.3389/fnhum.2026.1968866",
-   "10.1016/j.cnp.2026.03.002"
-  ],
-  "affiliations": [
-   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
-   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
-   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
-   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
-   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary.",
-   "Department of Clinical Neurophysiology, Aarhus University Hospital, Aarhus, Denmark.",
-   "Department of Clinical Neurosphysiology, Royal Free London Hospital, London, UK.",
-   "Department of Neurology, University Medical Center Göttingen, Germany.",
-   "Department of Neurology, and Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 4
- },
- {
   "name": "Molnár Z",
   "papers": [
    "10.1186/s40635-026-00934-0",
@@ -4942,6 +5067,34 @@
   "total_cited_in_set": 19
  },
  {
+  "name": "Kádár K",
+  "papers": [
+   "10.1080/23328940.2026.2687160",
+   "10.1186/s40348-026-00236-1",
+   "10.1186/s11658-024-00619-0"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, Budapest, Hungary.",
+   "Departmant of Anatomy, Histology and Embryology (Oral Morphology Group), Semmelweis University, Budapest, Hungary.",
+   "Department of Oral Biology, Semmelweis University, Budapest, Hungary.",
+   "Department of Periodontology, Semmelweis University, Budapest, Hungary.",
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. rozsa.balazs@koki.hu.",
+   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. zmucsi@femtonics.eu.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, 1094, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "imaging"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Varga JT",
   "papers": [
    "10.3390/nu18203421",
@@ -4966,6 +5119,32 @@
    "ai"
   ],
   "total_cited_in_set": 22
+ },
+ {
+  "name": "Lehoczki A",
+  "papers": [
+   "10.3390/nu18203421",
+   "10.3390/nu18071091",
+   "10.3390/nu17243929"
+  ],
+  "affiliations": [
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Faculty of International Business Economics, Budapest University of Economics and Business, 1054 Budapest, Hungary.",
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 24
  },
  {
   "name": "Hájos N",
@@ -5434,6 +5613,62 @@
    "materials"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Zelena D",
+  "papers": [
+   "10.1016/j.pnpbp.2026.111821",
+   "10.1016/j.biopha.2026.120002",
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary; PharmInVivo Ltd., Pécs, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary; PharmInVivo Ltd., Pécs, Hungary; Neuroscience Center, University of Pécs, Pécs, Hungary; National Laboratory for Drug Research and Development, Budapest, Hungary. Electronic address: helyes.zsuzsanna@pte.hu.",
+   "Institute of Physiology, Medical School, University of Pécs, Pécs, Hungary; Neuroscience Center, University of Pécs, Pécs, Hungary; Szentágothai Research Centre, University of Pécs, Pécs, Hungary.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Németh K",
+  "papers": [
+   "10.1186/s40348-026-00236-1",
+   "10.1002/adma.75599",
+   "10.1016/j.transproceed.2026.10.004"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA.",
+   "Department of Medical Imaging, Semmelweis University, Budapest, Hungary.",
+   "Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary.",
+   "Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary. Electronic address: drrozsabalazs@freemail.hu.",
+   "Heart and Vascular Centre, 3D Center, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Keserű GM",
@@ -6895,6 +7130,28 @@
   "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
+  "name": "Kelemen A",
+  "papers": [
+   "10.1016/j.neurot.2026.e01059",
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
+   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Szilágyi A",
   "papers": [
    "10.1556/650.2026.33625",
@@ -6984,6 +7241,31 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Moghimnejadhosseini S",
+  "papers": [
+   "10.3390/healthcare14142103",
+   "10.1007/s10143-026-04561-x"
+  ],
+  "affiliations": [
+   "Centinela Hospital Medical Center, 555 E Hardy St, Inglewood, CA 90301, USA.",
+   "Cooper University Hospital, Cooper Plaza, Camden, NJ 08103, USA.",
+   "Division of Cardiac Surgery, Department of Surgery, Columbia University Irving Medical Center, New York, NY 10032, USA.",
+   "Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "speech",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Virok D",
   "papers": [
    "10.1093/bib/bbag484",
@@ -7029,6 +7311,26 @@
    "materials"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Sonkodi B",
+  "papers": [
+   "10.3390/ijms27094129",
+   "10.31083/fbl52555"
+  ],
+  "affiliations": [
+   "Department of Health Sciences and Sport Medicine, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
+   "Faculty of Health Sciences, Institute of Physiotherapy and Sport Science, University of Pécs, 7624 Pécs, Hungary.",
+   "Physical Activity Research Group, Szentágothai Research Centre, 7624 Pécs, Hungary.",
+   "Physical Activity Research Group, Szentágothai Research Centre, University of Pécs, 7624 Pécs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Márton Z",
@@ -7245,26 +7547,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Mojtahedzadeh A",
-  "papers": [
-   "10.64898/2026.05.08.723812",
-   "10.1002/advs.77795"
-  ],
-  "affiliations": [
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Bagó AG",
   "papers": [
    "10.64898/2026.05.08.723812",
@@ -7286,26 +7568,6 @@
  },
  {
   "name": "Orbay P",
-  "papers": [
-   "10.64898/2026.05.08.723812",
-   "10.1002/advs.77795"
-  ],
-  "affiliations": [
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Rácz B",
   "papers": [
    "10.64898/2026.05.08.723812",
    "10.1002/advs.77795"
@@ -7730,6 +7992,28 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Al-Smadi MW",
+  "papers": [
+   "10.1159/sfn/aeuag006",
+   "10.3390/jcm14248782"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, 1094 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurotraumatology, Dr. Manninger Jenő Traumatology Institution, 1081 Budapest, Hungary.",
+   "Department of Neurotraumatology, Semmelweis University, 1081 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Zhu J",
   "papers": [
    "10.52082/jssm.2026.807",
@@ -8148,29 +8432,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Kádár K",
-  "papers": [
-   "10.1080/23328940.2026.2687160",
-   "10.1186/s11658-024-00619-0"
-  ],
-  "affiliations": [
-   "Center for Pharmacology and Drug Research & Development, Semmelweis University, Budapest, Hungary.",
-   "Departmant of Anatomy, Histology and Embryology (Oral Morphology Group), Semmelweis University, Budapest, Hungary.",
-   "Department of Oral Biology, Semmelweis University, Budapest, Hungary.",
-   "Department of Periodontology, Semmelweis University, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. rozsa.balazs@koki.hu.",
-   "BrainVisionCenter, Liliom utca 43-45, 1094, Budapest, Hungary. zmucsi@femtonics.eu.",
-   "Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, 1094, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "imaging"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Shahbazi A",
   "papers": [
    "10.1080/23328940.2026.2687160",
@@ -8282,51 +8543,6 @@
    "ai"
   ],
   "total_cited_in_set": 22
- },
- {
-  "name": "Lehoczki A",
-  "papers": [
-   "10.3390/nu18203421",
-   "10.3390/nu17243929"
-  ],
-  "affiliations": [
-   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
-   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
-   "Faculty of International Business Economics, Budapest University of Economics and Business, 1054 Budapest, Hungary.",
-   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
-   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
-   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "medtech",
-   "ai"
-  ],
-  "total_cited_in_set": 22
- },
- {
-  "name": "Fekete M",
-  "papers": [
-   "10.3390/nu18203421",
-   "10.3390/nu17243929"
-  ],
-  "affiliations": [
-   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
-   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
-   "Faculty of International Business Economics, Budapest University of Economics and Business, 1054 Budapest, Hungary.",
-   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
-   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
-   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "medtech",
-   "ai"
-  ],
-  "total_cited_in_set": 22,
-  "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
   "name": "Nagy Z",
@@ -8466,6 +8682,144 @@
    "neuro",
    "drug-discovery",
    "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Chen X",
+  "papers": [
+   "10.1016/j.isci.2026.117228",
+   "10.1111/jsr.14439"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "sleep"
+  ],
+  "total_cited_in_set": 15
+ },
+ {
+  "name": "Csípő T",
+  "papers": [
+   "10.3390/nu18071091",
+   "10.3390/nu17243929"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Fazekas-Pongor V",
+  "papers": [
+   "10.3390/nu18071091",
+   "10.3390/nu17243929"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Lipécz Á",
+  "papers": [
+   "10.3390/nu18071091",
+   "10.3390/nu17243929"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Major D",
+  "papers": [
+   "10.3390/nu18071091",
+   "10.3390/nu17243929"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Kaposvári C",
+  "papers": [
+   "10.3390/nu18071091",
+   "10.3389/froh.2024.1492387"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary.",
+   "Department of Public Health, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Health Sciences, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Health Sciences, University of Debrecen, Debrecen, Hungary.",
+   "Epidemiology and Surveillance Centre, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "general"
   ],
   "total_cited_in_set": 4
  },
@@ -8861,6 +9215,28 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Sipos E",
+  "papers": [
+   "10.1038/s41467-026-76574-5",
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Nagy D",
   "papers": [
    "10.1007/s11357-026-02424-3",
@@ -8902,6 +9278,29 @@
    "speech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabó E",
+  "papers": [
+   "10.1016/j.cccb.2026.100567",
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "Bajcsy-Zsilinszky Hospital and Clinic, Department of Musculoskeletal Rehabilitation, Budapest, Hungary.",
+   "Department of Neurology, Bajcsy-Zsilinszky Hospital, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Berencsi A",
@@ -8993,6 +9392,29 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Kárpáti S",
+  "papers": [
+   "10.1007/s11912-026-01854-8",
+   "10.2340/actadv.v106.adv-2025-0004"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, H-1085, Hungary.",
+   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary.",
+   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary. garami.miklos@semmelweis.hu.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Forgács B",
   "papers": [
    "10.1002/dneu.70027",
@@ -9056,6 +9478,30 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Kovács Z",
+  "papers": [
+   "10.3390/biom16091329",
+   "10.1038/s41598-025-31643-5"
+  ],
+  "affiliations": [
+   "Centre for Structural Science, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "College of Science, University of Al-Qadisiyah, Al-Diwaniyah 58001, Iraq.",
+   "Department of Biology, ELTE Eötvös Loránd University, BDTTC, Károlyi Gáspár tér 4, 9700 Szombathely, Hungary.",
+   "Hevesy György PhD School of Chemistry, ELTE Eötvös Loránd University, 1117 Budapest, Hungary.",
+   "Department of Biological Physics, Eötvös University, Pázmány P. stny 1/A, Budapest, 1117, Hungary.",
+   "Department of Biological Physics, Eötvös University, Pázmány P. stny 1/A, Budapest, 1117, Hungary. gergely.palla@emk.semmelweis.hu.",
+   "Health Services Management Training Centre, Semmelweis University, Kútvölgyi út 1., Budapest, 1125, Hungary. gergely.palla@emk.semmelweis.hu.",
+   "MTA-ELTE Lendület \"Momentum\" Innovation Research Group, Eötvös University, Institute of Archaeological Sciences, Budapest, 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "general"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Ladányi A",
@@ -9240,28 +9686,6 @@
    "medtech",
    "drug-discovery",
    "imaging"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Zelena D",
-  "papers": [
-   "10.1016/j.pnpbp.2026.111821",
-   "10.1016/j.biopha.2026.120002"
-  ],
-  "affiliations": [
-   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary.",
-   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary; PharmInVivo Ltd., Pécs, Hungary.",
-   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary; PharmInVivo Ltd., Pécs, Hungary; Neuroscience Center, University of Pécs, Pécs, Hungary; National Laboratory for Drug Research and Development, Budapest, Hungary. Electronic address: helyes.zsuzsanna@pte.hu.",
-   "Institute of Physiology, Medical School, University of Pécs, Pécs, Hungary; Neuroscience Center, University of Pécs, Pécs, Hungary; Szentágothai Research Centre, University of Pécs, Pécs, Hungary.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
-   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery"
   ],
   "total_cited_in_set": 0
  },
@@ -9787,29 +10211,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Németh K",
-  "papers": [
-   "10.1002/adma.75599",
-   "10.1016/j.transproceed.2026.10.004"
-  ],
-  "affiliations": [
-   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA.",
-   "Department of Medical Imaging, Semmelweis University, Budapest, Hungary.",
-   "Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary.",
-   "Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary. Electronic address: drrozsabalazs@freemail.hu.",
-   "Heart and Vascular Centre, 3D Center, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "drug-discovery",
-   "materials",
-   "general"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Papp N",
   "papers": [
    "10.3390/sports14090382",
@@ -9874,6 +10275,51 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Jordán Z",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892",
+   "10.1113/jp287802"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Sárdy M",
+  "papers": [
+   "10.2340/actadv.v106.adv-2025-0004",
+   "10.3390/microorganisms12122667"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu.",
+   "Department of Dermatology, Pál Heim National Institute of Pediatrics, 1089 Budapest, Hungary.",
+   "Department of Dermatology, Venerology and Dermatooncology, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary.",
+   "Károly Rácz Doctoral School of Clinical Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 7
  },
  {
   "name": "Schneider B",
@@ -10009,6 +10455,70 @@
    "general"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Farkas S",
+  "papers": [
+   "10.1016/j.biopha.2026.120002",
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Suo Z",
+  "papers": [
+   "10.3389/fpubh.2026.1979568",
+   "10.1007/s11684-025-1170-2"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
+   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Rancz A",
+  "papers": [
+   "10.3389/fpubh.2026.1979568",
+   "10.1007/s11684-025-1170-2"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
+   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Kaszás A",
@@ -13172,23 +13682,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Kelemen A",
-  "papers": [
-   "10.1016/j.neurot.2026.e01059"
-  ],
-  "affiliations": [
-   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
-   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Jávor-Duray B",
   "papers": [
    "10.1016/j.neurot.2026.e01059"
@@ -14022,24 +14515,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Moghimnejadhosseini S",
-  "papers": [
-   "10.3390/healthcare14142103"
-  ],
-  "affiliations": [
-   "Centinela Hospital Medical Center, 555 E Hardy St, Inglewood, CA 90301, USA.",
-   "Cooper University Hospital, Cooper Plaza, Camden, NJ 08103, USA.",
-   "Division of Cardiac Surgery, Department of Surgery, Columbia University Irving Medical Center, New York, NY 10032, USA.",
-   "Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "speech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Chellapuram N",
   "papers": [
    "10.3390/healthcare14142103"
@@ -14613,23 +15088,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Sonkodi B",
-  "papers": [
-   "10.3390/ijms27094129"
-  ],
-  "affiliations": [
-   "Department of Health Sciences and Sport Medicine, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
-   "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
-   "Faculty of Health Sciences, Institute of Physiotherapy and Sport Science, University of Pécs, 7624 Pécs, Hungary.",
-   "Physical Activity Research Group, Szentágothai Research Centre, 7624 Pécs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "quantum"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Zsebők S",
   "papers": [
    "10.1007/s42977-026-00322-5"
@@ -14968,6 +15426,120 @@
   "themes": [
    "neuro",
    "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Villani F",
+  "papers": [
+   "10.1093/brain/awag212"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mattioli P",
+  "papers": [
+   "10.1093/brain/awag212"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bartolomei F",
+  "papers": [
+   "10.1093/brain/awag212"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gyimesi J",
+  "papers": [
+   "10.1093/brain/awag212"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mula M",
+  "papers": [
+   "10.1093/brain/awag212"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nobili L",
+  "papers": [
+   "10.1093/brain/awag212"
+  ],
+  "affiliations": [
+   "Child Neuropsychiatry Unit, Full Member of the ERN EpiCARE, IRCCS Istituto Giannina Gaslini, Genoa 16147, Italy.",
+   "Department of Neurology, Atkinson Morley Regional Neuroscience Centre, St George's University Hospitals NHS Foundation Trust, London SW17 0QT, UK.",
+   "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health (DINOGMI), University of Genoa, Genoa 16126, Italy.",
+   "Department of Personality and Clinical Psychology, Pázmány Péter Catholic University, Budapest 1088, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
    "medtech"
   ],
   "total_cited_in_set": 0
@@ -15980,6 +16552,168 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Al-Khafaji YQ",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Aslan S",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Giampiccolo D",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "San Xu S",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Akram H",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Limousin P",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Foltynie T",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Zrinzo L",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Krueger MT",
+  "papers": [
+   "10.1159/sfn/aeuag006"
+  ],
+  "affiliations": [
+   "Department of Epilepsy, UCL Queen Square Institute of Neurology, London, UK.",
+   "Department of Neurosurgery, Dr. Manninger Jenő Traumatology, Budapest, Hungary.",
+   "Doctoral School of Clinical Medicine, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Csala D",
   "papers": [
    "10.1556/2060.2026.00745"
@@ -16393,6 +17127,78 @@
   "themes": [
    "drug-discovery",
    "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Horvath TL",
+  "papers": [
+   "10.1016/j.neuron.2026.09.028"
+  ],
+  "affiliations": [
+   "Department of Comparative Medicine, Yale University School of Medicine, New Haven, CT 06520, USA; Yale Center for Molecular and Systems Metabolism, Yale University School of Medicine, New Haven, CT 06520, USA; Department of Anatomy and Histology, University of Veterinary Medicine, Budapest 1078, Hungary. Electronic address: tamas.horvath@yale.edu.",
+   "Department of Molecular Neurosciences, Center for Brain Research, Medical University of Vienna, Vienna, Austria.",
+   "Treg Cell Lab, Dipartimento di Medicina Molecolare e Biotecnologie Mediche (DMMBM), Università degli Studi di Napoli \"Federico II,\" Naples, Italy.",
+   "University of Bordeaux, INSERM, Neurocentre Magendie, U1215, F-33000 Bordeaux, France. Electronic address: daniela.cota@inserm.fr."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Romanov R",
+  "papers": [
+   "10.1016/j.neuron.2026.09.028"
+  ],
+  "affiliations": [
+   "Department of Comparative Medicine, Yale University School of Medicine, New Haven, CT 06520, USA; Yale Center for Molecular and Systems Metabolism, Yale University School of Medicine, New Haven, CT 06520, USA; Department of Anatomy and Histology, University of Veterinary Medicine, Budapest 1078, Hungary. Electronic address: tamas.horvath@yale.edu.",
+   "Department of Molecular Neurosciences, Center for Brain Research, Medical University of Vienna, Vienna, Austria.",
+   "Treg Cell Lab, Dipartimento di Medicina Molecolare e Biotecnologie Mediche (DMMBM), Università degli Studi di Napoli \"Federico II,\" Naples, Italy.",
+   "University of Bordeaux, INSERM, Neurocentre Magendie, U1215, F-33000 Bordeaux, France. Electronic address: daniela.cota@inserm.fr."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Matarese G",
+  "papers": [
+   "10.1016/j.neuron.2026.09.028"
+  ],
+  "affiliations": [
+   "Department of Comparative Medicine, Yale University School of Medicine, New Haven, CT 06520, USA; Yale Center for Molecular and Systems Metabolism, Yale University School of Medicine, New Haven, CT 06520, USA; Department of Anatomy and Histology, University of Veterinary Medicine, Budapest 1078, Hungary. Electronic address: tamas.horvath@yale.edu.",
+   "Department of Molecular Neurosciences, Center for Brain Research, Medical University of Vienna, Vienna, Austria.",
+   "Treg Cell Lab, Dipartimento di Medicina Molecolare e Biotecnologie Mediche (DMMBM), Università degli Studi di Napoli \"Federico II,\" Naples, Italy.",
+   "University of Bordeaux, INSERM, Neurocentre Magendie, U1215, F-33000 Bordeaux, France. Electronic address: daniela.cota@inserm.fr."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Cota D",
+  "papers": [
+   "10.1016/j.neuron.2026.09.028"
+  ],
+  "affiliations": [
+   "Department of Comparative Medicine, Yale University School of Medicine, New Haven, CT 06520, USA; Yale Center for Molecular and Systems Metabolism, Yale University School of Medicine, New Haven, CT 06520, USA; Department of Anatomy and Histology, University of Veterinary Medicine, Budapest 1078, Hungary. Electronic address: tamas.horvath@yale.edu.",
+   "Department of Molecular Neurosciences, Center for Brain Research, Medical University of Vienna, Vienna, Austria.",
+   "Treg Cell Lab, Dipartimento di Medicina Molecolare e Biotecnologie Mediche (DMMBM), Università degli Studi di Napoli \"Federico II,\" Naples, Italy.",
+   "University of Bordeaux, INSERM, Neurocentre Magendie, U1215, F-33000 Bordeaux, France. Electronic address: daniela.cota@inserm.fr."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -18800,6 +19606,409 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Fahim F",
+  "papers": [
+   "10.1007/s10143-026-04561-x"
+  ],
+  "affiliations": [
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Beliuk D",
+  "papers": [
+   "10.1007/s10143-026-04561-x"
+  ],
+  "affiliations": [
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sharifi G",
+  "papers": [
+   "10.1007/s10143-026-04561-x"
+  ],
+  "affiliations": [
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Zali A",
+  "papers": [
+   "10.1007/s10143-026-04561-x"
+  ],
+  "affiliations": [
+   "Center of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary. amirmahdi.mojtahedzadeh@stud.semmelweis.hu.",
+   "Center of Psychology and Psychotherapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Shohada-E Tajrish Hospital, Shahid Beheshti University of Medical Sciences, Tehran, Iran.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ho V",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tjondropurnomo R",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nguyen J",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Balkó E",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Depew S",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Singh R",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "van Veen JE",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Golshani P",
+  "papers": [
+   "10.1016/j.isci.2026.117228"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szekeres-Paraczky C",
+  "papers": [
+   "10.3390/ijms27146326"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szocsics P",
+  "papers": [
+   "10.3390/ijms27146326"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mihály OS",
+  "papers": [
+   "10.3390/ijms27146326"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Maglóczky Z",
+  "papers": [
+   "10.3390/ijms27146326"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mózes N",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Fehér Á",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Dósa N",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Pártos K",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Csík B",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Yi HW",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Horváth K",
+  "papers": [
+   "10.3390/nu18071091"
+  ],
+  "affiliations": [
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Preventive Medicine and Public Health, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Bianco R",
   "papers": [
    "10.1371/journal.pbio.3003600"
@@ -20762,23 +21971,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Sipos E",
-  "papers": [
-   "10.1038/s41467-026-76574-5"
-  ],
-  "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Misák E",
   "papers": [
    "10.1038/s41467-026-76574-5"
@@ -21568,23 +22760,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Szabó E",
-  "papers": [
-   "10.1016/j.cccb.2026.100567"
-  ],
-  "affiliations": [
-   "Bajcsy-Zsilinszky Hospital and Clinic, Department of Musculoskeletal Rehabilitation, Budapest, Hungary.",
-   "Department of Neurology, Bajcsy-Zsilinszky Hospital, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Webb S",
   "papers": [
    "10.1016/j.cccb.2026.100567"
@@ -21818,23 +22993,6 @@
  },
  {
   "name": "Medvecz M",
-  "papers": [
-   "10.1007/s11912-026-01854-8"
-  ],
-  "affiliations": [
-   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, H-1085, Hungary.",
-   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary.",
-   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary. garami.miklos@semmelweis.hu."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Kárpáti S",
   "papers": [
    "10.1007/s11912-026-01854-8"
   ],
@@ -22325,6 +23483,254 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Torzsa T",
+  "papers": [
+   "10.3389/fspor.2026.1840595"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Institute of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Lumos Child-, Adolescent and Adult Psychiatry Outpatient Clinic, Budapest, Hungary.",
+   "Oslo New University College, Oslo, Norway."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Cseh R",
+  "papers": [
+   "10.3389/fspor.2026.1840595"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Institute of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Lumos Child-, Adolescent and Adult Psychiatry Outpatient Clinic, Budapest, Hungary.",
+   "Oslo New University College, Oslo, Norway."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Futo J",
+  "papers": [
+   "10.3389/fspor.2026.1840595"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Institute of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Lumos Child-, Adolescent and Adult Psychiatry Outpatient Clinic, Budapest, Hungary.",
+   "Oslo New University College, Oslo, Norway."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Balazs J",
+  "papers": [
+   "10.3389/fspor.2026.1840595"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Institute of Psychology, Eotvos Lorand University, Budapest, Hungary.",
+   "Lumos Child-, Adolescent and Adult Psychiatry Outpatient Clinic, Budapest, Hungary.",
+   "Oslo New University College, Oslo, Norway."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Qahtan S",
+  "papers": [
+   "10.3390/biom16091329"
+  ],
+  "affiliations": [
+   "Centre for Structural Science, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "College of Science, University of Al-Qadisiyah, Al-Diwaniyah 58001, Iraq.",
+   "Department of Biology, ELTE Eötvös Loránd University, BDTTC, Károlyi Gáspár tér 4, 9700 Szombathely, Hungary.",
+   "Hevesy György PhD School of Chemistry, ELTE Eötvös Loránd University, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Rauch E",
+  "papers": [
+   "10.3390/biom16091329"
+  ],
+  "affiliations": [
+   "Centre for Structural Science, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "College of Science, University of Al-Qadisiyah, Al-Diwaniyah 58001, Iraq.",
+   "Department of Biology, ELTE Eötvös Loránd University, BDTTC, Károlyi Gáspár tér 4, 9700 Szombathely, Hungary.",
+   "Hevesy György PhD School of Chemistry, ELTE Eötvös Loránd University, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabó P",
+  "papers": [
+   "10.3390/biom16091329"
+  ],
+  "affiliations": [
+   "Centre for Structural Science, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "College of Science, University of Al-Qadisiyah, Al-Diwaniyah 58001, Iraq.",
+   "Department of Biology, ELTE Eötvös Loránd University, BDTTC, Károlyi Gáspár tér 4, 9700 Szombathely, Hungary.",
+   "Hevesy György PhD School of Chemistry, ELTE Eötvös Loránd University, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Héja L",
+  "papers": [
+   "10.3390/biom16091329"
+  ],
+  "affiliations": [
+   "Centre for Structural Science, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "College of Science, University of Al-Qadisiyah, Al-Diwaniyah 58001, Iraq.",
+   "Department of Biology, ELTE Eötvös Loránd University, BDTTC, Károlyi Gáspár tér 4, 9700 Szombathely, Hungary.",
+   "Hevesy György PhD School of Chemistry, ELTE Eötvös Loránd University, 1117 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Telbisz Á",
+  "papers": [
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Erdei Z",
+  "papers": [
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Farkas KG",
+  "papers": [
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Homolya L",
+  "papers": [
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Sarkadi B",
+  "papers": [
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Apáti Á",
+  "papers": [
+   "10.1016/j.pharmr.2026.100157"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Doctoral School, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Institute for Molecular Life Sciences, Budapest, Hungary; Salus LTD, Innocell Project, Budapest, Hungary. Electronic address: sarkadi@biomembrane.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Hren R",
@@ -23396,6 +24802,381 @@
    "general"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Váraljai C",
+  "papers": [
+   "10.1038/s41598-026-44201-4"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó utca 58, Budapest, 1094, Hungary.",
+   "Department of Neurology, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary. christophervaraljai@gmail.com."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabó PT",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vásárhelyi BR",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Lajkó P",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Stankovic M",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pintérné Sosity B",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Chovanec S",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bakk ÁK",
+  "papers": [
+   "10.3389/fmedt.2026.1940940"
+  ],
+  "affiliations": [
+   "Department of Geriatrics and Nursing Science, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, University of Szeged, Szeged, Hungary.",
+   "Department of Rehabilitation Medicine, Semmelweis University, Budapest, Hungary.",
+   "Future Care Lab, Moholy-Nagy University of Art and Design, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szumutku F",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Lengyel A",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Pinti É",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Kun I",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Abonyi T",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Gál F",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Ryu SW",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Ujfalusi A",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Jávorszky E",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Tory K",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Kis É",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Goda V",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Kriván G",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Kovács ÁF",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Haltrich I",
+  "papers": [
+   "10.1186/s40348-026-00236-1"
+  ],
+  "affiliations": [
+   "3billion Inc, Seoul, South Korea.",
+   "Central Hospital of Southern Pest National Institute of Hematology and Infectious Diseases, Budapest, Hungary.",
+   "Department of Medical Genetics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Bánfai-Csonka H",
@@ -27222,6 +29003,212 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Ravichandra N",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Dale M",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Woodhouse AA",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "McBride A",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Henning OJ",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Shankar R",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Palócz O",
+  "papers": [
+   "10.1155/vmi/1075604"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Toxicology, University of Veterinary Medicine, Budapest, Hungary, univet.hu."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Wágner R",
+  "papers": [
+   "10.1155/vmi/1075604"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Toxicology, University of Veterinary Medicine, Budapest, Hungary, univet.hu."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Csikó G",
+  "papers": [
+   "10.1155/vmi/1075604"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Toxicology, University of Veterinary Medicine, Budapest, Hungary, univet.hu."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Malkovics T",
+  "papers": [
+   "10.2340/actadv.v106.adv-2025-0004"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Csák Z",
+  "papers": [
+   "10.2340/actadv.v106.adv-2025-0004"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sodbuyan E",
+  "papers": [
+   "10.2340/actadv.v106.adv-2025-0004"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Lambertus I",
+  "papers": [
+   "10.2340/actadv.v106.adv-2025-0004"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Department of Dermatology and Allergy, University Hospital, LMU Munich, Munich, Germany.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology, and Dermatooncology, Semmelweis University, Budapest, Hungary; Károly Rácz Conservative Medicine Division, Doctoral College, Semmelweis University, Semmelweis University, Budapest, Hungary. malkovics.tamas@semmelweis.hu."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Pőcze B",
   "papers": [
    "10.1016/j.transproceed.2026.10.004"
@@ -29625,23 +31612,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Farkas S",
-  "papers": [
-   "10.1016/j.biopha.2026.120002"
-  ],
-  "affiliations": [
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
-   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Jeszenői N",
   "papers": [
    "10.1016/j.biopha.2026.120002"
@@ -29933,6 +31903,151 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Váradi A",
+  "papers": [
+   "10.3389/fpubh.2026.1979568"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Department of Rheumatology and Immunology, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kádár A",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Török B",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fazekas CL",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bánrévi K",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Correia P",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Chaves T",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Penksza V",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fekete C",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0,
+  "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
   "name": "Windolf C",
@@ -30445,78 +32560,6 @@
    "neuro"
   ],
   "total_cited_in_set": 31
- },
- {
-  "name": "Major D",
-  "papers": [
-   "10.3390/nu17243929"
-  ],
-  "affiliations": [
-   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
-   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
-   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
-   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 22
- },
- {
-  "name": "Fazekas-Pongor V",
-  "papers": [
-   "10.3390/nu17243929"
-  ],
-  "affiliations": [
-   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
-   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
-   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
-   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 22
- },
- {
-  "name": "Csípő T",
-  "papers": [
-   "10.3390/nu17243929"
-  ],
-  "affiliations": [
-   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
-   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
-   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
-   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 22
- },
- {
-  "name": "Lipécz Á",
-  "papers": [
-   "10.3390/nu17243929"
-  ],
-  "affiliations": [
-   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
-   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
-   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
-   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 22
  },
  {
   "name": "Szappanos Á",
@@ -31310,24 +33353,6 @@
   "total_cited_in_set": 4
  },
  {
-  "name": "Jordán Z",
-  "papers": [
-   "10.1113/jp287802"
-  ],
-  "affiliations": [
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 4
- },
- {
   "name": "Marton HZ",
   "papers": [
    "10.1556/650.2025.33224"
@@ -31405,23 +33430,6 @@
  },
  {
   "name": "Nádasy LB",
-  "papers": [
-   "10.1111/jsr.14439"
-  ],
-  "affiliations": [
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 15
- },
- {
-  "name": "Chen X",
   "papers": [
    "10.1111/jsr.14439"
   ],
@@ -34608,21 +36616,6 @@
   "total_cited_in_set": 2
  },
  {
-  "name": "Al-Smadi MW",
-  "papers": [
-   "10.3390/jcm14248782"
-  ],
-  "affiliations": [
-   "Department of Biophysics and Radiation Biology, Semmelweis University, 1094 Budapest, Hungary.",
-   "Department of Neurosurgery and Neurotraumatology, Dr. Manninger Jenő Traumatology Institution, 1081 Budapest, Hungary.",
-   "Department of Neurotraumatology, Semmelweis University, 1081 Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Veres D",
   "papers": [
    "10.3390/jcm14248782"
@@ -35233,38 +37226,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Suo Z",
-  "papers": [
-   "10.1007/s11684-025-1170-2"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
-   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Rancz A",
-  "papers": [
-   "10.1007/s11684-025-1170-2"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
-   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
-   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Jankó ÁÁ",
   "papers": [
    "10.1007/s11684-025-1170-2"
@@ -35295,22 +37256,6 @@
    "medtech"
   ],
   "total_cited_in_set": 0
- },
- {
-  "name": "Kovács Z",
-  "papers": [
-   "10.1038/s41598-025-31643-5"
-  ],
-  "affiliations": [
-   "Department of Biological Physics, Eötvös University, Pázmány P. stny 1/A, Budapest, 1117, Hungary.",
-   "Department of Biological Physics, Eötvös University, Pázmány P. stny 1/A, Budapest, 1117, Hungary. gergely.palla@emk.semmelweis.hu.",
-   "Health Services Management Training Centre, Semmelweis University, Kútvölgyi út 1., Budapest, 1125, Hungary. gergely.palla@emk.semmelweis.hu.",
-   "MTA-ELTE Lendület \"Momentum\" Innovation Research Group, Eötvös University, Institute of Archaeological Sciences, Budapest, 1088, Hungary."
-  ],
-  "themes": [
-   "general"
-  ],
-  "total_cited_in_set": 1
  },
  {
   "name": "Palla G",
@@ -36966,22 +38911,6 @@
   "total_cited_in_set": 7
  },
  {
-  "name": "Sárdy M",
-  "papers": [
-   "10.3390/microorganisms12122667"
-  ],
-  "affiliations": [
-   "Department of Dermatology, Pál Heim National Institute of Pediatrics, 1089 Budapest, Hungary.",
-   "Department of Dermatology, Venerology and Dermatooncology, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary.",
-   "Károly Rácz Doctoral School of Clinical Medicine, Semmelweis University, 1085 Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 7
- },
- {
   "name": "Sándor SE",
   "papers": [
    "10.3390/microorganisms12122667"
@@ -37739,22 +39668,6 @@
  },
  {
   "name": "Túri G",
-  "papers": [
-   "10.3389/froh.2024.1492387"
-  ],
-  "affiliations": [
-   "Department of Public Health, Semmelweis University, Budapest, Hungary.",
-   "Doctoral School of Health Sciences, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
-   "Doctoral School of Health Sciences, University of Debrecen, Debrecen, Hungary.",
-   "Epidemiology and Surveillance Centre, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "general"
-  ],
-  "total_cited_in_set": 2
- },
- {
-  "name": "Kaposvári C",
   "papers": [
    "10.3389/froh.2024.1492387"
   ],
