@@ -1,6 +1,6 @@
 {
- "runs_completed": 34,
- "next_batch": 17,
+ "runs_completed": 35,
+ "next_batch": 18,
  "total_papers": 580,
  "history": [
   {
@@ -254,7 +254,13 @@
    "query": "AFF:\"Budapest\" AND (EMG OR electromyography OR wearable) AND PUB_YEAR:[2024 TO 2026]",
    "added": 0,
    "at": "2026-12-01T14:21:26.442648+00:00"
+  },
+  {
+   "batch": 17,
+   "query": "AFF:\"Budapest\" AND (neural AND (probe OR electrode OR implant)) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T14:51:17.565001+00:00"
   }
  ],
- "last_run": "2026-12-01T14:21:26.442648+00:00"
+ "last_run": "2026-12-01T14:51:17.565001+00:00"
 }

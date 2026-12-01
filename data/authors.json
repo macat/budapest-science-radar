@@ -6051,8 +6051,7 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 56,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Fehérvári P",
@@ -6189,8 +6188,7 @@
    "materials"
   ],
   "total_cited_in_set": 6,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Durrleman S",
@@ -6222,7 +6220,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 227,
+  "s2_citation_count": 11956,
+  "s2_checked": true
  },
  {
   "name": "van der Flier WM",
@@ -6254,7 +6255,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 13,
+  "s2_citation_count": 352,
+  "s2_checked": true
  },
  {
   "name": "Barkhof F",
@@ -6286,7 +6290,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 2,
+  "s2_citation_count": 25,
+  "s2_checked": true
  },
  {
   "name": "Alexander DC",
@@ -6318,7 +6325,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 4,
+  "s2_citation_count": 0,
+  "s2_checked": true
  },
  {
   "name": "Altmann A",
