@@ -1,6 +1,6 @@
 {
- "runs_completed": 37,
- "next_batch": 20,
+ "runs_completed": 38,
+ "next_batch": 21,
  "total_papers": 580,
  "history": [
   {
@@ -272,7 +272,13 @@
    "query": "AFF:\"Budapest\" AND (sleep AND (EEG OR spindle OR cognition)) AND PUB_YEAR:[2024 TO 2026]",
    "added": 0,
    "at": "2026-12-01T15:50:46.794343+00:00"
+  },
+  {
+   "batch": 20,
+   "query": "AFF:\"Semmelweis\" AND (artificial intelligence OR machine learning) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T16:20:43.603652+00:00"
   }
  ],
- "last_run": "2026-12-01T15:50:46.794343+00:00"
+ "last_run": "2026-12-01T16:20:43.603652+00:00"
 }

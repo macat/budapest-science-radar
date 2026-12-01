@@ -6637,10 +6637,10 @@
    "general"
   ],
   "total_cited_in_set": 8,
-  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors.",
   "s2_paper_count": 517,
   "s2_citation_count": 17949,
-  "s2_checked": true
+  "s2_checked": true,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
  },
  {
   "name": "Székely A",
@@ -6700,7 +6700,8 @@
    "medtech",
    "imaging"
   ],
-  "total_cited_in_set": 8
+  "total_cited_in_set": 8,
+  "s2_checked": true
  },
  {
   "name": "Csomos A",
@@ -6891,7 +6892,10 @@
    "imaging",
    "medtech"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 28,
+  "s2_citation_count": 202,
+  "s2_checked": true
  },
  {
   "name": "Pejin A",
@@ -6915,7 +6919,10 @@
    "imaging",
    "medtech"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 9,
+  "s2_citation_count": 23,
+  "s2_checked": true
  },
  {
   "name": "Langó I",
@@ -6939,7 +6946,8 @@
    "imaging",
    "medtech"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_checked": true
  },
  {
   "name": "Xu D",
