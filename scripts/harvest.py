@@ -72,10 +72,20 @@ STARTUP_SIGNALS = ["device","sensor","wearable","implant","electrode","algorithm
                    "real-time","portable","clinical trial","patient","diagnostic","prototype","framework",
                    "dataset","open-source","pipeline","interface","prosthetic","stimulation","decoding"]
 
-def get_json(url, timeout=40):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+def get_json(url, timeout=90, attempts=3):
+    """Fetch JSON with retries — Europe PMC occasionally times out (~2 failures
+    in the first 31 runs); a run should retry internally instead of failing."""
+    last = None
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except Exception as e:
+            last = e
+            if i < attempts - 1:
+                time.sleep(5 * (i + 1))
+    raise last
 
 def themes_for(text):
     t = text.lower(); out=[]
