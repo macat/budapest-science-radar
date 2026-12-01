@@ -1,7 +1,7 @@
 {
- "runs_completed": 9,
- "next_batch": 27,
- "total_papers": 313,
+ "runs_completed": 10,
+ "next_batch": 28,
+ "total_papers": 336,
  "history": [
   {
    "batch": 0,
@@ -104,7 +104,13 @@
    "query": "AFF:\"Wigner\" AND Budapest AND PUB_YEAR:[2024 TO 2026]",
    "added": 18,
    "at": "2026-12-01T00:50:51.106427+00:00"
+  },
+  {
+   "batch": 27,
+   "query": "AFF:\"Budapest\" AND (battery OR catalysis OR \"energy storage\") AND PUB_YEAR:[2024 TO 2026]",
+   "added": 23,
+   "at": "2026-12-01T01:20:47.810529+00:00"
   }
  ],
- "last_run": "2026-12-01T00:50:51.106427+00:00"
+ "last_run": "2026-12-01T01:20:47.810529+00:00"
 }

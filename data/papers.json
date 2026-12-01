@@ -4098,6 +4098,40 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1021/acsomega.6c01422",
+  "doi": "10.1021/acsomega.6c01422",
+  "title": "Fatigue-Resistant Dithienylarene Photoswitches with Acid-Regulated Thermal Ring Opening",
+  "abstract": "Dithienylarene photoswitches are an emerging class of diarylethenes, in which photochemical ring closure is accompanied by pronounced changes in aromaticity. This distinctive feature enables new opportunities for applications, including molecular solar thermal energy (MOST) storage, a promising approach within renewable energy technologies. Molecular switches used as MOST systems are designed to absorb solar energy, store it in chemical bonds, and release it as heat. However, fast and efficient on-demand release of energy poses a significant challenge. Herein, we present the synthesis of a pyridine-appended, biphenylene-bridged dithienylarene switch, BPPyr, and demonstrate that its protonation state exerts a major influence on the kinetics of its thermal ring opening. Specifically, protonation of the pyridine units ([BPPyr-H2]2+ ) drastically reduces the thermal half-life of the ring-closed isomer from 2.9 h to 15 s in EtOH at 25 °C but, crucially, without significantly deteriorating the fatigue resistance upon repeated isomerization cycles. The parent BPPyr form with its original properties could be recovered via deprotonation; furthermore, N-methylation of BPPyr produced a water-soluble, ionic compound ([BPPyr-Me2]2+ ) switchable by visible light. Leveraging its unique properties also in a confined environment possibly akin to that of a future device, [BPPyr-Me2]2+ was incorp",
+  "authors": [
+   "Kunfi A",
+   "Zsignár-Nagy B",
+   "Perumalla DS",
+   "Durbeej B",
+   "London G"
+  ],
+  "affiliations": [
+   "Department of Applied Sciences and Humanities, Sasi Institute of Technology & Engineering, Tadepalligudem 534 101, India.",
+   "Division of Theoretical Chemistry, IFM Linköping University, Linköping SE-58183, Sweden.",
+   "Hevesy György PhD School of Chemistry, Eötvös Loránd University, Pázmány Péter sétány 1/A, Budapest 1117, Hungary.",
+   "Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ACS omega",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acsomega.6c01422",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "drug-discovery"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "device"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1126/science.aeh9302",
   "doi": "10.1126/science.aeh9302",
   "title": "Parallel independent voltage computing along dendrites of CA3 pyramidal neurons",
@@ -5295,6 +5329,113 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/geriatrics11060160",
+  "doi": "10.3390/geriatrics11060160",
+  "title": "The Short Physical Performance Battery (SPPB) as a Rehabilitation Compass in Geriatric Physical Therapy: A Focused Narrative Review",
+  "abstract": "Background/Objectives: The Short Physical Performance Battery (SPPB) is an established measure of lower-extremity physical performance in older adults, with well-documented prognostic associations. Less clearly defined is how longitudinal SPPB change should be interpreted during geriatric rehabilitation and used to support treatment monitoring and subsequent clinical decisions. This focused narrative review examines how repeated SPPB assessment can be interpreted as a measure of rehabilitation-related change and contribute to treatment-response monitoring and broader decision support in geriatric physical therapy. Methods: We conducted a focused narrative review supported by a structured search of PubMed (MEDLINE), Web of Science, and Scopus from database inception to 24 May 2026. After broader mapping of predictive value, responsiveness, and clinical implementation, the synthesis focused on responsiveness, meaningful change, treatment-response monitoring, and rehabilitation decision support. Results: The SPPB can detect functional change across multiple geriatric populations, although minimal detectable change (MDC), minimal clinically important difference (MCID), minimal important change, and other meaningful-change estimates vary by population, baseline function, protocol, confidence level, and derivation method. A change around 1 point is frequently cited as clinically info",
+  "authors": [
+   "Simon A",
+   "Kubik AZ",
+   "Kovács É"
+  ],
+  "affiliations": [
+   "Department of Morphology and Physiology, Faculty of Health Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Physiotherapy, Faculty of Health Sciences, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Geriatrics (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/geriatrics11060160",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1039/d6nr00521g",
+  "doi": "10.1039/d6nr00521g",
+  "title": "&lt;i&gt;In situ&lt;/i&gt; growth of Sn nanowires on an Al matrix using Ti&lt;sub&gt;2&lt;/sub&gt;SnC as a Sn source",
+  "abstract": "Metal nanowires possess excellent flexibility as well as electrical and thermal properties, offering broad prospects in flexible electronics, energy storage, electrocatalysis, optics, sensing, and so on. Achieving in situ growth of nanowires on metallic matrices improves interfacial bonding and device stability. Nevertheless, effective methods for in situ growth on metal substrates remain limited. In this work, according to the active atom mechanism of metal whisker growth, the layered compound Ti2SnC was implanted into an Al matrix as the Sn atom source. It was found that through a thermal-diffusion route, Sn atoms escape from the Ti2SnC lattice and diffuse to the Al surface, where Sn nanowires with diameters of 200-800 nm are formed. XRD and DSC confirmed the outward diffusion of Sn from Ti2SnC, and the morphological and structural features of the Sn nanowires were characterized by SEM and TEM. Based on these characterization studies, a thermal-diffusion-driven model for nanowire growth from atomized Sn in metallic matrices is proposed. The concept is further validated in an Al/Ti2InC system, suggesting the universality of this approach. This work provides an effective approach for in situ nanowire growth on metallic substrates and offers new insight into diffusion-driven whisker formation in metal/MAX-phase systems.",
+  "authors": [
+   "Xia X",
+   "Zhang P",
+   "Nie F",
+   "Liang J",
+   "Zhang C",
+   "Maitlo I",
+   "Lou H",
+   "Shen C",
+   "Ding J",
+   "Illés B",
+   "Zheng W",
+   "Sun Z"
+  ],
+  "affiliations": [
+   "Department of Electronics Technology, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Metallurgy and Materials Engineering, Dawood University of Engineering and Technology, Karachi, Pakistan.",
+   "School of Materials Science and Engineering, Southeast University, Nanjing 211189, P.R. China.",
+   "ZTE Manufacturing Engineering Research Institute, ZTE Industrial Park, Shenzhen, 518000, P.R. China."
+  ],
+  "year": 2026,
+  "journal": "Nanoscale",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1039/d6nr00521g",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "device",
+   "implant"
+  ],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s26196047",
+  "doi": "10.3390/s26196047",
+  "title": "ESP32-S3-Based Multimodal Wearable for Remote Vital-Sign Acquisition with ECG-to-PPG Pulse-Arrival-Time Tracking and Functional Cloud Triage: An Engineering Proof of Concept",
+  "abstract": "Continuous remote physiological monitoring requires low-cost sensing nodes to preserve timing fidelity while maintaining secure connectivity and interpretable escalation. This study presents an engineering proof-of-concept platform centered on an ESP32-S3 with AD8232 ECG, MAX30102 PPG/SpO2, and MAX30205 contact-temperature sensing. FreeRTOS separates nominal 100 Hz ECG/PPG acquisition from network communication, and the ECG R-wave-to-peripheral-PPG-foot interval is treated as pulse-arrival time (PAT). Telemetry is transmitted over authenticated HTTPS to a Laravel platform, while a separate FastAPI service provides human-in-the-loop normal/warning/critical functional triage. The current evidence is limited to bench-top engineering operation and synthetically constructed triage scenarios; no human-participant measurements are analyzed or reported. An ethics-approved rest-exertion-recovery protocol has been prepared for a future validation stage. The present results support system integration and engineering feasibility, while physiological accuracy, PAT-to-blood-pressure calibration, respiratory-rate agreement, classifier performance, timing reliability, and battery/power characteristics remain to be established quantitatively.",
+  "authors": [
+   "Torad MA",
+   "Ahmed HE",
+   "Torad AAM",
+   "Taha MM",
+   "Horváth AA",
+   "Emam MA"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Basic Sciences, Faculty of Physical Therapy, Kafrelsheikh University, Kafrelsheikh 33516, Egypt.",
+   "Department of Electronics and Communication Engineering, Higher Technological Institute (HTI), 10th of Ramadan City 44634, Egypt.",
+   "Department of Physical Therapy and Health Rehabilitation, Jouf University, Sakaka 72341, Saudi Arabia."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26196047",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "wearable",
+   "platform"
+  ],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -5679,6 +5820,32 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/pore.2026.1612376",
+  "doi": "10.3389/pore.2026.1612376",
+  "title": "Obesity from the perspective of the liver",
+  "abstract": "Glucose is at the center of liver metabolism, and together with NADPH, it is an essential factor in hepatic regulation and adaptation to different metabolic states. The liver plays a fundamental role in the development of obesity. Excess food intake, particularly excess glucose, primarily burdens liver metabolism. The hepatocyte-specific glycogenoreticular system, a functional unit based on the tight interaction between glycogen particles and the ER, is central to the storage and distribution of glucose throughout the body. Additionally, the liver converts excess glucose into ketogenic molecules. The liver is the most important site for glucogenic to ketogenic conversion in the body. However, the escape route offered by unrestricted fatty acid synthesis and deposition takes its toll in the long run. An NADPH pool is also a pivotal connection among intermediary metabolism, redox homeostasis, and drug metabolism in hepatocytes. Preservation and recovery of excess glucose is a commitment, which presents a potential pitfall. Overfeeding can lead to pathological consequences by disrupting regulatory mechanisms. The fulfillment of metabolic goals by the liver plays a significant role in the development of various pathological conditions, such as fatty liver, obesity, insulin resistance, and metabolic syndrome.",
+  "authors": [
+   "Csala M",
+   "Mandl J"
+  ],
+  "affiliations": [
+   "Department of Molecular Biology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Pathology oncology research : POR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/pore.2026.1612376",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "drug-discovery"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -6624,6 +6791,117 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/sports14090382",
+  "doi": "10.3390/sports14090382",
+  "title": "Data-Driven Multidimensional Performance Profiling in U10 Tennis Players",
+  "abstract": "ObjectiveTalent identification in youth tennis remains challenging because current assessment approaches often evaluate physical, technical, and cognitive characteristics separately rather than within an integrated multidimensional framework. The present study aimed to identify multidimensional performance profiles in U10 tennis players by integrating technical, physical-motor, and reaction-based cognitive performance characteristics within a single analytical framework.MethodsA total of 113 players participating in the Hungarian Tennis Federation's U10 Talent Identification Festival were assessed using a multidimensional performance battery. Following data cleaning, 113 participants were included in the analyses. Principal component analysis was used to examine the dimensional structure of the assessment battery, whereas k-means clustering was performed separately on the ten standardized performance variables. The optimal number of clusters was determined using complementary validation procedures, including the elbow method, average silhouette width, and gap statistic. Differences between the two performance profiles were examined using Welch's t-tests with Hedges' g effect sizes, while associations of profile membership with birth quarter and sex were assessed using chi-square analyses. An age-adjusted sensitivity analysis was additionally performed to evaluate the influence ",
+  "authors": [
+   "Géczi R",
+   "Ökrös C",
+   "Dobos K",
+   "Orbán-Sebestyén K",
+   "Papp N",
+   "Tóth L"
+  ],
+  "affiliations": [
+   "Department of Psychology and Sports Psychology, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Department of Sport Games, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Eötvös Loránd University Faculty of Education and Psychology, Institute of Health Development and Sport Sciences, 1075 Budapest, Hungary.",
+   "Institute of Health Promotion and Sport Sciences, Faculty of Education and Psychology, Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/sports14090382",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1021/jacs.6c10146",
+  "doi": "10.1021/jacs.6c10146",
+  "title": "Nature Counts to Three: Universal Mg-Pinch Motif Polarizes the Cleaved Bond in NTP-Processing Enzymes",
+  "abstract": "Phosphates are essential for life in all organisms, playing key roles in nucleic acids, signaling, energy transfer, and biosynthesis. We conducted a quantitative analysis of nucleoside triphosphate (NTP) processing enzymes across all enzymatic reactions, revealing their dominance in phosphate reactivity with ATP as the most prevalent substrate. Two main reaction types occur predominantly: cleavage resulting in pyrophosphate release or phosphate release/transfer. The large majority of NTP processing enzymes require divalent Mg2+ ions in a mechanistically analogous manner. However, the catalytically competent metal-ion coordination remains unclear for many NTP-processing enzymes. By examining a vast data set of crystallographic structures, we identified a universal \"Mg-pinch\" motif, confirming our structural hypothesis for almost all NTP processing enzymes. We hypothesized and subsequently confirmed that the catalytic Mg2+ typically coordinates the two phosphate groups between which the P-O bond is cleaved. We present a comprehensive analysis of NTP processing superfamilies across all species, determining distinct enzyme active site structures. We highlight exceptional cases and propose challenging superfamilies that lack sufficient structural data to determine precise active site coordination. DFT-based QM/MM calculations with full electrostatic embedding support a mechanistic i",
+  "authors": [
+   "Dudas B",
+   "Berta D",
+   "Jambrina P",
+   "Buigues PJ",
+   "Suardiaz R",
+   "Gómez-Coca S",
+   "Deng W",
+   "Brooks BR",
+   "Vértessy BG",
+   "Rosta E"
+  ],
+  "affiliations": [
+   "Department of Applied Biotechnology and Food Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Inorganic and Organic Chemistry and Institute of Theoretical and Computational Chemistry,University of Barcelona, 08028 Barcelona, Spain.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Physical Chemistry, Complutense University of Madrid, 28040 Madrid, Spain."
+  ],
+  "year": 2026,
+  "journal": "Journal of the American Chemical Society",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1021/jacs.6c10146",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/cssc.70661",
+  "doi": "10.1002/cssc.70661",
+  "title": "Merging Micellar Catalysis and C-H Activation: Silver-Free Direct Arylation of Fluoroarenes in Water",
+  "abstract": "The direct arylation of fluoroarenes is a powerful but sustainability-limited transformation, as most established protocols rely on organic solvents and stoichiometric silver additives. Here, we report the first silver-free palladium-catalyzed C-H arylation of fluoroarenes in water containing self-assembled surfactant structures (micelles) as reaction medium. Using the designer surfactant PS-750-M, this sustainable method enables the coupling of diverse pyridines and fluoroarenes under mild conditions, displaying broad functional-group tolerance while fully eliminating organic co-solvents. Mechanistic studies, including kinetics, FT-IR spectroscopy, dynamic light scattering (DLS), and freeze-fracture combined transmission electron microscopy (FF-TEM), reveal the nature of interactions between the catalyst, substrates and distinct micellar domains, providing insight into microenvironmental effects on reactivity and selectivity. The robustness of the catalytic system further allows tandem one-pot sequences, such as C-H arylation/SN Ar reactions, without intermediate workup or adding an additional catalyst. This work demonstrates how merging micellar catalysis with C-H activation unlocks a practical, environmentally responsible platform for cross-coupling chemistry, expanding the utility of aqueous media for sustainable synthesis.",
+  "authors": [
+   "Belnome F",
+   "Garami KN",
+   "Varga Z",
+   "Mihály J",
+   "Hauk P",
+   "Hergert T",
+   "Keserű GM",
+   "Gallou F",
+   "Wencel-Delord J",
+   "Ábrányi-Balogh P"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Chemical & Analytical Development, Novartis Pharma AG, Basel, Switzerland.",
+   "Department of Chemistry, Eszterházy Károly Catholic University, Eger, Hungary.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ChemSusChem",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1002/cssc.70661",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -7375,6 +7653,400 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/anie.9244932",
+  "doi": "10.1002/anie.9244932",
+  "title": "Photocatalytic Reductive Elimination From a Main Group Center",
+  "abstract": "The development of \"transition metal-like\" reactivity using earth-abundant p-block elements is one of the most prominent and challenging goals of contemporary main group chemistry. This difficulty is exemplified by the key, catalytically relevant bond-forming step of reductive elimination which, while often facile for transition metals, is very difficult to achieve for most main group elements. Efforts to bridge this gap have typically focused on delicate tailoring of electronic structure, supporting ligands, and coordination geometry, a task that is conceptually difficult and synthetically demanding. In this study, we demonstrate an alternative approach. We show that photocatalytic reductive elimination from an already well-known P(V) complex can be achieved rapidly and under mild conditions, via a transient oxidation strategy analogous to \"oxidatively induced reductive elimination\". This concept has previously been applied only to transition metal complexes but is now extended to the field of main group chemistry. These results demonstrate a simple, easily accessible, but potentially very powerful new strategy for 'turbocharging' transition metal-like reactivity at a main group center. Thus, they provide a valuable new tool for the ongoing pursuit of transition metal-like catalysis using main group elements.",
+  "authors": [
+   "Mundy MP",
+   "Nagy PR",
+   "Pápai I",
+   "Scott DJ"
+  ],
+  "affiliations": [
+   "Department of Chemistry, University of Bath, Bath, UK.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/anie.9244932",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1039/d6sc04767j",
+  "doi": "10.1039/d6sc04767j",
+  "title": "Rationalizing (in)stability of pyridinium ketones in aqueous organic flow batteries",
+  "abstract": "Rationalizing the stability of organic molecules for aqueous flow battery applications is crucial for development of sustainable large scale energy storage technologies. Herein, the properties of two molecules featuring a pyridinium group next to a ketone either as an open structure (benzoylpyridinium) or as a fused ring structure (azoniafluorenone) were compared. The electrochemical investigations and flow battery experiments reveal that benzoylpyridinium electrolytes show very poor to poor stability depending on the pH while azoniafluorenones show good stability in neutral pH and poor stability in alkaline pH. The root of the problem appears to lie in the irreversible protonation of the benzylic position that takes place as the last step of the redox cycle of benzoylpyridinium electrolytes. The benzylic C-H proton of the doubly reduced molecule is readily protonated with a pK a of 10.3, while the corresponding pK a for the fused azoniaflurenone is only 6.0. Additionally, the computational studies indicate that the barrier for the deprotonation of the reduced form of azoniafluorenone appears to be on the order of 7-10 kcal mol-1 lower than that of benzoylpyridinium, and results from a structural transformation of the open benzoylpyridinium with a significantly widening dihedral angle from 6.5 to 70.5° for the two aromatic rings. This structural transformation strongly stabiliz",
+  "authors": [
+   "Gonzalez G",
+   "Artault M",
+   "Hamza A",
+   "Shahsavan M",
+   "Hannonen J",
+   "Mahdian A",
+   "Hashemi A",
+   "Laasonen K",
+   "Peljo P",
+   "Pihko PM"
+  ],
+  "affiliations": [
+   "Department of Chemistry and Materials Science, Aalto University P.O. Box 16100 Aalto Espoo 00076 Finland pekka.peljo@aalto.fi.",
+   "Department of Chemistry, NanoScience Centre, University of Jyväskylä P.O.B. 35 FI-40014 JYU Finland petri.pihko@jyu.fi.",
+   "Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences Magyar tudósok körutja 2 1117 Budapest Hungary.",
+   "Research Group of Battery Materials and Technologies, Department of Mechanical and Materials Engineering, University of Turku Vesilinnantie 5 Turku FI-20014 Finland."
+  ],
+  "year": 2026,
+  "journal": "Chemical science",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1039/d6sc04767j",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1073/pnas.2621400123",
+  "doi": "10.1073/pnas.2621400123",
+  "title": "Bistability of compartmentalized autocatalytic systems at the dawn of hereditary variation",
+  "abstract": "Inheritance is central to life, but its first chemical basis may have preceded the complex molecules that store genetic information in modern organisms. Molecules in autocatalytic chemical networks facilitate the formation of more instances of the same molecules. They have long been proposed as simpler candidates for primitive heredity, yet it has remained unclear how such systems could show stable, selectable variation rather than mere short-term adjustment to changing conditions. Here we show that two mutually interacting autocatalytic networks can form alternative stable chemical states, maintained by weak cross-catalysis and switched by environmental change when enclosed in reproducing compartments. Rare compartments dominated by the previously unfavored autocatalyst arise through stochastic partitioning at division and are then amplified by selection in a changed environment, producing an analog of genetic adaptation before template-based replication. The results suggest that primitive inheritance could have been attractor-based, collective, and chemical, rather than sequence-based from the outset. They also identify a concrete dynamical signature to seek in experimental systems chemistry: compartmentalized autocatalytic networks that retain memory of past states while remaining able to switch under selection. Such behavior would extend evolutionary reasoning to a pregenet",
+  "authors": [
+   "Iván A",
+   "Szilágyi A",
+   "Szathmáry E"
+  ],
+  "affiliations": [
+   "Center for the Conceptual Foundations of Science, Parmenides Foundation, Pöcking 82343, Germany.",
+   "Department of Plant Systematics, Ecology and Theoretical Biology, Eötvös Loránd University, Budapest 1117, Hungary.",
+   "Doctoral School of Biology, Eötvös Loránd University, Budapest 1117, Hungary.",
+   "Institute of Evolution, Hungarian Research Network Centre for Ecological Research, Budapest 1113, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1073/pnas.2621400123",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.jenvman.2026.130595",
+  "doi": "10.1016/j.jenvman.2026.130595",
+  "title": "Criticality and scale effects in China's power lithium-ion battery system",
+  "abstract": "The rapid electrification of transport has made power lithium-ion batteries (PLIBs) a central resource system for low-carbon mobility. In China, the world's largest PLIB producer and consumer, the key sustainability challenge is not only battery expansion but also whether raw material demand can be secured and managed. However, most assessments of battery resource risks focus on material or technology criticality alone, rather than on how criticality interacts with material demand and technology deployment. This study assesses resource pressure in China's PLIB system from 2010 to 2024 by combining raw material demand with material-level criticality and installed capacity with technology-level criticality. The results show that China's PLIB installed capacity in new energy passenger vehicles increased from 46.7 GWh in 2020 to 486.5 GWh in 2024, substantially increasing the raw material demand. Cobalt, nickel and manganese showed relatively higher criticality, while lowest-criticality graphite exhibited substantial resource pressure because its demand reached 434.3 kt in 2024, over three times that of nickel. At the technology level, NMC chemistries showed higher criticality than NCA and LFP. The transition toward high-nickel NMC reduced cobalt-related pressure but increased exposure to nickel-related resource pressure. Despite its lowest criticality among NMC chemistries, NMC811",
+  "authors": [
+   "Zhang Y",
+   "Wang Y",
+   "Ma F",
+   "Tzachor A",
+   "Wang H"
+  ],
+  "affiliations": [
+   "Key Lab of Urban Environment and Health, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, 335400, China; Center for Collective Learning, CIAS, Corvinus University of Budapest, Közraktár u. 4-6, Budapest, 1093, Hungary; Commonwealth Scientific and Industrial Research Organisation (CSIRO), ACT, Canberra, 2601, Australia. Electronic address: fmma@iue.ac.cn.",
+   "School of Sustainability, Reichman University (IDC Herzliya), Herzliya, 4610101, Israel; Centre for the Study of Existential Risk (CSER), University of Cambridge, Cambridge, CB2 1SB, United Kingdom. Electronic address: atzachor@runi.ac.il.",
+   "State Environmental Protection Key Laboratory of Eco-Industry, Northeastern University, Shenyang, 110819, China.",
+   "State Environmental Protection Key Laboratory of Eco-Industry, Northeastern University, Shenyang, 110819, China; Center for Collective Learning, CIAS, Corvinus University of Budapest, Közraktár u. 4-6, Budapest, 1093, Hungary; Commonwealth Scientific and Industrial Research Organisation (CSIRO), ACT, Canberra, 2601, Australia. Electronic address: wanghm@mail.neu.edu.cn."
+  ],
+  "year": 2026,
+  "journal": "Journal of environmental management",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.jenvman.2026.130595",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-026-49453-8",
+  "doi": "10.1038/s41598-026-49453-8",
+  "title": "Techno-economic and policy analysis of solar-wind powered EV charging for sustainable E-mobility",
+  "abstract": "In this study, the techno-economic viability of electric vehicle charging stations using a combination of solar photovoltaic and wind turbine technologies is examined, with specific reference to identifying the optimal configuration of wind turbine, solar photovoltaic, battery, and power conversion equipment. The cost of energy, net present cost, and initial capital cost are examined in varying climatic conditions in India. A total of 26 sites are examined to assess the viability of solar photovoltaic, wind turbine, and battery-based electric vehicle charging stations. Key findings of the study reveal that solar photovoltaic, wind turbine, and battery configurations are the most cost-effective for 11 sites, with the lowest cost-effectiveness in Pune and the highest in Bhopal. For the remaining sites, solar photovoltaic and battery configurations are the most viable, with the highest cost-effectiveness in Jodhpur and the lowest in Srinagar. The study also reveals that wind turbine and battery configurations are not viable for any of the sites, as the cost of energy is high. It is also revealed through sensitivity analysis that higher electric vehicle load makes the systems unreliable, while aligning electric vehicle charging capacity with available resources enhances reliability and cost-effectiveness.",
+  "authors": [
+   "Yadav AK",
+   "Singh V",
+   "Yadav V",
+   "Khargotra R",
+   "Singh T"
+  ],
+  "affiliations": [
+   "Amrita School of Business, Amrita Vishwa Vidyapeetham, Bengaluru, 560035, India.",
+   "Escuela Politécnica Superior, Universidad Francisco de Vitoria, Ctra. Pozuelo-Majadahonda Km 1.800, Pozuelo de Alarcón, Madrid, 28223, Spain. rohit.khargotra@ufv.es.",
+   "Faculty of Informatics, ELTE Eötvös Loránd University, Budapest, 1117, Hungary.",
+   "School of Agricultural Sciences, IIMT University Meerut, Uttar Pradesh, 250007, Meerut, India."
+  ],
+  "year": 2026,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-026-49453-8",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/sports14090416",
+  "doi": "10.3390/sports14090416",
+  "title": "Indirect Associations Between Perceived Coach-Athlete Relationship Quality and Mental Health Through Competitive State Self-Confidence: A Cross-Sectional Study Among Hungarian Athletes",
+  "abstract": "Mental health in athletes is shaped by both interpersonal and intrapersonal psychological resources. This study examined whether the association between athletes' perceptions of the coach-athlete relationship and emotional, psychological, and social well-being showed statistically significant indirect associations through competitive state self-confidence. A cross-sectional sample of 211 adult Hungarian athletes (149 women and 62 men; mean age = 23.39 years, SD = 3.58) completed validated Hungarian measures of the coach-athlete relationship, competitive state self-confidence, and positive mental health. Participants were recruited online by distributing the questionnaire directly to athletes and through sports clubs. Three separate single-mediator models were estimated. Athletes' perceptions of the coach-athlete relationship were positively associated with competitive state self-confidence (β = 0.41, p p p p = 0.010). Significant indirect associations through competitive state self-confidence were observed for emotional (β = 0.11, p = 0.002), psychological (β = 0.12, p p = 0.016), whereas the corresponding direct associations were not statistically significant. These findings indicate that the observed associations were statistically consistent with indirect associations through competitive state self-confidence. However, the cross-sectional design does not establish temporal o",
+  "authors": [
+   "Papp N",
+   "Berki T",
+   "Tóth R",
+   "Géczi R",
+   "Tóth L"
+  ],
+  "affiliations": [
+   "Department of Physical Education Theory and Methodology, Hungarian University of Sport Science, 1123 Budapest, Hungary.",
+   "Department of Psychology and Sport Psychology, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Department of Sport Games, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Independent Researcher, 1123 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/sports14090416",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/sports14050185",
+  "doi": "10.3390/sports14050185",
+  "title": "Neuromuscular and Neurocognitive Performance Associated with ACL Injury Risk in Youth Handball Players: A Prospective Cohort Study",
+  "abstract": "BackgroundAnterior cruciate ligament (ACL) injuries in youth athletes are multifactorial, and the relative contributions of neuromuscular and neurocognitive variables remain inadequately comprehended.MethodsIn this prospective cohort study, 220 young handball players (104 girls and 116 boys; mean age 16.3 ± 1.4 years) participated in functional testing with the Back in Action system and baseline neurocognitive evaluation with the ImPACT battery. During the 24-month follow-up period, orthopedic specialists identified ACL damage, which was confirmed by magnetic resonance imaging (MRI). Univariable logistic regression and receiver operating characteristic (ROC) curve analyses were conducted to evaluate predictive capability.ResultsDuring the 24-month follow-up, 26 athletes sustained an ACL injury. Prolonged plyometric ground contact time was significantly associated with ACL injury occurrence in logistic regression analysis (p = 0.019) and demonstrated fair discriminatory ability (AUC = 0.63) (OR = 0.98 per ms; 0.98 95% CI: 0.964-0.997). Female sex emerged as a profound and independent risk factor (OR = 5.74).ConclusionsNeuromuscular performance, specifically plyometric ground contact time and female sex, has predictive ability for ACL damage in youth handball players, while separate cognition assessments failed to independently differentiate injury risk. These findings support th",
+  "authors": [
+   "Sinka GC",
+   "Pavlik A",
+   "Mayer Á",
+   "Fábián D",
+   "Pavlik A",
+   "Tállay A"
+  ],
+  "affiliations": [
+   "Department of Physiotherapy, Faculty of Health Sciences, Semmelweis University, 1088 Budapest, Hungary.",
+   "Doctoral College, Semmelweis University, 1085 Budapest, Hungary.",
+   "Faculty of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary.",
+   "National Institute for Sports Medicine, 1113 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/sports14050185",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.cortex.2026.06.006",
+  "doi": "10.1016/j.cortex.2026.06.006",
+  "title": "Language recovery in Hungarian speakers with aphasia: Roles of phonology and intraindividual variability",
+  "abstract": "Aphasia recovery has been widely studied, but evidence from underrepresented languages such as Hungarian remains limited. Intraindividual variability (IIV) has been proposed as a sensitive marker of long-term outcomes in neurological conditions, but its role in language recovery remains unknown. In the present study, participants completed experimental tasks targeting phonological, lexical, and semantic processing under varying working memory demands, with each task administered four times across four consecutive days. From these tasks, we derived accuracy (ACC), reaction time (RT), and IIV measures across and within sessions. This study examined (1) whether IIV explains variance in language recovery beyond accuracy (ACC) and reaction time (RT), and (2) which cognitive-linguistic abilities best predict post-stroke aphasia recovery. Forty-five individuals with post-stroke aphasia (21 female; age 57.29 ± 12.62 years; time post-onset 15.96 ± 39.10 months) were assessed twice, 13 months apart. Recovery outcomes were operationalized as language performance at the second time point, indexed separately by the Western Aphasia Battery Aphasia Quotient (WAB-AQ), the Comprehensive Aphasia Test (CAT) Total Score, and CAT Word Fluency. Three elastic net regression models with 10-fold cross-validation were compared: a Base model with ACC and RT, a Full model adding IIV, and a Final model tha",
+  "authors": [
+   "Zakariás L",
+   "Vásári V",
+   "Lukács Á"
+  ],
+  "affiliations": [
+   "Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, Hungary; Semmelweis University Rehabilitation Clinic, Budapest, Hungary. Electronic address: zakarias.lilla@barczi.elte.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development, Szeged, Hungary.",
+   "Semmelweis University Rehabilitation Clinic, Budapest, Hungary; Doctoral School in Psychology (Cognitive Sciences), Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cortex; a journal devoted to the study of the nervous system and behavior",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.cortex.2026.06.006",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "materials",
+   "speech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/sports14090402",
+  "doi": "10.3390/sports14090402",
+  "title": "Physical Performance Profiles of Highly Trained U14-U19 Youth Soccer Players: Age-Category Differences and Associations with Maturity Offset",
+  "abstract": "This study aimed to examine age- and maturity-related differences in anthropometric characteristics, body composition, functional movement, and field-based physical performance among U14-U19 male youth soccer players. Seventy academy players completed anthropometric and body composition assessments, the Functional Movement Screen, a 30-m linear sprint, the Illinois Agility Test with and without the ball to assess change-of-direction speed (CODs), a standing long jump, and the Yo-Yo Intermittent Recovery Test Level 1. Biological maturation was estimated using the Mirwald equation. Age-category differences were examined using one-way ANOVA or Welch's ANOVA, as appropriate. Associations between variables were assessed using Pearson's correlation coefficient, while multivariable linear regression models were used to examine the independent associations of chronological age and maturity offset with physical performance outcomes. Significant age-category differences were observed in estimated age at peak height velocity (F(4, 65) = 5.12, η2 = 0.240), maturity offset (F(4, 65) = 45.12, η2 = 0.735), body height (F(4, 32.15) = 5.01, η2 = 0.319), body weight (F(4, 65) = 15.47, η2 = 0.488), skeletal muscle mass (F(4, 65) = 16.36, η2 = 0.502), 30-m sprint time (F(4, 65) = 27.97, η2 = 0.633), CODs without a ball (F(4, 65) = 16.52, η2 = 0.504), standing long jump (F(4, 65) = 11.39, η2 = 0.41",
+  "authors": [
+   "Havanecz K",
+   "Ihász F"
+  ],
+  "affiliations": [
+   "Department of Health Promotion and Exercise Science, Széchenyi István University, 9026 Győr, Hungary.",
+   "Training Theory and Methodology Research Center, Hungarian University of Sports Science, 1123 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/sports14090402",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/sports14060253",
+  "doi": "10.3390/sports14060253",
+  "title": "Multidimensional Predictors of Ranking-Based Competitive Success in National-Level Junior Tennis Players: Evidence for the Dominant Role of Physical Performance",
+  "abstract": "The aim of this study was to examine the relative contribution of physical performance, executive functions, and competitive anxiety to competitive success in junior tennis players. A total of 39 national-level junior athletes (20 males, 19 females) participated in the study. Physical performance was assessed using a standardized test battery including a 20 m sprint, standing long jump, agility test, and shuttle run. Executive functions were measured using the Adult Executive Functioning Inventory (ADEXI), while competitive anxiety was assessed with the Competitive State Anxiety Inventory-2 (CSAI-2). Competitive success was operationalized using ranking points. Hierarchical multiple regression analysis was conducted using log-transformed ranking points as the dependent variable. Age and sex explained 71.3% of the variance in LogRanking (R2 = 0.713, p 2 = 0.068, p = 0.064). Executive functions (ΔR2 = 0.006, p = 0.645) and competitive anxiety (ΔR2 = 0.008, p = 0.801) did not provide additional explanatory power. In the final model, age and standing long jump were significant predictors of LogRanking. These findings suggest that ranking-based competitive success in junior tennis is strongly influenced by age-related and competition-exposure factors. Physical performance showed a limited additional contribution, while executive functions and competitive anxiety did not explain furt",
+  "authors": [
+   "Géczi R",
+   "Géczi G",
+   "Tóth L"
+  ],
+  "affiliations": [
+   "Department of Psychology and Sports Psychology, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Institute of Health Promotion and Sport Sciences, Faculty of Education and Psychology, Eötvös Loránd University, 1117 Budapest, Hungary.",
+   "School of Doctoral Studies, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Sport Economics and Decision Making Research Center, Hungarian University of Sports Science, 1123 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/sports14060253",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1080/03602532.2026.2625088",
+  "doi": "10.1080/03602532.2026.2625088",
+  "title": "Review on the application of metalloporphyrin catalysts as cytochrome P450 enzyme mimics in biomimetic modeling",
+  "abstract": "Drug research, particularly in the early discovery phase, increasingly seeks cost-effective and reliable in vitro models to predict drug metabolism. Metalloporphyrins (MPs), due to their structural and functional resemblance to the heme group of cytochrome P450 enzymes (CYP450s), have emerged as versatile biomimetic catalysts for oxidative reactions. This review focuses specifically on metalloporphyrin-based biomimetic catalysis for oxidative drug metabolism studied in scientific papers publishedin the last 10 years (2015-2025). Unlike previous reviews, we highlight the comparative advantages and limitations of MP systems versus enzymatic models (microsomes, recombinant CYP450s), including aspects of selectivity, functional group tolerance, and scalability. We further discuss recent innovations in immobilization strategies, nanostructured supports, and continuous-flow applications that expand MPs' utility in drug metabolism studies. While challenges remain, particularly regioselectivity and oxidation of unactivated C-H bonds, we conclude that MPs serve as complementary tools for metabolite synthesis and mechanistic investigations, and their integration with modern microreactors and peptide-based designs holds promise for future biomimetic drug metabolism research.",
+  "authors": [
+   "Qasim Abdulhussein A",
+   "Balogh-Weiser D",
+   "Volk B",
+   "Balogh GT"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research and Development, Department of Pharmaceutical Chemistry, Semmelweis University, Budapest, Hungary.",
+   "Department of Chemical and Environmental Process Engineering, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Drug metabolism reviews",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1080/03602532.2026.2625088",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fspor.2026.1890063",
+  "doi": "10.3389/fspor.2026.1890063",
+  "title": "Five-year monitoring trends in physical performance among junior tennis players",
+  "abstract": "BackgroundAthlete monitoring is considered an important component of youth athlete development and talent pathway management; however, ecologically valid longitudinal evidence within national tennis development systems remains limited.PurposeTherefore, the present study examined temporal trends in physical performance among junior tennis players within a national talent development system.MethodsThis retrospective repeated-measures monitoring study included 127 testing observations from 67 junior tennis players collected between 2021 and 2025. The testing battery assessed sprint speed, multidirectional movement, lower- and upper-body power, flexibility, and muscular endurance. Linear mixed-effects models were conducted for each performance variable, with testing year, chronological age, and sex included as fixed effects and athlete ID as a random intercept. Sensitivity analyses were performed using a repeated-athlete subsample and by including national ranking position as an additional covariate.ResultsSignificant year effects were observed for sprint performance and plank endurance. Sprint performance was fastest in 2021 and significantly slower in 2025, with similar findings in sensitivity analyses. The sprint difference between 2021 and 2025 (∼0.24 s) suggests a potentially meaningful difference in performance; however, its practical significance within junior tennis remains",
+  "authors": [
+   "Géczi R",
+   "Tóth L"
+  ],
+  "affiliations": [
+   "Department of Psychology and Sports Psychology, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Institute of Health Promotion and Sport Sciences, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "School of Doctoral Studies, Hungarian University of Sports Science, Budapest, Hungary.",
+   "Teacher Training Institute, Hungarian University of Sports Science, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in sports and active living",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fspor.2026.1890063",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcm15197687",
+  "doi": "10.3390/jcm15197687",
+  "title": "Association of Senior Dance Participation with Mental Well-Being and Functional Performance in Older Women: A Cross-Sectional Study",
+  "abstract": "Background/Objectives: Community-based activities supporting physical function and mental well-being are increasingly relevant in later life. This cross-sectional study compared mental well-being and physical outcomes among older women participating in senior dance only, senior dance plus additional regular physical activity, and physically inactive older groups; a younger inactive group provided exploratory age-related context. A secondary aim was to examine correlations with participation duration. Methods: Participants were 160 women: 66 in senior dance only (SD), 34 in senior dance plus additional regular physical activity (SD+PA), 30 physically inactive older women, and 30 physically inactive younger women aged 25-40 years. Mental well-being was assessed with the Hungarian four-response five-item Well-Being Index (WBI-5), together with seven physical outcomes. Welch's ANOVA and prespecified Welch-Satterthwaite contrasts with Benjamini-Hochberg correction were used; duration analyses used partial Spearman correlations adjusted for weekly attendance and age. Results: Overall group differences were observed for all outcomes (all p ≤ 0.002). Seven outcomes remained significant in Contrast 1, which did not isolate a dance-specific association. No SD versus SD+PA difference remained significant after correction. Within SD, participation duration correlated with more favorable Ti",
+  "authors": [
+   "Lakó B",
+   "Simon A",
+   "Kubik AZ",
+   "Gyombolai Z",
+   "Kovács É"
+  ],
+  "affiliations": [
+   "Department of Morphology and Physiology, Faculty of Health Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Physiotherapy, Faculty of Health Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Health Sciences Division, Doctoral College, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcm15197687",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -9123,6 +9795,38 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1039/d4ra06245k",
+  "doi": "10.1039/d4ra06245k",
+  "title": "Revitalizing Li-S batteries: the power of electrolyte additives",
+  "abstract": "Lithium-sulfur (Li-S) batteries have garnered significant attention as promising next-generation energy storage solutions due to their high energy density and cost efficiency. However, the broad adoption of Li-S batteries is impeded by several critical issues. These include the intrinsically low conductivities of sulfur (S) and lithium sulfide (Li2S), the polysulfide shuttle effect, and dendrite formation on the lithium (Li) electrode, among other challenges. Overcoming these obstacles is crucial to realizing the full potential of Li-S batteries. A key step towards improving Li-S battery performance is the optimization of electrolytes, with a particular focus on enhancing cell cyclability, rate capability, safety, and lifespan. This review examines the current advancements in various electrolyte additive options, including their concepts, designs, and materials, and how the electrolyte's final chemical and physical properties influence the overall performance of Li-S batteries. The aim is to provide a comprehensive framework for the rational selection of future electrolyte additives for Li-S batteries, based on the available concepts, and to evaluate the existing electrolyte additives.",
+  "authors": [
+   "Ovc-Okene D",
+   "Shankar LS",
+   "Vizintin A",
+   "Kun R"
+  ],
+  "affiliations": [
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics Műegyetem rkp. 3 H-1111 Budapest Hungary.",
+   "National Institute of Chemistry Hajdrihova 19 1000 Ljubljana Slovenia.",
+   "Solid-State Energy Storage Research Group, Institute of Materials and Environmental Chemistry, Research Centre for Natural Sciences Magyar Tudósok krt. 2. H-1117 Budapest Hungary kun.robert@ttk.hu +36 1 382 6579."
+  ],
+  "year": 2025,
+  "journal": "RSC advances",
+  "cited_by": 8,
+  "url": "https://doi.org/10.1039/d4ra06245k",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 32,
+  "startup_signals": [
+   "electrode",
+   "framework"
+  ],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3389/fimmu.2025.1623848",
   "doi": "10.3389/fimmu.2025.1623848",
   "title": "CoreTIA: a modular, statistically robust transduction inhibition assay for AAV neutralization",
@@ -9591,6 +10295,43 @@
    "implant"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/nano16010019",
+  "doi": "10.3390/nano16010019",
+  "title": "Graphite Oxide and Reduced Graphite Oxide Models to Reveal the Contribution of Carbon Texture and Surface Chemistry to Hydrogen Storage and Li-Ion Battery Anode Performance",
+  "abstract": "After being an indispensable intermediate in the oxidative exfoliation route towards graphene, graphene oxide has gained its deserved value in materials science for numerous applications, from catalysis, through energy storage and conversion, to sensor use. In this work, three graphene oxides of tuned morphology and chemistry are used as a simplified model for porous carbon materials in hydrogen storage and as a Li-ion battery anode. The BET surface areas were, respectively, 9, 13, and 535 m2/g, while the corresponding O/C values from the X-ray photoelectron spectroscopy were 0.51, 0.17, and 0.12. Additionally, the samples were thoroughly characterized using scanning and transmission electron imaging, powder X-ray diffraction, thermal stability, and Raman and Fourier transform infrared spectroscopic methods. Hydrogen adsorption isotherms (-196 °C) and their comparison with nitrogen uptake revealed that pore accessibility, porous confinement, and surface chemistry, i.e., both morphology and surface chemistry, contribute to efficient adsorption. In the anode application, by contrast, surface chemistry was the single most defining factor for performance.",
+  "authors": [
+   "Bulátkó A",
+   "Shankar LS",
+   "Klébert S",
+   "Farkas A",
+   "Mohai M",
+   "Sáfrán G",
+   "Kun R",
+   "László K"
+  ],
+  "affiliations": [
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rkp. 3., H-1111 Budapest, Hungary.",
+   "Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Krt. 2., H-1117 Budapest, Hungary.",
+   "Institute of Technical Physics and Materials Science, HUN-REN Centre of Energy Research, Konkoly Thege M. út 29-33, H-1121 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/nano16010019",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
   "budapest_link": "strong"
  },
  {
