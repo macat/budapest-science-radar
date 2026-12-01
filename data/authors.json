@@ -4404,10 +4404,10 @@
    "ai"
   ],
   "total_cited_in_set": 7,
-  "notes": "CEO MindRove + HUN-REN TTK — EEG headset + EMG armband. Attila is already in contact — do not cold-email.",
   "s2_paper_count": 48,
   "s2_citation_count": 779,
-  "s2_checked": true
+  "s2_checked": true,
+  "notes": "CEO MindRove + HUN-REN TTK — EEG headset + EMG armband. Attila is already in contact — do not cold-email."
  },
  {
   "name": "Furuglyás K",
@@ -4935,7 +4935,10 @@
    "medtech",
    "ai"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 98,
+  "s2_citation_count": 3794,
+  "s2_checked": true
  },
  {
   "name": "Varga JT",
@@ -5002,7 +5005,10 @@
    "medtech",
    "ai"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 39,
+  "s2_citation_count": 878,
+  "s2_checked": true
  },
  {
   "name": "Somogyi F",
@@ -5122,7 +5128,10 @@
    "sleep",
    "medtech"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 162,
+  "s2_citation_count": 11435,
+  "s2_checked": true
  },
  {
   "name": "Gácsi M",
@@ -5329,7 +5338,10 @@
    "medtech",
    "ai"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 10,
+  "s2_citation_count": 18,
+  "s2_checked": true
  },
  {
   "name": "Kovács A",
