@@ -6360,7 +6360,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 1,
+  "s2_citation_count": 0,
+  "s2_checked": true
  },
  {
   "name": "Redolfi A",
@@ -6392,7 +6395,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 124,
+  "s2_citation_count": 2979,
+  "s2_checked": true
  },
  {
   "name": "Tijms BM",
@@ -6424,7 +6430,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 427,
+  "s2_citation_count": 10288,
+  "s2_checked": true
  },
  {
   "name": "Oxtoby NP",
@@ -6456,7 +6465,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 194,
+  "s2_citation_count": 3876,
+  "s2_checked": true
  },
  {
   "name": "Udvarhelyi P",
