@@ -8348,7 +8348,9 @@
    "imaging",
    "bci"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Kovács P",
@@ -8376,7 +8378,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 3,
+  "s2_citation_count": 29,
+  "s2_checked": true
  },
  {
   "name": "Kádár K",
@@ -8404,7 +8409,10 @@
    "medtech",
    "imaging"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 19,
+  "s2_citation_count": 68,
+  "s2_checked": true
  },
  {
   "name": "Szűcs A",
@@ -8429,7 +8437,10 @@
    "sleep",
    "medtech"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 3,
+  "s2_citation_count": 6,
+  "s2_checked": true
  },
  {
   "name": "Lehoczki A",
