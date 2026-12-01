@@ -7485,7 +7485,10 @@
    "neuro",
    "imaging"
   ],
-  "total_cited_in_set": 60
+  "total_cited_in_set": 60,
+  "s2_paper_count": 176,
+  "s2_citation_count": 3855,
+  "s2_checked": true
  },
  {
   "name": "Kiss G",
@@ -7502,7 +7505,9 @@
   "themes": [
    "ai"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 2,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Tamás G",
@@ -7526,7 +7531,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 7,
+  "s2_citation_count": 292,
+  "s2_checked": true
  },
  {
   "name": "Orsi G",
@@ -7554,7 +7562,10 @@
    "medtech",
    "ai"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 11,
+  "s2_citation_count": 67,
+  "s2_checked": true
  },
  {
   "name": "Antal I",
