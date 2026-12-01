@@ -7822,7 +7822,8 @@
    "ai",
    "materials"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_checked": true
  },
  {
   "name": "Windisch P",
@@ -7849,7 +7850,10 @@
    "ai",
    "materials"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 2,
+  "s2_citation_count": 333,
+  "s2_checked": true
  },
  {
   "name": "Bod R",
@@ -7871,7 +7875,10 @@
    "drug-discovery",
    "sleep"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 288,
+  "s2_citation_count": 3640,
+  "s2_checked": true
  },
  {
   "name": "Szalai L",
@@ -7896,7 +7903,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 6,
+  "s2_citation_count": 64,
+  "s2_checked": true
  },
  {
   "name": "Mojtahedzadeh A",
