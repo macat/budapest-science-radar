@@ -1,7 +1,7 @@
 {
- "runs_completed": 30,
- "next_batch": 13,
- "total_papers": 578,
+ "runs_completed": 31,
+ "next_batch": 14,
+ "total_papers": 580,
  "history": [
   {
    "batch": 0,
@@ -230,7 +230,13 @@
    "query": "AUTH:\"Vidnyanszky Z\" AND PUB_YEAR:[2024 TO 2026]",
    "added": 15,
    "at": "2026-12-01T11:51:01.539608+00:00"
+  },
+  {
+   "batch": 13,
+   "query": "AUTH:\"Marton G\" AND (EEG OR EMG OR neural) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 2,
+   "at": "2026-12-01T12:50:55.450926+00:00"
   }
  ],
- "last_run": "2026-12-01T11:51:01.539608+00:00"
+ "last_run": "2026-12-01T12:50:55.450926+00:00"
 }

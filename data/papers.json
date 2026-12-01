@@ -8557,6 +8557,43 @@
   }
  },
  {
+  "id": "10.4103/nrr.nrr-d-24-01350",
+  "doi": "10.4103/nrr.nrr-d-24-01350",
+  "title": "Determination of the essential number of motoneurons required to produce functionally useful hind limb locomotion",
+  "abstract": "",
+  "authors": [
+   "Fekécs Z",
+   "Török DG",
+   "Márton G",
+   "Gál L",
+   "Pajer K",
+   "Nógrádi A",
+   "Pintér S"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Neural regeneration research",
+  "cited_by": 0,
+  "url": "https://doi.org/10.4103/nrr.nrr-d-24-01350",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3390/medsci14070706",
   "doi": "10.3390/medsci14070706",
   "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
@@ -15577,6 +15614,47 @@
    "innovation": 3,
    "importance": 4,
    "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41598-025-95647-x",
+  "doi": "10.1038/s41598-025-95647-x",
+  "title": "Physiological assessment of the psychological flow state using wearable devices",
+  "abstract": "Flow is the state of optimal experience which can lead to outstanding performance. Our study demonstrates the feasibility of detecting and monitoring flow using wearable devices. Twenty-eight Hungarian adults participated in the experiment. They played a game at different levels to induce flow and anti-flow states, which was tested with questionnaires. We measured electroencephalography (EEG), heart rate (HR), blood oxygen saturation (SpO2) and galvanic skin response (GSR) signals as well as head and hand motion. We isolated EEG delta, theta, alpha and beta band power, HR, SpO2 and GSR average and standard deviation, as well as acceleration and angular velocity standard deviation. In flow condition, alpha and theta power were the dominant components, in accordance with the transient hypofrontality hypothesis. We also replicated the U-shaped characteristic of the heart rate variability; in addition, we propose an inverse U-shaped and a U-shaped characteristic for SpO2 and SpO2 variability, respectively. On the basis of motion tracking, subjects were the least physically active in flow, signifying a focused state, and the most active in boredom. Our results support the applicability of lightweight, wearable devices for monitoring mental state that can be utilized to improve well-being at work or in everyday situations.",
+  "authors": [
+   "Rácz M",
+   "Becske M",
+   "Magyaródi T",
+   "Kitta G",
+   "Szuromi M",
+   "Márton G"
+  ],
+  "affiliations": [
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 5,
+  "url": "https://doi.org/10.1038/s41598-025-95647-x",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "device",
+   "wearable"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
    "compute": 2
   }
  },

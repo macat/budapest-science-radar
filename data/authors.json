@@ -802,8 +802,7 @@
    "general"
   ],
   "total_cited_in_set": 26,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Somogyvári Z",
@@ -3791,8 +3790,7 @@
    "materials"
   ],
   "total_cited_in_set": 6,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Kamondi A",
@@ -4020,8 +4018,7 @@
    "sleep"
   ],
   "total_cited_in_set": 11,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Rózsa BJ",
@@ -4202,7 +4199,8 @@
    "medtech",
    "sleep"
   ],
-  "total_cited_in_set": 18
+  "total_cited_in_set": 18,
+  "s2_checked": true
  },
  {
   "name": "Olson JA",
@@ -4341,6 +4339,74 @@
   "total_cited_in_set": 0,
   "s2_paper_count": 48,
   "s2_citation_count": 507,
+  "s2_checked": true
+ },
+ {
+  "name": "Becske M",
+  "papers": [
+   "10.1038/s41598-026-52672-8",
+   "10.1038/s41398-026-04055-w",
+   "10.1007/s00421-026-06495-0",
+   "10.1038/s41598-025-95647-x"
+  ],
+  "affiliations": [
+   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, Budapest, 1145, Hungary.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter Utca 50/a, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Department of Neurology, The University of Texas at Austin, 1601 Trinity St., Austin, 78712, TX, USA.",
+   "Department of Neurosurgery, University of Oklahoma Health Sciences Center, 1000 N Lincoln Blvd., Oklahoma City, 73104, OK, USA.",
+   "Department of Physiology, Semmelweis University, 37-47 Tuzolto St., Budapest, 1094, Hungary.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, 6 Balassa St., Budapest, 1083, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "bci",
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 6,
+  "s2_paper_count": 15,
+  "s2_citation_count": 55,
+  "s2_checked": true
+ },
+ {
+  "name": "Márton G",
+  "papers": [
+   "10.1038/s41598-026-52672-8",
+   "10.4103/nrr.nrr-d-24-01350",
+   "10.1038/s41598-025-95647-x",
+   "10.3390/brainsci14121272"
+  ],
+  "affiliations": [
+   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, Budapest, 1145, Hungary.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter Utca 50/a, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, 1145 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/a, 1083 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
+   "Roska Tamás Doctoral School of Sciences and Technology, Práter utca 50/a, 1083 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "bci",
+   "ai"
+  ],
+  "total_cited_in_set": 7,
+  "notes": "CEO MindRove + HUN-REN TTK — EEG headset + EMG armband. Attila is already in contact — do not cold-email.",
+  "s2_paper_count": 48,
+  "s2_citation_count": 779,
   "s2_checked": true
  },
  {
@@ -4653,7 +4719,10 @@
    "medtech",
    "imaging"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 34,
+  "s2_citation_count": 537,
+  "s2_checked": true
  },
  {
   "name": "Miklósi Á",
@@ -4830,7 +4899,10 @@
    "imaging",
    "materials"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 48,
+  "s2_citation_count": 158,
+  "s2_checked": true
  },
  {
   "name": "Varga G",
@@ -6727,38 +6799,6 @@
   "total_cited_in_set": 0,
   "s2_paper_count": 10,
   "s2_citation_count": 12,
-  "s2_checked": true
- },
- {
-  "name": "Becske M",
-  "papers": [
-   "10.1038/s41598-026-52672-8",
-   "10.1038/s41398-026-04055-w",
-   "10.1007/s00421-026-06495-0"
-  ],
-  "affiliations": [
-   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, Budapest, 1145, Hungary.",
-   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter Utca 50/a, Budapest, 1083, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
-   "Department of Neurology, The University of Texas at Austin, 1601 Trinity St., Austin, 78712, TX, USA.",
-   "Department of Neurosurgery, University of Oklahoma Health Sciences Center, 1000 N Lincoln Blvd., Oklahoma City, 73104, OK, USA.",
-   "Department of Physiology, Semmelweis University, 37-47 Tuzolto St., Budapest, 1094, Hungary.",
-   "Department of Psychiatry and Psychotherapy, Semmelweis University, 6 Balassa St., Budapest, 1083, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Department of Human Movement Sciences, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
-   "Department of Information and Communication Technologies in Medicine, Faculty of Biomedical Engineering, Czech Technical University in Prague, Prague, Czechia."
-  ],
-  "themes": [
-   "neuro",
-   "bci",
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 1,
-  "s2_paper_count": 15,
-  "s2_citation_count": 55,
   "s2_checked": true
  },
  {
@@ -9816,6 +9856,27 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Rácz M",
+  "papers": [
+   "10.1038/s41598-026-52672-8",
+   "10.1038/s41598-025-95647-x"
+  ],
+  "affiliations": [
+   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, Budapest, 1145, Hungary.",
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter Utca 50/a, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "bci",
+   "ai"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
   "name": "Köllőd CM",
   "papers": [
    "10.1038/s41598-026-52672-8",
@@ -9837,30 +9898,6 @@
    "ai"
   ],
   "total_cited_in_set": 2
- },
- {
-  "name": "Márton G",
-  "papers": [
-   "10.1038/s41598-026-52672-8",
-   "10.3390/brainsci14121272"
-  ],
-  "affiliations": [
-   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, Budapest, 1145, Hungary.",
-   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter Utca 50/a, Budapest, 1083, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, 1145 Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/a, 1083 Budapest, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, 1117 Budapest, Hungary.",
-   "Roska Tamás Doctoral School of Sciences and Technology, Práter utca 50/a, 1083 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "bci",
-   "ai"
-  ],
-  "total_cited_in_set": 2,
-  "notes": "CEO MindRove + HUN-REN TTK — EEG headset + EMG armband. Attila is already in contact — do not cold-email."
  },
  {
   "name": "Huszár-Kis M",
@@ -18187,24 +18224,6 @@
  },
  {
   "name": "Rokai J",
-  "papers": [
-   "10.1038/s41598-026-52672-8"
-  ],
-  "affiliations": [
-   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Amerikai út 57, Budapest, 1145, Hungary.",
-   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter Utca 50/a, Budapest, 1083, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "bci",
-   "ai"
-  ],
-  "total_cited_in_set": 1
- },
- {
-  "name": "Rácz M",
   "papers": [
    "10.1038/s41598-026-52672-8"
   ],
@@ -30385,6 +30404,90 @@
   ],
   "affiliations": [
    "Florida International University, Miami, USA."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fekécs Z",
+  "papers": [
+   "10.4103/nrr.nrr-d-24-01350"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Török DG",
+  "papers": [
+   "10.4103/nrr.nrr-d-24-01350"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gál L",
+  "papers": [
+   "10.4103/nrr.nrr-d-24-01350"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pajer K",
+  "papers": [
+   "10.4103/nrr.nrr-d-24-01350"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nógrádi A",
+  "papers": [
+   "10.4103/nrr.nrr-d-24-01350"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pintér S",
+  "papers": [
+   "10.4103/nrr.nrr-d-24-01350"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Faculty of Medicine, University of Szeged, Szeged, Hungary.",
+   "Department of Traumatology, Semmelweis Hospital, Kiskunhalas, Hungary."
   ],
   "themes": [
    "neuro"
@@ -42575,6 +42678,54 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Magyaródi T",
+  "papers": [
+   "10.1038/s41598-025-95647-x"
+  ],
+  "affiliations": [
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Kitta G",
+  "papers": [
+   "10.1038/s41598-025-95647-x"
+  ],
+  "affiliations": [
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Szuromi M",
+  "papers": [
+   "10.1038/s41598-025-95647-x"
+  ],
+  "affiliations": [
+   "Department of Psychiatry and Psychotherapy, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok krt. 2, Budapest, 1117, Hungary. racz.melinda.9157@gmail.com.",
+   "Mathias Corvinus Collegium, Tas vezér u. 3-7, Budapest, 1113, Hungary."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 5
  },
  {
   "name": "Rozmer K",
