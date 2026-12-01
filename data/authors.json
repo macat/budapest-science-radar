@@ -8231,7 +8231,10 @@
    "imaging",
    "sleep"
   ],
-  "total_cited_in_set": 4
+  "total_cited_in_set": 4,
+  "s2_paper_count": 3,
+  "s2_citation_count": 2,
+  "s2_checked": true
  },
  {
   "name": "Turan C",
@@ -8256,7 +8259,10 @@
    "ai",
    "medtech"
   ],
-  "total_cited_in_set": 8
+  "total_cited_in_set": 8,
+  "s2_paper_count": 235,
+  "s2_citation_count": 4293,
+  "s2_checked": true
  },
  {
   "name": "Nagy Á",
@@ -8283,7 +8289,10 @@
    "medtech",
    "sleep"
   ],
-  "total_cited_in_set": 9
+  "total_cited_in_set": 9,
+  "s2_paper_count": 8,
+  "s2_citation_count": 49,
+  "s2_checked": true
  },
  {
   "name": "Iotchev IB",
@@ -8309,7 +8318,8 @@
    "sleep",
    "drug-discovery"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_checked": true
  },
  {
   "name": "Mukli P",
