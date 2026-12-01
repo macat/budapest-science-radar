@@ -1,6 +1,6 @@
 {
- "runs_completed": 39,
- "next_batch": 22,
+ "runs_completed": 40,
+ "next_batch": 23,
  "total_papers": 580,
  "history": [
   {
@@ -284,7 +284,13 @@
    "query": "AFF:\"Budapest\" AND (quantum AND (sensor OR diamond OR qubit)) AND PUB_YEAR:[2024 TO 2026]",
    "added": 0,
    "at": "2026-12-01T16:51:38.918621+00:00"
+  },
+  {
+   "batch": 22,
+   "query": "AFF:\"Budapest\" AND (robotics OR \"surgical robot\") AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T17:21:35.145356+00:00"
   }
  ],
- "last_run": "2026-12-01T16:51:38.918621+00:00"
+ "last_run": "2026-12-01T17:21:35.145356+00:00"
 }
