@@ -7506,8 +7506,7 @@
    "ai"
   ],
   "total_cited_in_set": 2,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Tamás G",
@@ -7594,7 +7593,10 @@
    "drug-discovery",
    "materials"
   ],
-  "total_cited_in_set": 4
+  "total_cited_in_set": 4,
+  "s2_paper_count": 65,
+  "s2_citation_count": 1535,
+  "s2_checked": true
  },
  {
   "name": "Ambrosini E",
@@ -7618,7 +7620,10 @@
    "medtech",
    "general"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 3,
+  "s2_citation_count": 0,
+  "s2_checked": true
  },
  {
   "name": "Szentes BL",
@@ -7641,7 +7646,9 @@
    "neuro",
    "medtech"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Valent S",
@@ -7665,7 +7672,10 @@
    "materials",
    "general"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 1,
+  "s2_citation_count": 53,
+  "s2_checked": true
  },
  {
   "name": "Hernádi I",

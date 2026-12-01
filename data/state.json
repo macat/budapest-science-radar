@@ -1,6 +1,6 @@
 {
- "runs_completed": 41,
- "next_batch": 24,
+ "runs_completed": 42,
+ "next_batch": 25,
  "total_papers": 580,
  "history": [
   {
@@ -296,7 +296,13 @@
    "query": "AFF:\"Budapest\" AND (\"drug discovery\" OR \"cell simulation\" OR oncology) AND PUB_YEAR:[2024 TO 2026]",
    "added": 0,
    "at": "2026-12-01T17:51:39.926191+00:00"
+  },
+  {
+   "batch": 24,
+   "query": "AFF:\"Budapest\" AND (\"speech\" AND (EEG OR silent OR neural)) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T18:21:23.004140+00:00"
   }
  ],
- "last_run": "2026-12-01T17:51:39.926191+00:00"
+ "last_run": "2026-12-01T18:21:23.004140+00:00"
 }
