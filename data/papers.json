@@ -12688,6 +12688,45 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1186/s12913-024-11828-w",
+  "doi": "10.1186/s12913-024-11828-w",
+  "title": "Economic evaluation of low-dose computed tomography for lung cancer screening among high-risk individuals - evidence from Hungary based on the HUNCHEST-II study",
+  "abstract": "BackgroundLung cancer (LC) is the leading cause of cancer-related death in Hungary. Early diagnosis of LC contributes to delivering survival benefits to patients. Low-dose computer tomography (LDCT) is an imaging technology that can be used to identify smaller nodules. The aim of this study was to investigate the cost-effectiveness of introducing organised LDCT screening in Hungary among individuals aged 50 to 74 years with high-risk for developing LC using clinical effectiveness and resource utilisation inputs based on the recent HUNCHEST-II clinical trial.MethodsWe estimated costs and outcomes in a cost-utility analysis framework over the time horizon of 30 years to compare annual and biennial screening for LC with LDCT against standard screening. The economic evaluation simulated a cohort of current and former smokers aged 50 to 74 years with a smoking exposure of at least 25 pack-years, using data from HUNCHEST-II, a multicentre study to evaluate the impact of LDCT screening on early detection of LC. Complementary data were retrieved from published studies and interviews with local experts.ResultsThe results of the analysis are favourable from an economic perspective: the introduction of biennial screening for LC with LDCT yielded an incremental effectiveness of 0.031 QALYs as well as an increase in costs of 306 764 HUFs over the 30-year -time horizon when compared to stand",
+  "authors": [
+   "Rózsa P",
+   "Kerpel-Fronius A",
+   "Murányi MP",
+   "Rumszauer Á",
+   "Merth G",
+   "Markóczy Z",
+   "Csányi P",
+   "Bogos K"
+  ],
+  "affiliations": [
+   "Faculty of Pharmacy, University of Pécs, Pécs, Hungary.",
+   "Faculty of Pharmacy, University of Pécs, Pécs, Hungary. rozsa.peter@pte.hu.",
+   "MediConcept Ltd, Budapest, Hungary.",
+   "MediConcept Ltd, Budapest, Hungary. rozsa.peter@pte.hu."
+  ],
+  "year": 2024,
+  "journal": "BMC health services research",
+  "cited_by": 7,
+  "url": "https://doi.org/10.1186/s12913-024-11828-w",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "clinical trial",
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/cancers16173111",
   "doi": "10.3390/cancers16173111",
   "title": "The Role of Predictive and Prognostic MRI-Based Biomarkers in the Era of Total Neoadjuvant Treatment in Rectal Cancer",
@@ -12725,6 +12764,39 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.3389/fmed.2024.1488377",
+  "doi": "10.3389/fmed.2024.1488377",
+  "title": "Predicting cancer-related mycobiome aspects in gastrointestinal cancers: a systematic review",
+  "abstract": "BackgroundColonization of the human gut and tumor tissue by non-pathogenic fungi has emerged as a potential risk factor associated with cancer epidemics. Therefore, we aimed to conduct a systematic review to assess the role of fungal colonization in gastrointestinal (GI) tumors in increasing diagnostic efficiency.MethodsA PubMed citation search was conducted for publications up to and including March 2023, followed by full-text screening. Results were reported according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. According to the Patient, Intervention, Comparison, Outcome (PICO) framework, patients diagnosed with early-and advanced-stage GI cancers, GI adenoma patients, and healthy subjects were included with metagenomic (MG) or internal transcribed spacer (ITS) sequencing on tumor tissue, adjacent normal tissue, stool, and blood samples.ResultsFourteen studies were eligible based on the inclusion criteria and methodological quality. Studies were conducted in stool (n = 8) or tissue (n = 7) as the most common specimens to be used for molecular analysis. In the collected data, ITS was used in n = 10 cases and metagenomic analyses in n = 3 cases. Observing the interindividual variability, we found that the Ascomycota/Basidiomycota (A/B) ratio from healthy to cancer state decreased in n = 2, increased in n = 1 cases, and did not ",
+  "authors": [
+   "Szklenarik G",
+   "Kiraly P",
+   "Szegvari G",
+   "Dora D",
+   "Lohinai Z"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Translational Medicine Institute, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in medicine",
+  "cited_by": 3,
+  "url": "https://doi.org/10.3389/fmed.2024.1488377",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 36,
+  "startup_signals": [
+   "patient",
+   "diagnostic",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1007/s11701-024-02087-2",
   "doi": "10.1007/s11701-024-02087-2",
   "title": "Robot-assisted vascular surgery: literature review, clinical applications, and future perspectives",
@@ -12753,6 +12825,51 @@
   "startup_score": 35,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.eclinm.2024.102902",
+  "doi": "10.1016/j.eclinm.2024.102902",
+  "title": "From simple factors to artificial intelligence: evolution of prognosis prediction in childhood cancer: a systematic review and meta-analysis",
+  "abstract": "BackgroundCurrent paediatric cancer care requires innovative approaches to predict prognosis that facilitates personalised stratification, yet studies on the performance, composition and limitations of contemporary prognostic models are lacking. We aimed to compare the accuracy of traditional and advanced prognostic models.MethodsA systematic search for this systematic review and meta-analysis (CRTN42022370251) was conducted in PubMed, Embase, Scopus, and the Cochrane Library databases on 28 June 2024. Studies on the accuracy of prognostic markers or models used in paediatric haematological malignancies, central nervous system (CNS), or non-CNS solid tumours (NCNSST) were included. Three model categories were defined using: 1-clinical parameters, 2-genomic-transcriptomic data, and 3-artificial intelligence (AI). Primary outcomes were area under the receiver operating characteristic curve with a 95% confidence interval (CI) for various overall survival intervals and event-free survival. Two independent groups performed selection and data extraction. We used data published by the authors and publicly available databases.FindingsOf 12,982 studies, 358 were included in the meta-analysis and 27 in the systematic review, with limited data on AI-approaches. Most data were reported on NCNSST at 5-year OS, where a statistically significant difference was observed between Category-1 (0.7",
+  "authors": [
+   "Varga P",
+   "Obeidat M",
+   "Máté V",
+   "Kói T",
+   "Kiss-Dala S",
+   "Major GS",
+   "Tímár ÁE",
+   "Li X",
+   "Szilágyi Á",
+   "Csáki Z",
+   "Engh MA",
+   "Garami M",
+   "Hegyi P",
+   "Túri I",
+   "Tuboly E"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Heim Pál National Pediatric Institute, Budapest, Hungary.",
+   "Hungarian Pediatric Oncology Network, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "EClinicalMedicine",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1016/j.eclinm.2024.102902",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 34,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -12946,6 +13063,82 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.3389/fcimb.2024.1381170",
+  "doi": "10.3389/fcimb.2024.1381170",
+  "title": "Metabolic pathways from the gut metatranscriptome are associated with COPD and respiratory function in lung cancer patients",
+  "abstract": "IntroductionChanges in the human gut microbiome have been linked to various chronic diseases, including chronic obstructive pulmonary disease (COPD). While substantial knowledge is available on the genomic features of fecal communities, little is known about the microbiome's transcriptional activity. Here, we analyzed the metatranscriptomic (MTR) abundance of MetaCyc pathways, SuperPathways, and protein domain families (PFAM) represented by the gut microbiome in a cohort of non-small cell lung cancer (NSCLC) patients with- or without COPD comorbidity.MethodsFecal samples of 40 NSCLC patients with- or without COPD comorbidity were collected at the time of diagnosis. Data was preprocessed using the Metaphlan3/Humann3 pipeline and BioCyc© to identify metabolic SuperPathways. LEfSe analysis was conducted on Pathway- and PFAM abundance data to determine COPD- and non-COPD-related clusters.ResultsKey genera Streptococcus, Escherichia, Gemella, and Lactobacillus were significantly more active transcriptionally compared to their metagenomic presence. LEfSe analysis identified 11 MetaCyc pathways that were significantly overrepresented in patients with- and without COPD comorbidity. According to Spearman's rank correlation, Smoking PY showed a significant negative correlation with Glycolysis IV, Purine Ribonucleoside Degradation and Glycogen Biosynthesis I, and a significant positive co",
+  "authors": [
+   "Dora D",
+   "Revisnyei P",
+   "Mihucz A",
+   "Kiraly P",
+   "Szklenarik G",
+   "Dulka E",
+   "Galffy G",
+   "Lohinai Z"
+  ],
+  "affiliations": [
+   "County Hospital of Torokbalint, Torokbalint, Hungary.",
+   "Department of Anatomy, Histology, and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Telecommunications and Media Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Translational Medicine Institute, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in cellular and infection microbiology",
+  "cited_by": 6,
+  "url": "https://doi.org/10.3389/fcimb.2024.1381170",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [
+   "patient",
+   "pipeline"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1371/journal.pone.0308008",
+  "doi": "10.1371/journal.pone.0308008",
+  "title": "Genome-Wide, Non-Invasive Prenatal Testing for rare chromosomal abnormalities: A systematic review and meta-analysis of diagnostic test accuracy",
+  "abstract": "Genome-Wide Non-Invasive Prenatal Testing (GW-NIPT) can provide positive results not only for common autosomal aneuploidies but also for rare autosomal trisomies (RATs) and structural chromosomal abnormalities (StrCAs). Due to their rarity, there is currently insufficient information on positive predictive value PPV of RAT and StrCA-positive cases in the literature. In this study, the screening accuracy and pregnancy outcomes of cases positive for rare chromosomal abnormalities were examined based on publications in which GW-NIPT testing was performed. True positive cases were determined using two different methodologies. One was a confirmed methodology, where only cases validated by genetic testing were considered true positives with a definite diagnosis, and the other was an extended methodology, where, in addition to cases confirmed by genetic testing, intrauterine fetal death and termination of pregnancy due to an abnormality confirmed by ultrasound examination were also considered true positives, where no diagnosis had been made but the fetus was probably affected. Seventeen studies were analyzed, with a total GW-NIPT population of 740,076. Of these, 1,738 were RAT positive. Using the confirmed method, we found the highest rates of true positives in T16, followed by T22, and T2, using the extended method, the highest rate of true positives in T15, T16 and T22. This is the ",
+  "authors": [
+   "Konya M",
+   "Czimbalmos A",
+   "Loczi L",
+   "Koi T",
+   "Turan C",
+   "Nagy R",
+   "Acs N",
+   "Hegyi P",
+   "Varbiro S",
+   "Gal A"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Czeizel Institute, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "PloS one",
+  "cited_by": 8,
+  "url": "https://doi.org/10.1371/journal.pone.0308008",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/diagnostics14121267",
   "doi": "10.3390/diagnostics14121267",
   "title": "CT Angiography-Guided Needle Insertion for Interstitial Brachytherapy in Locally Advanced Cervical Cancer",
@@ -12980,6 +13173,78 @@
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "author"
+ },
+ {
+  "id": "10.3390/jcm14010192",
+  "doi": "10.3390/jcm14010192",
+  "title": "Feasibility of Using Pulsed Electromagnetic Field Therapy to Improve the Dynamic Postural Balance of Children with Cerebral Palsy: A Randomized, Sham-Controlled Pilot Study",
+  "abstract": "Cerebral palsy (CP) manifests with abnormal posture and impaired selective motor control, notably affecting trunk control and dynamic balance coordination, leading to inadequate postural control. Previous research has indicated the benefits of pulsed electromagnetic field (PEMF) therapy for various musculoskeletal and neurological conditions. Therefore, we conducted a randomized pilot study to assess the feasibility of our preliminary research design and examine the effect of the PEMF treatment among children with CP. Methods: Twelve children with spastic CP participated, with the study group undergoing PEMF treatment three times a week for four weeks. The treatment involved sine signal form, 20/200 Hz frequencies at an amplitude of 150 μT, initially administered for 8, 12, and 16 min per session. The control group received a sham treatment. Dynamic postural balance was evaluated using a force platform at baseline and post-intervention, and the data were analyzed. Data were processed using IBM SPSS 27 by repeated factorial analysis of variance. The significance level was α = 0.05. Results: No side effects of PEMF therapy were detected; this is important, because this intervention has not yet been applied among CP patients. The treatment group demonstrated a positive trend in fine balance coordination tests (p = 0.049); however, the small sample size and variability in control g",
+  "authors": [
+   "Pulay MÁ",
+   "Kornis K",
+   "Bednárikné Dörnyei G",
+   "Feketéné Szabó É",
+   "Horváth M",
+   "Matiscsák A",
+   "Nyakas C",
+   "Tenk Miklósné Zsebe A",
+   "Vissi T",
+   "Mayer Á",
+   "Túri I"
+  ],
+  "affiliations": [
+   "Department of Ergonomics and Psychology, Faculty of Economic and Social Sciences, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Faculty of Health Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Pető András Faculty, Semmelweis University, 1125 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3390/jcm14010192",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "platform",
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s12245-024-00743-w",
+  "doi": "10.1186/s12245-024-00743-w",
+  "title": "Risk factors of early death in heat stroke and the challenges of emergency care in Hungary - a case series study",
+  "abstract": "Background and aimThe increasing frequency of heat waves worldwide is a major challenge for emergency care providers worldwide. The aim of this study was to analyze the clinical features, treatment options, and early outcomes of heat stroke patients presenting to a large academic emergency department (ED) in Hungary and to provide guidance in management for other emergency professionals.MethodsPatients presenting to the ED between June 1, 2024, and July 31, 2024, with a body temperature above 40 °C were analyzed in a retrospective cohort study. Data collection included demographic, clinical and laboratory parameters. Predictors of mortality were analyzed with Mann-Whitney U test.ResultsEight patients were included in our analysis. Three patients died in the ED (37.5%). Patients who died had significantly lower pH (7.07 vs. 7.4, p = 0.036), higher potassium (7.3 vs. 3.2 mmol/L, p = 0.036), higher calcium (1.19 vs. 0.97 mmol/L, p = 0.036), higher lactate (10.9 vs. 3.5 mmol/L, p = 0.036) and higher PaCO2 (57.2 vs. 28 mmHg, p = 0.036) at admission compared to those who did not die.ConclusionsThe risk of heat stroke due to climate change-induced heat stress and the consequent thermoregulatory disruption may now be significant in temperate climate zones where it was not previously present. Standardization of differential diagnostic and therapeutic procedures could reduce mortality. p",
+  "authors": [
+   "Ádám K",
+   "Berényi T",
+   "Melicher D",
+   "Fenyves BG",
+   "Gaál S",
+   "Varga C"
+  ],
+  "affiliations": [
+   "Department of Emergency Medicine, Semmelweis University, 1085 Budapest, Üllői út 26, Budapest, Hungary.",
+   "Department of Emergency Medicine, Semmelweis University, 1085 Budapest, Üllői út 26, Budapest, Hungary. adam.kornel@semmelweis.hu."
+  ],
+  "year": 2024,
+  "journal": "International journal of emergency medicine",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1186/s12245-024-00743-w",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
  },
  {
   "id": "10.1088/1748-3190/ad7345",
@@ -13033,6 +13298,75 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s12903-024-05234-1",
+  "doi": "10.1186/s12903-024-05234-1",
+  "title": "Correction: Human identification via digital palatal scans: a machine learning validation pilot study",
+  "abstract": "",
+  "authors": [
+   "Mikolicz Á",
+   "Simon B",
+   "Roudgari A",
+   "Shahbazi A",
+   "Vág J"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Histology and Embryology (Oral Morphology Group), Semmelweis University, Budapest, Hungary.",
+   "Department of Periodontology, Semmelweis University, Budapest, Hungary.",
+   "Department of Restorative Dentistry and Endodontics, Semmelweis University, Budapest, Hungary.",
+   "Department of Restorative Dentistry and Endodontics, Semmelweis University, Budapest, Hungary. simon.botond.barna@semmelweis.hu."
+  ],
+  "year": 2024,
+  "journal": "BMC oral health",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s12903-024-05234-1",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/microorganisms12122667",
+  "doi": "10.3390/microorganisms12122667",
+  "title": "Characteristics of the Stool, Blood and Skin Microbiome in Rosacea Patients",
+  "abstract": "Several research groups have confirmed that in the pathogenesis of the chronic inflammatory skin disorder rosacea, the composition of the skin and fecal microbiome of affected patients differs from that of healthy individuals. We studied the stool, blood and skin microbiomes of rosacea and control patients using 16S rRNA sequencing. Our goals were to determine 1. whether the microbiome characteristics of rosacea patients differ from that of healthy individuals, 2. whether the change experienced on the skin can be confirmed by alterations in the stool microbiome through the mediation of the blood and 3. whether the metabolic activity of the changed skin, blood or fecal microbiome can play a role in the pathogenesis of rosacea. The rosacea skin microbiome differed significantly from the healthy skin microbiome in both alpha and beta diversity, as well as in the abundance of the genera. Only a few genera abundances differed significantly in stool and blood samples. The most significant representatives of the rosacea skin microbiome, Staphylococcus, Cutibacterium, Corynebacterium and Neisseria, cannot be derived from the feces or blood. The metabolic pathways associated with healthy fecal microbiome contributed to the production of anti-inflammatory short-chain fatty acids. While the increased production of adenosylcobalamin, L-isoleucine and thiazole by the microbiome of healthy s",
+  "authors": [
+   "Joura MI",
+   "Jobbágy A",
+   "Dunai ZA",
+   "Makra N",
+   "Bánvölgyi A",
+   "Kiss N",
+   "Sárdy M",
+   "Sándor SE",
+   "Holló P",
+   "Ostorházi E"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Pál Heim National Institute of Pediatrics, 1089 Budapest, Hungary.",
+   "Department of Dermatology, Venerology and Dermatooncology, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary.",
+   "Károly Rácz Doctoral School of Clinical Medicine, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Microorganisms",
+  "cited_by": 7,
+  "url": "https://doi.org/10.3390/microorganisms12122667",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 27,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -13190,6 +13524,46 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/biom14121609",
+  "doi": "10.3390/biom14121609",
+  "title": "Tumor-Infiltrating Immune Cells and HLA Expression as Potential Biomarkers Predicting Response to PD-1 Inhibitor Therapy in Stage IV Melanoma Patients",
+  "abstract": "PD-1 inhibitors are known to be effective in melanoma; however, a considerable proportion of patients fail to respond to therapy, necessitating the identification of predictive markers. We examined the predictive value of tumor cell HLA class I and II expression and immune cell infiltration in melanoma patients treated with PD-1 inhibitors. Pretreatment surgical samples from 40 stage IV melanoma patients were studied immunohistochemically for melanoma cell expression of HLA class I molecules (using four antibody clones with different specificities), HLA-II, and immune cell infiltration (using a panel of 10 markers). Among the responders, the ratio of patients showing melanoma cell HLA-II expression was higher compared to non-responders (p = 0.0158), and similar results were obtained in the case of two anti-HLA-I antibodies. A combined score of HLA-I/II expression also predicted treatment response (p = 0.0019). Intratumoral infiltration was stronger in the responders for most immune cell types. Progression-free survival showed an association with HLA-II expression, the combined HLA score, and the density of immune cells expressing CD134 and PD-1, while overall survival was significantly associated only with HLA class II expression. Our findings corroborate previous results indicating the importance of immune cell infiltration and tumor cell HLA-II expression in the efficacy of P",
+  "authors": [
+   "Hegyi B",
+   "Csikó KG",
+   "Balatoni T",
+   "Fröhlich G",
+   "Bőcs K",
+   "Tóth E",
+   "Mohos A",
+   "Neumark AR",
+   "Menyhárt CD",
+   "Ferrone S",
+   "Ladányi A"
+  ],
+  "affiliations": [
+   "Center of Radiotherapy, National Institute of Oncology, H-1122 Budapest, Hungary.",
+   "Department of Biophysics, Eötvös Loránd University, H-1117 Budapest, Hungary.",
+   "Department of Chest and Abdominal Tumors and Clinical Pharmacology, National Institute of Oncology, H-1122 Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, H-1085 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Biomolecules",
+  "cited_by": 3,
+  "url": "https://doi.org/10.3390/biom14121609",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 26,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1186/s11658-024-00619-0",
   "doi": "10.1186/s11658-024-00619-0",
   "title": "Monitoring correlates of SARS-CoV-2 infection in cell culture using a two-photon-active calcium-sensitive dye",
@@ -13335,6 +13709,240 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.5114/reum/195324",
+  "doi": "10.5114/reum/195324",
+  "title": "Key personal insights and changing needs of osteoarthritis patients: an international quantitative survey analysis",
+  "abstract": "IntroductionOsteoarthritis (OA) presents significant challenges, imposing limitations on patients' daily activities. Factors such as restricted mobility, sedentary lifestyles, social isolation, and weight gain can exacerbate the difficulties faced by these individuals. Our study aimed to identify the needs and personal challenges faced by individuals with OA, and the impact of the COVID-19 pandemic.Material and methodsThe research included a quantitative survey and a workshop involving a Scientific Leader Team. The quantitative survey was conducted among 400 patients in Bulgaria, Romania, Serbia, and Kazakhstan. All enrolled participants had experienced chronic musculoskeletal pain due to OA for at least three years and had received treatment with topical or oral medications. The cross-country workshop, conducted via Zoom, brought together prominent rheumatologists to discuss the survey results and explore patient support opportunities with healthcare providers.ResultsOver 60% of respondents reported that poor locomotor function adversely affected their daily activities. More than 50% stated that they had delayed treatment due to concerns about potential side effects, while over half expressed a desire for rapid pain relief. Approximately 30% of patients reported an increase in musculoskeletal complaints following the onset of the COVID-19 pandemic. The proportion of online con",
+  "authors": [
+   "Szekanecz Z",
+   "Osadcii-Zaiat D",
+   "Bajkó A",
+   "Minda H",
+   "Szerencsés D"
+  ],
+  "affiliations": [
+   "Department of Rheumatology, Faculty of Medicine, University of Debrecen, Hungary.",
+   "DominoMedical LLC, Budapest, Hungary.",
+   "Gedeon Richter PLC, Budapest, Hungary.",
+   "Óbuda University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Reumatologia",
+  "cited_by": 0,
+  "url": "https://doi.org/10.5114/reum/195324",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s40658-024-00710-7",
+  "doi": "10.1186/s40658-024-00710-7",
+  "title": "Trapezoidal back projection for positron emission tomography reconstruction",
+  "abstract": "BackgroundIn the back projection step of the 3D PET reconstruction, all Lines of Responses (LORs) that go through a given voxel need to be identified and included in an integral. The standard Monte Carlo solution to this task samples stochastically the surfaces of the detector crystals and the volume of the voxel to search for valid LORs. To get a low noise Monte Carlo estimate, the number of samples needs to be very high, making the computational cost of the projection significant. In this paper, a novel deterministic projection algorithm called trapezoidal back projection (TBP) is proposed that replaces the extensive Monte Carlo sampling. Its goal is to determine all LORs that contribute to a given voxel together with their exact contribution weights. This is achieved by trapezoidal rasterization and a pre-computed look-up table.ResultsThe precision and speed of the proposed TBP algorithm were compared to that of the Monte Carlo back projection of 1000, 10,000 and 100,000 samples. Measurements were run on a National Electrical Manufacturers Association (NEMA) NU 4-2008 image quality phantom as well as on a mouse acquisition. Results show that the TBP algorithm achieves the same low noise level (2.5 Uniformity %STD) as the Monte Carlo method with the highest sample number, but 13 times faster-the highest-precision Monte Carlo back projection takes 31.3 s, while TBP takes only ",
+  "authors": [
+   "Varnyú D",
+   "Paczári K",
+   "Szirmay-Kalos L"
+  ],
+  "affiliations": [
+   "Department of Control Engineering and Information Technology, Budapest University of Technology and Economics, Műegyetem rkp. 3., Budapest, 1111, Hungary.",
+   "Department of Control Engineering and Information Technology, Budapest University of Technology and Economics, Műegyetem rkp. 3., Budapest, 1111, Hungary. vdora@iit.bme.hu.",
+   "Mediso Medical Imaging Systems, Laborc u. 3., Budapest, 1037, Hungary.",
+   "Mediso Medical Imaging Systems, Laborc u. 3., Budapest, 1037, Hungary. vdora@iit.bme.hu."
+  ],
+  "year": 2024,
+  "journal": "EJNMMI physics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s40658-024-00710-7",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "algorithm"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-024-82006-5",
+  "doi": "10.1038/s41598-024-82006-5",
+  "title": "Revealing urban area from mobile positioning data",
+  "abstract": "Researchers face the trade-off between publishing mobility data along with their papers while protecting the privacy of the individuals. In addition to the anonymization process, other techniques, such as spatial discretization and location concealing or removal, are applied to achieve these dual objectives. The primary research question is whether concealing the observation area is an adequate form of protection or whether human mobility patterns in urban areas are inherently revealing of location. The characteristics of the mobility data, such as the number of activity records in a given spatial unit, can reveal the silhouette of the urban landscape, which can be used to infer the identity of the city in question. The presented locating method was tested on multiple cities using different open datasets and coarser spatial discretization units. While publishing mobility data is essential for research, concealing the observation area is insufficient to prevent the identification of the urban area. Instead of obscuring the observation area, noise should be added to the trajectories to mitigate privacy risks regarding the individuals.",
+  "authors": [
+   "Pintér G"
+  ],
+  "affiliations": [
+   "ANETI Lab, Corvinus Institute for Advanced Studies, Corvinus University of Budapest, Budapest, 1093, Hungary. gergo.pinter@uni-corvinus.hu."
+  ],
+  "year": 2024,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-024-82006-5",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/froh.2024.1492387",
+  "doi": "10.3389/froh.2024.1492387",
+  "title": "Motivation and experiences of dentists of primary care dental clusters in Hungary: a qualitative inquiry",
+  "abstract": "BackgroundIn recent years, dental clusters and networks have been established in primary care in many countries to improve access to services for the population and develop cooperation between providers. In Hungary, the first dental clusters were established in 2021, and currently, one-third of dental practices have already joined a cluster. The study aimed to gather and analyze early experiences regarding the motivation of participation in primary care dental clusters and experiences of implementation.MethodsQualitative in-depth individual interviews with primary care dentists (n = 21). The study was designed to meet the COREQ criteria for reporting qualitative research. The research team members defined a purposive sample of interviewees. All interviews were conducted from March to April 2024. A qualitative content analysis method was used to analyze the interview transcripts. The WHO health system framework was chosen for the theoretical framework of the analysis.ResultsThe motivations for joining a dental cluster were financial reasons, professional development and knowledge exchange. Lack of information and distrust were barriers to joining the dental clusters. Different professional management practices have developed within the clusters. In the interviewees' opinion, the population's access to preventive dental services has not yet changed substantially under the new ope",
+  "authors": [
+   "Sztrilich A",
+   "Túri G",
+   "Kaposvári C",
+   "Teller R",
+   "Vingender I"
+  ],
+  "affiliations": [
+   "Department of Public Health, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Health Sciences, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Health Sciences, University of Debrecen, Debrecen, Hungary.",
+   "Epidemiology and Surveillance Centre, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in oral health",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3389/froh.2024.1492387",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "39657040",
+  "doi": null,
+  "title": "[Predictive markers in gynaecological, prostate, and breast cancers]",
+  "abstract": "The implementation of targeted therapies in oncology has brought significant improvement in the treatment of many solid tumours. At the same time, pathological and molecular pathological diagnostics became more important. Today, there are hardly any solid tumours that do not require predictive biomarker testing. In recent years, a number of new targeted therapies have emerged for gynaecological tumours, prostate and breast cancer. In this article, we summarise the molecular pathology tests required in these tumours based on current clinical and pathological guidelines.",
+  "authors": [
+   "Rókusz A",
+   "Melegh Z",
+   "Vereczkey I",
+   "Papp E",
+   "Madaras L",
+   "Tóth E"
+  ],
+  "affiliations": [
+   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, Budapest, Hungary. rokusz.andras@semmelweis.hu.",
+   "Patológiai, Igazságügyi és Biztosítási Orvostani Intézet, Semmelweis Egyetem, Budapest, Hungary.",
+   "Sebészeti és Molekuláris Patológiai Osztály, Országos Onkológiai Intézet, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Magyar onkologia",
+  "cited_by": 1,
+  "url": "https://europepmc.org/article/MED/39657040",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "39657042",
+  "doi": null,
+  "title": "[Diagnostic and therapeutic perspectives in RASopathies]",
+  "abstract": "RASopathies are congenital diseases that manifest in childhood with symptoms and potential complications, typically associated with an elevated tumour predisposition risk. The heterogeneous symptoms involve mostly central nervous, cardiovascular, musculoskeletal systems and skin, and modified growth pattern. From molecular perspective, the function of a key protein involved in Ras signalling is impaired, leading to disrupted regulation of cell growth and division. It is crucial to uncover genetic history, analyse tumour and cardiac involvement pattern along four generation pedigree and depict minor anomaly pattern. Upon clinical suspicion a stepwise approach to molecular testing is recommended to confirm or rule out the specific RASopathy. Post-test genetic counselling should address potential complications, developmental and follow-up strategies in line with current guidelines. Cascade pedigree segregation analysis according to the inheritance pattern should be offered to family planning parents and potentially affected family members. In case of certain specific organ involvement or complications, targeted therapeutics are available, highlighting the importance of early diagnosis.",
+  "authors": [
+   "Botos BP",
+   "Erhardt J",
+   "Jenei S",
+   "Li KL",
+   "Kovács DS",
+   "Egyed B",
+   "Beniczky JN",
+   "Erdélyi D",
+   "Müller J",
+   "Brückner E",
+   "Csóka M",
+   "Szabó A",
+   "Környei L",
+   "Bertalan R",
+   "Kovács G",
+   "Vilmányi C",
+   "Garami M",
+   "Bödör C",
+   "Kovács FÁ"
+  ],
+  "affiliations": [
+   "Gottsegen György Országos Kardiovaszkuláris Intézet, Budapest, Hungary.",
+   "Gyermekgyógyászati Klinika, Semmelweis Egyetem, Tűzoltó utcai Részleg, Budapest, Hungary. kovacs.arpad@semmelweis.hu.",
+   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, MTA-SE Lendület Molekuláris Onkohematológia Kutatócsoport, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Magyar onkologia",
+  "cited_by": 0,
+  "url": "https://europepmc.org/article/MED/39657042",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-024-77400-y",
+  "doi": "10.1038/s41598-024-77400-y",
+  "title": "The role of dogs is associated with owner management practices and characteristics, but not with perceived canine behaviour problems",
+  "abstract": "Owned dogs are often regarded as family members, best friends, or even as substitutes for children. These new roles and their effects on human well-being have received scientific attention, but little is known about how attributing such social functions to dogs might influence the caring behaviour of the owner, which in turn can impact canine welfare. Our online survey of Hungarian dog owners (N = 790) aimed to describe what owners appreciate the most and the least in their dogs and to investigate the relationship between the social and non-social functions of the dog, the characteristics of the owner and the dog, the management practices of the owner, as well as the dog's behaviour, including behaviour problems. We found that most owners appreciated petting and physical contact with their dog (97.6%), followed by 'unconditional love' (93.7%), the dog's beauty (88.4%), and walking with the dog (86.5%). The most frequently mentioned problems were socialisation issues (20.4%) and lack of time (15.9%). Regarding canine behaviour, jumping up (33.2%), chasing animals (28.5%), territoriality (26.7%), and overexcitement (20.9%) were common problems. Almost a quarter of owners rated their dogs as totally obedient and 30.6% as totally safe off-leash. We identified three profiles of dog owners based on the roles they attribute to their dogs. Dogs with both companionship and practical fun",
+  "authors": [
+   "Gillet L",
+   "Simon B",
+   "Kubinyi E"
+  ],
+  "affiliations": [
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Budapest, Hungary. l.gillet76@gmail.com.",
+   "ELTE NAP Canine Brain Research Group, Budapest, Hungary.",
+   "MTA-ELTE Lendület \"Momentum\" Companion Animal Research Group, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Scientific reports",
+  "cited_by": 10,
+  "url": "https://doi.org/10.1038/s41598-024-77400-y",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 23,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/healthcare12060665",
   "doi": "10.3390/healthcare12060665",
   "title": "Assessment of HPV Knowledge and Awareness among Students and Staff at IBB University, Niger State, Nigeria: Implications for Health Education and Prevention",
@@ -13397,6 +14005,229 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fpsyg.2024.1424381",
+  "doi": "10.3389/fpsyg.2024.1424381",
+  "title": "Place identity in a personality psychological context: place identity orientation and its validating associations with nature connectedness and pro-environmental behavior",
+  "abstract": "In the frame of the inner-outer (personal-social) dichotomy in theories of social or personality psychology, it is argued in this study that, as a new approach, it is reasonable to examine individual differences in tending to orient toward another outer facet, not just social, i.e., the surrounding socio-physical environment while defining the self-concept-first performing it at the level of place-scaled meaningful settings, thus, interpreting place identity in the context of identity orientations. The present research aimed to theoretically and methodologically support a new concept based on this approach: place identity orientation (PIO). For the latter purpose, the development process of the questionnaire measuring it, which was based on supplementing the Aspects of Identity Questionnaire (AIQ-IV), was completed. In addition, the new construct was validated based on the relationships discussed in literature between place identity, connectedness with a larger-scaled environment, i.e., nature, and pro-environmental behavior (PEB), moreover, identity orientations and behavior. In our first scanning step of validating PIO, a partial mediation between PIO and PEB through nature connectedness was found among 1,281 adults. It suggests that the relative importance of the relationship with places in self-definition has a distinct role in addition to nature connectedness in behaving p",
+  "authors": [
+   "Berze IZ",
+   "Dúll A"
+  ],
+  "affiliations": [
+   "Department of Sociology and Communication, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of People-Environment Transaction, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in psychology",
+  "cited_by": 3,
+  "url": "https://doi.org/10.3389/fpsyg.2024.1424381",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fendo.2024.1496155",
+  "doi": "10.3389/fendo.2024.1496155",
+  "title": "Increasing prevalence of thyroid autoimmunity in childhood type 1 diabetes in the pre-COVID but not during the COVID era",
+  "abstract": "IntroductionStudies assessing longitudinal changes in the prevalence of autoimmune thyroiditis (AIT) among the pediatric population are limited. During the COVID-19 era, several papers proposed a rise in AIT cases. Our study aimed to analyze the prevalence of thyroid autoimmunity (TA) over a 10-year period spanning pre-pandemic and pandemic years in a population who are regularly screened for thyroid disturbances.Materials and methodsThis single-center retrospective cohort study analyzed data from 1,361 children and young adults with type 1 diabetes (T1D) treated between 2013 and 2022 in Hungary's largest pediatric endocrinology center. Results of anti-thyroid autoantibodies (anti-thyroid peroxidase/ATPO/and antithyroglobulin/ATG/), thyroid function tests (TFTs) and thyroid ultrasound examinations were obtained. Annual prevalence rates of TA and ultrasound-proven thyroiditis were calculated. Mean (± SD) follow-up period was 4.7 (± 2.8) years.ResultsThe overall prevalence of TA among our T1D children was 22.8% ([20.3;25.5], 310 cases) with significantly more girls affected (pConclusionOur results show a rise in the prevalence of thyroid autoimmunity among T1D children over the past decade, but our data do not support the assumed role of SARS-CoV-2 in the development of the disease.",
+  "authors": [
+   "Herczeg V",
+   "Muzslay E",
+   "Czipó D",
+   "Terkovics L",
+   "Takács J",
+   "Garai R",
+   "Kovács F",
+   "Luczay A",
+   "Körner A",
+   "Tóth-Heyn P"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Social Sciences, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
+   "Diabetology Clinic, Szent János Hospital and North-Buda Unified Hospitals, Budapest, Hungary.",
+   "Faculty of Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in endocrinology",
+  "cited_by": 5,
+  "url": "https://doi.org/10.3389/fendo.2024.1496155",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-024-71768-7",
+  "doi": "10.1038/s41598-024-71768-7",
+  "title": "The influence of relative pubertal maturity on executive function development in adolescent girls",
+  "abstract": "A positive association between pubertal maturity as assessed by skeletal development, and specific cognitive abilities has recently been demonstrated in a cohort of adolescent girls. The current study explores the impact of chronological age and relative pubertal maturity on executive function within the same cohort. Relative maturity, determined by the difference between chronological age and skeletal age, establishes the criteria for enrolling participants into average, advanced, or delayed relative maturity subgroups. Performance is assessed using the Numerical Stroop test and analyzed across four conditions, each with varying task requirements related to inhibition and task switching. The effects of chronological age and relative maturity on executive functions are tested by a linear mixed model. Within the examined age-range (12-15 y), a more protracted development was found for inhibition as compared to switching. In line with the previous findings, the results reveal significant development in executive performance as a function of chronological age, and relative maturity also demonstrated significant effect on the development of executing functioning. The significant interaction effect between Chronological Age and Relative Maturity suggests that the degree of interplay between these factors varies across the examined age range. Specifically, relative maturity may have ",
+  "authors": [
+   "Gerván P",
+   "Oláh G",
+   "Utczás K",
+   "Tróznai Z",
+   "Berencsi A",
+   "Gombos F",
+   "Kovács I"
+  ],
+  "affiliations": [
+   "Doctoral College of Semmelweis University, Budapest, 1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary. gervan.patricia@ppk.elte.hu.",
+   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, 1097, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Scientific reports",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1038/s41598-024-71768-7",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s12903-024-05169-7",
+  "doi": "10.1186/s12903-024-05169-7",
+  "title": "Dose-related effect of acetylcholine on human gingival blood flow",
+  "abstract": "BackgroundThis study investigates the dose-response relationship of acetylcholine (ACh) on healthy human gingival blood flow (GBF). Understanding this dose-response relationship contributes to studying vasodilatory mechanisms in various pathological conditions.MethodsThe study involved 22 young healthy men (21 - 32 years) to investigate the dose-response relationship of ACh on GBF. Semi-circular wells were created on the labial surface of the upper right second incisor (FDI #12) and upper left first incisor (FDI #21), including the gingival sulcus, for the application of drugs. ACh-chloride solutions at 0.1, 1, and 10 mg/mL were administered to the gingival sulcus of tooth FDI #12 with a Hamilton syringe. Physiological saline was applied on the contralateral side to FDI #21 as a control. The GBF was measured non-invasively by the laser speckle contrast imaging method in four 1mm high adjacent regions: coronal, midway1, midway2, and apical, and was expressed in a laser speckle perfusion unit (LSPU). After the baseline blood flow recording, ACh doses were applied sequentially, with washout periods in between. Data were statistically analyzed using a linear mixed model.ResultsThe GBF did not change on the saline site throughout the experiment. The GBF was significantly higher at the coronal region after all ACh doses (baseline: 218±31 LSPU, and 227±38 LSPU p ConclusionsOur finding",
+  "authors": [
+   "Nagy TL",
+   "Mikecs B",
+   "Lohinai ZM",
+   "Vág J"
+  ],
+  "affiliations": [
+   "Department of Restorative Dentistry and Endodontics, Faculty of Dentistry, Semmelweis University, H-1088 Budapest, Szentkirályi utca 47, Budapest, Hungary.",
+   "Department of Restorative Dentistry and Endodontics, Faculty of Dentistry, Semmelweis University, H-1088 Budapest, Szentkirályi utca 47, Budapest, Hungary. vag.janos@semmelweis.hu."
+  ],
+  "year": 2024,
+  "journal": "BMC oral health",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s12903-024-05169-7",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-024-72244-y",
+  "doi": "10.1038/s41598-024-72244-y",
+  "title": "Shape and texture biases in dogs' generalization of trained objects",
+  "abstract": "Shape bias, the tendency to link the meaning of words to the shape of objects, is a widely investigated phenomenon, but the extent to which it is linked to vocabulary acquisition and/or to tool using is controversial. Understanding how non-human animals generalize the properties of objects can provide insights into the evolutionary processes and cognitive mechanisms that influence this bias. We investigated object generalization in dogs, focusing on their tendency to attend to shape or texture in a two-way choice task. We analyzed data of thirty-five dogs that were successfully trained to discriminate a target object among distractors and retrieve it to their owner. In subsequent testing, dogs chose between objects similar to the target in either shape or texture. Results showed that dogs first approached objects of similar shape, but then predominantly chose objects of similar texture. This suggests a reliance on visual cues for initial assessment and tactile cues for final discrimination. Our findings highlight the influence of perceptual modalities on object generalization in dogs, showing that, before object manipulation, they seem to show a shape bias but, once they make physical contact with the objects, they rather rely on texture to generalize. This study contributes to our understanding of generalization in a non-verbal and non-tool using species and opens avenues for ",
+  "authors": [
+   "Fugazza C",
+   "Jacques E",
+   "Nostri S",
+   "Kranzelic U",
+   "Sommese A",
+   "Miklósi Á"
+  ],
+  "affiliations": [
+   "Department of Ethology, Eötvös Loránd University, Pázmány P. s 1c, 1117, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Pázmány P. s 1c, 1117, Budapest, Hungary. claudia.happydog@gmail.com.",
+   "ELTE NAP Comparative Ethology Research Group, Budapest, Hungary.",
+   "ELTE NAP Comparative Ethology Research Group, Budapest, Hungary. claudia.happydog@gmail.com."
+  ],
+  "year": 2024,
+  "journal": "Scientific reports",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41598-024-72244-y",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fpsyt.2024.1457479",
+  "doi": "10.3389/fpsyt.2024.1457479",
+  "title": "The discrepancies in parent and teacher reports of children's behavioral inhibition provide domain-specific information about psychopathology and parenting",
+  "abstract": "IntroductionBehavioral inhibition is a temperamental factor that increases the risk of internalizing disorders. Therefore, the identification of highly inhibited children is of great importance. However, informant discrepancies make this process difficult. In a cluster analytic approach, we aimed to use both parent and teacher reports of behavioral inhibition in order to gain a more detailed picture about children's behavioral inhibition in different contexts and to characterize highly inhibited children.MethodsParents and teachers of 318 preschool children completed a questionnaire, which included the Behavioral Inhibition Questionnaire (BIQ) and the Strengths and Difficulties Questionnaire (SDQ). Parents also reported their parenting behavior on the Multidimensional Assessment of Parenting Questionnaire (MAPS). A two-step cluster analysis was conducted on BIQ parent and teacher reports, and the resulting clusters were compared on the SDQ externalizing and internalizing subscales. Multinomial logistic regression analyses were conducted separately for girls and boys to predict cluster membership based on the MAPS hostility, lax control and physical control subscales.ResultsFour clusters were identified, labelled as medium-low (ML), low-elevated (LE), elevated-elevated (EE) and high-high (HH), based on the levels of BIQ parent and teacher reports, respectively. In the HH cluster",
+  "authors": [
+   "Sulyok RS",
+   "Miklósi M",
+   "Kárpáti N",
+   "Györe S",
+   "Szabó B"
+  ],
+  "affiliations": [
+   "Centre of Mental Health, Heim Pál National Pediatric Institute, Budapest, Hungary.",
+   "Department of Clinical Psychology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Frontiers in psychiatry",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fpsyt.2024.1457479",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/sports12110296",
+  "doi": "10.3390/sports12110296",
+  "title": "Effects of a Specific Trunk and Shoulder Strength Training Program on Throwing Velocity and Accuracy: A Study Among Hungarian First-League Female Handball Players",
+  "abstract": "The aim of the study was to record shoulder and trunk stability of elite female handball players and to investigate their effect on throwing velocity and accuracy. 151 female handball players (9 teams in total) from the Hungarian first league participated in a mid-season conditional survey. The study included tests of trunk and shoulder stability, and measurements of factors affecting shoulder stability, as well as throwing speed and throwing accuracy. After the conditional survey, 18 players were selected for the intervention group (IG) and 18 players for the control group (CG). Significant relationships were found between the medial stability of the shoulder joint (Y-balance) and throwing accuracy (upper right corner) (r = 0.766; p p p p p p p = 0.002), compared to the CG. These findings support the idea that trunk and shoulder stability are related to throwing performance of female handball players. Measuring and training these aforementioned factors, particularly medial shoulder stability, may be a valuable adjunct to improving throwing accuracy and throwing velocity.",
+  "authors": [
+   "Sinka GC",
+   "Mayer Á",
+   "Tállay A",
+   "Tátrai M",
+   "Tábori L",
+   "Papp E",
+   "Pavlik A"
+  ],
+  "affiliations": [
+   "Department of Sports Surgery, National Institute for Sports Medicine, 1113 Budapest, Hungary.",
+   "Department of Traumatology, St. John Hospital, 1125 Budapest, Hungary.",
+   "Doctoral School, Semmelweis University, 1085 Budapest, Hungary.",
+   "Faculty of Physiotherapy, Semmelweis University, 1088 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Sports (Basel, Switzerland)",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3390/sports12110296",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
   "budapest_link": "strong"
  }
 ]
