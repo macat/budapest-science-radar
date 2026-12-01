@@ -1229,8 +1229,7 @@
    "medtech"
   ],
   "total_cited_in_set": 29,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Hermann P",
@@ -1574,8 +1573,7 @@
    "medtech"
   ],
   "total_cited_in_set": 28,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Tóth K",
@@ -1835,10 +1833,10 @@
    "general"
   ],
   "total_cited_in_set": 22,
-  "notes": "HUN-REN Wigner — Bayesian / ML models of cortical computation. Attila has a Dec 2, 2026 lab talk slot with him.",
   "s2_paper_count": 2,
   "s2_citation_count": 4,
-  "s2_checked": true
+  "s2_checked": true,
+  "notes": "HUN-REN Wigner — Bayesian / ML models of cortical computation. Attila has a Dec 2, 2026 lab talk slot with him."
  },
  {
   "name": "Laszlovszky T",
@@ -1902,7 +1900,9 @@
    "materials",
    "medtech"
   ],
-  "total_cited_in_set": 24
+  "total_cited_in_set": 24,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Angotzi GN",
@@ -1931,7 +1931,47 @@
    "materials",
    "medtech"
   ],
-  "total_cited_in_set": 24
+  "total_cited_in_set": 24,
+  "s2_checked": true
+ },
+ {
+  "name": "Laczko J",
+  "papers": [
+   "10.1186/s12984-026-01959-y",
+   "10.3389/fresc.2026.1847719",
+   "10.3390/jcm15051967",
+   "10.1186/s12984-026-02025-3",
+   "10.1109/embc58623.2025.11254238",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
+   "Faculty of Science, University of Pecs, Pecs, Hungary.",
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "emg",
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 0,
+  "s2_paper_count": 13,
+  "s2_citation_count": 19,
+  "s2_checked": true
  },
  {
   "name": "Bánvölgyi A",
@@ -3466,7 +3506,9 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Forgó N",
@@ -5734,6 +5776,78 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Botzheim L",
+  "papers": [
+   "10.1186/s12984-026-01959-y",
+   "10.3390/jcm15051967",
+   "10.1109/embc58623.2025.11254238"
+  ],
+  "affiliations": [
+   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
+   "Faculty of Science, University of Pecs, Pecs, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "emg",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Radeleczki B",
+  "papers": [
+   "10.1186/s12984-026-01959-y",
+   "10.3390/jcm15051967",
+   "10.1109/embc58623.2025.11254238"
+  ],
+  "affiliations": [
+   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
+   "Faculty of Science, University of Pecs, Pecs, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "emg",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pons JL",
+  "papers": [
+   "10.1186/s12984-026-01959-y",
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
+   "Faculty of Science, University of Pecs, Pecs, Hungary.",
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "emg",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Szabó K",
   "papers": [
    "10.1016/j.lpm.2026.104376",
@@ -5915,6 +6029,30 @@
    "materials"
   ],
   "total_cited_in_set": 4
+ },
+ {
+  "name": "Ambrosini E",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1186/s12984-026-02025-3",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Hernádi I",
@@ -7257,6 +7395,30 @@
   "total_cited_in_set": 10
  },
  {
+  "name": "Szabó D",
+  "papers": [
+   "10.3390/microorganisms14112631",
+   "10.20944/preprints202610.0595.v1",
+   "10.18071/isz.77.0303"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest.",
+   "Pázmány Péter Catholic University, Faculty of Information Technology and Bionics, Budapest.",
+   "University of Pécs, Faculty of Science, Pécs.",
+   "University of Pécs, Medical School, Sport Medical Center, Pécs."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "sleep"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Jordán Z",
   "papers": [
    "10.1016/j.eplepsyres.2026.107892",
@@ -8402,6 +8564,29 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Mravcsik M",
+  "papers": [
+   "10.1186/s12984-026-01959-y",
+   "10.3390/jcm15051967"
+  ],
+  "affiliations": [
+   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
+   "Faculty of Science, University of Pecs, Pecs, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "emg",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Gunkl-Tóth L",
   "papers": [
    "10.3389/fmed.2026.1918272",
@@ -8790,6 +8975,168 @@
    "medtech",
    "drug-discovery",
    "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Levine JT",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Yu XS",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Muñoz R",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fiorenza A",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Djuraskovic I",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ferrante S",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Roth EJ",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Cotton RJ",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pedrocchi A",
+  "papers": [
+   "10.3389/fresc.2026.1847719",
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -12076,6 +12423,64 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Fodor A",
+  "papers": [
+   "10.3390/jcm15051967",
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Feher M",
+  "papers": [
+   "10.3390/jcm15051967",
+   "10.1109/embc58623.2025.11254238"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "emg"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Cserhati P",
+  "papers": [
+   "10.3390/jcm15051967",
+   "10.1109/embc58623.2025.11254238"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "emg"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Tokodi M",
   "papers": [
    "10.3390/sports14100431",
@@ -12679,25 +13084,6 @@
    "general"
   ],
   "total_cited_in_set": 1
- },
- {
-  "name": "Szabó D",
-  "papers": [
-   "10.3390/microorganisms14112631",
-   "10.20944/preprints202610.0595.v1"
-  ],
-  "affiliations": [
-   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
-   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
-   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery",
-   "sleep"
-  ],
-  "total_cited_in_set": 0
  },
  {
   "name": "Kocsis B",
@@ -14385,6 +14771,29 @@
   "total_cited_in_set": 8
  },
  {
+  "name": "Bodor A",
+  "papers": [
+   "10.1002/chem.202400009",
+   "10.18071/isz.77.0303"
+  ],
+  "affiliations": [
+   "Analytical and BioNMR Laboratory, Institute of Chemistry, Eötvös Loránd University, Pázmány Péter sétány 1/A, H-1117, Budapest, Hungary.",
+   "BrainVisionCenter, Liliom utca 43-45, H-1094, Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, Műegyetem rakpart 3, H-1111, Budapest, Hungary.",
+   "Faculty of Materials and Chemical Sciences, University of Miskolc, H-3515, Miskolc, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest.",
+   "Pázmány Péter Catholic University, Faculty of Information Technology and Bionics, Budapest.",
+   "University of Pécs, Faculty of Science, Pécs.",
+   "University of Pécs, Medical School, Sport Medical Center, Pécs."
+  ],
+  "themes": [
+   "imaging",
+   "drug-discovery",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Bhuvanakantham R",
   "papers": [
    "10.3390/bios16030157"
@@ -15452,92 +15861,7 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Botzheim L",
-  "papers": [
-   "10.1186/s12984-026-01959-y"
-  ],
-  "affiliations": [
-   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
-   "Faculty of Science, University of Pecs, Pecs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "emg"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Radeleczki B",
-  "papers": [
-   "10.1186/s12984-026-01959-y"
-  ],
-  "affiliations": [
-   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
-   "Faculty of Science, University of Pecs, Pecs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "emg"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Mravcsik M",
-  "papers": [
-   "10.1186/s12984-026-01959-y"
-  ],
-  "affiliations": [
-   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
-   "Faculty of Science, University of Pecs, Pecs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "emg"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Pons JL",
-  "papers": [
-   "10.1186/s12984-026-01959-y"
-  ],
-  "affiliations": [
-   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
-   "Faculty of Science, University of Pecs, Pecs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "emg"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Barroso FO",
-  "papers": [
-   "10.1186/s12984-026-01959-y"
-  ],
-  "affiliations": [
-   "Department Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, USA.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pazmany Peter Catholic University, Budapest, Hungary. laczko.jozsef@wigner.hu.",
-   "Faculty of Science, University of Pecs, Pecs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "emg"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Laczko J",
   "papers": [
    "10.1186/s12984-026-01959-y"
   ],
@@ -16896,6 +17220,23 @@
    "neuro",
    "medtech",
    "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Peiffer JD",
+  "papers": [
+   "10.3389/fresc.2026.1847719"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -28480,6 +28821,22 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Klauber A",
+  "papers": [
+   "10.3390/jcm15051967"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Bánfai-Csonka H",
   "papers": [
    "10.1556/650.2026.33668"
@@ -32980,6 +33337,230 @@
    "medtech"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Schmoll M",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pataraia A",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nguyen Q",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Rosenauer B",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kornfellner E",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "de Boer RS",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Rijnbeek TPA",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sanna N",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Aksöz EA",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "de Souza Baptista R",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Martins HR",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "de Oliveira MM",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mayr W",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Crevenna R",
+  "papers": [
+   "10.1186/s12984-026-02025-3"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Pőcze B",
@@ -40832,6 +41413,61 @@
   "total_cited_in_set": 2
  },
  {
+  "name": "Smith T",
+  "papers": [
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Peiffer J",
+  "papers": [
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Webster R",
+  "papers": [
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sakai J",
+  "papers": [
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Robison J",
+  "papers": [
+   "10.1101/2025.05.21.25328035"
+  ],
+  "affiliations": [],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Bolló H",
   "papers": [
    "10.1523/eneuro.0304-20.2024"
@@ -43625,23 +44261,6 @@
   "total_cited_in_set": 5
  },
  {
-  "name": "Bodor A",
-  "papers": [
-   "10.1002/chem.202400009"
-  ],
-  "affiliations": [
-   "Analytical and BioNMR Laboratory, Institute of Chemistry, Eötvös Loránd University, Pázmány Péter sétány 1/A, H-1117, Budapest, Hungary.",
-   "BrainVisionCenter, Liliom utca 43-45, H-1094, Budapest, Hungary.",
-   "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, Műegyetem rakpart 3, H-1111, Budapest, Hungary.",
-   "Faculty of Materials and Chemical Sciences, University of Miskolc, H-3515, Miskolc, Hungary."
-  ],
-  "themes": [
-   "imaging",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 3
- },
- {
   "name": "Juhász V",
   "papers": [
    "10.1249/mss.0000000000003380"
@@ -44513,6 +45132,55 @@
    "Gottsegen György Országos Kardiovaszkuláris Intézet, Budapest, Hungary.",
    "Gyermekgyógyászati Klinika, Semmelweis Egyetem, Tűzoltó utcai Részleg, Budapest, Hungary. kovacs.arpad@semmelweis.hu.",
    "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, MTA-SE Lendület Molekuláris Onkohematológia Kutatócsoport, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mayer P",
+  "papers": [
+   "10.18071/isz.77.0303"
+  ],
+  "affiliations": [
+   "HUN-REN Wigner Research Centre for Physics, Budapest.",
+   "Pázmány Péter Catholic University, Faculty of Information Technology and Bionics, Budapest.",
+   "University of Pécs, Faculty of Science, Pécs.",
+   "University of Pécs, Medical School, Sport Medical Center, Pécs."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Laczkó J",
+  "papers": [
+   "10.18071/isz.77.0303"
+  ],
+  "affiliations": [
+   "HUN-REN Wigner Research Centre for Physics, Budapest.",
+   "Pázmány Péter Catholic University, Faculty of Information Technology and Bionics, Budapest.",
+   "University of Pécs, Faculty of Science, Pécs.",
+   "University of Pécs, Medical School, Sport Medical Center, Pécs."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0,
+  "notes": "PPKE ITK — EMG + kinematics, FES cycling for paraplegics (HunFess / Cybathlon)."
+ },
+ {
+  "name": "Zentai N",
+  "papers": [
+   "10.18071/isz.77.0303"
+  ],
+  "affiliations": [
+   "HUN-REN Wigner Research Centre for Physics, Budapest.",
+   "Pázmány Péter Catholic University, Faculty of Information Technology and Bionics, Budapest.",
+   "University of Pécs, Faculty of Science, Pécs.",
+   "University of Pécs, Medical School, Sport Medical Center, Pécs."
   ],
   "themes": [
    "medtech"

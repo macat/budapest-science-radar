@@ -1,7 +1,7 @@
 {
- "runs_completed": 26,
- "next_batch": 9,
- "total_papers": 518,
+ "runs_completed": 27,
+ "next_batch": 10,
+ "total_papers": 524,
  "history": [
   {
    "batch": 0,
@@ -206,7 +206,13 @@
    "query": "AUTH:\"Orban G\" AND (neural OR cortical OR Bayesian) AND PUB_YEAR:[2024 TO 2026]",
    "added": 16,
    "at": "2026-12-01T09:51:04.126085+00:00"
+  },
+  {
+   "batch": 9,
+   "query": "AUTH:\"Laczko J\" AND PUB_YEAR:[2024 TO 2026]",
+   "added": 6,
+   "at": "2026-12-01T10:20:45.432491+00:00"
   }
  ],
- "last_run": "2026-12-01T09:51:04.126085+00:00"
+ "last_run": "2026-12-01T10:20:45.432491+00:00"
 }

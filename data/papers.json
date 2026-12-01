@@ -1742,6 +1742,56 @@
   }
  },
  {
+  "id": "10.3389/fresc.2026.1847719",
+  "doi": "10.3389/fresc.2026.1847719",
+  "title": "Synergy-based Functional Electrical Stimulation for gait rehabilitation in chronic stroke: a pilot study",
+  "abstract": "IntroductionChronic stroke gait disorders involve impaired motor coordination. While high-intensity gait training (HIGT) is supported by current clinical practice guidelines, and Functional Electrical Stimulation (FES) to tibialis anterior addresses foot drop, extending FES to multiple muscles may improve functional outcomes.MethodsUsing a FES neural sleeve capable of recording muscle activity and joint angles, we tested preliminary efficacy and feasibility of a personalized multichannel FES (MFES) intervention based on the individual's motor coordination impairment paired with HIGT. Fourteen individuals with chronic stroke were randomly assigned to either HIGT or MFES + HIGT for six weeks. Gait speed, endurance, gait biomechanics, and muscle synergies were assessed at baseline, midpoint, post-training, and one-month follow-up.ResultsDespite the small sample, only the MFES + HIGT group demonstrated significant endurance gains from baseline to post-training and follow-up, while both groups improved walking speed, impaired limb step length, and muscle synergy similarity to normative data. Feasibility was evaluated by measuring setup time (therapist putting device on participant and setting stimulation parameters) and collecting feedback from participants and four therapists. System setup time plateaued at 4.53 min by the ninth session. Both participants and therapists rated the i",
+  "authors": [
+   "Levine JT",
+   "Yu XS",
+   "Muñoz R",
+   "Fiorenza A",
+   "Djuraskovic I",
+   "Peiffer JD",
+   "Ambrosini E",
+   "Ferrante S",
+   "Roth EJ",
+   "Laczko J",
+   "Cotton RJ",
+   "Pedrocchi A",
+   "Pons JL"
+  ],
+  "affiliations": [
+   "Department of Electronics, Politecnico Di Milano, Milan, Italy.",
+   "Department of Neuroscience, Northwestern University, Evanston, IL, United States.",
+   "Department of Physical Medicine and Rehabilitation, Northwestern University, Chicago, IL, United States.",
+   "Doctor of Physical Therapy Program, College of Health Sciences, University of Memphis, Jackson, TN, United States."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in rehabilitation sciences",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fresc.2026.1847719",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "device",
+   "clinical trial",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "weak",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1111/jopr.70183",
   "doi": "10.1111/jopr.70183",
   "title": "Complete denture soft liners improve bite force, mastication, and life quality: A systematic review and meta-analysis",
@@ -9040,6 +9090,49 @@
   }
  },
  {
+  "id": "10.3390/jcm15051967",
+  "doi": "10.3390/jcm15051967",
+  "title": "Retrospective Analysis of Cardiovascular Effects of FES Cycling in People with Complete and Incomplete Spinal Cord Injury",
+  "abstract": "Background: Globally, over 15 million people live with spinal cord injury (SCI), which often leads to permanent motor impairment. In these cases, functional electrical stimulation (FES) can generate muscle forces and active movements in affected body parts, enabling patients to perform cycling tasks using their own paralyzed legs. Incomplete spinal cord injuries are more prevalent than complete injuries and FES cycling can be performed in both cases. However, differences in its effects between the two groups remain to be further investigated. Our objective is to compare the effects of FES-assisted cycling on blood pressure, heart rate, and power output in patients with incomplete (iSCI) versus complete (cSCI) spinal cord injuries. We aim to provide comparative data currently missing from existing research. Methods: Thirty-two patients (20 iSCI, 12 cSCI), completed at least ten FES cycling training sessions. Each session consisted of 30 min of cycling on a MOTOmed Viva2 cycle-ergometer (Reck GMBH, Betzenweiler, Germany) equipped with a multi-channel electrical stimulator. The outcome measures were assessed in each session four times: before and after the session, and approximately at the 10th and 20th minutes. Statistical analyses compared mean arterial pressure (MAP), heart rate (HR), average and peak power output between the two groups. Results: Regarding within session differ",
+  "authors": [
+   "Mravcsik M",
+   "Fodor A",
+   "Radeleczki B",
+   "Feher M",
+   "Cserhati P",
+   "Klauber A",
+   "Laczko J",
+   "Botzheim L"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklos Street 29-33, 1121 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pazmany Péter Catholic University, Prater Street 50/A, 1083 Budapest, Hungary.",
+   "Rehabilitation Clinic, Semmelweis University, Szanatorium Street 19, 1121 Budapest, Hungary.",
+   "University of Pecs, Ifjujsag Street 6, 7624 Pecs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcm15051967",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -11527,6 +11620,57 @@
   }
  },
  {
+  "id": "10.1186/s12984-026-02025-3",
+  "doi": "10.1186/s12984-026-02025-3",
+  "title": "FES-Cycling at the Cybathlon 2024: assessing accuracy of power-pedals for low power output in a virtual race scenario",
+  "abstract": "BackgroundThe Cybathlon is a unique international competition platform for evaluating assistive technologies under real-life conditions. In the most recent edition, the FES-Cycling discipline was conducted on stationary smart trainers (Wahoo Kickr) within a virtual race environment. Participants could use either the smart trainer or a pedal-based power meter as the primary power source. As both systems were not specifically designed for the very low power outputs typically generated during FES-Cycling, the outcomes of the competition require careful interpretation.MethodsThis work summarizes the FES-Cycling competition at the Cybathlon 2024 and evaluates the accuracy of pedal-based power meters used in the virtual race. Race performance data from ten pilots representing eight international teams were analyzed. Pedal-based power measurements were compared against a validated smart trainer during the competition. In addition, an assessment in a controlled environment was conducted to quantify pedal accuracy in the low-power range (ResultsFour of the ten pilots completed the full virtual race distance of 1960 m within the 8-min time limit. Mean cycling speeds (7.8-19.5 km/h) exceeded those reported for the over-ground Cybathlon 2016 race. Analysis of valid race segments revealed substantial overestimation of pedal-based power relative to the smart trainer, with relative errors ran",
+  "authors": [
+   "Schmoll M",
+   "Pataraia A",
+   "Nguyen Q",
+   "Rosenauer B",
+   "Kornfellner E",
+   "de Boer RS",
+   "Rijnbeek TPA",
+   "Ambrosini E",
+   "Sanna N",
+   "Aksöz EA",
+   "de Souza Baptista R",
+   "Martins HR",
+   "de Oliveira MM",
+   "Laczko J",
+   "Fodor A",
+   "Mayr W",
+   "Crevenna R"
+  ],
+  "affiliations": [
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria.",
+   "Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria. martin.schmoll@meduniwien.ac.at.",
+   "Comprehensive Center for Musculoskeletal Disorders, Medical University of Vienna, Vienna, Austria.",
+   "Department of Mechanical Engineering, Politecnico di Milano, Milan, Italy."
+  ],
+  "year": 2026,
+  "journal": "Journal of neuroengineering and rehabilitation",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s12984-026-02025-3",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "weak",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -13700,6 +13844,42 @@
    "importance": 2,
    "speciality": 3,
    "compute": 4
+  }
+ },
+ {
+  "id": "10.1109/embc58623.2025.11254238",
+  "doi": "10.1109/embc58623.2025.11254238",
+  "title": "Computational Methods to Support Clinical Assessment in Examination of Walking Ability<sup/>",
+  "abstract": "Regularity of muscle activities and smoothness of limb movements can be useful characteristics of walking patterns when rehabilitation training protocols are considered. Arm and leg cycling training may improve walking abilities of individuals with incomplete spinal cord injuries (iSCI). Recent studies investigated the effect of simultaneous voluntary arm cycling complemented with functional electrical stimulation assisted leg cycling (hybrid FES cycling) training on walking abilities [1]. Our objective was to find additional metrics that can characterize these changes and quantitatively support the clinical assessments of walking ability. In this paper we present new computational approaches for this purpose. We show that hybrid FES cycling can induce changes in the regularity of muscle activity signals and in the smoothness of leg movements during walking. Entropy of muscle activities and the smoothness of foot trajectory as function of joint angular velocities, accelerations and jerks are investigated in one iSCI patient who participated in low intensity hybrid FES cycling training. The entropy of EMG signals, recorded from knee flexors and extensors, decreased after the training. The decomposition of the jerk of the foot (the endpoint of the leg) into components related to joint angular velocities, accelerations and jerks, shows that the most dominant component is the one w",
+  "authors": [
+   "Botzheim L",
+   "Radeleczki B",
+   "Feher M",
+   "Cserhati P",
+   "Laczko J"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1109/embc58623.2025.11254238",
+  "source": "Europe PMC",
+  "themes": [
+   "emg",
+   "medtech"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
+  "budapest_link": "unknown",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
   }
  },
  {
@@ -17464,6 +17644,52 @@
   }
  },
  {
+  "id": "10.1101/2025.05.21.25328035",
+  "doi": "10.1101/2025.05.21.25328035",
+  "title": "Synergy-based functional electrical stimulation for gait rehabilitation in chronic stroke: a pilot study",
+  "abstract": "Chronic stroke gait disorders involve impaired motor coordination. While high-intensity gait training (HIGT) is supported by current clinical practice guidelines, and Functional Electrical Stimulation (FES) to tibialis anterior addresses foot drop, extending FES to multiple muscles may improve functional outcomes. Leveraging a fast-to-don FES sleeve, we tested feasibility and preliminary efficacy of a personalized multichannel FES (MFES) intervention based on the individual’s motor coordination impairment paired with HIGT. Fourteen chronic stroke survivors were randomly assigned to either HIGT or MFES+HIGT for six weeks. Feasibility was evaluated by measuring setup time and collecting feedback from participants and four therapists. Gait speed, endurance, gait biomechanics, and muscle synergies were assessed at baseline, midpoint, post-training, and one-month follow-up. System setup time plateaued at 4.53 minutes by the ninth session. Both participants and therapists rated the intervention highly feasible, acceptable, and usable. Adherence was high, with no dropouts in the MFES+HIGT group. While most participants reached target heart rate zones, those with severe impairments (N=3, <0.4 m/s gait speed) struggled to maintain these levels. Despite the small sample, only the MFES+HIGT group demonstrated significant endurance gains from baseline to post-training and follow-up, while ",
+  "authors": [
+   "Levine JT",
+   "Yu XS",
+   "Muñoz R",
+   "Fiorenza A",
+   "Smith T",
+   "Djuraskovic I",
+   "Peiffer J",
+   "Ambrosini E",
+   "Ferrante S",
+   "Webster R",
+   "Sakai J",
+   "Robison J",
+   "Roth EJ",
+   "Laczko J",
+   "Cotton RJ",
+   "Pedrocchi A",
+   "Pons JL"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2025.05.21.25328035",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "stimulation"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "unknown",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1101/2025.08.05.668618",
   "doi": "10.1101/2025.08.05.668618",
   "title": "A functional trade-off between executive control and implicit statistical learning is dynamically gated by mind wandering",
@@ -20681,6 +20907,45 @@
   "ratings": {
    "innovation": 3,
    "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.18071/isz.77.0303",
+  "doi": "10.18071/isz.77.0303",
+  "title": "The effect of body position, leg dominance, and automatic releasing mechanism on quadriceps muscle tone assessed by Pendulum Test in able-bodied persons",
+  "abstract": "Background and purposeQuadriceps femoris muscle spasticity is commonly measured by the Wartenberg pendulum test. It is generally assumed that lower values of the number of swings of the leg and lower relaxation indexes are associated with higher muscle tone and more spasticity. Still, there is incoherence regarding the test's applications with various body positions and starting mechanisms. This study aims to investigate the influence of body position, leg dominance, and automatic leg-releasing mechanism on muscle tone measured by pendulum test in healthy population whose muscle tone is often compared to the spastic muscle tone of patients with neurologic disorders.Methods15 healthy adults (age: 19-32 years, 9 males, 6 females) participated in this study. A Zebris 3D ultrasound-based motion analysis system was used to record kinematic data during the pendulum test. The number of swings of the leg and the relaxation index were computed from the collected data. The pendulum test was completed in eight conditions: in supine and semi-supine positions on the dominant and non-dominant leg separately and with investigator-release and automata-release mechanisms. Paired t-tests and Wilcoxon test with the significance level of .05 were applied in comparison of pairs of the pendulum test condition.Results1) Applying automata-release mode, in the non-dominant leg the number of swings (p=0",
+  "authors": [
+   "Mayer P",
+   "Bodor A",
+   "Szabó D",
+   "Laczkó J",
+   "Zentai N"
+  ],
+  "affiliations": [
+   "HUN-REN Wigner Research Centre for Physics, Budapest.",
+   "Pázmány Péter Catholic University, Faculty of Information Technology and Bionics, Budapest.",
+   "University of Pécs, Faculty of Science, Pécs.",
+   "University of Pécs, Medical School, Sport Medical Center, Pécs."
+  ],
+  "year": 2024,
+  "journal": "Ideggyogyaszati szemle",
+  "cited_by": 0,
+  "url": "https://doi.org/10.18071/isz.77.0303",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
    "speciality": 3,
    "compute": 2
   }
