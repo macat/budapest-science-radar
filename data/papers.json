@@ -8902,6 +8902,47 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.3390/nu17243929",
+  "doi": "10.3390/nu17243929",
+  "title": "Mediterranean Diet, Polyphenols, and Neuroprotection: Mechanistic Insights into Resveratrol and Oleuropein",
+  "abstract": "Background: Neurodegenerative diseases, including Alzheimer's disease and Parkinson's disease, are among the leading causes of disability and mortality worldwide. Dietary patterns have emerged as modifiable risk factors that may influence disease onset and progression. The Mediterranean diet (MedDiet), rich in fruits, vegetables, whole grains, legumes, fish, and extra virgin olive oil, has been consistently associated with better cognitive outcomes and reduced risk of neurodegeneration. Aim: This narrative review summarizes current evidence on the role of the MedDiet in slowing the progression of neurodegenerative diseases, with a particular focus on polyphenols such as resveratrol and oleuropein as key bioactive mediators. Methods: We synthesized findings from epidemiological studies, clinical trials, and mechanistic research to provide an integrated overview of how adherence to the MedDiet and its polyphenol components affects neurodegenerative disease trajectories. Results: Epidemiological studies suggest that higher MedDiet adherence is associated with slower cognitive decline, reduced conversion from mild cognitive impairment to Alzheimer's disease, and better motor and non-motor outcomes in Parkinson's disease. Mechanistically, the MedDiet modulates oxidative stress, neuroinflammation, mitochondrial function, vascular health, and the gut-brain axis. Polyphenols such as re",
+  "authors": [
+   "Fekete M",
+   "Jarecsny T",
+   "Lehoczki A",
+   "Major D",
+   "Fazekas-Pongor V",
+   "Csípő T",
+   "Lipécz Á",
+   "Szappanos Á",
+   "Pázmándi EM",
+   "Varga P",
+   "Varga JT"
+  ],
+  "affiliations": [
+   "András Pető Faculty, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Neurology and Stroke, Saint John's Central Hospital of North Buda, 1125 Budapest, Hungary.",
+   "Department of Pulmonology, Semmelweis University, 1083 Budapest, Hungary.",
+   "Department of Rheumatology and Clinical Immunology, Semmelweis University, 1023 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Nutrients",
+  "cited_by": 22,
+  "url": "https://doi.org/10.3390/nu17243929",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 52,
+  "startup_signals": [
+   "clinical trial"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41598-025-95282-6",
   "doi": "10.1038/s41598-025-95282-6",
   "title": "Deep neural networks excel in COVID-19 disease severity prediction-a meta-regression analysis",
@@ -9910,6 +9951,45 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/biomedicines14010056",
+  "doi": "10.3390/biomedicines14010056",
+  "title": "Autogenous Tooth Bone Grafts with Enamel Matrix Derivates in Non-Contained Intrabony Periodontal Defects-A Case Series Study",
+  "abstract": "Background: The predictability of regenerative outcomes in non-contained intrabony periodontal defects remains limited. Autogenous tooth bone grafts (ATB) may represent a biologically active and osteoconductive scaffold with minimal residual graft material. This study evaluated the clinical and radiographic outcomes of ATB combined with enamel matrix derivative (EMD) in intrabony defects. Methods: Nine systemically healthy patients (15 defects) were treated with ATB + EMD in a retrospective proof-of-concept design. Clinical parameters-probing pocket depth (PPD), clinical attachment level (CAL), and gingival recession (GR)-were recorded at baseline and 6 months. Radiographic changes in defect depth and width were also assessed. Statistical significance was set at p Results: Mean PPD decreased from 7.73 ± 0.96 mm to 3.87 ± 0.74 mm (p p p Conclusions: The combination of ATB and EMD yielded substantial clinical and radiographic improvements in intrabony periodontal defects. These findings suggest that autogenous tooth bone grafts may serve as a reliable biologically active scaffold for regenerative periodontal surgery. This is the first study evaluating the combination of EMD and ATB. Within the study limitations, ATB + EMD demonstrated promising regenerative potential, warranting future controlled clinical trials.",
+  "authors": [
+   "Solyom E",
+   "Forgó K",
+   "Somodi K",
+   "Palkovics D",
+   "Vancsa S",
+   "Windisch P",
+   "Molnar B",
+   "Fazekas R"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Periodontology, Semmelweis University, 1088 Budapest, Hungary.",
+   "Department of Restorative Dentistry and Endodontics, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, 7622 Pécs, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Biomedicines",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/biomedicines14010056",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "clinical trial",
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1111/psyp.70183",
   "doi": "10.1111/psyp.70183",
   "title": "Can Any Procedure Be Hypnosis? Exploring the Effect of Framing on Hypnotic Depth and Electrophysiological Correlates of Hypnosis in a Balanced Placebo Design",
@@ -10285,6 +10365,78 @@
   "startup_score": 33,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41540-025-00603-0",
+  "doi": "10.1038/s41540-025-00603-0",
+  "title": "MarkerPredict: predicting clinically relevant predictive biomarkers with machine learning",
+  "abstract": "Precision oncology relies on predictive biomarkers for selecting targeted cancer therapies. Network-based properties of proteins, together with structural features such as intrinsic disorder, are likely to shape their potential as biomarkers. We therefore designed a hypothesis-generating framework that integrates network motifs and protein disorder to explore their contribution to predictive biomarker discovery. This encouraged us to develop MarkerPredict by using literature evidence-based positive and negative training sets of 880 target-interacting protein pairs total with Random Forest and XGBoost machine learning models on three signalling networks. MarkerPredict classified 3670 target-neighbour pairs with 32 different models achieving a 0.7-0.96 LOOCV accuracy. We defined a Biomarker Probability Score (BPS) as a normalised summative rank of the models. The scores identified 2084 potential predictive biomarkers to targeted cancer therapeutics, 426 was classified as a biomarker by all 4 calculations. We detailed the biomarker potential of LCK and ERK1. This study encourages further validation of the high-ranked predictive biomarkers. The development of the MarkerPredict tool (which is available on GitHub) for predictive biomarker identification may have a significant impact on clinical decision-making in oncology.",
+  "authors": [
+   "Veres DV",
+   "Csermely P",
+   "Schulc K"
+  ],
+  "affiliations": [
+   "Department of Molecular Biology, Semmelweis University, Budapest, Hungary.",
+   "Department of Molecular Biology, Semmelweis University, Budapest, Hungary. schulc.klara@semmelweis.hu.",
+   "Division of Oncology, Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary. schulc.klara@semmelweis.hu.",
+   "Turbine Ltd, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "NPJ systems biology and applications",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41540-025-00603-0",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcdd12120486",
+  "doi": "10.3390/jcdd12120486",
+  "title": "Shifting Determinants of Mortality Risk After Orthotopic Heart Transplantation Identified by Machine Learning",
+  "abstract": "BackgroundOrthotopic heart transplantation (OHT) remains the gold standard for end-stage heart failure, yet individualized risk assessment for postoperative mortality remains challenging. We aimed to develop and interpret random forest-based models for predicting 30-day and 1-year mortality and to examine whether the key predictors differ between the 30-day and 1-year models.MethodsWe analyzed 581 patients who underwent OHT between 2012 and 2024. The 30-day and 1-year mortality rates were 9.9% and 17.6%, respectively. Eighty-seven preoperative and forty-eight postoperative variables were considered as input features for model development. Random forest models were trained and validated using five-fold cross-validation, and explainability was assessed using SHapley Additive exPlanations (SHAP).ResultsUsing preoperative features only, the random forest models achieved AUCs of 0.62 (95% CI, 0.48-0.75) for 30-day and 0.67 (95% CI, 0.56-0.78) for 1-year mortality. SHAP analysis revealed that early mortality predictions were primarily driven by features reflecting acute physiological stress-hepatic dysfunction, inflammation, and hemodynamic instability-whereas long-term predictions were increasingly influenced by renal function, metabolic reserve, and frailty. Incorporating postoperative features improved performance (AUC 0.98 [95% CI, 0.97-0.99] and 0.86 [95% CI, 0.80-0.92], respect",
+  "authors": [
+   "Koritsánszky KB",
+   "Szentgróti R",
+   "Szijártó Á",
+   "Tokodi M",
+   "Vereb A",
+   "Kőszegi A",
+   "Sax B",
+   "Kovács A",
+   "Merkely B",
+   "Székely A"
+  ],
+  "affiliations": [
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Department of Oxiology and Emergency Care, Faculty of Health Sciences, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Doctoral School, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Heart and Vascular Center, Semmelweis University, H-1122 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Journal of cardiovascular development and disease",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcdd12120486",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -10791,6 +10943,80 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1186/s13550-025-01335-2",
+  "doi": "10.1186/s13550-025-01335-2",
+  "title": "Diagnostic and prognostic value of myocardial flow reserve quantification with single photon emission computed tomography - a systematic review and meta-analysis",
+  "abstract": "BackgroundMyocardial flow reserve (MFR), derived from dynamic single-photon emission computed tomography (SPECT) myocardial perfusion imaging (MPI), offers quantitative insight into coronary physiology and may overcome limitations of conventional semi-quantitative SPECT. We aimed to systematically review and meta-analyse the diagnostic accuracy and prognostic value of SPECT-derived MFR in comparison with invasive coronary angiography (ICA), PET-MPI, and long-term patient outcomes.ResultsA comprehensive literature search was done in scientific databases for studies comparing SPECT-derived MFR in patients with known or suspected coronary artery disease to ICA, PET-MPI, or ≥ 12-month follow-up for major adverse cardiac events. A meta-analysis was conducted using random-effects models for studies comparing SPECT-MFR with PET-MPI, and reporting diagnostic performance metrics including sensitivity and specificity. Thirty-two studies were included (n = 19 for ICA; n = 8 for PET-MPI; 1 for both ICA and PET-MPI and n = 4 for follow-up). Thirty studies showed a significant correlation between SPECT-derived MFR and reference standards with excellent area under the curve values (AUC > 0.7) reported. Six PET-MPI comparator studies (with a total number of participants, n = 180) were included in the meta-analysis, yielding a pooled sensitivity of 78.5% (95% CI: 71.7-84.1%) and specificity of ",
+  "authors": [
+   "Baksa B",
+   "Reddy SS",
+   "Bundula S",
+   "Nagy K",
+   "Beke S",
+   "Száraz L",
+   "Györke T",
+   "Maurovich-Horvat P"
+  ],
+  "affiliations": [
+   "Medical Centre, Hungarian Defence Forces, Budapest, Hungary.",
+   "Medical Imaging Centre, Department of Nuclear Medicine, Semmelweis University, Budapest, Hungary.",
+   "Medical Imaging Centre, Department of Nuclear Medicine, Semmelweis University, Budapest, Hungary. baksa.barnabas@semmelweis.hu.",
+   "Medical Imaging Centre, Department of Radiology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "EJNMMI research",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1186/s13550-025-01335-2",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.5603/rpor.108009",
+  "doi": "10.5603/rpor.108009",
+  "title": "Quality of density deformations in patient anatomy during synthetic CT guided online adaptive radiation therapy for pelvic cancer",
+  "abstract": "BackgroundOnline adaptive radiotherapy (oART) with cone-beam computed tomography (CBCT) enables real-time plan adaptation to daily anatomical changes in the patient. Synthetic CTs (sCTs), generated by deforming planning CTs (pCTs) to CBCTs, are crucial for precise dose calculations. However, variations such as gaseous volumes in the pelvis may impact alignment accuracy.Materials and methodsThis retrospective study analyzed 90 treatment fractions for nine patients with cancer in the pelvic region, treated with CBCT-guided oART on the Ethos system. SCTs were generated and compared to corresponding CBCTs using similarity metrics, focusing on bony structures, external body contours, and gaseous volumes. Symmetric differences and Dice Similarity Coefficients (DSC) were calculated to evaluate the registration accuracy.ResultsBony structure deformations were minor (average volume change 0.2%, DSC 0.89). External body contours on sCTs aligned closely with CBCT (mean deviation 1.0 ± 0.4%), while gaseous volumes exhibited lower alignment (DSC ConclusionsCBCT-based sCT adaptation effectively aligns external contours but does not accurately handle gaseous volumes, which may vary in great extent. Minimizing the time between CBCT acquisition and treatment is crucial to maintain alignment accuracy. Advanced imaging solutions enabling direct dose calculation without involving sCT generation co",
+  "authors": [
+   "Szegedi D",
+   "Stelczer G",
+   "Major T",
+   "Takacsi-Nagy Z",
+   "Pesznyák C"
+  ],
+  "affiliations": [
+   "Center of Radiotherapy, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Oncology, Semmelweis University, Budapest, Hungary.",
+   "Institute of Nuclear Techniques, University for Technology and Economics, Budapest, Hungary.",
+   "National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Reports of practical oncology and radiotherapy : journal of Greatpoland Cancer Center in Poznan and Polish Society of Radiation Oncology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.5603/rpor.108009",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "real-time",
+   "patient"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.jvscit.2025.101836",
   "doi": "10.1016/j.jvscit.2025.101836",
   "title": "Feasibility of a sutureless anastomotic technique in robot-assisted vascular surgery",
@@ -10974,6 +11200,73 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/vetsci12121189",
+  "doi": "10.3390/vetsci12121189",
+  "title": "Predicting Veterinary Career Intentions Using Motivational Characteristics: A Survey Study Among Hungarian Students",
+  "abstract": "The path to becoming a veterinarian often begins well before university education, so understanding students' career choices is essential. This study aimed to identify motivational characteristics of Hungarian high school students interested in veterinary medicine. Between December 2022 and March 2023, a questionnaire was distributed during high school career days, university open days, and via online platforms to collect data on students' backgrounds, motivations, childhood animal exposure, and alternative career options. Recursive conditional Classification and Regression Tree (CART) models were used to identify motivational characteristics predicting veterinary career intentions. Among 428 respondents (74.1% female; mean age 17.8 years), a fondness for animals emerged as the predominant motivational factor; 97.4% had childhood pets, most commonly dogs. Human medicine was the main alternative career, followed by agriculture and veterinary nursing. Most students were interested in small animal medicine, while horse-related experience strongly predicted interest in equine practice. Interest in agriculture predicted preference for farm animal care. Students inclined toward non-clinical roles showed stronger interest in natural sciences and decided on a veterinary career later in life. These findings suggest that many students commit to veterinary medicine before age 12, highligh",
+  "authors": [
+   "Szücs L",
+   "Fehérvári P",
+   "Ózsvári L"
+  ],
+  "affiliations": [
+   "Department of Biostatistics, University of Veterinary Medicine Budapest, István Street 2, 1078 Budapest, Hungary.",
+   "Department of Veterinary Forensics and Economics, University of Veterinary Medicine Budapest, István Street 2, 1078 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Veterinary sciences",
+  "cited_by": 4,
+  "url": "https://doi.org/10.3390/vetsci12121189",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 26,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-30062-w",
+  "doi": "10.1038/s41598-025-30062-w",
+  "title": "Evaluating oncoplastic breast-conserving surgery: oncological safety, risks, and satisfaction-a systematic review and meta-analysis",
+  "abstract": "Oncoplastic breast-conserving surgery (OBCS) comprises diverse techniques aimed at enhancing aesthetic outcomes and safety in breast cancer treatment. However, a knowledge gap exists in understanding the comprehensive assessment of safety factors and satisfaction rates associated with OBCS techniques. This systematic review and meta-analysis aim to compare volume displacement (VD) and volume replacement (VR) techniques concerning oncological safety, complication rates and patient satisfaction. A systematic literature search was conducted in three databases-PubMed, Embase, and Cochrane Library (CENTRAL)-up to November 2023. Original articles with quantitative satisfaction rates, recurrence, re-excision, margin status, and complications (hematoma, seroma, wound infection, fat necrosis). The systematic search identified 17,374 records, with 80 eligible studies and 46 providing quantitative data. Results showed comparable oncological safety between VD and VR techniques, including similar recurrence (Prop: 0.02; CI 0.02-0.03) and re-excision rates (Prop: 0.05; CI 0.04-0.07). VR techniques had a higher incidence of fat necrosis (Prop: 0.07; CI 0.04-0.12). Overall satisfaction was high (Prop: 0.83; CI 0.78-0.87), with VD yielding the highest satisfaction (Prop: 0.93; CI 0.85-0.97). Oncoplastic breast-conserving surgery emerges as a successful approach for treating early-stage breast c",
+  "authors": [
+   "Nyirády LE",
+   "Czébely-Lénárt A",
+   "Hoferica J",
+   "Hegyi P",
+   "Fehérvári P",
+   "Nyirády P",
+   "Riesz P",
+   "Ács N",
+   "Szijártó A",
+   "Klárik Z"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. klarik.zoltan@semmelweis.hu.",
+   "Department of Biostatistics, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1038/s41598-025-30062-w",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 26,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.21203/rs.3.rs-6803148/v1",
   "doi": "10.21203/rs.3.rs-6803148/v1",
   "title": "Overcoming Matrix Effects in AAV Neutralization Assays with a Constant Serum Concentration Approach",
@@ -11122,6 +11415,326 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1038/s41598-025-33243-9",
+  "doi": "10.1038/s41598-025-33243-9",
+  "title": "The Hungarian cross-cultural adaptation of the MMQL-AF for measuring quality of life in adolescents with cancer",
+  "abstract": "With improvements in childhood cancer survival, attention has shifted toward health-related quality of life (HRQoL) and long-term treatment effects. This study aimed to validate the Hungarian version of the Minneapolis-Manchester Quality of Life Instrument - Adolescent Form (MMQL-AF) and explore factors associated with HRQoL among adolescents and young people with cancer. Ninety-two patients with cancer (46 receiving active treatment and 46 ≥ 1 year post-treatment) and 46 healthy controls completed the MMQL-AF. The MMQL-AF was translated into Hungarian in accordance with Beaton et al. and TARES (2024) guidelines. Reliability was assessed using Cronbach's alpha and intra-class correlation coefficients (ICCs). Validity was evaluated by correlations with the Hungarian Pediatric Quality of Life Inventory (PedsQL 4.0) and by comparing scores across groups. Five items were removed during confirmatory factor analysis (CFA) to improve model fit. The MMQL-AF demonstrated acceptable reliability (Cronbach's alpha 0.73-0.90; ICC 0.78-0.96; RMSEA = 0.062; 90% CI: 0.055-0.069; CFI = 0.828; TLI = 0.814; SRMR = 0.079; GFI = 0.962) and strong concurrent validity with PedsQL scores. Cancer patients reported significantly lower HRQoL than healthy peers (mean 3.58 vs. 3.81; mean difference 0.23; 95% CI: 0.05-0.41; p = 0.012). No significant difference emerged between patients on active treatment a",
+  "authors": [
+   "Szabados M",
+   "Farkas N",
+   "Fleisz A",
+   "Takács K",
+   "Juhász O",
+   "Hernádfői M",
+   "Teutsch B",
+   "Csóka M",
+   "Hegyi P",
+   "Garami M"
+  ],
+  "affiliations": [
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. garami.miklos@semmelweis.hu.",
+   "Institute of Bioanalysis, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-025-33243-9",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ahjo.2025.100663",
+  "doi": "10.1016/j.ahjo.2025.100663",
+  "title": "Comparison of all-cause and cause-specific mortality after myocardial infarction - a Hungarian registry study",
+  "abstract": "Study objectiveDespite advances, myocardial infarction remains a significant public health concern, with survival being a crucial outcome measure. While all-cause mortality is well-studied, less is known about causes of death following an infarction. This study aimed to analyse cause-specific mortality after myocardial infarction and to compare it with the analysis of all-cause mortality.DesignData from a nationwide Hungarian myocardial infarction registry from January 2020 to June 2022 were linked with official cause of death information. Cumulative incidence functions and multivariable modelling of subdistribution hazard were used for cause-specific survival analysis, accounting for competing risks. Standard all-cause survival analysis (Cox proportional hazards model) was also carried out as a comparison.ResultsAmong 27,965 patients with acute myocardial infarction, 25.0 % died during follow-up (of a median of 661 days). Myocardial infarction was the primary cause of death in 38.6 % of cases, followed by other cardiovascular causes (37.5 %). Factors associated with higher cause-specific mortality for infarction included older age, male sex, ST-elevation infarction, diabetes, prior stroke, peripheral artery disease, and heart failure. Percutaneous coronary intervention and hypertension was associated with lower hazard. Results largely matched all-cause survival analysis, excep",
+  "authors": [
+   "Ferenci T",
+   "Jánosi A"
+  ],
+  "affiliations": [
+   "Department of Statistics, Corvinus University of Budapest, Budapest, Hungary.",
+   "Gottsegen National Cardiovascular Center, Budapest, Hungary.",
+   "Physiological Controls Research Center, Obuda University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "American heart journal plus : cardiology research and practice",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1016/j.ahjo.2025.100663",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcm15010248",
+  "doi": "10.3390/jcm15010248",
+  "title": "Multimodal, Personalized Treatment of Pineal Region Tumors in Adulthood-A Single Center Study",
+  "abstract": "Background: Tumors of the pineal region account for less than 1% of supratentorial neoplasms in adults and represent a distinct neuro-oncological challenge. Their management requires a multidisciplinary and multimodal approach. Traditionally, direct surgical resection was considered the primary treatment modality. Recent advances in minimally invasive techniques and onco-radiotherapy have paved the way for safer and more personalized treatment strategies, in line with the principles of precision medicine. This study aims to present our institutional approach, which relies on a combination of endoscopic and radiotherapy-based techniques. Methods: A retrospective, single-center clinical study was conducted involving 28 adult patients who underwent endoscopic third ventriculostomy and biopsy of a pineal region tumor between January 2014 and March 2025. Descriptive statistics, permutation tests with bootstrap-derived confidence intervals, Fisher's exact test, and Kaplan-Meier survival analysis were applied for data evaluation. Results: Endoscopic intervention resulted in clinical improvement in 78% of cases. A significant increase in performance status was observed in the postoperative period (Conclusions: Based on our findings, the combination of endoscopic intervention and personalized radiotherapy represents a safe and effective treatment strategy, offering a compelling alternat",
+  "authors": [
+   "Mezei T",
+   "Báskay J",
+   "Pollner P",
+   "Németh L",
+   "Markia B",
+   "Nagy G",
+   "Bajcsay A",
+   "Sipos L"
+  ],
+  "affiliations": [
+   "Data-Driven Health Division of National Laboratory for Health Security, Health Services Management Training Centre, Semmelweis University, 1125 Budapest, Hungary.",
+   "Department of Biological Physics, Eötvös Loránd University, 1117 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1145 Budapest, Hungary.",
+   "National Institute of Oncology, 1122 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/jcm15010248",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/children13010055",
+  "doi": "10.3390/children13010055",
+  "title": "Unveiling Distinctive Eye Tracking Markers to Distinguish Toddlers with High-Risk Autism as Indicated by ADOS Within an Elevated-Likelihood Toddler Sample",
+  "abstract": "BackgroundEye tracking technology can be utilized to identify early markers of autism. Several neurodivergent features of social attention have been revealed by eye tracking studies in ASD toddlers. Our aim was to develop stimulus material that elicits highly distinctive gaze patterns in toddlers at low and high risk for autism as indicated by ADOS (i.e., scoring below and above the ADOS cut-off point). Additionally, we sought to identify the variables most effective in differentiating between these groups.MethodsIn our research, we analyzed the data of 74 toddlers between 12 and 30 months. Children were divided into two groups based on their ADOS scores: the lower ADOS (lrADOS) group included those scoring below the ADOS cut-off point (n = 42; mean age = 22.5 ± 5.0 months), while the higher ADOS (hrADOS) group comprised children scoring above the cut-off (n = 32; mean age = 23.3 ± 4.8 months). We recorded eye gaze data during the presentation of dynamic social attention stimuli with a self-developed eye tracking device. We used two types of social attention stimuli: joint attention (ostensive) and preferential looking paradigm. We analyzed the area of interest based on the gaze-time ratio. To ensure sufficient robustness, we selected gaze retention interval (GRI) variables characterized by broader spatial and temporal parameters compared to traditional fixation-based measures.",
+  "authors": [
+   "Pachner O",
+   "Soltész P",
+   "Gombos F",
+   "Gerván P"
+  ],
+  "affiliations": [
+   "Institute of Education and Psychology at Szombathely, ELTE Eötvös Loránd University, 1075 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary.",
+   "Institute of Psychology, Pázmány Péter Catholic University, 1088 Budapest, Hungary.",
+   "Laboratory for Psychological Research, Pázmány Péter Catholic University, 1088 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Children (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/children13010055",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "device"
+  ],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fcvm.2025.1714337",
+  "doi": "10.3389/fcvm.2025.1714337",
+  "title": "Assessing the impact of transcatheter edge-to-edge repair on reverse remodeling in secondary mitral regurgitation: a systematic review and meta-analysis",
+  "abstract": "Background and aimTranscatheter edge-to-edge repair (TEER) is a minimally invasive approach to reduce secondary mitral regurgitation (SMR) in patients with heart failure. However, there is limited evidence on its effectiveness in achieving reverse remodeling. Our aim was to assess the effects of TEER over time and to compare the effects of TEER plus GDMT vs. GDMT alone on echocardiographic parameters.MethodsA systematic search of MEDLINE, EMBASE, and CENTRAL was conducted from inception to November 16, 2023. Eligible studies included patients with SMR treated with TEER and echocardiographic follow-ups. We evaluated changes in left ventricular end-diastolic diameter (LVEDD), left ventricular end-systolic diameter (LVESD), left ventricular end-diastolic volume (LVEDV), left ventricular end-systolic volume (LVESV), left atrial volume (LAV), left ventricular ejection fraction (LVEF) and NTproBNP levels.ResultsOf 9,290 identified studies, 38 met inclusion criteria. After TEER, statistically significant reductions were observed in LVEDD (-1.63 mm), LVESD (-1.20 mm), LVEDV (-14.21 mL), and LVESV (-9.24 mL). Changes in LAV (-5.70 mL) and LVEF (+1.10%) were not statistically or clinically meaningful. NT-proBNP decreased substantially (-1,340 pg/mL). In comparative analyses, TEER plus GDMT did not show statistically significant differences vs. GDMT alone for any parameter, including LVED",
+  "authors": [
+   "Lichtfusz A",
+   "Galdzytska N",
+   "Gergő D",
+   "Szabó B",
+   "Hegyi P",
+   "Molnár Z",
+   "Duray G",
+   "Papp J"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Poznan University of Medical Sciences, Poznan, Poland.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Cardiac Surgery, Central Hospital of Northern Pest - Military Hospital, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Frontiers in cardiovascular medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fcvm.2025.1714337",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-24569-5",
+  "doi": "10.1038/s41598-025-24569-5",
+  "title": "Risk factors for vaginal wall erosion after pelvic organ prolapse surgery with implant: a systematic review and meta-analysis",
+  "abstract": "Alloplastic implants used in pelvic organ prolapse (POP) surgery can achieve good anatomical outcomes; however, concerns about complications such as vaginal wall erosion (VWE) have led to restrictions on their use. This systematic review and meta-analysis aimed to identify risk factors for VWE. A comprehensive search of three major databases (PubMed, Embase, and Central) was conducted on June 19, 2023. Eligible studies examined risk factors for VWE and reported the event rate with and without these risk factors. Odds ratios (OR) of VWE were calculated with 95% confidence intervals (CIs) for each risk factor following POP surgeries using vaginal implants. A total of 36 articles were included in the analysis. The results identified a history of smoking and concomitant hysterectomy as risk factors for VWE following POP surgeries. This information is crucial when selecting the type of surgical approach. However, further well-designed comparative studies are necessary to provide more accurate and comprehensive recommendations.",
+  "authors": [
+   "Ács J",
+   "Szabó A",
+   "Fehérvári P",
+   "Skribek B",
+   "Cavalcante BGN",
+   "Váncsa S",
+   "Romics M",
+   "Szarvas T",
+   "Nyirády P",
+   "Ács N",
+   "Hegyi P",
+   "Majoros A"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. majoros.attila@semmelweis.hu.",
+   "Department of Biostatistics, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Department of Interventional Radiology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-025-24569-5",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "implant"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s00705-025-06420-4",
+  "doi": "10.1007/s00705-025-06420-4",
+  "title": "Phenotypic and genetic changes of Crimean-Congo hemorrhagic fever virus during serial passage in susceptible cell lines",
+  "abstract": "Background Single-stranded RNA viruses such as the Crimean-Congo hemorrhagic fever virus (CCHFV) exhibit a high degree of genetic diversity that can result in the emergence of new viral quasispecies. The aim of this study was to examine the kinetics of CCHFV replication and to identify genetic variations resulting from serial passage in susceptible cell lines that could potentially affect the infectivity and fitness of laboratory virus strains. As efficacy studies of candidate therapeutics and vaccines rely on well-characterized virus stocks, mutations emerging due to virus propagation might result in inaccurate test results. Methods Viral growth kinetics were examined in four cell lines (Vero E6, Vero, SW13, and BHK-21), using different multiplicity-of-infection values. After 10 rounds of serial passaging and cross-passaging, whole-genome sequencing and bioinformatic analysis were performed to map growth-adaptive signature mutations. Results All four cell lines were found to be susceptible to CCHFV infection, and permissivity increased during serial passaging in Vero and BHK-21 cells. Mutations emerged in a cell-line-specific manner, and the particular cell line used for virus propagation had a significant effect on the mutation frequency, especially in the L segment. Conclusions By mapping mutations that occurred during serial passage, we were able to observe viral evolution ",
+  "authors": [
+   "Deézsi-Magyar N",
+   "Novák B",
+   "Zsidei G",
+   "Solymosi N",
+   "Mezősi-Csaplár M",
+   "Déri D",
+   "Pályi B",
+   "Kis Z"
+  ],
+  "affiliations": [
+   "Institute of Medical Microbiology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. kis.zoltan@semmelweis.hu.",
+   "National Biosafety Laboratory, National Center for Public Health and Pharmacy, Budapest, Hungary.",
+   "National Biosafety Laboratory, National Center for Public Health and Pharmacy, Budapest, Hungary. kis.zoltan@semmelweis.hu.",
+   "School of PhD Studies, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Archives of virology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s00705-025-06420-4",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/nu17223532",
+  "doi": "10.3390/nu17223532",
+  "title": "Ultra-Processed Food Intake in Children with Inflammatory Bowel Disease: A Pilot Case-Control Study",
+  "abstract": "Background: The consumption of ultra-processed foods (UPFs) has increased globally, particularly in developed countries. UPFs are energy-dense and nutrient-poor, and they often contain additives that can disrupt gut flora and increase intestinal permeability. There is evidence to suggest that processed foods may contribute to the onset of IBD and also impact its progression and response to treatment. This study investigated whether children with IBD consume more UPFs than healthy controls and examined the association between UPF intake and disease activity. Methods: This pilot cross-sectional case-control study recruited children with IBD from the Gastroenterology Outpatient Clinic at the Heim Pál National Pediatric Institute in Budapest, Hungary, between December 2023 and February 2025. Age- and sex-matched healthy controls (HCs) were also enrolled. Dietary intake was assessed using two days of 24 h recalls. UPF intake was categorized using the NOVA system and expressed as a percentage of total daily energy intake. Results: A total of 47 children with IBD were matched with HCs. There was no difference in total energy intake between the two groups. Children with UC had a significantly higher intake of UPFs than HCs (MD: 10.5%, p = 0.02), whereas no difference was observed in children with CD after excluding oral nutritional support. No difference in UPF intake was observed betw",
+  "authors": [
+   "Kasznár E",
+   "Bajzát D",
+   "Karoliny A",
+   "Szentannay J",
+   "Szabó A",
+   "Gombos E",
+   "Regián V",
+   "Havasi A",
+   "Pálfi E",
+   "Müller KE"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Dietetics and Nutrition Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Family Care Methodology, Faculty of Health Science, Semmelweis University, 1085 Budapest, Hungary.",
+   "Heim Pál National Pediatric Institute, 1089 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Nutrients",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3390/nu17223532",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/jcm14248782",
+  "doi": "10.3390/jcm14248782",
+  "title": "Electric-Scooter- and Bicycle-Related Trauma in a Hungarian Level-1 Trauma Center-A Retrospective 1-Year Study",
+  "abstract": "Background/Objectives: In recent years, electric scooters have gained widespread popularity as an easy and affordable mode of transport in urban areas worldwide. Simultaneously, trauma centers have observed an increasing number of associated injuries to users. While injury patterns associated with other vehicles are now well-researched, electric-scooter-related injuries are a new topic in the literature. Our study aims to investigate the differences in injury patterns and other critical crash characteristics among riders of bicycles, electric scooters, and scooters. Methods: This one-year retrospective observational study examined patients who sustained injuries while riding bicycles, electric scooters, or scooters between April 2021 and March 2022 at Hungary's largest trauma center in Budapest. During this one-year period, we identified 1938 patients, 1378 cyclists, 370 electric scooter users, and 190 scooter users. Basic demographic information, recorded injury type and severity, time of day the injury occurred, and alcohol usage were recorded as outcome measures. Results: While 4.6% of cyclists and 5.8% of scooter riders had consumed alcohol, 26.8% of electric scooter riders were under the influence of alcohol at the time of their crash. Of electric-scooter-related injuries, 45.8% occurred at night, compared to only 9.2% and 14.1% of bike and scooter-related injuries, respec",
+  "authors": [
+   "Foglar V",
+   "Süvegh D",
+   "Al-Smadi MW",
+   "Veres D",
+   "Nemes C",
+   "Viola Á"
+  ],
+  "affiliations": [
+   "Department of Biophysics and Radiation Biology, Semmelweis University, 1094 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurotraumatology, Dr. Manninger Jenő Traumatology Institution, 1081 Budapest, Hungary.",
+   "Department of Neurotraumatology, Semmelweis University, 1081 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Journal of clinical medicine",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3390/jcm14248782",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1101/2025.08.05.668618",
   "doi": "10.1101/2025.08.05.668618",
   "title": "A functional trade-off between executive control and implicit statistical learning is dynamically gated by mind wandering",
@@ -11178,6 +11791,40 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1186/s12915-025-02410-9",
+  "doi": "10.1186/s12915-025-02410-9",
+  "title": "Human-like associations between gut microbiome composition and inattention, hyperactivity, and impulsivity in dogs",
+  "abstract": "BackgroundEvidence suggests a link between attention-deficit/hyperactivity disorder (ADHD) and the gut microbiome in humans. Dogs are a valuable model for ADHD research, as their gut microbiome more closely resembles the human gut microbiome in composition and functional overlap compared to rodent models. This study investigated potential associations between dogs' ADHD-related traits and gut microbiome composition/diversity. We assessed inattention, Hyperactivity, impulsivity, and related functional impairments of 164 family dogs using the validated Dog ADHD and Functional Rating Scale, and analysed bacterial 16S rRNA gene sequences from their faecal samples to assess the gut microbiome composition.ResultsHigher relative abundance of members of the family Prevotellaceae and genus Prevotella was associated with lower inattention and inattention-related functional impairment scores by both decision tree and Generalized Linear Model analyses. Hyperactivity, impulsivity, and related functional impairments were found to be moderated by age, suggesting that these traits are predominantly age-related and only secondarily influenced by microbiome composition. ADHD total score was negatively associated with Erysipelotrichaceae and positively associated with Alloprevotella. Dogs with higher functional impairment scores had lower alpha-diversity in their gut microbiome, probably indicati",
+  "authors": [
+   "Salamon A",
+   "Szabó A",
+   "Felföldi T",
+   "Bel Rhali S",
+   "Andics A",
+   "Miklósi Á",
+   "Kubinyi E",
+   "Gácsi M"
+  ],
+  "affiliations": [
+   "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary. dr.attila.salamon@gmail.com.",
+   "Department of Microbiology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "BMC biology",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1186/s12915-025-02410-9",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
   "budapest_link": "strong"
  },
  {
@@ -11303,6 +11950,187 @@
   "journal": "Sensors (Basel, Switzerland)",
   "cited_by": 1,
   "url": "https://doi.org/10.3390/s25113514",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fvets.2025.1709725",
+  "doi": "10.3389/fvets.2025.1709725",
+  "title": "The prevalence of antimicrobial resistance of bacterial strains from large-scale healthy chicken flocks in the Észak-Alföld region of Hungary",
+  "abstract": "IntroductionAntimicrobial resistance (AMR) represents one of the major public health challenges of the 21st century, with profound implications for both human and veterinary medicine. Isolates recovered from clinically healthy birds from food-producing animals play a critical role as reservoirs and potential vectors for resistance genes, underscoring the importance of continuous surveillance. This study aimed to evaluate the phenotypic resistance profiles of Staphylococcus aureus, Enterococcus spp. and Escherichia coli isolated from large-scale chicken flocks in the Észak-Alföld region of Hungary.MethodsA total of 24 flocks were sampled, and bacterial isolates were subjected to antimicrobial susceptibility testing using the broth microdilution method. Minimum inhibitory concentrations (MICs) were interpreted according to European Committee on Antimicrobial Susceptibility Testing (EUCAST) and Clinical Laboratory Standard Institute (CLSI) guidelines.ResultsExtremely high (>70.0%) levels of resistance were detected against doxycycline, amoxicillin, and florfenicol, while resistance to critically important antimicrobials such as ceftriaxone, imipenem and vancomycin remained comparatively low (1.0-10.0%) or rare (DiscussionThese findings highlight the substantial prevalence of AMR among bacteria in intensive poultry systems in Hungary. The results emphasize the need for enhanced ant",
+  "authors": [
+   "Kerek Á",
+   "Szabó Á",
+   "Barnácz F",
+   "Csirmaz B",
+   "Jerzsele Á"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Toxicology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "National Laboratory of Infectious Animal Diseases, Antimicrobial Resistance, Veterinary Public Health and Food Chain Safety, University of Veterinary Medicine Budapest, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Frontiers in veterinary science",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fvets.2025.1709725",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fvets.2025.1714377",
+  "doi": "10.3389/fvets.2025.1714377",
+  "title": "Economic costs of veterinary drug and antibiotic use in commercial dairy cattle herds in Central European countries",
+  "abstract": "Antimicrobial use in livestock production is a critical issue in terms of both animal health and public health, particularly due to its role in the emergence of antimicrobial resistance (AMR). In this study, the veterinary drug costs, with a particular focus on antibiotics, were surveyed in 20 commercial dairy cattle herds comprising a total of 18,653 cows in five Central-European countries (Czechia, Hungary, Serbia, Slovakia, and Slovenia) in 2019. The distribution of veterinary drug costs by product groups and indication, as well as the antibiotic usage by indication and class of active substance, were assessed. In 2019, the average veterinary drug cost per cow was €63.3, ranging from €29.0 in Czechia to €99.0 in Slovenia. Regarding the product groups the antibiotics were responsible for the largest cost share (40.8%; €25.8), followed by hormones (19.1%), surgical and medical products (13.7%), vaccines (13.1%), vitamins and supplements (8.7%), and antiparasitics (4.5%). By indication the highest proportions of total veterinary drug cost were related to mastitis (32.2%), reproductive disorders (22.9%), lameness (11.3%), and respiratory diseases (10.0%). Furthermore, 60.0% of the total antibiotic costs were used for mastitis treatments, followed by lameness (23.5%), respiratory and digestive diseases (11.5%), and reproductive failures (5.0%). Regarding antibiotic classes, cepha",
+  "authors": [
+   "Ozsvári L",
+   "Máté M"
+  ],
+  "affiliations": [
+   "Department of Veterinary Forensics and Economics, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "National Laboratory of Infectious Animal Diseases, Antimicrobial Resistance, Veterinary Public Health and Food Chain Safety, University of Veterinary Medicine Budapest, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Frontiers in veterinary science",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3389/fvets.2025.1714377",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1042/bcj20253453",
+  "doi": "10.1042/bcj20253453",
+  "title": "Efficient production of fully active, SARS-CoV-2-priming, wildtype TMPRSS2 ectodomain via co-expression of HAI-2 allows for both auto- and cross-activation mechanisms",
+  "abstract": "Transmembrane protease serine (TMPRSS)2 is a cell surface host protease, which plays a decisive role in viral infections. This trypsin-like enzyme cleaves the spike protein of coronaviruses [e.g. severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)] and the hemagglutinin protein of influenza viruses, enabling viral membrane fusion and subsequent viral cell entry. Consequently, TMPRSS2 is an attractive therapeutic target, and it is of utmost importance to produce wildtype, enzymatically active recombinant TMPRSS2 for drug development purposes. We present the first successful strategy for the expression of wildtype and proteolytically fully active ectodomain of human and Syrian hamster TMPRSS2 in mammalian cells. To achieve that, we co-expressed the TMPRSS2 ectodomain with its natural inhibitor, hepatocyte growth factor activator inhibitor-2, which yielded substantial amounts of secreted, native protease. Most of the recombinant TMPRSS2 was secreted as zymogen, which was activated during purification. The purified activated recombinant TMPRSS2 ectodomain cleaved synthetic and protein substrates with high efficiency (kcat/KM in the 104-106 M-1s-1 range). To study the mechanism of auto-activation, we expressed zymogen TMPRSS2 mutants as well. We found that the zymogen is an ideal substrate for the active protease as it cleaves it extremely efficiently. We also showed that z",
+  "authors": [
+   "Végh B",
+   "Kocsis A",
+   "Dobó J",
+   "Balczer J",
+   "Kiss B",
+   "Pál G",
+   "Gál P"
+  ],
+  "affiliations": [
+   "Department of Biochemistry, Eötvös Loránd University, Budapest, Hungary.",
+   "EvolVeritas Biotechnology Ltd., Budapest, Hungary.",
+   "Institute of Molecular Life Sciences, HUN-REN, Research Centre for Natural Sciences, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "The Biochemical journal",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1042/bcj20253453",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1098/rsos.251758",
+  "doi": "10.1098/rsos.251758",
+  "title": "Do scarcity-related cues affect the sustained attentional performance of the poor and the rich differently?",
+  "abstract": "Cues related to financial scarcity are commonly present in the daily environment shaping people's mental lives. However, prior findings are mixed on whether such scarcity-related cues disproportionately deteriorate the cognitive performance of poorer versus richer individuals. In our registered report, we collected a large study sample (N = 4280) using targeted sampling strategies to reach a diverse group of people along education and financial status. We focused on attentional performance to-compared to prior studies-more sensitively assess the effect of even brief lapses of attention. Using words related to absolute scarcity (poverty) and relative scarcity (abundance) as cues, we found strong evidence against the existence of a different effect on the sustained attentional performance between poorer and richer participants. The utilized cues facilitated scarcity-related thoughts but not financial worries, which may explain the absence of the effect. The findings were robust across various analytical choices, including the used outcome variable, exclusion criteria, outlier treatment and used socioeconomic indicators. Our results suggest that, in online contexts, exposure to scarcity-related words does not differentially impact sustained attentional performance across socioeconomic groups, highlighting important boundaries to the generalizability of scarcity theory.",
+  "authors": [
+   "Szecsi P",
+   "Bognar M",
+   "Szaszi B"
+  ],
+  "affiliations": [
+   "Corvinus Institute for Advanced Studies (CIAS), Corvinus University of Budapest, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Royal Society open science",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1098/rsos.251758",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11684-025-1170-2",
+  "doi": "10.1007/s11684-025-1170-2",
+  "title": "Risk assessment of congenital heart defects based on maternal factors in early pregnancy-a systematic review and meta-analysis",
+  "abstract": "Congenital heart defect (CHD) is a leading cause of neonatal mortality, with early maternal risk factors playing a significant role in its development. This systematic review and meta-analysis investigated the relationship between maternal factors during the first trimester and CHD. The study protocol was registered on PROSPERO (CRD42023476855). MEDLINE, Embase, and Cochrane TRIALS were systematically searched for eligible cohort and case-control studies. The primary outcome was the risk of the fetus developing CHD under the effects of maternal factors. The outcome was estimated by odds ratios (ORs) and 95% confidence interval (CI) using the random-effects model. Seventy-eight studies with 393 534 cases and 29 493 495 controls were included. Maternal pre-pregnancy diabetes (OR 2.91, 95% CI 2.10-4.03), obesity (OR 1.23, 95% CI 1.13-1.33), active (OR 1.28, 95% CI 1.03-1.57) and passive smoking (OR 2.67, 95% CI 1.30-5.46), and chronic hypertension (OR1.39, 95% CI 1.02-1.90) significantly increased the risk of overall CHD in offspring. While underweight was not associated with overall CHD, it showed a slight association with ventricular septal defect (OR 1.10, 95% CI 1.02-1.18). These findings emphasize the importance of optimizing maternal health and lifestyle before and during pregnancy and provide evidence for public health strategies to reduce the risk of CHD.",
+  "authors": [
+   "Suo Z",
+   "Rancz A",
+   "Jankó ÁÁ",
+   "Hegyi P",
+   "Klárik Z",
+   "Mayer Á",
+   "Vezér M",
+   "Ács N"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
+   "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Frontiers of medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11684-025-1170-2",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-31643-5",
+  "doi": "10.1038/s41598-025-31643-5",
+  "title": "The desire to avoid cognitive dissonance drives community formation in a social network model",
+  "abstract": "As the consequences of opinion polarization effect our everyday life in more and more aspect, the understanding of its origins and driving forces becomes increasingly important. Here we develop an agent-based network model with realistic human traits: individuals in our simulations are endowed with an internal belief system which they attempt to keep as coherent as possible. This desire – to reassure existing attitudes while avoiding cognitive dissonance – is one of the most influential and widely accepted theories in social psychology by now. Our model shows that even in networks that start out completely uniform (from a society of clones), this effort leads to fragmentation and polarization, reflected both by the individual beliefs (attitudes) and the emerging communities in the social network. By fine-tuning two parameters: (i) “dissonance penalty”, measuring the strength with which agents attempt to avoid cognitive dissonance, and (ii) “triadic closure affinity”, the parameter reflecting agents’ likelihood to connect with friends of friends, a wide range of possible community structures are observed.",
+  "authors": [
+   "Kovács Z",
+   "Palla G",
+   "Zafeiris A"
+  ],
+  "affiliations": [
+   "Department of Biological Physics, Eötvös University, Pázmány P. stny 1/A, Budapest, 1117, Hungary.",
+   "Department of Biological Physics, Eötvös University, Pázmány P. stny 1/A, Budapest, 1117, Hungary. gergely.palla@emk.semmelweis.hu.",
+   "Health Services Management Training Centre, Semmelweis University, Kútvölgyi út 1., Budapest, 1125, Hungary. gergely.palla@emk.semmelweis.hu.",
+   "MTA-ELTE Lendület \"Momentum\" Innovation Research Group, Eötvös University, Institute of Archaeological Sciences, Budapest, 1088, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41598-025-31643-5",
   "source": "Europe PMC",
   "themes": [
    "general"
