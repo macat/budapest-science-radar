@@ -439,9 +439,8 @@
    "general"
   ],
   "total_cited_in_set": 7,
-  "notes": "HUN-REN Wigner — causal inference / neural decoding. Attila giving a talk at Wigner Dec 2, 2026.",
   "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "notes": "HUN-REN Wigner — causal inference / neural decoding. Attila giving a talk at Wigner Dec 2, 2026."
  },
  {
   "name": "Rózsa B",
@@ -1199,6 +1198,41 @@
   "s2_checked": true
  },
  {
+  "name": "Orban G",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1109/tpami.2026.3718675",
+   "10.1109/tbme.2026.3694160",
+   "10.1109/tbme.2024.3519763",
+   "10.1002/advs.202416239",
+   "10.1016/j.bios.2025.117942",
+   "10.1109/embc53108.2024.10781598",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials",
+   "ai",
+   "bci",
+   "medtech"
+  ],
+  "total_cited_in_set": 29,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Hermann P",
   "papers": [
    "10.3390/jcm15062447",
@@ -1477,6 +1511,73 @@
   "s2_checked": true
  },
  {
+  "name": "Berdondini L",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1109/tbme.2026.3694160",
+   "10.1109/tbme.2024.3519763",
+   "10.1002/advs.202416239",
+   "10.1016/j.bios.2025.117942",
+   "10.1109/embc53108.2024.10781598",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials",
+   "bci",
+   "medtech"
+  ],
+  "total_cited_in_set": 28,
+  "s2_paper_count": 184,
+  "s2_citation_count": 4232,
+  "s2_checked": true
+ },
+ {
+  "name": "Ribeiro JF",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1109/tbme.2026.3694160",
+   "10.1109/tbme.2024.3519763",
+   "10.1002/advs.202416239",
+   "10.1016/j.bios.2025.117942",
+   "10.1109/embc53108.2024.10781598",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials",
+   "bci",
+   "medtech"
+  ],
+  "total_cited_in_set": 28,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Tóth K",
   "papers": [
    "10.64898/2026.10.04.755411",
@@ -1699,6 +1800,47 @@
   "s2_checked": true
  },
  {
+  "name": "Orbán G",
+  "papers": [
+   "10.1038/s41467-025-64967-x",
+   "10.1101/2025.09.29.679289",
+   "10.1038/s41467-024-49845-2",
+   "10.1016/j.isci.2024.108816",
+   "10.1162/opmi_a_00158",
+   "10.31234/osf.io/jvumf",
+   "10.1017/s0140525x24000086"
+  ],
+  "affiliations": [
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, 1111, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. csikor.ferenc@wigner.hun-ren.hu.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. orban.gergo@wigner.hun-ren.hu.",
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu.",
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany.",
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary szekely.anna@wigner.hu orban.gergo@wigner.mta.huhttp://golab.wigner.mta.hu/people/anna-szekely/http://golab.wigner.mta.hu/people/gergo-orban/."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "general"
+  ],
+  "total_cited_in_set": 22,
+  "notes": "HUN-REN Wigner — Bayesian / ML models of cortical computation. Attila has a Dec 2, 2026 lab talk slot with him.",
+  "s2_paper_count": 2,
+  "s2_citation_count": 4,
+  "s2_checked": true
+ },
+ {
   "name": "Laszlovszky T",
   "papers": [
    "10.64898/2026.08.16.745081",
@@ -1732,6 +1874,64 @@
   "s2_paper_count": 13,
   "s2_citation_count": 142,
   "s2_checked": true
+ },
+ {
+  "name": "Vincenzi M",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1109/tbme.2026.3694160",
+   "10.1002/advs.202416239",
+   "10.1016/j.bios.2025.117942",
+   "10.1109/embc53108.2024.10781598",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials",
+   "medtech"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Angotzi GN",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1109/tbme.2026.3694160",
+   "10.1002/advs.202416239",
+   "10.1016/j.bios.2025.117942",
+   "10.1109/embc53108.2024.10781598",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials",
+   "medtech"
+  ],
+  "total_cited_in_set": 24
  },
  {
   "name": "Bánvölgyi A",
@@ -2935,6 +3135,33 @@
   "s2_checked": true
  },
  {
+  "name": "Nemeth D",
+  "papers": [
+   "10.1016/j.celrep.2026.118123",
+   "10.31234/osf.io/akh9r_v1",
+   "10.64898/2026.03.16.712037",
+   "10.1101/2024.07.30.605743",
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery",
+   "general",
+   "medtech",
+   "materials",
+   "sleep",
+   "ai"
+  ],
+  "total_cited_in_set": 1,
+  "s2_checked": true
+ },
+ {
   "name": "Rózsa BJ",
   "papers": [
    "10.1126/science.aeh9302",
@@ -3415,6 +3642,30 @@
   "s2_paper_count": 9,
   "s2_citation_count": 107,
   "s2_checked": true
+ },
+ {
+  "name": "Perna A",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1109/tbme.2024.3519763",
+   "10.1016/j.bios.2025.117942",
+   "10.1109/embc53108.2024.10781598"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials",
+   "bci",
+   "medtech"
+  ],
+  "total_cited_in_set": 8
  },
  {
   "name": "Szabó Á",
@@ -3998,31 +4249,6 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 0,
-  "s2_checked": true
- },
- {
-  "name": "Nemeth D",
-  "papers": [
-   "10.1016/j.celrep.2026.118123",
-   "10.31234/osf.io/akh9r_v1",
-   "10.64898/2026.03.16.712037",
-   "10.1101/2024.07.30.605743"
-  ],
-  "affiliations": [
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "drug-discovery",
-   "general",
-   "medtech",
-   "materials",
-   "sleep"
-  ],
-  "total_cited_in_set": 1,
   "s2_checked": true
  },
  {
@@ -4753,6 +4979,64 @@
   "s2_paper_count": 267,
   "s2_citation_count": 1288,
   "s2_checked": true
+ },
+ {
+  "name": "Németh D",
+  "papers": [
+   "10.1016/j.isci.2024.111703",
+   "10.1523/jneurosci.1421-24.2025",
+   "10.1101/2025.08.05.668618",
+   "10.1162/opmi_a_00158"
+  ],
+  "affiliations": [
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Centre de Recherche en Neurosciences de Lyon CRNL U1028 UMR5292, INSERM, CRNS, Université Claude Bernard Lyon 1, 69500 Bron, France.",
+   "Centre de Recherche en Épidémiologie et en Santé des Populations, INSERM U1018, Université Paris-Saclay, Université Versailles Saint-Quentin, 94807 Paris, France.",
+   "Department of Psychology, UiT The Arctic University of Norway, 9037 Tromsø, Norway.",
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
+   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 43
+ },
+ {
+  "name": "Székely A",
+  "papers": [
+   "10.3390/jcdd12120486",
+   "10.1101/2025.09.29.679289",
+   "10.1162/opmi_a_00158",
+   "10.1017/s0140525x24000086"
+  ],
+  "affiliations": [
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Department of Oxiology and Emergency Care, Faculty of Health Sciences, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Doctoral School, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Heart and Vascular Center, Semmelweis University, H-1122 Budapest, Hungary.",
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary szekely.anna@wigner.hu orban.gergo@wigner.mta.huhttp://golab.wigner.mta.hu/people/anna-szekely/http://golab.wigner.mta.hu/people/gergo-orban/."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "neuro",
+   "general"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Csomos A",
@@ -6294,6 +6578,30 @@
   "total_cited_in_set": 24
  },
  {
+  "name": "Janacsek K",
+  "papers": [
+   "10.1016/j.celrep.2026.118123",
+   "10.1162/opmi_a_00158",
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary.",
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Hájos N",
   "papers": [
    "10.1523/jneurosci.2285-25.2026",
@@ -7050,6 +7358,29 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Török B",
+  "papers": [
+   "10.1016/j.psyneuen.2026.107839",
+   "10.1162/opmi_a_00158",
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
+  ],
+  "themes": [
+   "medtech",
+   "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Somogyvari Z",
   "papers": [
    "10.1007/s00431-026-07220-x",
@@ -7092,6 +7423,33 @@
    "general"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Ócsai K",
+  "papers": [
+   "10.1038/s41586-024-08325-9",
+   "10.1038/s41592-024-02554-6",
+   "10.1038/s41467-025-64967-x"
+  ],
+  "affiliations": [
+   "Allen Brain Institute, Seattle, WA, USA.",
+   "BrainVisionCenter, Budapest, Hungary.",
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Bioengineering, Stanford University, Stanford, CA, USA.",
+   "Bay Zoltán Nonprofit for Applied Research, Budapest, Hungary.",
+   "BrainVisionCenter Research Institute and Competence Center, Budapest, Hungary.",
+   "BrainVisionCenter Research Institute and Competence Center, Budapest, Hungary. rozsabal@koki.hu.",
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, 1111, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. csikor.ferenc@wigner.hun-ren.hu.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. orban.gergo@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "ai"
+  ],
+  "total_cited_in_set": 71
  },
  {
   "name": "Li S",
@@ -7265,30 +7623,6 @@
  },
  {
   "name": "Csifcsák G",
-  "papers": [
-   "10.1016/j.isci.2024.111703",
-   "10.1523/jneurosci.1421-24.2025",
-   "10.1101/2025.08.05.668618"
-  ],
-  "affiliations": [
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Centre de Recherche en Neurosciences de Lyon CRNL U1028 UMR5292, INSERM, CRNS, Université Claude Bernard Lyon 1, 69500 Bron, France.",
-   "Centre de Recherche en Épidémiologie et en Santé des Populations, INSERM U1018, Université Paris-Saclay, Université Versailles Saint-Quentin, 94807 Paris, France.",
-   "Department of Psychology, UiT The Arctic University of Norway, 9037 Tromsø, Norway.",
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
-   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
-   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 43
- },
- {
-  "name": "Németh D",
   "papers": [
    "10.1016/j.isci.2024.111703",
    "10.1523/jneurosci.1421-24.2025",
@@ -8029,6 +8363,26 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Adamo R",
+  "papers": [
+   "10.3390/mi17020159",
+   "10.1016/j.bios.2025.117942"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro",
+   "materials"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Barthó P",
   "papers": [
    "10.1038/s41598-026-38781-4",
@@ -8599,6 +8953,24 @@
   ],
   "total_cited_in_set": 0,
   "notes": "CEO MindRove + HUN-REN TTK — EEG headset + EMG armband. Attila is already in contact — do not cold-email."
+ },
+ {
+  "name": "Csikor F",
+  "papers": [
+   "10.1109/tpami.2026.3718675",
+   "10.1038/s41467-025-64967-x"
+  ],
+  "affiliations": [
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, 1111, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. csikor.ferenc@wigner.hun-ren.hu.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. orban.gergo@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 5
  },
  {
   "name": "Gonda X",
@@ -10322,6 +10694,29 @@
    "sleep"
   ],
   "total_cited_in_set": 15
+ },
+ {
+  "name": "Golshani P",
+  "papers": [
+   "10.1016/j.isci.2026.117228",
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
+   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA.",
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "ai"
+  ],
+  "total_cited_in_set": 14
  },
  {
   "name": "Csípő T",
@@ -12729,25 +13124,140 @@
   "total_cited_in_set": 20
  },
  {
-  "name": "Ócsai K",
+  "name": "Perentos N",
   "papers": [
-   "10.1038/s41586-024-08325-9",
-   "10.1038/s41592-024-02554-6"
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
   ],
   "affiliations": [
-   "Allen Brain Institute, Seattle, WA, USA.",
-   "BrainVisionCenter, Budapest, Hungary.",
-   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Bioengineering, Stanford University, Stanford, CA, USA.",
-   "Bay Zoltán Nonprofit for Applied Research, Budapest, Hungary.",
-   "BrainVisionCenter Research Institute and Competence Center, Budapest, Hungary.",
-   "BrainVisionCenter Research Institute and Competence Center, Budapest, Hungary. rozsabal@koki.hu."
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
   ],
   "themes": [
-   "neuro",
-   "imaging"
+   "neuro"
   ],
-  "total_cited_in_set": 67
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Boi F",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Lecomte A",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Genewsky A",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Schwesig G",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Aykan D",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Buzsáki G",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
+  "name": "Sirota A",
+  "papers": [
+   "10.1002/advs.202416239",
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
  },
  {
   "name": "Horváth CG",
@@ -13816,6 +14326,23 @@
    "imaging",
    "medtech",
    "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kiss M",
+  "papers": [
+   "10.1162/opmi_a_00158",
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
+  ],
+  "themes": [
+   "ai"
   ],
   "total_cited_in_set": 0
  },
@@ -17877,6 +18404,78 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Catoni J",
+  "papers": [
+   "10.1109/tpami.2026.3718675"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Martos D",
+  "papers": [
+   "10.1109/tpami.2026.3718675"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Ferrante E",
+  "papers": [
+   "10.1109/tpami.2026.3718675"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Milone DH",
+  "papers": [
+   "10.1109/tpami.2026.3718675"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Meszena B",
+  "papers": [
+   "10.1109/tpami.2026.3718675"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Echeveste R",
+  "papers": [
+   "10.1109/tpami.2026.3718675"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Krause S",
   "papers": [
    "10.1016/j.euroneuro.2026.113904"
@@ -19204,6 +19803,39 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Baker AME",
+  "papers": [
+   "10.1109/tbme.2026.3694160"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Tenorio V",
+  "papers": [
+   "10.1109/tbme.2026.3694160"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Baker SN",
+  "papers": [
+   "10.1109/tbme.2026.3694160"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Csala D",
@@ -21844,23 +22476,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Janacsek K",
-  "papers": [
-   "10.1016/j.celrep.2026.118123"
-  ],
-  "affiliations": [
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Ascsillán AA",
   "papers": [
    "10.1177/09226028261492624"
@@ -22285,23 +22900,6 @@
  },
  {
   "name": "van Veen JE",
-  "papers": [
-   "10.1016/j.isci.2026.117228"
-  ],
-  "affiliations": [
-   "Department of Anatomy and Histology, University of Veterinary Medicine, Budapest, Hungary.",
-   "Department of Integrative Biology and Physiology, University of California, Los Angeles, Los Angeles, CA, USA.",
-   "Department of Neurology, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA.",
-   "Greater Los Angeles VA Medical Center, Los Angeles, CA, USA."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Golshani P",
   "papers": [
    "10.1016/j.isci.2026.117228"
   ],
@@ -26217,6 +26815,54 @@
    "10.64898/2026.09.28.754934"
   ],
   "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Jackson RL",
+  "papers": [
+   "10.1162/nol.a.220"
+  ],
+  "affiliations": [
+   "Department of Medicine and Surgery, University of Parma, Parma, Italy.",
+   "Department of Psychology, University of York, York, UK.",
+   "Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, The Netherlands.",
+   "York Biomedical Research Institute, University of York, York, UK."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Orban GA",
+  "papers": [
+   "10.1162/nol.a.220"
+  ],
+  "affiliations": [
+   "Department of Medicine and Surgery, University of Parma, Parma, Italy.",
+   "Department of Psychology, University of York, York, UK.",
+   "Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, The Netherlands.",
+   "York Biomedical Research Institute, University of York, York, UK."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tiesinga P",
+  "papers": [
+   "10.1162/nol.a.220"
+  ],
+  "affiliations": [
+   "Department of Medicine and Surgery, University of Parma, Parma, Italy.",
+   "Department of Psychology, University of York, York, UK.",
+   "Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, The Netherlands.",
+   "York Biomedical Research Institute, University of York, York, UK."
+  ],
   "themes": [
    "neuro"
   ],
@@ -35047,22 +35693,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Török B",
-  "papers": [
-   "10.1016/j.psyneuen.2026.107839"
-  ],
-  "affiliations": [
-   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
-   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
-   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
-   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Fazekas CL",
   "papers": [
    "10.1016/j.psyneuen.2026.107839"
@@ -36064,6 +36694,22 @@
   "total_cited_in_set": 12
  },
  {
+  "name": "Vöröslakos M",
+  "papers": [
+   "10.1002/advs.202416239"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 19
+ },
+ {
   "name": "Negrean A",
   "papers": [
    "10.1038/s41586-024-08325-9"
@@ -36777,6 +37423,22 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Stubbendorff C",
+  "papers": [
+   "10.1016/j.bios.2025.117942"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Dobos G",
   "papers": [
    "10.1038/s41592-024-02554-6"
@@ -36911,6 +37573,23 @@
    "imaging"
   ],
   "total_cited_in_set": 12
+ },
+ {
+  "name": "Meszéna B",
+  "papers": [
+   "10.1038/s41467-025-64967-x"
+  ],
+  "affiliations": [
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, 1111, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. csikor.ferenc@wigner.hun-ren.hu.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. orban.gergo@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Mittner M",
@@ -38206,23 +38885,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Székely A",
-  "papers": [
-   "10.3390/jcdd12120486"
-  ],
-  "affiliations": [
-   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, H-1122 Budapest, Hungary.",
-   "Department of Oxiology and Emergency Care, Faculty of Health Sciences, Semmelweis University, H-1122 Budapest, Hungary.",
-   "Doctoral School, Semmelweis University, H-1122 Budapest, Hungary.",
-   "Heart and Vascular Center, Semmelweis University, H-1122 Budapest, Hungary."
-  ],
-  "themes": [
-   "ai",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Reéb Z",
   "papers": [
    "10.1038/s41598-025-18411-1"
@@ -38671,6 +39333,50 @@
    "medtech"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Ungvárszki Z",
+  "papers": [
+   "10.1101/2025.09.29.679289"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Goussi-Denjean C",
+  "papers": [
+   "10.1101/2025.09.29.679289"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "di Volo M",
+  "papers": [
+   "10.1101/2025.09.29.679289"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Procyk E",
+  "papers": [
+   "10.1101/2025.09.29.679289"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Ágoston KC",
@@ -41145,6 +41851,142 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Hajnal MA",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Tran D",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Szabó Z",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Albert A",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Safaryan K",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Einstein M",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Vallejo Martelo M",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
+  "name": "Polack PO",
+  "papers": [
+   "10.1038/s41467-024-49845-2"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 14
+ },
+ {
   "name": "Juhász G",
   "papers": [
    "10.1038/s41598-024-75170-1"
@@ -41194,6 +42036,42 @@
    "imaging"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Caltabiano A",
+  "papers": [
+   "10.1109/embc53108.2024.10781598"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Nava L",
+  "papers": [
+   "10.1109/embc53108.2024.10781598"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Tonini R",
+  "papers": [
+   "10.1109/embc53108.2024.10781598"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 2
  },
  {
   "name": "Bódis BM",
@@ -41258,6 +42136,17 @@
    "medtech"
   ],
   "total_cited_in_set": 5
+ },
+ {
+  "name": "Voroslakos M",
+  "papers": [
+   "10.21203/rs.3.rs-4800131/v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Keller CJ",
@@ -41732,6 +42621,81 @@
    "general"
   ],
   "total_cited_in_set": 40
+ },
+ {
+  "name": "Lazar A",
+  "papers": [
+   "10.1016/j.isci.2024.108816"
+  ],
+  "affiliations": [
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Klein L",
+  "papers": [
+   "10.1016/j.isci.2024.108816"
+  ],
+  "affiliations": [
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Klon-Lipok J",
+  "papers": [
+   "10.1016/j.isci.2024.108816"
+  ],
+  "affiliations": [
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Bányai M",
+  "papers": [
+   "10.1016/j.isci.2024.108816"
+  ],
+  "affiliations": [
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Singer W",
+  "papers": [
+   "10.1016/j.isci.2024.108816"
+  ],
+  "affiliations": [
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Pantl O",
@@ -42398,6 +43362,17 @@
    "Department of Restorative Dentistry and Endodontics, Semmelweis University, Budapest, Hungary.",
    "Department of Restorative Dentistry and Endodontics, Semmelweis University, Budapest, Hungary. simon.botond.barna@semmelweis.hu."
   ],
+  "themes": [
+   "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szekely A",
+  "papers": [
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [],
   "themes": [
    "ai"
   ],

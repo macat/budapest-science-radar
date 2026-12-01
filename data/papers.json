@@ -935,6 +935,49 @@
   }
  },
  {
+  "id": "10.3390/mi17020159",
+  "doi": "10.3390/mi17020159",
+  "title": "Single-Die-Level MEMS Post-Processing for Prototyping CMOS-Based Neural Probes Combined with Optical Fibers for Optogenetic Neuromodulation",
+  "abstract": "The integration of complementary metal-oxide-semiconductor (CMOS) and micro-electromechanical systems (MEMSs) technologies for miniaturized biosensor fabrication enables unprecedented spatiotemporal resolution in monitoring the bioelectrical activity of the nervous system. Wafer-level CMOS technology incurs high costs, but multi-project wafer (MPW) runs mitigate this by allowing multiple users to share a single wafer. Still, monolithic CMOS biosensors require specialized surface materials or device geometries incompatible with standard CMOS processes. Performing MEMS post-processing on the few square millimeters available in MPW dies remains a significant challenge. In this paper, we present a MEMS post-processing workflow tailored for CMOS dies that supports both surface material modification and layout shaping for intracortical biosensing applications. To address lithographic limitations on small substrates, we optimized spray-coating photolithography methods that suppress edge effects and enable reliable patterning and lift-off of diverse materials. We fabricated a needle-like, 512-channel simultaneous neural recording active pixel sensor (SiNAPS) technology based neural probe designed for integration with optical fibers for optogenetic studies. To mitigate photoelectric effects induced by light stimulation, we incorporated a photoelectric shield through simple modifications",
+  "authors": [
+   "Orban G",
+   "Perna A",
+   "Vincenzi M",
+   "Adamo R",
+   "Angotzi GN",
+   "Berdondini L",
+   "Ribeiro JF"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Laboratory, Fondazione Istituto Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy.",
+   "The Open University Affiliated Research Centre at Istituto Italiano di Tecnologia (ARC@IIT), Via Morego 30, 16163 Genova, Italy."
+  ],
+  "year": 2026,
+  "journal": "Micromachines",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3390/mi17020159",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "materials"
+  ],
+  "startup_score": 52,
+  "startup_signals": [
+   "device",
+   "sensor",
+   "electrode",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1038/s41598-026-38781-4",
   "doi": "10.1038/s41598-026-38781-4",
   "title": "Local infrared stimulation modulates spontaneous cortical slow wave dynamics in anesthetized rats",
@@ -2266,6 +2309,44 @@
   }
  },
  {
+  "id": "10.1109/tpami.2026.3718675",
+  "doi": "10.1109/tpami.2026.3718675",
+  "title": "Remedying Uncertainty Representations in Visual Inference Through Explaining-Away Variational Autoencoders",
+  "abstract": "Optimal computations under uncertainty require an adequate probabilistic representation about beliefs. Deep generative models, and specifically Variational Autoencoders (VAEs), have the potential to meet this demand by building latent representations that learn to associate uncertainties with inferences while avoiding their characteristic intractable computations. Yet, we show that it is precisely uncertainty representation that suffers from inconsistencies under an array of relevant computer vision conditions: contrast-dependent computations, image corruption, out-of-distribution detection. Drawing inspiration from classical computer vision, we present a principled extension to the standard VAE by introducing a simple yet powerful inductive bias through a global scaling latent variable, which we call the Explaining-Away VAE (EA-VAE). By applying EA-VAEs to a spectrum of computer vision domains and a variety of datasets, spanning standard NIST datasets to rich medical and natural image sets, we show the EA-VAE restores normative requirements for uncertainty. Furthermore, we provide an analytical underpinning of the contribution of the introduced scaling latent to contrast-related and out-of-distribution related modulations of uncertainty, demonstrating that this mild inductive bias has stark benefits in a broad set of problems. Moreover, we find that EA-VAEs recruit divisive no",
+  "authors": [
+   "Catoni J",
+   "Martos D",
+   "Csikor F",
+   "Ferrante E",
+   "Milone DH",
+   "Meszena B",
+   "Orban G",
+   "Echeveste R"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "IEEE transactions on pattern analysis and machine intelligence",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1109/tpami.2026.3718675",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -3307,6 +3388,44 @@
    "importance": 2,
    "speciality": 4,
    "compute": 3
+  }
+ },
+ {
+  "id": "10.1109/tbme.2026.3694160",
+  "doi": "10.1109/tbme.2026.3694160",
+  "title": "High-density, Identified Cell Recordings from Motor Cortex of Awake Behaving Macaques using Multiple 1024-channel CMOS Probes",
+  "abstract": "Objective/backgroundRecording bioelectric signals from large populations of single neurons in the primate brain remains challenging. Chronic implants offer limited coverage (∼100 channels) and sample fixed cortical regions, while acutely inserted electrodes allow broader access via multiple daily penetrations. We aimed to develop a CMOS-based probe with high electrode-channel density, and optimized procedures for acute large-scale single-unit recordings in behaving monkeys.MethodsWe designed a novel single-shank SiNAPS CMOS probe for acute recordings in monkeys with additional integrated multiplexing circuits to reduce output lines. A multi-probe system enables synchronous sampling at 20 kHz/channel from two SINAPS-NHP probes during repeated insertions into the motor cortex of behaving macaques. We developed methods to identify neurons via antidromic activation.ResultsThe probe (10.7 mm × 158 μm × 50 μm) samples neural activity from 1,024 electrodes (14 × 14 μm², 30 μm pitch) arranged in four columns and reaches an electrode-channel density of 304.4 channels/mm2. A pilot hole facilitates dural penetration, and optimized insertion procedures allow recordings from diverse cortical sites. Some neurons were identified as pyramidal tract cells projecting to the spinal cord.ConclusionEach probe enables monitoring of intracortical areas of 7.75 × 0.1 mm², detecting hundreds of single ",
+  "authors": [
+   "Angotzi GN",
+   "Baker AME",
+   "Vincenzi M",
+   "Orban G",
+   "Ribeiro JF",
+   "Tenorio V",
+   "Berdondini L",
+   "Baker SN"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "IEEE transactions on bio-medical engineering",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1109/tbme.2026.3694160",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "implant",
+   "electrode"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 6,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
   }
  },
  {
@@ -8047,6 +8166,41 @@
    "innovation": 4,
    "importance": 2,
    "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1162/nol.a.220",
+  "doi": "10.1162/nol.a.220",
+  "title": "Controlled Semantic Cognition: Precision Recordings Converge With in Silico Experiments to Reveal the Inner Workings of the Anterior Temporal Lobe Hub",
+  "abstract": "The anterior temporal lobe (ATL) is crucial for learning and storing concepts, yet the inner workings of its multiple cytoarchitectonically distinct subregions remain a \"black box.\" Moreover, it is not yet clear how this region interacts with a distributed network of brain regions to access context-specific information. However, two recent papers have made crucial steps forward, while adopting radically different approaches. One (Jackson et al., 2021) used in silico experimentation to ask how a system can meet the core requirements of controlled semantic cognition, comparing multiple theoretical architectures on their ability to meet these demands. The other (Tiesinga et al., 2023) performed in vivo intracortical recordings with unprecedented coverage and spatial precision, comparing cytoarchitectonic ATL subregions. In this perspective, we bridge these recent in silico and in vivo explorations of controlled semantic cognition, demonstrating their remarkable convergence. Thereby, we expose the inner workings of the ATL semantic hub and the regulating effect of frontal regions, while highlighting the crucial next challenges. The result is a neuroanatomically precise mechanistic model of controlled semantic cognition.",
+  "authors": [
+   "Jackson RL",
+   "Orban GA",
+   "Tiesinga P"
+  ],
+  "affiliations": [
+   "Department of Medicine and Surgery, University of Parma, Parma, Italy.",
+   "Department of Psychology, University of York, York, UK.",
+   "Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, The Netherlands.",
+   "York Biomedical Research Institute, University of York, York, UK."
+  ],
+  "year": 2026,
+  "journal": "Neurobiology of language (Cambridge, Mass.)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1162/nol.a.220",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -13204,6 +13358,43 @@
   }
  },
  {
+  "id": "10.1109/tbme.2024.3519763",
+  "doi": "10.1109/tbme.2024.3519763",
+  "title": "Force Measurements to Advance the Design and Implantation of CMOS-Based Neural Probes",
+  "abstract": "ObjectiveTissue penetrating active neural probes provide large and densely packed microelectrode arrays for the fine-grained investigation of brain circuits and for advancing brain-machine interfaces (BMIs). To improve the electrical interfacing performances of such stiff silicon devices, which typically elicit a vigorous foreign body reaction (FBR), here we perform insertion force measurements and derive probe layout and implantation procedure optimizations.MethodsWe performed in-vivo insertion force measurements to evaluate the impact of probe design and implantation speed on mechanically induced trauma and iatrogenic injury. Because acute damage constitutes the initial trigger of FBR, these experiments allow to characterize and minimize device invasiveness.ResultsProbe sharpness outweighs cross-sectional dimensions during the dimpling stage of the implantation, when the device compresses the brain before penetration. Insertion speed does not display a major effect on dimpling magnitude. A slow speed, however, significantly increases dimpling duration.ConclusionIt is crucial to use sharp devices to reduce mechanical and ischemic damage. Although slow insertion speeds typically improve the quality of acute electrophysiological recordings, we show that slow speeds should only be used upon penetration in the brain parenchyma and not during the dimpling stage. A closed-loop impla",
+  "authors": [
+   "Perna A",
+   "Orban G",
+   "Berdondini L",
+   "Ribeiro JF"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "IEEE transactions on bio-medical engineering",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1109/tbme.2024.3519763",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "bci"
+  ],
+  "startup_score": 61,
+  "startup_signals": [
+   "device",
+   "implant",
+   "electrode",
+   "interface"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 6,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1152/physiol.00019.2024",
   "doi": "10.1152/physiol.00019.2024",
   "title": "Targeting Sleep Physiology to Modulate Glymphatic Brain Clearance",
@@ -13558,6 +13749,55 @@
    "importance": 4,
    "speciality": 3,
    "compute": 5
+  }
+ },
+ {
+  "id": "10.1002/advs.202416239",
+  "doi": "10.1002/advs.202416239",
+  "title": "Multi-Shank 1024 Channels Active SiNAPS Probe for Large Multi-Regional Topographical Electrophysiological Mapping of Neural Dynamics",
+  "abstract": "Implantable active dense CMOS neural probes unlock the possibility of spatiotemporally resolving the activity of hundreds of single neurons in multiple brain circuits to investigate brain dynamics. Mapping neural dynamics in brain circuits with anatomical structures spanning several millimeters, however, remains challenging. Here, a CMOS neural probe advancing lateral sampling for mapping intracortical neural dynamics (both LFPs and spikes) in awake, behaving mice from an area >4 mm2 is demonstrated. By taking advantage of SiNAPS technology modularity, an 8-shank probe with 1024 recording channels arranged in regular arrays of 128 electrodes/shank with an electrode pitch RMS) from all 1024 electrodes at 20 kHz/channel demonstrate the monitoring at high spatial and temporal resolution of a field of view spanning the 2D lattice of the entire mice hippocampal circuit, together with cortical and thalamic regions. This arrangement allows combining large population unit monitoring across distributed networks with precise intra- and interlaminar/nuclear mapping of the oscillatory dynamics.",
+  "authors": [
+   "Angotzi GN",
+   "Vöröslakos M",
+   "Perentos N",
+   "Ribeiro JF",
+   "Vincenzi M",
+   "Boi F",
+   "Lecomte A",
+   "Orban G",
+   "Genewsky A",
+   "Schwesig G",
+   "Aykan D",
+   "Buzsáki G",
+   "Sirota A",
+   "Berdondini L"
+  ],
+  "affiliations": [
+   "Corticale Srl, via Pietro Chiesa 9, Genova, 16149, Italy.",
+   "Department of Neurology, Grossman School of Medicine, New York University, 435 East 30th Street, New York, NY, 10016, USA.",
+   "Faculty of Biology, Ludwig-Maximilians-Universität, Großhaderner Straße 2, 82152, Munchen, Germany.",
+   "Fondazione Istituto Italiano di Tecnologia, Microtechnology for Neuroelectronics Unit (NetS3 lab), via Morego 30, Genova, 16163, Italy."
+  ],
+  "year": 2025,
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "cited_by": 19,
+  "url": "https://doi.org/10.1002/advs.202416239",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 48,
+  "startup_signals": [
+   "implant",
+   "electrode"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
   }
  },
  {
@@ -14131,6 +14371,49 @@
   }
  },
  {
+  "id": "10.1016/j.bios.2025.117942",
+  "doi": "10.1016/j.bios.2025.117942",
+  "title": "ChroMOS: a \"microwire-like\" CMOS neural probe for chronic neural recordings in mice",
+  "abstract": "Achieving stable and continuous monitoring of signals of numerous single neurons in the brain faces the conflicting challenge of increasing the microelectrode count while minimizing cross-sectional shank dimensions to reduce tissue damage, foreign-body-reaction and maintain signal quality. Passive probes need to route each microelectrode individually to external electronics, thus increasing shank size and tissue-damage as the number of electrodes grows. Active complementary metal-oxide-semiconductor (CMOS) probes overcome the limitation in electrode count and density with on-probe frontend, addressing and multiplexing circuits, but current probes have relatively large shank widths of 70 - 100 μm. Here we demonstrate the use of CMOS technology to overcome this conflicting challenge and realize chronically stable multielectrode probes with \"microwire-like\" cross-sectional shank dimensions. By optimizing the size of SiNAPS electrode-pixel circuits, we engineered a ChroMOS probe with 64 electrode-pixels on a compact 26 × 26 μm2 and 4 mm long shank. Electrical characterizations in saline show a noise level of 8.74 ± 1.11 μVRMS (AP-band, 15 μm electrode diameter). Recordings from six-month chronic implants in freely behaving mice show a signal-to-noise ratio (SNR) of ∼ 4 dB, mean-firing rate (MFR) of 3 spikes/s and the ability to track multiple single-units. Immunofluorescence quanti",
+  "authors": [
+   "Ribeiro JF",
+   "Perna A",
+   "Orban G",
+   "Stubbendorff C",
+   "Adamo R",
+   "Vincenzi M",
+   "Angotzi GN",
+   "Berdondini L"
+  ],
+  "affiliations": [
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy. Electronic address: joao.ribeiro@iit.it.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Corticale Srl, Genova, Italy.",
+   "Microtechnology for Neuroelectronics Unit (NetS(3) lab), Fondazione Istituto Italiano di Tecnologia, Genova, Italy; Genetics of Cognition Laboratory, Fondazione Istituto Italiano di Tecnologia, Genova, Italy."
+  ],
+  "year": 2025,
+  "journal": "Biosensors & bioelectronics",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.bios.2025.117942",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "implant",
+   "electrode"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1038/s41592-024-02554-6",
   "doi": "10.1038/s41592-024-02554-6",
   "title": "Moculus: an immersive virtual reality system for mice incorporating stereo vision",
@@ -14178,6 +14461,43 @@
    "importance": 4,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41467-025-64967-x",
+  "doi": "10.1038/s41467-025-64967-x",
+  "title": "Top-down perceptual inference shaping the activity of early visual cortex",
+  "abstract": "Deep discriminative models provide remarkable insights into hierarchical processing in the brain by predicting neural activity along the visual pathway. However, these models differ from biological systems in their computational and architectural properties. Unlike biological systems, they require teaching signals for supervised learning. Moreover, they rely on feed-forward processing of stimuli, which contrasts with the extensive top-down connections in the ventral pathway. Here, we address both issues by developing a hierarchical deep generative model and show that it predicts an extensive set of experimental results in the primary and secondary visual cortices (V1 and V2). We show that the widely documented sensitivity of V2 neurons to textures is a consequence of learning a hierarchical representation of natural images. Further, we show that top-down influences are inherent to hierarchical inference. Hierarchical inference explains neural signatures of top-down interactions and reveals how higher-level representation shapes low-level representations through modulation of response mean and noise correlations in V1.",
+  "authors": [
+   "Csikor F",
+   "Meszéna B",
+   "Ócsai K",
+   "Orbán G"
+  ],
+  "affiliations": [
+   "Department of Algebra and Geometry, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, 1111, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. csikor.ferenc@wigner.hun-ren.hu.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, 1121, Hungary. orban.gergo@wigner.hun-ren.hu."
+  ],
+  "year": 2025,
+  "journal": "Nature communications",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1038/s41467-025-64967-x",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "startup_score": 41,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
   }
  },
  {
@@ -15893,6 +16213,39 @@
   "budapest_link": "strong",
   "ratings": {
    "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2025.09.29.679289",
+  "doi": "10.1101/2025.09.29.679289",
+  "title": "Neural dynamics reveal foraging-like computations in the frontal cortex",
+  "abstract": "The prefrontal cortex has a central role in flexible behavior. Computations for weighing alternatives, committing to an option, integrating evidence, and abandoning an option are dominantly formalized in reinforcement learning (RL). Yet, ecological considerations showcase foraging as a competing account. Identifying how the brain actually solves efficient weighing of options requires the identification of the neural representation of this abstract yet precise computation. We recorded neural populations from three areas of the primate frontal cortex involved in decision making to characterize neural dynamics while animals performed a standard RL task. By combining behavioral and neuron population analysis, we found a neural subspace in midcingulate (MCC) and ventrolateral prefrontal cortex (vLPFC) that precisely tracked value computations. We demonstrated that MCC dynamics showed signatures of foraging-like computation but conflicted with RL requirements. Our study thus provides a detailed neural account of foraging-like flexibility in the primate frontal cortex.",
+  "authors": [
+   "Ungvárszki Z",
+   "Goussi-Denjean C",
+   "Székely A",
+   "Orbán G",
+   "di Volo M",
+   "Procyk E"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2025.09.29.679289",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
    "importance": 2,
    "speciality": 3,
    "compute": 2
@@ -17932,6 +18285,51 @@
   }
  },
  {
+  "id": "10.1038/s41467-024-49845-2",
+  "doi": "10.1038/s41467-024-49845-2",
+  "title": "Shifts in attention drive context-dependent subspace encoding in anterior cingulate cortex in mice during decision making",
+  "abstract": "Attention supports decision making by selecting the features that are relevant for decisions. Selective enhancement of the relevant features and inhibition of distractors has been proposed as potential neural mechanisms driving this selection process. Yet, how attention operates when relevance cannot be directly determined, and the attention signal needs to be internally constructed is less understood. Here we recorded from populations of neurons in the anterior cingulate cortex (ACC) of mice in an attention-shifting task where relevance of stimulus modalities changed across blocks of trials. In contrast with V1 recordings, decoding of the irrelevant modality gradually declined in ACC after an initial transient. Our analytical proof and a recurrent neural network model of the task revealed mutually inhibiting connections that produced context-gated suppression as observed in mice. Using this RNN model we predicted a correlation between contextual modulation of individual neurons and their stimulus drive, which we confirmed in ACC but not in V1.",
+  "authors": [
+   "Hajnal MA",
+   "Tran D",
+   "Szabó Z",
+   "Albert A",
+   "Safaryan K",
+   "Einstein M",
+   "Vallejo Martelo M",
+   "Polack PO",
+   "Golshani P",
+   "Orbán G"
+  ],
+  "affiliations": [
+   "Albert Einstein College of Medicine, New York, NY, USA.",
+   "Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark, NJ, USA.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary. hajnal.marton@wigner.hun-ren.hu."
+  ],
+  "year": 2024,
+  "journal": "Nature communications",
+  "cited_by": 14,
+  "url": "https://doi.org/10.1038/s41467-024-49845-2",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "startup_score": 49,
+  "startup_signals": [
+   "decoding"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 5
+  }
+ },
+ {
   "id": "10.1101/2024.12.02.24318298",
   "doi": "10.1101/2024.12.02.24318298",
   "title": "Neurons of the human subthalamic nucleus engage with local delta frequency processes during action cancellation",
@@ -18020,6 +18418,47 @@
    "innovation": 3,
    "importance": 3,
    "speciality": 5,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1109/embc53108.2024.10781598",
+  "doi": "10.1109/embc53108.2024.10781598",
+  "title": "Simultaneous high-density 512-channel SiNAPS electrical recordings and optogenetics",
+  "abstract": "The experimental use of CMOS high-density neural probes enables the wide field observation of the electrical activity of neural circuits at the resolution of single neurons. Optogenetic light stimulation allows to control and modulate the activity of neural cells, in a genetically selective manner. The combination of these techniques can be a powerful approach for investigating mechanisms of brain diseases and of information processing in the brain. The main obstacle to combining such techniques, however, is the photosensitivity of CMOS circuits and consequent photoelectric artefacts affecting electrophysiological recordings. This paper presents a CMOS based high-density SiNAPS neural implant which was designed to be combined with a tapered optical fiber. A photoelectric shield was created on a 512-channel probe, where the electrodes are arranged in 4 columns with 29.5 μm electrode pitch. Results show the light sensitivity of the probe with and without the photoelectric shield and the capability of recording light-evoked responses in vivo. More than 180 neurons were recorded without any light-induced distortion of the electrophysiological signals.",
+  "authors": [
+   "Orban G",
+   "Perna A",
+   "Vincenzi M",
+   "Caltabiano A",
+   "Nava L",
+   "Tonini R",
+   "Angotzi GN",
+   "Ribeiro JF",
+   "Berdondini L"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1109/embc53108.2024.10781598",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "implant",
+   "electrode",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -18283,6 +18722,50 @@
    "importance": 2,
    "speciality": 3,
    "compute": 4
+  }
+ },
+ {
+  "id": "10.21203/rs.3.rs-4800131/v1",
+  "doi": "10.21203/rs.3.rs-4800131/v1",
+  "title": "Multi-shank 1024 channels active SiNAPS probe for large multi-regional topographical electrophysiological mapping of neural dynamics",
+  "abstract": "Abstract  Implantable active dense CMOS neural probes unlock the possibility of spatiotemporally resolving the activity of hundreds of single neurons in multiple brain circuits to investigate brain dynamics. Mapping neural dynamics in brain circuits with anatomical structures spanning several millimeters, however, remains challenging. Here, we demonstrate the first CMOS neural probe for mapping intracortical neural dynamics (both LFPs and spikes) in awake, behaving mice from an area >4 mm2. By taking advantage of the modularity of our SiNAPS technology, we realized an eight shanks probe with 1024 electrode channels arranged on each shank in regular arrays with an electrode pitch ",
+  "authors": [
+   "Berdondini L",
+   "Angotzi GN",
+   "Voroslakos M",
+   "Perentos N",
+   "Ribeiro JF",
+   "Vincenzi M",
+   "Boi F",
+   "Lecomte A",
+   "Orban G",
+   "Genewsky A",
+   "Schwesig G",
+   "Aykan D",
+   "Buzsáki G",
+   "Sirota A"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.21203/rs.3.rs-4800131/v1",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "implant",
+   "electrode"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
   }
  },
  {
@@ -18879,6 +19362,43 @@
   }
  },
  {
+  "id": "10.1016/j.isci.2024.108816",
+  "doi": "10.1016/j.isci.2024.108816",
+  "title": "Paying attention to natural scenes in area V1",
+  "abstract": "Natural scene responses in the primary visual cortex are modulated simultaneously by attention and by contextual signals about scene statistics stored across the connectivity of the visual processing hierarchy. We hypothesized that attentional and contextual signals interact in V1 in a manner that primarily benefits the representation of natural stimuli, rich in high-order statistical structure. Recording from two macaques engaged in a spatial attention task, we found that attention enhanced the decodability of stimulus identity from population responses evoked by natural scenes, but not by synthetic stimuli lacking higher-order statistical regularities. Population analysis revealed that neuronal responses converged to a low-dimensional subspace only for natural stimuli. Critically, we determined that the attentional enhancement in stimulus decodability was captured by the natural-scene subspace, indicating an alignment between the attentional and natural stimulus variance. These results suggest that attentional and contextual signals interact in V1 in a manner optimized for natural vision.",
+  "authors": [
+   "Lazar A",
+   "Klein L",
+   "Klon-Lipok J",
+   "Bányai M",
+   "Orbán G",
+   "Singer W"
+  ],
+  "affiliations": [
+   "Ernst Strüngmann Institute, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Center for Physics, Budapest, Hungary.",
+   "Max-Planck Institute for Neuroscience, Frankfurt am Main, Germany."
+  ],
+  "year": 2024,
+  "journal": "iScience",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1016/j.isci.2024.108816",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 33,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1021/acsami.4c10861",
   "doi": "10.1021/acsami.4c10861",
   "title": "Seeing and Cleaving: Turn-Off Fluorophore Uncaging and Its Application in Hydrogel Photopatterning and Traceable Neurotransmitter Photocages",
@@ -19411,6 +19931,77 @@
   "budapest_link": "strong",
   "ratings": {
    "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
+ },
+ {
+  "id": "10.1162/opmi_a_00158",
+  "doi": "10.1162/opmi_a_00158",
+  "title": "Identifying Transfer Learning in the Reshaping of Inductive Biases",
+  "abstract": "Transfer learning, the reuse of newly acquired knowledge under novel circumstances, is a critical hallmark of human intelligence that has frequently been pitted against the capacities of artificial learning agents. Yet, the computations relevant to transfer learning have been little investigated in humans. The benefit of efficient inductive biases (meta-level constraints that shape learning, often referred as priors in the Bayesian learning approach), has been both theoretically and experimentally established. Efficiency of inductive biases depends on their capacity to generalize earlier experiences. We argue that successful transfer learning upon task acquisition is ensured by updating inductive biases and transfer of knowledge hinges upon capturing the structure of the task in the inductive bias that can be reused in novel tasks. To explore this, we trained participants on a non-trivial visual stimulus sequence task (Alternating Serial Response Times, ASRT); during the Training phase, participants were exposed to one specific sequence for multiple days, then on the Transfer phase, the sequence changed, while the underlying structure of the task remained the same. Our results show that beyond the acquisition of the stimulus sequence, our participants were also able to update their inductive biases. Acquisition of the new sequence was considerably sped up by earlier exposure bu",
+  "authors": [
+   "Székely A",
+   "Török B",
+   "Kiss M",
+   "Janacsek K",
+   "Németh D",
+   "Orbán G"
+  ],
+  "affiliations": [
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
+  ],
+  "year": 2024,
+  "journal": "Open mind : discoveries in cognitive science",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1162/opmi_a_00158",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
+ },
+ {
+  "id": "10.31234/osf.io/jvumf",
+  "doi": "10.31234/osf.io/jvumf",
+  "title": "Identifying Transfer Learning in the Reshaping of Inductive Biases",
+  "abstract": "Transfer learning, the reuse of newly acquired knowledge under novel circumstances, is a critical hallmark of human intelligence that has frequently been pitted against the capacities of artificial learning agents. Yet, the computations relevant to transfer learning have been little investigated in humans. The benefit of efficient inductive biases (meta-level constraints that shape learning, often referred to as priors in the Bayesian learning approach), has been both theoretically and experimentally established. Efficiency of inductive biases depends on their capacity to generalize earlier experiences. We argue that successful transfer learning upon task acquisition is ensured by updating inductive biases and transfer of knowledge hinges upon capturing the structure of the task in the inductive bias that can be reused in novel tasks. To explore this, we trained participants on a non-trivial visual stimulus sequence task (Alternating Serial Response Times, ASRT); during the Training phase, participants were exposed to one specific sequence for multiple days, then on the Transfer phase, the sequence changed, while the underlying structure of the task remained the same. Our results show that beyond the acquisition of the stimulus sequence, our participants were also able to update their inductive biases. Acquisition of the new sequence was considerably sped up by earlier exposure",
+  "authors": [
+   "Szekely A",
+   "Török B",
+   "Kiss M",
+   "Janacsek K",
+   "Nemeth D",
+   "Orbán G"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.31234/osf.io/jvumf",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
    "importance": 2,
    "speciality": 3,
    "compute": 4
@@ -20503,6 +21094,38 @@
   "budapest_link": "strong",
   "ratings": {
    "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1017/s0140525x24000086",
+  "doi": "10.1017/s0140525x24000086",
+  "title": "Bayes beyond the predictive distribution",
+  "abstract": "Binz et al. argue that meta-learned models offer a new paradigm to study human cognition. Meta-learned models are proposed as alternatives to Bayesian models based on their capability to learn identical posterior predictive distributions. In our commentary, we highlight several arguments that reach beyond a predictive distribution-based comparison, offering new perspectives to evaluate the advantages of these modeling paradigms.",
+  "authors": [
+   "Székely A",
+   "Orbán G"
+  ],
+  "affiliations": [
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary szekely.anna@wigner.hu orban.gergo@wigner.mta.huhttp://golab.wigner.mta.hu/people/anna-szekely/http://golab.wigner.mta.hu/people/gergo-orban/."
+  ],
+  "year": 2024,
+  "journal": "The Behavioral and brain sciences",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1017/s0140525x24000086",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
    "importance": 2,
    "speciality": 3,
    "compute": 2
