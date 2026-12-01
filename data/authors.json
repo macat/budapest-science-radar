@@ -8025,7 +8025,10 @@
    "drug-discovery",
    "general"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 5,
+  "s2_citation_count": 10,
+  "s2_checked": true
  },
  {
   "name": "Czobor P",
@@ -8044,7 +8047,10 @@
    "drug-discovery",
    "general"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 327,
+  "s2_citation_count": 14314,
+  "s2_checked": true
  },
  {
   "name": "Szijártó A",
@@ -8071,7 +8077,10 @@
    "medtech",
    "general"
   ],
-  "total_cited_in_set": 4
+  "total_cited_in_set": 4,
+  "s2_paper_count": 262,
+  "s2_citation_count": 1965,
+  "s2_checked": true
  },
  {
   "name": "Házi V",
@@ -8086,7 +8095,8 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_checked": true
  },
  {
   "name": "Barcsai L",
