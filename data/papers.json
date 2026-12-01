@@ -1025,6 +1025,82 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3389/fradi.2026.1931738",
+  "doi": "10.3389/fradi.2026.1931738",
+  "title": "Downstream evaluation of synthetic AI-generated T&lt;sub&gt;1&lt;/sub&gt;-weighted contrast-enhanced MR images in glioma segmentation and grading",
+  "abstract": "ObjectivesThe purpose of this study was to evaluate synthetic T1 weighted post-contrast MR images generated from non-contrast-enhanced MR images, using deep learning (DL) methods, for automated brain tumor segmentation and automated classification of glioma grade based on imaging characteristics.Materials and methodsThree DL models were developed for synthesizing T1-weighted post-contrast MRI (T1ce) images using a publicly available dataset: (1) a conditional neural field with shift modulation (CoNeS) model, (2) a denoising diffusion probabilistic model (DDPM), and (3) a hybrid CoNeS + DDPM model. Five experimental settings were evaluated, incorporating combinations of real or synthetic T1ce and pre-contrast images. Synthetic T1ce images were evaluated in terms of image quality metrics, accuracy of tumor segmentation, and classification of cases into high-grade vs. low-grade glioma. Two classifier families were evaluated: (a) radiomics-based machine learning classifiers using random forest on extracted radiomic features, and (b) deep learning classifiers employing a convolutional neural network.ResultsThe combined CoNeS + DDPM model performed best in image quality and similarity metrics on the test set. Bootstrap analysis revealed that radiomics-based ML and deep learning-based classifiers exhibited distinct characteristics, each of which outperforming the other in different me",
+  "authors": [
+   "Gkotsis DE",
+   "Schwarz AJ",
+   "Wolber J",
+   "Ferenczi LM",
+   "Yang H"
+  ],
+  "affiliations": [
+   "Pharmaceutical Diagnostics, GE HealthCare, Athens, Greece.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Chalfont Saint Giles, United Kingdom.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Marlborough, MA, United States.",
+   "Science and Technology Organization, GE HealthCare, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in radiology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fradi.2026.1931738",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "diagnostic",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41392-026-03057-w",
+  "doi": "10.1038/s41392-026-03057-w",
+  "title": "Antibody-drug conjugate engineering: from design to efficacy and safety",
+  "abstract": "Antibody-drug conjugates (ADCs) represent a rapidly expanding class of targeted cancer therapeutics that combine the high selectivity of monoclonal antibodies with the potent cytotoxic activity of small-molecule drugs. Their clinical success relies on the simultaneous optimization of multiple interdependent parameters, including antigen selection, antibody engineering, linker chemistry, and payload pharmacology, which limits the effectiveness of traditional empirical approaches. In this context, recent advances in artificial intelligence (AI) and computational biophysics are transforming the rational design of ADCs. AI enables large-scale integration of genomic, transcriptomic, and proteomic data to identify tumor-selective, surface-accessible antigens and to support patient stratification strategies. Deep learning models enhance antibody engineering by predicting structure, affinity, stability, and developability, while generative algorithms accelerate affinity maturation and specificity optimization. Computational prediction of linker design and conjugation sites improves plasma stability, controlled payload release, and drug-to-antibody ratio, whereas graph-based neural networks facilitate the selection and optimization of cytotoxic payloads with favorable potency, membrane permeability, and bystander effects. Complementary molecular dynamics simulations provide atomistic in",
+  "authors": [
+   "Ocana A",
+   "Espinosa JR",
+   "Alonso-Moreno C",
+   "Győrffy B",
+   "Tong H",
+   "Pandiella A"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China."
+  ],
+  "year": 2026,
+  "journal": "Signal transduction and targeted therapy",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41392-026-03057-w",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.neuron.2026.01.004",
   "doi": "10.1016/j.neuron.2026.01.004",
   "title": "Movement-stabilized three-dimensional optical recordings of membrane potential changes and calcium dynamics in hippocampal CA1 dendrites",
@@ -1657,6 +1733,41 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/toxics14070557",
+  "doi": "10.3390/toxics14070557",
+  "title": "Exploring the Use of Machine Learning in Marine Biomonitoring: Assessing Nickel Exposure in &lt;i&gt;Paracentrotus lividus&lt;/i&gt; Embryos",
+  "abstract": "The sea urchin embryo represents a well-established model organism widely applied in embryo toxicity assays, ecotoxicological investigations, and biomonitoring studies. These analyses are primarily based on the morphological evaluation of embryos, which is conventionally carried out by experts through light microscopy. However, this approach is both time-intensive and inherently subjective, as the outcomes strongly depend on the evaluator's expertise and experience. With the increasing adoption of machine learning techniques in image classification tasks, this study investigates the applicability of machine-learning-based approaches for the classification of sea urchin embryo images. The dataset used in this work originates from a previous study examining the effects of nickel exposure on Paracentrotus lividus embryos, with concentrations ranging from 0.01 to 3.0 mM. Given the limited size of the available dataset, data augmentation techniques were applied to artificially expand the number of training samples. Subsequently, a convolutional neural network classification model was developed using both original and augmented images, and its performance was assessed using multiple evaluation metrics. The proposed model demonstrated strong performance, achieving a maximum F1 score of 0.976 and an accuracy of 0.988. These results indicate that machine-learning-based approaches can ef",
+  "authors": [
+   "Dénes-Fazakas L",
+   "Drago G",
+   "Gaetano A",
+   "Kovács L",
+   "Szilágyi L",
+   "Bonaventura R"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Toxics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/toxics14070557",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -1807,6 +1918,74 @@
    "framework"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.2196/86647",
+  "doi": "10.2196/86647",
+  "title": "Toward Automating the Selection of Articles Reporting EQ-5D Data for Systematic Literature Reviews Using Large Language Models: Algorithm Development and Evaluation Study",
+  "abstract": "BackgroundSystematic literature reviews (SLRs) are essential for evidence synthesis in health research but remain labor-intensive, especially at the screening stage. Manual review of titles and abstracts requires substantial human effort, while existing automation tools still have limited adoption in health technology assessment. The EQ-5D questionnaire, a widely used patient-reported outcome measure for health-related quality of life, provides data that frequently underpin reimbursement and policy decisions.ObjectiveThis pilot study evaluated whether recent large language models (LLMs) can support the identification of publications reporting EQ-5D data in PubMed records, using only publicly available metadata (title, abstract, and keywords).MethodsA total of 200 publications retrieved through the EuroQol PubMed filter were manually labeled by experts as reporting or not reporting EQ-5D data. The dataset was split into stratified training, validation, and test subsets. Several machine learning approaches were compared, including a Naïve Bayes baseline using bag-of-words features, a decision-tree model based on full-text keyword occurrence, and transformer-based LLMs (Bidirectional Encoder Representations from Transformers [BERT], Biomedical BERT [BioBERT], Scientific BERT [SciBERT], and Biomedical Language Understanding Evaluation BERT [BlueBERT]). Both classifier-only and fine",
+  "authors": [
+   "Kertész G",
+   "Czere JT",
+   "Zrubka Z",
+   "Gulacsi L",
+   "Pentek M"
+  ],
+  "affiliations": [
+   "Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "HECON Health Economics Research Center, Obuda University, Budapest, Hungary.",
+   "Laboratory of Parallel and Distributed Systems, Institute for Computer Science and Control, Budapest, Hungary.",
+   "PSI CRO Hungary LLC, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "JMIR formative research",
+  "cited_by": 1,
+  "url": "https://doi.org/10.2196/86647",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "speech"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "algorithm",
+   "patient",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s10278-026-02084-x",
+  "doi": "10.1007/s10278-026-02084-x",
+  "title": "Anatomically Localized Detection of Six Acute Abdominal Emergencies on CT Using Multi-window Deep Learning: Development and Validation",
+  "abstract": "The purpose of this study is to develop and retrospectively validate a deep learning system for the classification and anatomically interpretable localization of six acute abdominal emergencies on CT using multi-window Hounsfield Unit (HU) encoding. A publicly available national teleradiology dataset of 1274 patients (42,922 bounding box annotations) was used for training and internal validation (896/189/189 patient-level split). Each CT slice was encoded into three diagnostic HU windows (soft tissue, bone/stone, angio/liver). A YOLOv11-Large model with a stride-4 (P2) head was trained at 1280×1280 . Localization was evaluated using the clinical nine-region abdominal grid, and specificity was assessed in 80 target-negative patients. External validation used a radiologist-adjudicated 280-patient Stanford Merlin cohort (US), with model weights and thresholds applied without modification. Internal macro AUROC was 0.941, and macro F1 was 76.1%. Nine-region localization accuracy was 99.5% among detected cases and 90.9% including missed detections. Specificity in the target-negative cohort was 86.2%. On the external Stanford Merlin cohort, macro AUROC was 0.879 with all six classes ≥0.80 ; AAA reached F1 0.889 at frozen thresholds; macro F1 was 0.545, increasing to 0.648 after recalibration. A multi-window CT detection model classified six acute abdominal emergencies with high discri",
+  "authors": [
+   "Erdoğan HM",
+   "Koç U"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Budapest, Hungary. hasanmete.erdogan@edu.bme.hu.",
+   "Department of Radiology, Ankara Bilkent City Hospital, Ankara, Türkiye."
+  ],
+  "year": 2026,
+  "journal": "Journal of imaging informatics in medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10278-026-02084-x",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "patient",
+   "diagnostic",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -2784,6 +2963,76 @@
   "startup_signals": [
    "platform",
    "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.2196/95780",
+  "doi": "10.2196/95780",
+  "title": "A Secure, Scalable Large Language Model-Based System (CIDER) for High-Throughput Clinical Data Extraction From Medical Reports: Retrospective Validation Study",
+  "abstract": "BackgroundA substantial proportion of clinically relevant information remains locked in unstructured narrative documents, creating a bottleneck for clinical research, biobank annotation, registry development, and real-world evidence generation. While large language models (LLMs) enable advanced clinical text mining, adoption is constrained by concerns regarding data security, multilingual performance, and reproducibility. Manual data abstraction remains predominant for registry curation and retrospective research, despite being labor intensive, costly, and prone to variability.ObjectiveWe developed and validated CIDER (Clinical Data Extractor), a secure, institutionally deployable, LLM-based pipeline for automated structured data extraction from routine clinical reports. We assessed the potential utility of the system for improving the completeness of clinical research datasets.MethodsCIDER uses an asynchronous FastAPI-based architecture with a locally deployed vLLM inference engine running Qwen3-VL-32B-Instruct-FP8 model in an institution-controlled environment. The system was validated on 2073 real-world Hungarian-language histopathology reports (a challenging non-English setting), using a manually curated structured database as the reference standard. Seven variables were evaluated (sex, surgery year, T stage, N stage, organ, histology, and size). Extraction performance was ",
+  "authors": [
+   "Posta M",
+   "Figler A",
+   "Dobolyi Z",
+   "Győrffy B"
+  ],
+  "affiliations": [
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Institute of Transdisciplinary Discoveries, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of medical Internet research",
+  "cited_by": 0,
+  "url": "https://doi.org/10.2196/95780",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "dataset",
+   "pipeline"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11517-026-03596-y",
+  "doi": "10.1007/s11517-026-03596-y",
+  "title": "Automatic annotation to train ROI detection algorithm for premature infant respiration monitoring in NICU",
+  "abstract": "Visual monitoring of vital parameters in premature infants has become an intensively studied area in recent years. Among these parameters, respiration rate (RR) is one of the most critical vital signs, making non-contact measurement of respiration a key research focus. Many published algorithms achieve improved performance when an appropriate region of interest (ROI) is detected prior to RR estimation. Typically, such ROIs are generated using data-driven segmentation methods. However, modern deep learning-based ROI detection algorithms require thousands of annotated samples for training, and manual data collection and annotation are time-consuming and labor-intensive. In this work, we propose a motion-periodicity-based method to automatically generate respiration-related region masks that capture the abdominal or chest area of neonates. The predicted masks were validated against independent expert annotations, achieving high localization consistency on the torso ([Formula: see text]) and significant overlap with clinical ground truth (mean IoU=0.580 and Dice=0.735). We further show that these automatically produced labels can be directly used to train common segmentation architectures, eliminating the need for manual annotation and enabling the creation of large, high-quality datasets for neonatal respiration analysis. Our findings demonstrate that automatic dataset generation ",
+  "authors": [
+   "Nagy Á",
+   "Földesy P",
+   "Jánoki I",
+   "Siket M",
+   "Róka Z",
+   "Zarándy Á"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu."
+  ],
+  "year": 2026,
+  "journal": "Medical & biological engineering & computing",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1007/s11517-026-03596-y",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "algorithm",
+   "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
@@ -8653,6 +8902,48 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.1038/s41598-025-95282-6",
+  "doi": "10.1038/s41598-025-95282-6",
+  "title": "Deep neural networks excel in COVID-19 disease severity prediction-a meta-regression analysis",
+  "abstract": "COVID-19 is a disease in which early prognosis of severity is critical for desired patient outcomes and for the management of limited resources like intensive care unit beds and ventilation equipment. Many prognostic statistical tools have been developed for the prediction of disease severity, but it is still unclear which ones should be used in practice. We aim to guide clinicians in choosing the best available tools to make optimal decisions and assess their role in resource management and assess what can be learned from the COVID-19 scenario for development of prediction models in similar medical applications. Using the five major medical databases: MEDLINE (via PubMed), Embase, Cochrane Library (CENTRAL), Cochrane COVID-19 Study Register, and Scopus, we conducted a comprehensive systematic review of prediction tools between 2020 January and 2023 April for hospitalized COVID-19 patients. We identified both the relevant confounding factors of tool performance using the MetaForest algorithm and the best tools-comparing linear, machine learning, and deep learning methods-with mixed-effects meta-regression models. The risk of bias was evaluated using the PROBAST tool. Our systematic search identified eligible 27,312 studies, out of which 290 were eligible for data extraction, reporting on 430 independent evaluations of severity prediction tools with ~ 2.8 million patients. Neura",
+  "authors": [
+   "Rakovics M",
+   "Meznerics FA",
+   "Fehérvári P",
+   "Kói T",
+   "Csupor D",
+   "Bánvölgyi A",
+   "Rapszky GA",
+   "Engh MA",
+   "Hegyi P",
+   "Harnos A"
+  ],
+  "affiliations": [
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1038/s41598-025-95282-6",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 51,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1101/2025.09.05.674442",
   "doi": "10.1101/2025.09.05.674442",
   "title": "Local infrared stimulation modulates spontaneous cortical slow wave dynamics in anesthetized rats",
@@ -8840,6 +9131,44 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fpubh.2025.1663298",
+  "doi": "10.3389/fpubh.2025.1663298",
+  "title": "Ethical and legal concerns in artificial intelligence applications for the diagnosis and treatment of lung cancer: a scoping review",
+  "abstract": "IntroductionArtificial intelligence (AI) is increasingly integrating into the healthcare field, particularly in lung cancer care, including screening, diagnosis, treatment, and prognosis. While these applications offer promising advancements, they also raise complex challenges that must be addressed to ensure responsible implementation in clinical practice. This scoping review explores the ethical and legal aspects of AI applications in lung cancer.MethodsA search was conducted across PubMed, Scopus, Web of Science, Cochrane Library, PROSPERO, OAIster, and CABI. A total of 581 records were initially retrieved, of which 20 met the eligibility criteria and were included in the review. The PRISMA guidelines were followed.ResultsThe most frequently reported ethical concern was data privacy. Other recurrent issues included informed consent, no harm to patients, algorithmic bias and fairness, transparency, equity in AI access and use, and trust. The most frequently raised legal concerns were data protection and privacy, although issues relating to cybersecurity, liability, safety and effectiveness, the lack of appropriate regulation, and intellectual property law were also noted. Solutions proposed ranged from technical approaches to calls for regulatory and policy development. However, many studies lacked comprehensive legal analysis, and most included papers originated from high-in",
+  "authors": [
+   "Chamouni G",
+   "Lococo F",
+   "Sassorossi C",
+   "Atuhaire N",
+   "Ádány R",
+   "Varga O"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Frontiers in public health",
+  "cited_by": 6,
+  "url": "https://doi.org/10.3389/fpubh.2025.1663298",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "algorithm",
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {

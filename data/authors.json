@@ -469,7 +469,8 @@
    "10.1111/dmcn.70360",
    "10.1136/bmjopen-2026-120474",
    "10.1016/j.ejca.2026.117820",
-   "10.3390/cancers18203263"
+   "10.3390/cancers18203263",
+   "10.1038/s41598-025-95282-6"
   ],
   "affiliations": [
    "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
@@ -503,7 +504,9 @@
    "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
    "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
    "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
-   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary."
+   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary.",
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu."
   ],
   "themes": [
    "emg",
@@ -514,7 +517,7 @@
    "drug-discovery",
    "speech"
   ],
-  "total_cited_in_set": 5,
+  "total_cited_in_set": 9,
   "s2_checked": true
  },
  {
@@ -1732,6 +1735,48 @@
   "s2_checked": true
  },
  {
+  "name": "Bánvölgyi A",
+  "papers": [
+   "10.1016/j.lpm.2026.104376",
+   "10.1136/bmjopen-2026-120474",
+   "10.1007/s10103-026-05018-9",
+   "10.3390/cancers18203263",
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
+   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA.",
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary. fesus.luca@semmelweis.hu.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP, Budapest, Hungary. fesus.luca@semmelweis.hu.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP, Budapest, Hungary. szipocs.robert@wigner.hu.",
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
+   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary.",
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "total_cited_in_set": 5,
+  "s2_paper_count": 7,
+  "s2_citation_count": 41,
+  "s2_checked": true
+ },
+ {
   "name": "Balogh GT",
   "papers": [
    "10.3390/pharmaceutics18111497",
@@ -2120,44 +2165,6 @@
   "total_cited_in_set": 0,
   "s2_paper_count": 4,
   "s2_citation_count": 7,
-  "s2_checked": true
- },
- {
-  "name": "Bánvölgyi A",
-  "papers": [
-   "10.1016/j.lpm.2026.104376",
-   "10.1136/bmjopen-2026-120474",
-   "10.1007/s10103-026-05018-9",
-   "10.3390/cancers18203263"
-  ],
-  "affiliations": [
-   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
-   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA.",
-   "Bethesda Children's Hospital, Budapest, Hungary.",
-   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu.",
-   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary. fesus.luca@semmelweis.hu.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP, Budapest, Hungary. fesus.luca@semmelweis.hu.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP, Budapest, Hungary. szipocs.robert@wigner.hu.",
-   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
-   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "ai",
-   "imaging",
-   "medtech",
-   "drug-discovery",
-   "speech"
-  ],
-  "total_cited_in_set": 1,
-  "s2_paper_count": 7,
-  "s2_citation_count": 41,
   "s2_checked": true
  },
  {
@@ -2924,7 +2931,9 @@
    "imaging",
    "drug-discovery"
   ],
-  "total_cited_in_set": 10
+  "total_cited_in_set": 10,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Madarász M",
@@ -2959,7 +2968,9 @@
    "materials",
    "imaging"
   ],
-  "total_cited_in_set": 9
+  "total_cited_in_set": 9,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Takács A",
@@ -2989,7 +3000,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 8
+  "total_cited_in_set": 8,
+  "s2_paper_count": 8,
+  "s2_citation_count": 6,
+  "s2_checked": true
  },
  {
   "name": "Benczúr A",
@@ -3017,7 +3031,10 @@
    "materials",
    "general"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 243,
+  "s2_citation_count": 3740,
+  "s2_checked": true
  },
  {
   "name": "Kivovics M",
@@ -3708,6 +3725,32 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Kovács L",
+  "papers": [
+   "10.3390/toxics14070557",
+   "10.1007/s10198-026-01903-w",
+   "10.3390/s24113427"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/A, H-1083 Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control (SZTAKI), Kende utca 13-17, H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "robotics"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Bod R",
   "papers": [
    "10.64898/2026.05.08.723812",
@@ -3964,6 +4007,33 @@
    "general"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Nagy Á",
+  "papers": [
+   "10.1007/s11517-026-03596-y",
+   "10.1038/s41390-026-05237-4",
+   "10.1038/s41598-025-89339-9"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu.",
+   "Department of Neonatology, Pediatric Center, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary. foldesy.peter@sztaki.hun-ren.hu.",
+   "Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary. tokes.anna.maria@semmelweis.hu."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "sleep"
+  ],
+  "total_cited_in_set": 9
  },
  {
   "name": "Szirmai D",
@@ -5629,6 +5699,30 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Győrffy B",
+  "papers": [
+   "10.1038/s41392-026-03057-w",
+   "10.2196/95780"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China.",
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Institute of Transdisciplinary Discoveries, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Gonzalez KC",
   "papers": [
    "10.1016/j.neuron.2026.01.004",
@@ -6060,6 +6154,30 @@
    "quantum"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Zrubka Z",
+  "papers": [
+   "10.2196/86647",
+   "10.1007/s10198-026-01903-w"
+  ],
+  "affiliations": [
+   "Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "HECON Health Economics Research Center, Obuda University, Budapest, Hungary.",
+   "Laboratory of Parallel and Distributed Systems, Institute for Computer Science and Control, Budapest, Hungary.",
+   "PSI CRO Hungary LLC, Budapest, Hungary.",
+   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
+   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
+   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "speech",
+   "robotics"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Tóth EZ",
@@ -6825,6 +6943,46 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Földesy P",
+  "papers": [
+   "10.1007/s11517-026-03596-y",
+   "10.1038/s41390-026-05237-4"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu.",
+   "Department of Neonatology, Pediatric Center, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary. foldesy.peter@sztaki.hun-ren.hu."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "sleep"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Zarándy Á",
+  "papers": [
+   "10.1007/s11517-026-03596-y",
+   "10.3390/s24030948"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu.",
+   "HUN-REN Institute for Computer Science and Control (SZTAKI), 1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Shen Y",
   "papers": [
    "10.7554/elife.102412",
@@ -6943,6 +7101,29 @@
    "speech"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Engh MA",
+  "papers": [
+   "10.1111/dmcn.70360",
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary.",
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Farkas K",
@@ -8047,26 +8228,6 @@
   "total_cited_in_set": 3
  },
  {
-  "name": "Kovács L",
-  "papers": [
-   "10.1007/s10198-026-01903-w",
-   "10.3390/s24113427"
-  ],
-  "affiliations": [
-   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
-   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
-   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
-   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/A, H-1083 Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control (SZTAKI), Kende utca 13-17, H-1111 Budapest, Hungary."
-  ],
-  "themes": [
-   "robotics",
-   "ai"
-  ],
-  "total_cited_in_set": 4
- },
- {
   "name": "Ábrányi-Balogh P",
   "papers": [
    "10.1002/ardp.70342",
@@ -8089,29 +8250,6 @@
    "materials"
   ],
   "total_cited_in_set": 1
- },
- {
-  "name": "Nagy Á",
-  "papers": [
-   "10.1038/s41390-026-05237-4",
-   "10.1038/s41598-025-89339-9"
-  ],
-  "affiliations": [
-   "Department of Neonatology, Pediatric Center, Semmelweis University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary. foldesy.peter@sztaki.hun-ren.hu.",
-   "Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary.",
-   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary. tokes.anna.maria@semmelweis.hu."
-  ],
-  "themes": [
-   "ai",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 8
  },
  {
   "name": "Csifcsak G",
@@ -8236,6 +8374,56 @@
    "general"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Kói T",
+  "papers": [
+   "10.1016/j.ejca.2026.117820",
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Bethesda Children's Hospital, Bethesda utca 3, Budapest 1146, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, Budapest 1094, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Egry József utca 1, Budapest 1111, Hungary.",
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Meznerics FA",
+  "papers": [
+   "10.3390/cancers18203263",
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
+   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary.",
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Török S",
@@ -10869,6 +11057,201 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Gkotsis DE",
+  "papers": [
+   "10.3389/fradi.2026.1931738"
+  ],
+  "affiliations": [
+   "Pharmaceutical Diagnostics, GE HealthCare, Athens, Greece.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Chalfont Saint Giles, United Kingdom.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Marlborough, MA, United States.",
+   "Science and Technology Organization, GE HealthCare, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Schwarz AJ",
+  "papers": [
+   "10.3389/fradi.2026.1931738"
+  ],
+  "affiliations": [
+   "Pharmaceutical Diagnostics, GE HealthCare, Athens, Greece.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Chalfont Saint Giles, United Kingdom.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Marlborough, MA, United States.",
+   "Science and Technology Organization, GE HealthCare, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Wolber J",
+  "papers": [
+   "10.3389/fradi.2026.1931738"
+  ],
+  "affiliations": [
+   "Pharmaceutical Diagnostics, GE HealthCare, Athens, Greece.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Chalfont Saint Giles, United Kingdom.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Marlborough, MA, United States.",
+   "Science and Technology Organization, GE HealthCare, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ferenczi LM",
+  "papers": [
+   "10.3389/fradi.2026.1931738"
+  ],
+  "affiliations": [
+   "Pharmaceutical Diagnostics, GE HealthCare, Athens, Greece.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Chalfont Saint Giles, United Kingdom.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Marlborough, MA, United States.",
+   "Science and Technology Organization, GE HealthCare, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Yang H",
+  "papers": [
+   "10.3389/fradi.2026.1931738"
+  ],
+  "affiliations": [
+   "Pharmaceutical Diagnostics, GE HealthCare, Athens, Greece.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Chalfont Saint Giles, United Kingdom.",
+   "Pharmaceutical Diagnostics, GE HealthCare, Marlborough, MA, United States.",
+   "Science and Technology Organization, GE HealthCare, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ocana A",
+  "papers": [
+   "10.1038/s41392-026-03057-w"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Espinosa JR",
+  "papers": [
+   "10.1038/s41392-026-03057-w"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Alonso-Moreno C",
+  "papers": [
+   "10.1038/s41392-026-03057-w"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tong H",
+  "papers": [
+   "10.1038/s41392-026-03057-w"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pandiella A",
+  "papers": [
+   "10.1038/s41392-026-03057-w"
+  ],
+  "affiliations": [
+   "CIBERONC, Madrid, Spain.",
+   "CIBERONC, Madrid, Spain. alberto.ocana@salud.madrid.org.",
+   "Cancer Biomarker Research Group, Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Artificial Intelligence Driven Drug Discovery, Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Bilbao G",
   "papers": [
    "10.1016/j.neuron.2026.01.004"
@@ -12785,6 +13168,91 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Dénes-Fazakas L",
+  "papers": [
+   "10.3390/toxics14070557"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Drago G",
+  "papers": [
+   "10.3390/toxics14070557"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gaetano A",
+  "papers": [
+   "10.3390/toxics14070557"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szilágyi L",
+  "papers": [
+   "10.3390/toxics14070557"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bonaventura R",
+  "papers": [
+   "10.3390/toxics14070557"
+  ],
+  "affiliations": [
+   "Faculty of Technical and Human Sciences, Sapientia Hungarian University of Transylvania, Șoseaua Sighișoarei 1/C, 540485 Targu Mures, Romania.",
+   "Istituto per la Ricerca e l'Innovazione Biomedica (CNR-IRIB), Consiglio Nazionale delle Ricerche, Via U. La Malfa 153, 90146 Palermo, Italy.",
+   "Physiological Controls Research Centre, Obuda University, Bécsi út 96/b, H-1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Krause S",
   "papers": [
    "10.1016/j.euroneuro.2026.113904"
@@ -13229,6 +13697,108 @@
   ],
   "themes": [
    "robotics"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kertész G",
+  "papers": [
+   "10.2196/86647"
+  ],
+  "affiliations": [
+   "Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "HECON Health Economics Research Center, Obuda University, Budapest, Hungary.",
+   "Laboratory of Parallel and Distributed Systems, Institute for Computer Science and Control, Budapest, Hungary.",
+   "PSI CRO Hungary LLC, Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "speech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Czere JT",
+  "papers": [
+   "10.2196/86647"
+  ],
+  "affiliations": [
+   "Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "HECON Health Economics Research Center, Obuda University, Budapest, Hungary.",
+   "Laboratory of Parallel and Distributed Systems, Institute for Computer Science and Control, Budapest, Hungary.",
+   "PSI CRO Hungary LLC, Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "speech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Gulacsi L",
+  "papers": [
+   "10.2196/86647"
+  ],
+  "affiliations": [
+   "Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "HECON Health Economics Research Center, Obuda University, Budapest, Hungary.",
+   "Laboratory of Parallel and Distributed Systems, Institute for Computer Science and Control, Budapest, Hungary.",
+   "PSI CRO Hungary LLC, Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "speech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Pentek M",
+  "papers": [
+   "10.2196/86647"
+  ],
+  "affiliations": [
+   "Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
+   "HECON Health Economics Research Center, Obuda University, Budapest, Hungary.",
+   "Laboratory of Parallel and Distributed Systems, Institute for Computer Science and Control, Budapest, Hungary.",
+   "PSI CRO Hungary LLC, Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "speech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Erdoğan HM",
+  "papers": [
+   "10.1007/s10278-026-02084-x"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Budapest, Hungary. hasanmete.erdogan@edu.bme.hu.",
+   "Department of Radiology, Ankara Bilkent City Hospital, Ankara, Türkiye."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Koç U",
+  "papers": [
+   "10.1007/s10278-026-02084-x"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Budapest, Hungary. hasanmete.erdogan@edu.bme.hu.",
+   "Department of Radiology, Ankara Bilkent City Hospital, Ankara, Türkiye."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -14948,6 +15518,108 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Posta M",
+  "papers": [
+   "10.2196/95780"
+  ],
+  "affiliations": [
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Institute of Transdisciplinary Discoveries, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Figler A",
+  "papers": [
+   "10.2196/95780"
+  ],
+  "affiliations": [
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Institute of Transdisciplinary Discoveries, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Dobolyi Z",
+  "papers": [
+   "10.2196/95780"
+  ],
+  "affiliations": [
+   "Department of Bioinformatics, Semmelweis University, Budapest, Hungary.",
+   "Institute of Molecular Life Sciences, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Institute of Transdisciplinary Discoveries, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Jánoki I",
+  "papers": [
+   "10.1007/s11517-026-03596-y"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Siket M",
+  "papers": [
+   "10.1007/s11517-026-03596-y"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Róka Z",
+  "papers": [
+   "10.1007/s11517-026-03596-y"
+  ],
+  "affiliations": [
+   "Faculty of Information and Bionics, Pázmány Péter Catholic University, 50/A Práter street, H-1083, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, 13-17. Kende street, H-1111, Budapest, Hungary. nagyadam@sztaki.hu."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Farkas O",
   "papers": [
    "10.64898/2026.09.02.748777"
@@ -15048,23 +15720,6 @@
  },
  {
   "name": "Szalkay K",
-  "papers": [
-   "10.1111/dmcn.70360"
-  ],
-  "affiliations": [
-   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
-   "Bethesda Children's Hospital, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Engh MA",
   "papers": [
    "10.1111/dmcn.70360"
   ],
@@ -20681,22 +21336,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Zrubka Z",
-  "papers": [
-   "10.1007/s10198-026-01903-w"
-  ],
-  "affiliations": [
-   "Antal Bejczy Center for Intelligent Robotics, University Research and Innovation Center, Obuda University, Budapest, Hungary.",
-   "Department of Experimental and Clinical Pharmacology, Medical University of Warsaw, Warsaw, Poland.",
-   "Health Economics Research Center, University Research and Innovation Center, Doctoral School of Innovation Management, Obuda University, Budapest, Hungary.",
-   "Health and Community Sciences, Exeter Medical School, University of Exeter, Exeter, U.K."
-  ],
-  "themes": [
-   "robotics"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Marques EMR",
   "papers": [
    "10.1007/s10198-026-01903-w"
@@ -20926,23 +21565,6 @@
   "themes": [
    "ai",
    "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Földesy P",
-  "papers": [
-   "10.1038/s41390-026-05237-4"
-  ],
-  "affiliations": [
-   "Department of Neonatology, Pediatric Center, Semmelweis University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary. foldesy.peter@sztaki.hun-ren.hu."
-  ],
-  "themes": [
-   "ai",
-   "sleep"
   ],
   "total_cited_in_set": 0
  },
@@ -22232,23 +22854,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Kói T",
-  "papers": [
-   "10.1016/j.ejca.2026.117820"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Bethesda Children's Hospital, Bethesda utca 3, Budapest 1146, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, Budapest 1094, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Egry József utca 1, Budapest 1111, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Li X",
   "papers": [
    "10.1016/j.ejca.2026.117820"
@@ -22301,23 +22906,6 @@
  },
  {
   "name": "Árok R",
-  "papers": [
-   "10.3390/cancers18203263"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Internal Medicine, Markusovszky University Teaching Hospital, 9700 Szombathely, Hungary.",
-   "Department of Pharmacy, Budapest Bajcsy-Zsilinszky Hospital and Clinic, 1106 Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Meznerics FA",
   "papers": [
    "10.3390/cancers18203263"
   ],
@@ -27168,6 +27756,101 @@
   "total_cited_in_set": 31
  },
  {
+  "name": "Rakovics M",
+  "papers": [
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Fehérvári P",
+  "papers": [
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Csupor D",
+  "papers": [
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Rapszky GA",
+  "papers": [
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Harnos A",
+  "papers": [
+   "10.1038/s41598-025-95282-6"
+  ],
+  "affiliations": [
+   "Biostatistics Department, University of Veterinary Medicine, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. marton.rakovics@tatk.elte.hu.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Muralidharan C",
   "papers": [
    "10.1002/advs.202506109"
@@ -27600,6 +28283,114 @@
    "speech"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Chamouni G",
+  "papers": [
+   "10.3389/fpubh.2025.1663298"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Lococo F",
+  "papers": [
+   "10.3389/fpubh.2025.1663298"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Sassorossi C",
+  "papers": [
+   "10.3389/fpubh.2025.1663298"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Atuhaire N",
+  "papers": [
+   "10.3389/fpubh.2025.1663298"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Ádány R",
+  "papers": [
+   "10.3389/fpubh.2025.1663298"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Varga O",
+  "papers": [
+   "10.3389/fpubh.2025.1663298"
+  ],
+  "affiliations": [
+   "Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Thoracic Surgery, Fondazione Policlinico Universitario A. Gemelli IRCCS, Università Cattolica del Sacro Cuore, Rome, Italy.",
+   "Faculty of Medicine, Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-UD Public Health Research Group, Department of Public Health and Epidemiology, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
  },
  {
   "name": "Li P",
@@ -31052,19 +31843,6 @@
  },
  {
   "name": "Bicsák B",
-  "papers": [
-   "10.3390/s24030948"
-  ],
-  "affiliations": [
-   "HUN-REN Institute for Computer Science and Control (SZTAKI), 1111 Budapest, Hungary."
-  ],
-  "themes": [
-   "ai"
-  ],
-  "total_cited_in_set": 1
- },
- {
-  "name": "Zarándy Á",
   "papers": [
    "10.3390/s24030948"
   ],
