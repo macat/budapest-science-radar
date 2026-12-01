@@ -2187,10 +2187,10 @@
    "ai"
   ],
   "total_cited_in_set": 24,
-  "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG.",
   "s2_paper_count": 13,
   "s2_citation_count": 164,
-  "s2_checked": true
+  "s2_checked": true,
+  "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
  },
  {
   "name": "Szabó B",
@@ -3313,7 +3313,9 @@
    "ai",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Nemeth D",
@@ -3337,7 +3339,9 @@
    "materials",
    "sleep"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Háden GP",
@@ -3566,7 +3570,10 @@
    "ai",
    "imaging"
   ],
-  "total_cited_in_set": 8
+  "total_cited_in_set": 8,
+  "s2_paper_count": 99,
+  "s2_citation_count": 787,
+  "s2_checked": true
  },
  {
   "name": "Vanduffel W",
@@ -3706,7 +3713,9 @@
    "sleep",
    "medtech"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Varga P",

@@ -1,6 +1,6 @@
 {
- "runs_completed": 17,
- "next_batch": 0,
+ "runs_completed": 18,
+ "next_batch": 1,
  "total_papers": 461,
  "history": [
   {
@@ -152,7 +152,13 @@
    "query": "AFF:\"Budapest\" AND (prosthetic OR rehabilitation OR exoskeleton) AND PUB_YEAR:[2024 TO 2026]",
    "added": 18,
    "at": "2026-12-01T04:51:12.401394+00:00"
+  },
+  {
+   "batch": 0,
+   "query": "AUTH:\"Ulbert I\" AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T05:20:49.642505+00:00"
   }
  ],
- "last_run": "2026-12-01T04:51:12.401394+00:00"
+ "last_run": "2026-12-01T05:20:49.642505+00:00"
 }
