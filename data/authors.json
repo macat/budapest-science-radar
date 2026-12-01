@@ -7258,7 +7258,8 @@
   "themes": [
    "neuro"
   ],
-  "total_cited_in_set": 31
+  "total_cited_in_set": 31,
+  "s2_checked": true
  },
  {
   "name": "Cash SS",
@@ -7280,7 +7281,10 @@
   "themes": [
    "neuro"
   ],
-  "total_cited_in_set": 31
+  "total_cited_in_set": 31,
+  "s2_paper_count": 514,
+  "s2_citation_count": 25164,
+  "s2_checked": true
  },
  {
   "name": "Racz FS",
@@ -7309,7 +7313,8 @@
    "medtech",
    "bci"
   ],
-  "total_cited_in_set": 5
+  "total_cited_in_set": 5,
+  "s2_checked": true
  },
  {
   "name": "Csukly G",
@@ -7337,7 +7342,10 @@
    "ai",
    "medtech"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 132,
+  "s2_citation_count": 2719,
+  "s2_checked": true
  },
  {
   "name": "Botzheim L",
