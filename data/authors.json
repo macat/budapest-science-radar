@@ -8349,8 +8349,7 @@
    "bci"
   ],
   "total_cited_in_set": 6,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Kovács P",
@@ -8466,7 +8465,10 @@
    "drug-discovery",
    "ai"
   ],
-  "total_cited_in_set": 24
+  "total_cited_in_set": 24,
+  "s2_paper_count": 86,
+  "s2_citation_count": 2124,
+  "s2_checked": true
  },
  {
   "name": "Hájos N",
@@ -8494,7 +8496,10 @@
    "drug-discovery",
    "medtech"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 95,
+  "s2_citation_count": 9813,
+  "s2_checked": true
  },
  {
   "name": "Szentesi A",
@@ -8522,7 +8527,10 @@
    "medtech",
    "ai"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 6,
+  "s2_citation_count": 3,
+  "s2_checked": true
  },
  {
   "name": "Cserey G",
@@ -8545,7 +8553,10 @@
    "neuro",
    "robotics"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 90,
+  "s2_citation_count": 2209,
+  "s2_checked": true
  },
  {
   "name": "Hernádfői M",

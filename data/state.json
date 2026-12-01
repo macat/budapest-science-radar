@@ -1,6 +1,6 @@
 {
- "runs_completed": 49,
- "next_batch": 32,
+ "runs_completed": 50,
+ "next_batch": 33,
  "total_papers": 580,
  "history": [
   {
@@ -344,7 +344,13 @@
    "query": "AFF:\"Budapest\" AND PUB_YEAR:2024",
    "added": 0,
    "at": "2026-12-01T21:51:01.999468+00:00"
+  },
+  {
+   "batch": 32,
+   "query": "AFF:\"Hungary\" AND (neuroscience OR neurotechnology) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T22:21:06.108247+00:00"
   }
  ],
- "last_run": "2026-12-01T21:51:01.999468+00:00"
+ "last_run": "2026-12-01T22:21:06.108247+00:00"
 }
