@@ -4296,8 +4296,7 @@
    "ai"
   ],
   "total_cited_in_set": 2,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Li F",
@@ -4324,7 +4323,10 @@
    "ai",
    "medtech"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 2,
+  "s2_paper_count": 11,
+  "s2_citation_count": 28,
+  "s2_checked": true
  },
  {
   "name": "Wang D",
@@ -4384,7 +4386,10 @@
    "neuro",
    "materials"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 2,
+  "s2_citation_count": 3,
+  "s2_checked": true
  },
  {
   "name": "Cen X",
@@ -4409,7 +4414,9 @@
    "ai",
    "medtech"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Horváth C",
@@ -4433,7 +4440,10 @@
    "materials",
    "sleep"
   ],
-  "total_cited_in_set": 37
+  "total_cited_in_set": 37,
+  "s2_paper_count": 5,
+  "s2_citation_count": 0,
+  "s2_checked": true
  },
  {
   "name": "Fadel W",
