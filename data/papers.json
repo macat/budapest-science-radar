@@ -1280,6 +1280,48 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/pharmaceutics18111497",
+  "doi": "10.3390/pharmaceutics18111497",
+  "title": "Development and Characterization of Isomalt-Based Medicated Lollipops Manufactured by Compression and Molding",
+  "abstract": "Background/Objectives: Medicated lollipops are not yet widely established, although they offer several advantages. They may benefit pediatric patients and those with swallowing difficulties, while providing an alternative to conventional solid dosage forms. Isomalt is suitable for medicated lollipops due to its advantageous properties, including non-cariogenicity and thermal stability. This study aimed to prepare lidocaine hydrochloride-containing lollipops by molding and direct compression (DC) and to develop novel analytical methods for characterization. Methods: Molded lollipops contained isomalt and the active pharmaceutical ingredient, whereas sodium stearyl fumarate (PRUV) was used as a lubricant in DC lollipops. Mass, geometry, disintegration time, and solid state were investigated. Drug content uniformity and drug release were assessed, with the latter compared with changes in mass and surface area. Taste profiles were characterized using electronic tongue. Results: Both technologies produced medicated lollipops with different solid-state characteristics: crystalline isomalt in directly compressed and predominantly amorphous isomalt in molded lollipops. This difference was associated with disintegration properties. All formulations released more than 90% of the drug within 15 min. Electronic tongue analysis differentiated the formulations by their sensor-response patter",
+  "authors": [
+   "Filipszki G",
+   "Kecskés BA",
+   "Király M",
+   "Hamar D",
+   "Kovacs Z",
+   "Ludányi K",
+   "Angi R",
+   "Balogh GT",
+   "Kállai-Szabó N",
+   "Antal I"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Pharmaceutics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/pharmaceutics18111497",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "sensor",
+   "patient",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1111/jopr.70183",
   "doi": "10.1111/jopr.70183",
   "title": "Complete denture soft liners improve bite force, mastication, and life quality: A systematic review and meta-analysis",
@@ -2253,6 +2295,45 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1021/acssensors.5c04764",
+  "doi": "10.1021/acssensors.5c04764",
+  "title": "Integrated Electrochemical Aptasensor-Polymer Inclusion Membrane Platform for Detecting Oxytetracycline in Raw Milk",
+  "abstract": "We introduce a novel integrated analytical platform for detecting antibiotic residues in raw milk. Unlike conventional approaches, this system uniquely combines polymer inclusion membrane-based extraction with an aptamer-based electrochemical sensor built on a gold-coated screen-printed graphite electrode transducer. The extraction module provides selective separation of the target analyte from the complex milk matrix, while the sensor exploits a methylene blue-tagged aptamer whose target-induced conformational change generates a measurable electrochemical signal. The integrated sensor exhibits a limit of detection of 0.267 ± 0.016 μM for oxytetracycline, below the maximum residue limit established by the U.S. Food and Drug Administration for tetracyclines. Real-time data acquisition was demonstrated in spiked raw milk samples. This approach establishes a new strategy for antibiotic monitoring in complex liquid samples, offering online detection and point-of-use capabilities.",
+  "authors": [
+   "Jakab K",
+   "Szabó T",
+   "Bakos I",
+   "Chang AY",
+   "Wang J",
+   "Horváth V",
+   "Keresztes Z"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ACS sensors",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acssensors.5c04764",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 40,
+  "startup_signals": [
+   "sensor",
+   "electrode",
+   "platform",
+   "real-time"
+  ],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1177/23800844251403962",
   "doi": "10.1177/23800844251403962",
   "title": "Artificial Intelligence Helps Diagnose Oral Potentially Malignant Disorders: A Systematic Review and Meta-Analysis",
@@ -2675,6 +2756,34 @@
   "startup_signals": [
    "dataset",
    "pipeline"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.2533/chimia.2026.487",
+  "doi": "10.2533/chimia.2026.487",
+  "title": "Electrochemical Detection Approaches Targeting Single Intact Virions",
+  "abstract": "Beyond emerging diagnostic applications, intact-virus detection is essential for understanding viral pathogenesis, host-pathogen interactions, and vaccine development. This review highlights in a timeline-based perspective the progress in electrochemical detection of intact virions, focusing on single-virion sensitivity. By directly probing intact viral particles rather than molecular surrogates, nanopore-based resistive-pulse sensing and nano-impact electrochemistry have emerged as versatile virus-counting strategies, enabling selective identification, quantitation, and characterization of morphological and chemical heterogeneity without ensemble averaging. Their potential for calibration-free quantitation, integration with microfluidics, in situ preconcentration, advanced signal processing, and artificial intelligence positions electrochemical platforms as powerful tools for virus analysis.",
+  "authors": [
+   "Gyurcsányi RE"
+  ],
+  "affiliations": [
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University ot Technology and Economics, Müegyetem rkp. 3, Budapest, H-1111."
+  ],
+  "year": 2026,
+  "journal": "Chimia",
+  "cited_by": 0,
+  "url": "https://doi.org/10.2533/chimia.2026.487",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "platform",
+   "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
@@ -3494,6 +3603,67 @@
    "device",
    "algorithm",
    "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s26227207",
+  "doi": "10.3390/s26227207",
+  "title": "Integrated RF Spectrum Monitoring Framework for Detection of Low-Power RF-Based Threats in Critical Infrastructure",
+  "abstract": "The increasing density of wireless communication systems has created new challenges for radio frequency (RF) security monitoring in critical high security environments, particularly when low-level emissions are in the range of the background noise. Low-level unintended electromagnetic emissions from active electronic receivers may provide complementary evidence for RF security monitoring. This study presents an extended RF spectrum monitoring framework, particularly a receiver-related spectral component near 423.26 MHz, using radiated RF measurements, protective-earth spectral observations, and statistical feature analysis. Received power and local signal-to-noise ratio (SNR) were evaluated under different propagation conditions. Repeated receiver-absent and receiver-present measurements to assess peak level, SNR, frequency agreement, and normalized spectral similarity through receiver operating characteristic (ROC) analysis. Peak level and SNR achieved an area under the ROC curve (AUC) of 1.000 within the investigated datasets, while frequency agreement yielded AUC values between 0.910 and 0.927. Linear-power aggregation increased the direction-oriented spectral-similarity AUC from 0.6666 to 0.9369 at 3 m; however, bootstrap confidence intervals included zero, preventing a conclusive claim of aggregation benefit. The findings demonstrate the feasibility of physically detecting",
+  "authors": [
+   "Domjan A",
+   "Berek L"
+  ],
+  "affiliations": [
+   "Doctoral School on Safety and Security Sciences, Óbuda University Budapest, 96/B Bécsi Street, 1034 Budapest, Hungary.",
+   "Institute of Safety Science and Cybersecurity, Óbuda University Budapest, 96/B Bécsi Street, 1034 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26227207",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 35,
+  "startup_signals": [
+   "device",
+   "framework",
+   "dataset"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/bios16100560",
+  "doi": "10.3390/bios16100560",
+  "title": "Flexible Piezoresistive Yarn Pressure Sensor for Arterial Blood Pressure Waveform Measurement",
+  "abstract": "The arterial blood pressure (ABP) waveform contains essential information concerning the hemodynamic status and its relation to the diagnosis of cardiovascular conditions. Therefore, the continuous monitoring of the ABP waveform has become important. The arterial cannula, considered the gold standard for this monitoring, carries a risk of vascular trauma due to its invasive nature. Consequently, a measurement system that offers a non-invasive approach and maintains high accuracy in detecting morphological details of the ABP waveform is needed. In this study, we introduce a flexible piezoresistive yarn (FPY) pressure sensor for continuous non-invasive ABP waveform measurement. The sensor was experimentally validated using two scenarios: measurements on a hardware simulator and at a radial artery site. The simulator measurement aimed to assess the sensor's performance in detecting consistent waveforms, while the radial artery site measurements evaluated the sensor's performance in measuring ABP waveforms corresponding to the cardiovascular cycle. The simulator measurement results showed high repeatability, reproducibility, and accuracy relative to the reference signal at the upper limit of realistic force magnitude, as measured by the Pearson correlation coefficients: 0.9999 ± 0.0002 (10 measurements), 0.9994 ± 0.0002 (3 measurements), and 0.9731 ± 0.0027 (10 measurements), respe",
+  "authors": [
+   "Maulana R",
+   "Rák Á",
+   "Földi S",
+   "Cserey G"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter u. 50/A, 1083 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Biosensors",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/bios16100560",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 35,
+  "startup_signals": [
+   "device",
+   "sensor",
+   "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
@@ -5436,6 +5606,41 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/mi17070782",
+  "doi": "10.3390/mi17070782",
+  "title": "From Simulation to Application: Droplet-Based Microfluidics for Thermal Targeting of Cancer Cells",
+  "abstract": "This paper presents the development, fabrication, and characterization of a droplet-based microfluidic platform designed for precise local thermal treatment of cancer cells, with prospective chemical targeting as a future application. The workflow begins with a finite element model (FEM) using COMSOL Multiphysics 6.0 to characterize coupled hydrodynamic and thermal behavior, specifically analyzing temperature distributions across single-phase and three-phase regimes. Following the simulation, work has progressed to the fabrication of a microfluidic device and the characterization of its platinum heat source and temperature detector to ensure precise thermal control. To replicate realistic biochemical conditions, experiments have employed a three-phase configuration of oil, water, and fluorescent BSA solution. In the final stage, DX5-GFP MES-SA cancer cells have replaced the BSA solution to complete the measurements. To ensure reagent homogenization and consistent cellular exposure, a serpentine channel design was utilized to induce Dean vortices, which significantly enhanced internal mixing within the droplets. Fluorescence-loss experiments demonstrated that localized heating above ~60 °C induces irreversible thermal damage in both model proteins (fluorescent BSA) and cancer cells, establishing a proof-of-concept basis for precise thermal regulation at the single-droplet level.",
+  "authors": [
+   "Szomor Z",
+   "Tóth EL",
+   "Bozorádi JM",
+   "Pardy T",
+   "Jõemaa R",
+   "Fürjes P"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia."
+  ],
+  "year": 2026,
+  "journal": "Micromachines",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/mi17070782",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "device",
+   "platform"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -6902,6 +7107,155 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/s26217025",
+  "doi": "10.3390/s26217025",
+  "title": "Arrowhead Workflow Choreography: A Formal Definition of Recipes and Their Execution Model",
+  "abstract": "The Eclipse Arrowhead Framework provides a service-oriented architecture for distributed industrial automation through service discovery, authorization, orchestration, and quality-of-service-aware service selection. While the framework formally defines the execution of individual service interactions, it does not provide a mathematical semantics for coordinating multiple dependent service invocations into executable workflows. This paper presents a compact mathematical execution model for Arrowhead workflow choreography. Rather than introducing a new orchestration mechanism, the proposed model extends the Arrowhead Framework conservatively by treating workflow execution as the repeated compilation of workflow steps into ordinary Arrowhead service requests. The model introduces formal representations of workflow recipes and workflow sessions, together with a compact execution model that maps executable workflow steps to ordinary Arrowhead orchestration requests and service invocations. A worked example demonstrates how the notation can be instantiated for a generic setting, whereas another example shows a concrete temperature-control workflow, and a third example a shared-tool delivery workflow in a forklift assembly plant. The resulting formalization preserves the service-oriented semantics of the Arrowhead Framework while providing a mathematically precise model for workflow e",
+  "authors": [
+   "Varga P"
+  ],
+  "affiliations": [
+   "Department of Telecommunications and Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s26217025",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/microorganisms14112631",
+  "doi": "10.3390/microorganisms14112631",
+  "title": "Phylogenetic Analysis, Association of Antibiotic Resistance and Biofilm-Production in &lt;i&gt;Escherichia coli&lt;/i&gt; Clinical Isolates: A Single-Center Study",
+  "abstract": "Escherichia coli is a major human pathogen, and it can develop antimicrobial resistance (AMR) and produce biofilm, both contribute to therapeutic failure. We investigated the relationship between AMR, biofilm formation and genomic background in clinical E. coli isolates. Biofilm formation and minimum inhibitory concentrations (MICs) were determined phenotypically in 86 isolates, and 39 isolates with extreme biofilm phenotypes were selected for whole-genome sequencing; 33 were retained after quality control. Acquired AMR genes, AMR-associated mutations, plasmid replicons and biofilm- and adherence-associated genes were identified, and population structure was characterized by multilocus sequence typing and phylogroup analysis. The 33 sequenced isolates represented 20 sequence types (STs), including ST12, ST69, ST73, ST127, ST131, ST141 and ST1993. Acquired AMR genes were detected in 16/33 isolates, including blaCTX-M-1, blaCTX-M-15, blaCTX-M-27 and qnrS1. Biofilm formation was not significantly associated with MIC values, acquired AMR gene count or AMR-associated mutation count. In contrast, the number of biofilm- and adherence-associated genes correlated positively with quantitative biofilm formation (Spearman ρ = 0.564, p = 0.00064). In this study, virulence determinant genes of fimbriae, curli, adhesins, motility, autotransporters and biofilm regulation were tested. The phylo",
+  "authors": [
+   "Falus M",
+   "Kamotsay K",
+   "Szabó D",
+   "Kocsis B"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Microorganisms",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/microorganisms14112631",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.dib.2026.113247",
+  "doi": "10.1016/j.dib.2026.113247",
+  "title": "A dataset of soil-sweep tool interaction measurements on an agricultural field including cone penetration resistance, draft force, and surface profiles under varying soil moisture conditions",
+  "abstract": "This dataset contains field measurements of soil-sweep tool interactions in clay loam soil acquired at the research field of the Institute of Technology of the Hungarian University of Agriculture and Life Sciences in Gödöllő, Hungary. Measurements were conducted during three field campaigns representing distinct soil moisture conditions over the course of one year. The objective of the measurement campaign was to document soil conditions, tillage parameters, and soil response using a consistent experimental methodology at the same agricultural field. Cone Penetration Tests (CPT) were performed at multiple locations within each campaign using an Eijkelkamp 06.15.SA penetrologger, while soil moisture was measured at the same locations. Tillage experiments were carried out using three sweep tools with different working widths operated at three target working speeds. During each tillage run, draft force and speed were continuously recorded using a custom instrumented tractor. Surface profiles were measured before and after tillage using a laser profilograph for the dry and medium-moisture soil conditions. The repository is organized according to soil moisture conditions and includes raw measurement files and accompanying JSON metadata. In addition, scanned 3D models of the investigated sweep tools are provided in STL format. The dataset can be reused for studies of soil moisture ef",
+  "authors": [
+   "Nagy D",
+   "Tamás K"
+  ],
+  "affiliations": [
+   "Department of Hydrodynamic Systems, Faculty of Mechanical Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111, Budapest, Hungary.",
+   "Department of Machine and Product Design, Faculty of Mechanical Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Data in brief",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.dib.2026.113247",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/biology15222148",
+  "doi": "10.3390/biology15222148",
+  "title": "Analysis of Biomolecular Interactions with Reversible and Irreversible Binding Components Measured with a Surface Plasmon Resonance Sensor",
+  "abstract": "Surface Plasmon Resonance (SPR) is a popular method for studying biomolecular interactions without labels. One common challenge with analyzing SPR signals is that sometimes the dissociation phase does not return to the baseline quickly enough. This study aimed to create a tool to improve the accuracy of the traditional Langmuir 1:1 binding model in these tough cases, specifically for the interaction between plasminogen and fibrin. Our approach is based on the idea that there is a secondary binding component that appears to be irreversible within the measurement time. This secondary binding is mixed with the primary binding in the overall SPR signal. We developed a new mathematical method that separates the overall SPR data into three types of ligand-analyte complexes: a primary reversible complex, a secondary irreversible complex, and their combination. Using this method to analyse plasminogen binding to fibrin, we achieved improved results. Compared with the simpler model, the mean adjusted coefficient of determination increased from 0.59 to 0.75, and the normalized root mean square error decreased from 1.9% to 1.4%. The binding parameters we obtained using our model closely matched values from other techniques, supporting the effectiveness of our approach.",
+  "authors": [
+   "Beinrohr L",
+   "Nikolova N",
+   "Farkas VJ",
+   "Ivanova A",
+   "Kolev K",
+   "Tenekedjiev K"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "year": 2026,
+  "journal": "Biology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/biology15222148",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ceb.2026.102676",
+  "doi": "10.1016/j.ceb.2026.102676",
+  "title": "Mapping chemoattractant gradients in live tissues",
+  "abstract": "Chemoattractant gradients guide cell migration in immunity, tissue repair, and development, yet their spatial and temporal distribution remains difficult to measure. In this review, we discuss how the field is moving beyond static source maps and indirect cellular proxies toward direct visualization of extracellular guidance cues. We outline the strengths and limitations of classical approaches for inferring chemoattractant gradients and highlight new strategies provided by genetically encoded chemoattractant indicators (GECHIs). Emerging PBP- and GPCR-based biosensors enable continuous visualization and localization of extracellular ligands in living tissues using fluorescence intensity- or lifetime-based readouts. Although the current toolbox is limited to a small number of chemoattractants, ongoing sensor development is likely to expand ligand coverage and enable multiplexed measurements with spectrally distinct sensors in the near future.",
+  "authors": [
+   "Vámosi B",
+   "Enyedi B"
+  ],
+  "affiliations": [
+   "Department of Physiology, Semmelweis University, Faculty of Medicine, Tűzoltó utca 37-47, H-1094, Budapest, Hungary; HCEMM-SE Inflammatory Signaling Research Group, Department of Physiology, Semmelweis University, H-1094, Budapest, Hungary.",
+   "Department of Physiology, Semmelweis University, Faculty of Medicine, Tűzoltó utca 37-47, H-1094, Budapest, Hungary; MTA-SE Lendület Tissue Damage Research Group, Hungarian Academy of Sciences and Semmelweis University, H-1094, Budapest, Hungary; HCEMM-SE Inflammatory Signaling Research Group, Department of Physiology, Semmelweis University, H-1094, Budapest, Hungary. Electronic address: enyedi.balazs@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Current opinion in cell biology",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.ceb.2026.102676",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -8047,6 +8401,76 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/bios16100550",
+  "doi": "10.3390/bios16100550",
+  "title": "Investigation of Extracellular Vesicle Corona Formation with Label-Free Optical Waveguide Lightmode Spectroscopy Method",
+  "abstract": "Extracellular vesicles (EVs) are lipid bilayer-delimited particles that are naturally released from all types of cells into the extracellular environment. During their release to the extracellular space, EVs adsorb biomolecules, collectively designated as EV corona. In this study, we developed a novel method for immobilizing EVs and assessing their capacity to bind biomolecules, using human serum albumin (HSA) as a model molecule for corona acquisition and optical waveguide lightmode spectroscopy as the analytical technique. Ten ng/mL poly-L-lysine (15-30 kDa), prepared in 42 mM TRIS buffer at pH 7.4, was used to achieve non-specific immobilization of EVs at a concentration of 4.5 × 1010 particles/mL, and also to provide surface passivation against proteins. The experiments were performed at 25 °C with a 100 µL/min flow rate. The optimal HSA detection range was between 1 and 100 ng/mL with EC50 = 2.39 ng/mL. A mathematical model was also established to determine the estimated number of HSA molecules that can be bound on the surface of EVs. In saturation experiments it was demonstrated that the magnitude of HSA bound on the surface of EVs corresponded to the theoretical estimate. After its development, the method was further tested using human plasma and a chosen protein (DJ-1) as well as non-protein corona components, specifically double-stranded DNA and a microRNA (miR494).",
+  "authors": [
+   "Bokrossy P",
+   "Szebeni B",
+   "Visnovitz T",
+   "Lenzinger D",
+   "Pállinger É",
+   "Fekete N",
+   "Försönits AI",
+   "Varga Z",
+   "Mihály J",
+   "Fórizs B",
+   "Pap D",
+   "Veres-Székely A",
+   "Szász C",
+   "Raufi J",
+   "Buzás EI",
+   "Szabó AJ",
+   "Vannay Á",
+   "Adányi N"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Biosensors",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/bios16100550",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1021/acsomega.6c03090",
+  "doi": "10.1021/acsomega.6c03090",
+  "title": "Practical Microwave-Assisted Recirculated Flow Esterification at Atmospheric Pressure",
+  "abstract": "In our previous publications, we reported on esterifications carried out in a circulating flow MW system. It was found that circulation enables direct insight into the reactions from both chemical and energy perspectives. We examined productivity and scalability in terms of substrate, temperature, flow rate, and catalyst, and also analyzed the processes from the point of view of energy. Compared to the conventional linear setup, the circulation resulted in a significantly higher reaction rate, and thus a higher productivity, due to a drastic increase in flow rate. However, it also became clear that higher flow rates impose a substantially higher load on both the MW equipment and the overall system, which may easily lead to pipe perforations or instantaneous seal wear due to the higher operating pressure generated by the back pressure regulator (BPR) control unit. As higher pressures are associated with elevated temperatures, this raises considerable safety concerns. In this article, we aimed to eliminate the BPR unit. While this approach sacrifices a key advantage typically associated with the MW technology by restricting the operation to atmospheric pressure, the capabilities offered by the circulation solution may compensate for the inherent limitations of the new system, and, in turn, the safety risk may be reduced.",
+  "authors": [
+   "Schindler J",
+   "Harján R",
+   "Keglevich G"
+  ],
+  "affiliations": [
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ACS omega",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acsomega.6c03090",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
   "budapest_link": "strong"
  },
  {
@@ -10330,6 +10754,40 @@
   "startup_score": 25,
   "startup_signals": [
    "sensor"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/s25206393",
+  "doi": "10.3390/s25206393",
+  "title": "Sensitivity Analysis of Localized Electrochemical Impedance Spectroscopy Towards Tomography-on-a-Chip",
+  "abstract": "Electrical impedance measurements are traditionally macroscopic screening techniques designed to obtain information about the macroscopic internal structure of biological systems. In order to overcome the limitations that the technology detects, mainly with the bulk properties, a miniaturization is employed by developing a complex microfluidic system to achieve cell-scale information. In this work, a microelectrode array was incorporated into a microfluidic chip, allowing localized Electrochemical Impedance Spectroscopy (EIS) measurements, providing impedance data obtained in the spatial and frequency domains simultaneously. The height of the capillary in the microfluidic system was also systematically modified; hence, three types of channels with heights of 10 μm, 30 μm, and 50 μm were developed and studied. The EIS data collection was implemented using two different strategies (two- and four-electrode techniques). Sensitivity analysis was conducted using a microbead solution, where the linear mapping of the number of microbeads along the channel was achieved by EIS. Based on the findings, a complete overview of each measurement implementation was obtained, which is well explained by the physical background presented in the paper. In the case where the capillary height (10 μm) is comparable to the diameter of the microbeads (6 μm), the four-electrode technique detected the bea",
+  "authors": [
+   "Bató L",
+   "Fürjes P",
+   "Bozorádi JM",
+   "Tadić V",
+   "Odry P",
+   "Vizvári Z"
+  ],
+  "affiliations": [
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/s25206393",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "electrode"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
   "budapest_link": "strong"

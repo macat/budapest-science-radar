@@ -1732,6 +1732,49 @@
   "s2_checked": true
  },
  {
+  "name": "Balogh GT",
+  "papers": [
+   "10.3390/pharmaceutics18111497",
+   "10.1016/j.slast.2026.100450",
+   "10.1021/acs.jcim.5c02931",
+   "10.3389/fvets.2026.1874230",
+   "10.1080/03602532.2026.2625088"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rakpart 3, Budapest 1111, Hungary; Mcule.com Kft, Bartók Béla út 105-113, Budapest, 1115, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary; Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rakpart 3, Budapest 1111, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary; Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllöi Str. 26, H-1085 Budapest, Hungary.",
+   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Müegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Electrical Engineering (ESAT), STADIUS Center for Dynamical Systems, Signal Processing and Data Analytics, KU Leuven, 3001 Leuven, Belgium.",
+   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
+   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Center for Pharmacology and Drug Research and Development, Department of Pharmaceutical Chemistry, Semmelweis University, Budapest, Hungary.",
+   "Department of Chemical and Environmental Process Engineering, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "ai",
+   "materials"
+  ],
+  "total_cited_in_set": 0,
+  "s2_paper_count": 1,
+  "s2_citation_count": 0,
+  "s2_checked": true
+ },
+ {
   "name": "Tóth B",
   "papers": [
    "10.3389/fnins.2026.1739294",
@@ -2582,39 +2625,6 @@
   "s2_checked": true
  },
  {
-  "name": "Balogh GT",
-  "papers": [
-   "10.1016/j.slast.2026.100450",
-   "10.1021/acs.jcim.5c02931",
-   "10.3389/fvets.2026.1874230",
-   "10.1080/03602532.2026.2625088"
-  ],
-  "affiliations": [
-   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rakpart 3, Budapest 1111, Hungary; Mcule.com Kft, Bartók Béla út 105-113, Budapest, 1115, Hungary.",
-   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary.",
-   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary; Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rakpart 3, Budapest 1111, Hungary.",
-   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes Endre u. 9., H-1092 Budapest, Hungary; Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllői u. 26., H-1085, Budapest, Hungary; Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
-   "Center for Pharmacology and Drug Research & Development, Semmelweis University, Üllöi Str. 26, H-1085 Budapest, Hungary.",
-   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Müegyetem rkp. 3, H-1111 Budapest, Hungary.",
-   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Müegyetem rkp. 3, H-1111 Budapest, Hungary.",
-   "Department of Electrical Engineering (ESAT), STADIUS Center for Dynamical Systems, Signal Processing and Data Analytics, KU Leuven, 3001 Leuven, Belgium.",
-   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
-   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
-   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Center for Pharmacology and Drug Research and Development, Department of Pharmaceutical Chemistry, Semmelweis University, Budapest, Hungary.",
-   "Department of Chemical and Environmental Process Engineering, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Pharmaceutical Chemistry, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "drug-discovery",
-   "ai",
-   "materials"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Vanduffel W",
   "papers": [
    "10.1038/s41434-025-00567-0",
@@ -2753,7 +2763,10 @@
    "materials",
    "general"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 11,
+  "s2_citation_count": 31,
+  "s2_checked": true
  },
  {
   "name": "Brezóczki B",
@@ -2841,7 +2854,10 @@
    "drug-discovery",
    "imaging"
   ],
-  "total_cited_in_set": 9
+  "total_cited_in_set": 9,
+  "s2_paper_count": 5,
+  "s2_citation_count": 9,
+  "s2_checked": true
  },
  {
   "name": "Kozlovszky M",
@@ -2873,7 +2889,10 @@
    "drug-discovery",
    "robotics"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 267,
+  "s2_citation_count": 1288,
+  "s2_checked": true
  },
  {
   "name": "Csomos A",
@@ -3607,6 +3626,35 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Antal I",
+  "papers": [
+   "10.3390/pharmaceutics18111497",
+   "10.3389/fvets.2026.1874230",
+   "10.1371/journal.pone.0299501"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary.",
+   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
+   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Budapest, Hungary.",
+   "Department of Physiology, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Systems and Control Laboratory, HUN-REN Institute for Computer Science and Control (SZTAKI), Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Hernádi I",
   "papers": [
    "10.1016/j.isci.2026.116384",
@@ -4082,6 +4130,29 @@
   "total_cited_in_set": 2
  },
  {
+  "name": "Cserey G",
+  "papers": [
+   "10.3390/bios16100560",
+   "10.1038/s41467-026-76574-5",
+   "10.3389/frobt.2025.1537470"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter u. 50/A, 1083 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland.",
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "neuro",
+   "robotics"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Sipos L",
   "papers": [
    "10.1007/s13197-025-06528-0",
@@ -4108,6 +4179,38 @@
    "general"
   ],
   "total_cited_in_set": 6
+ },
+ {
+  "name": "Varga Z",
+  "papers": [
+   "10.1136/bmjopen-2026-120474",
+   "10.1002/cssc.70661",
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu.",
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Chemical & Analytical Development, Novartis Pharma AG, Basel, Switzerland.",
+   "Department of Chemistry, Eszterházy Károly Catholic University, Eger, Hungary.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Keresztes A",
@@ -4257,6 +4360,36 @@
    "imaging"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Fürjes P",
+  "papers": [
+   "10.3390/mi17070782",
+   "10.3390/s25206393",
+   "10.3390/s24247987"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia.",
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary.",
+   "BrainVisionCenter, H-1094 Budapest, Hungary.",
+   "Chemical Biology Research Group, Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences, H-1117 Budapest, Hungary.",
+   "Complex Fluid Research Department, Institute of Solid-State Physics and Optics, HUN-REN Wigner Research Centre for Physics, H-1121 Budapest, Hungary.",
+   "HUN-REN Institute of Experimental Medicine, H-1083 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "imaging",
+   "neuro",
+   "bci",
+   "materials"
+  ],
+  "total_cited_in_set": 3
  },
  {
   "name": "Keserű GM",
@@ -5770,6 +5903,30 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Angi R",
+  "papers": [
+   "10.3390/pharmaceutics18111497",
+   "10.3389/fvets.2026.1874230"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary.",
+   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
+   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Varga G",
   "papers": [
    "10.1111/jopr.70183",
@@ -7062,6 +7219,24 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Földi S",
+  "papers": [
+   "10.3390/bios16100560",
+   "10.3389/frobt.2025.1537470"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter u. 50/A, 1083 Budapest, Hungary.",
+   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Jedlik Innovation Ltd., Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "robotics"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Kas B",
   "papers": [
    "10.1136/bmjopen-2026-120474",
@@ -7137,32 +7312,6 @@
    "sleep"
   ],
   "total_cited_in_set": 0
- },
- {
-  "name": "Varga Z",
-  "papers": [
-   "10.1136/bmjopen-2026-120474",
-   "10.1002/cssc.70661"
-  ],
-  "affiliations": [
-   "Bethesda Children's Hospital, Budapest, Hungary.",
-   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu.",
-   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Chemical & Analytical Development, Novartis Pharma AG, Basel, Switzerland.",
-   "Department of Chemistry, Eszterházy Károly Catholic University, Eger, Hungary.",
-   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
-  ],
-  "themes": [
-   "ai",
-   "imaging",
-   "medtech",
-   "drug-discovery",
-   "speech",
-   "materials"
-  ],
-  "total_cited_in_set": 1
  },
  {
   "name": "Nemecz Z",
@@ -7475,23 +7624,23 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Cserey G",
+  "name": "Nagy D",
   "papers": [
-   "10.1038/s41467-026-76574-5",
-   "10.3389/frobt.2025.1537470"
+   "10.1007/s11357-026-02424-3",
+   "10.1016/j.dib.2026.113247"
   ],
   "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland.",
-   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
-   "Jedlik Innovation Ltd., Budapest, Hungary."
+   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Research, Budapest, Hungary.",
+   "International Training Program in Geroscience, Doctoral College, Health Sciences Division/Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
+   "International Training Program in Geroscience, Doctoral College, Health Sciences Division/Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary. zoltan-ungvari@ou.edu.",
+   "Department of Hydrodynamic Systems, Faculty of Mechanical Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111, Budapest, Hungary.",
+   "Department of Machine and Product Design, Faculty of Mechanical Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111, Budapest, Hungary."
   ],
   "themes": [
    "neuro",
-   "medtech",
-   "robotics"
+   "imaging",
+   "general"
   ],
   "total_cited_in_set": 1
  },
@@ -7514,6 +7663,29 @@
   "themes": [
    "neuro",
    "speech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabó AJ",
+  "papers": [
+   "10.1007/s11912-026-01854-8",
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, H-1085, Hungary.",
+   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary.",
+   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary. garami.miklos@semmelweis.hu.",
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "general"
   ],
   "total_cited_in_set": 0
  },
@@ -7742,6 +7914,28 @@
   "themes": [
    "medtech",
    "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bozorádi JM",
+  "papers": [
+   "10.3390/mi17070782",
+   "10.3390/s25206393"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia.",
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "imaging"
   ],
   "total_cited_in_set": 0
  },
@@ -8024,6 +8218,26 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Varga P",
+  "papers": [
+   "10.1016/j.ejca.2026.117820",
+   "10.3390/s26217025"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Bethesda Children's Hospital, Bethesda utca 3, Budapest 1146, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, Budapest 1094, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Egry József utca 1, Budapest 1111, Hungary.",
+   "Department of Telecommunications and Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Török S",
   "papers": [
    "10.1016/j.ejphar.2026.179293",
@@ -8174,6 +8388,29 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Mihály J",
+  "papers": [
+   "10.1002/cssc.70661",
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Chemical & Analytical Development, Novartis Pharma AG, Basel, Switzerland.",
+   "Department of Chemistry, Eszterházy Károly Catholic University, Eger, Hungary.",
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Schneider B",
   "papers": [
    "10.3390/jcm15114317",
@@ -8261,29 +8498,6 @@
    "bci"
   ],
   "total_cited_in_set": 3
- },
- {
-  "name": "Antal I",
-  "papers": [
-   "10.3389/fvets.2026.1874230",
-   "10.1371/journal.pone.0299501"
-  ],
-  "affiliations": [
-   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
-   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
-   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Department of Pharmaceutics, Semmelweis University, Budapest, Hungary.",
-   "Department of Physiology, Semmelweis University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Systems and Control Laboratory, HUN-REN Institute for Computer Science and Control (SZTAKI), Budapest, Hungary."
-  ],
-  "themes": [
-   "drug-discovery",
-   "materials",
-   "medtech"
-  ],
-  "total_cited_in_set": 4
  },
  {
   "name": "Pavlik A",
@@ -11378,6 +11592,132 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Filipszki G",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kecskés BA",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Király M",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hamar D",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kovacs Z",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ludányi K",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kállai-Szabó N",
+  "papers": [
+   "10.3390/pharmaceutics18111497"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Food Measurements and Process Control, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Somlói Str. 14-16., 1118 Budapest, Hungary.",
+   "Department of Pharmaceutical Chemistry, Semmelweis University, Hőgyes E. Street 9, 1092 Budapest, Hungary.",
+   "Department of Pharmaceutics, Semmelweis University, Hőgyes E. Str. 7-9, 1092 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Al-Mohammad YN",
   "papers": [
    "10.1111/jopr.70183"
@@ -13602,6 +13942,125 @@
   "total_cited_in_set": 2
  },
  {
+  "name": "Jakab K",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabó T",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bakos I",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Chang AY",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Wang J",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Horváth V",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Keresztes Z",
+  "papers": [
+   "10.1021/acssensors.5c04764"
+  ],
+  "affiliations": [
+   "Department of Chemical and Nanoengineering, University of California, San Diego, La Jolla, California 92093, United States.",
+   "Department of Inorganic and Analytical Chemistry, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest 1111, Hungary.",
+   "Functional Interfaces Research Group. Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Magyar tudósok krt. 2, Budapest 1117, Hungary.",
+   "HUN-REN-BME Computation Driven Chemistry Research Group, Műegyetem rkp. 3, Budapest 1111, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Horvath D",
   "papers": [
    "10.1177/23800844251403962"
@@ -14471,6 +14930,20 @@
   ],
   "themes": [
    "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gyurcsányi RE",
+  "papers": [
+   "10.2533/chimia.2026.487"
+  ],
+  "affiliations": [
+   "Department of Inorganic and Analytical Chemistry, Faculty of Chemical Technology and Biotechnology, Budapest University ot Technology and Economics, Müegyetem rkp. 3, Budapest, H-1111."
+  ],
+  "themes": [
+   "ai",
+   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -15708,6 +16181,60 @@
   "themes": [
    "medtech",
    "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Domjan A",
+  "papers": [
+   "10.3390/s26227207"
+  ],
+  "affiliations": [
+   "Doctoral School on Safety and Security Sciences, Óbuda University Budapest, 96/B Bécsi Street, 1034 Budapest, Hungary.",
+   "Institute of Safety Science and Cybersecurity, Óbuda University Budapest, 96/B Bécsi Street, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Berek L",
+  "papers": [
+   "10.3390/s26227207"
+  ],
+  "affiliations": [
+   "Doctoral School on Safety and Security Sciences, Óbuda University Budapest, 96/B Bécsi Street, 1034 Budapest, Hungary.",
+   "Institute of Safety Science and Cybersecurity, Óbuda University Budapest, 96/B Bécsi Street, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Maulana R",
+  "papers": [
+   "10.3390/bios16100560"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter u. 50/A, 1083 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Rák Á",
+  "papers": [
+   "10.3390/bios16100560"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter u. 50/A, 1083 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech"
   ],
   "total_cited_in_set": 0
  },
@@ -17831,23 +18358,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Nagy D",
-  "papers": [
-   "10.1007/s11357-026-02424-3"
-  ],
-  "affiliations": [
-   "Fodor Center for Prevention and Healthy Aging, Semmelweis University, Budapest, Hungary.",
-   "Institute for Translational Research, Budapest, Hungary.",
-   "International Training Program in Geroscience, Doctoral College, Health Sciences Division/Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary.",
-   "International Training Program in Geroscience, Doctoral College, Health Sciences Division/Institute of Preventive Medicine and Public Health, Semmelweis University, Budapest, Hungary. zoltan-ungvari@ou.edu."
-  ],
-  "themes": [
-   "neuro",
-   "imaging"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Kordestan KV",
   "papers": [
    "10.1007/s11357-026-02424-3"
@@ -18645,23 +19155,6 @@
  },
  {
   "name": "Holló P",
-  "papers": [
-   "10.1007/s11912-026-01854-8"
-  ],
-  "affiliations": [
-   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, H-1085, Hungary.",
-   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary.",
-   "Pediatric Center, Semmelweis University, Budapest, H-1094, Hungary. garami.miklos@semmelweis.hu."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Szabó AJ",
   "papers": [
    "10.1007/s11912-026-01854-8"
   ],
@@ -19756,6 +20249,70 @@
   ],
   "themes": [
    "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szomor Z",
+  "papers": [
+   "10.3390/mi17070782"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tóth EL",
+  "papers": [
+   "10.3390/mi17070782"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pardy T",
+  "papers": [
+   "10.3390/mi17070782"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Jõemaa R",
+  "papers": [
+   "10.3390/mi17070782"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1034 Budapest, Hungary.",
+   "Microsystems Laboratory, Institute of Technical Physics and Materials Science, HUN-REN Centre for Energy Research, 1121 Budapest, Hungary.",
+   "Thomas Johann Seebeck Department of Electronics, Tallinn University of Technology, 19086 Tallinn, Estonia."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
   ],
   "total_cited_in_set": 0
  },
@@ -21658,23 +22215,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Varga P",
-  "papers": [
-   "10.1016/j.ejca.2026.117820"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Bethesda Children's Hospital, Bethesda utca 3, Budapest 1146, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca 37-47, Budapest 1094, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Baross utca 22, Budapest 1085, Hungary; Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Egry József utca 1, Budapest 1111, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Agócs G",
   "papers": [
    "10.1016/j.ejca.2026.117820"
@@ -23388,23 +23928,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Mihály J",
-  "papers": [
-   "10.1002/cssc.70661"
-  ],
-  "affiliations": [
-   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Chemical & Analytical Development, Novartis Pharma AG, Basel, Switzerland.",
-   "Department of Chemistry, Eszterházy Károly Catholic University, Eger, Hungary.",
-   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary."
-  ],
-  "themes": [
-   "imaging",
-   "materials"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Hauk P",
   "papers": [
    "10.1002/cssc.70661"
@@ -23469,6 +23992,212 @@
   "themes": [
    "imaging",
    "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Falus M",
+  "papers": [
+   "10.3390/microorganisms14112631"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kamotsay K",
+  "papers": [
+   "10.3390/microorganisms14112631"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szabó D",
+  "papers": [
+   "10.3390/microorganisms14112631"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kocsis B",
+  "papers": [
+   "10.3390/microorganisms14112631"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tamás K",
+  "papers": [
+   "10.1016/j.dib.2026.113247"
+  ],
+  "affiliations": [
+   "Department of Hydrodynamic Systems, Faculty of Mechanical Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111, Budapest, Hungary.",
+   "Department of Machine and Product Design, Faculty of Mechanical Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111, Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Beinrohr L",
+  "papers": [
+   "10.3390/biology15222148"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Nikolova N",
+  "papers": [
+   "10.3390/biology15222148"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Farkas VJ",
+  "papers": [
+   "10.3390/biology15222148"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ivanova A",
+  "papers": [
+   "10.3390/biology15222148"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kolev K",
+  "papers": [
+   "10.3390/biology15222148"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tenekedjiev K",
+  "papers": [
+   "10.3390/biology15222148"
+  ],
+  "affiliations": [
+   "Australian Maritime College, University of Tasmania, Launceston 7248, Australia.",
+   "Department of Biochemistry, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Computer Science, Faculty of Social, Business and Computer Sciences, Varna Free University \"Chernorizets Hrabar\", 9007 Varna, Bulgaria.",
+   "Department of Mechatronics, Faculty of Engineering, Nikola Vaptsarov Naval Academy, 9002 Varna, Bulgaria."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vámosi B",
+  "papers": [
+   "10.1016/j.ceb.2026.102676"
+  ],
+  "affiliations": [
+   "Department of Physiology, Semmelweis University, Faculty of Medicine, Tűzoltó utca 37-47, H-1094, Budapest, Hungary; HCEMM-SE Inflammatory Signaling Research Group, Department of Physiology, Semmelweis University, H-1094, Budapest, Hungary.",
+   "Department of Physiology, Semmelweis University, Faculty of Medicine, Tűzoltó utca 37-47, H-1094, Budapest, Hungary; MTA-SE Lendület Tissue Damage Research Group, Hungarian Academy of Sciences and Semmelweis University, H-1094, Budapest, Hungary; HCEMM-SE Inflammatory Signaling Research Group, Department of Physiology, Semmelweis University, H-1094, Budapest, Hungary. Electronic address: enyedi.balazs@semmelweis.hu."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Enyedi B",
+  "papers": [
+   "10.1016/j.ceb.2026.102676"
+  ],
+  "affiliations": [
+   "Department of Physiology, Semmelweis University, Faculty of Medicine, Tűzoltó utca 37-47, H-1094, Budapest, Hungary; HCEMM-SE Inflammatory Signaling Research Group, Department of Physiology, Semmelweis University, H-1094, Budapest, Hungary.",
+   "Department of Physiology, Semmelweis University, Faculty of Medicine, Tűzoltó utca 37-47, H-1094, Budapest, Hungary; MTA-SE Lendület Tissue Damage Research Group, Hungarian Academy of Sciences and Semmelweis University, H-1094, Budapest, Hungary; HCEMM-SE Inflammatory Signaling Research Group, Department of Physiology, Semmelweis University, H-1094, Budapest, Hungary. Electronic address: enyedi.balazs@semmelweis.hu."
+  ],
+  "themes": [
+   "general"
   ],
   "total_cited_in_set": 1
  },
@@ -24879,23 +25608,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Angi R",
-  "papers": [
-   "10.3389/fvets.2026.1874230"
-  ],
-  "affiliations": [
-   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
-   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
-   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary."
-  ],
-  "themes": [
-   "drug-discovery",
-   "materials"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Lipathy I",
   "papers": [
    "10.3389/fvets.2026.1874230"
@@ -25660,6 +26372,286 @@
   ],
   "themes": [
    "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bokrossy P",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szebeni B",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Visnovitz T",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Lenzinger D",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pállinger É",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fekete N",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0,
+  "notes": "PPKE ITK Implantable Microsystems (neuroMEMS) — implantable microelectrodes, soft µECoG."
+ },
+ {
+  "name": "Försönits AI",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Fórizs B",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pap D",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Veres-Székely A",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szász C",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Raufi J",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Buzás EI",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vannay Á",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Adányi N",
+  "papers": [
+   "10.3390/bios16100550"
+  ],
+  "affiliations": [
+   "Biological Nanochemistry Research Group, Institute of Materials and Environmental Chemistry, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary.",
+   "Cantabio Pharmaceuticals Kft., 1149 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Budapest University of Technology and Economics, 1111 Budapest, Hungary.",
+   "Department of Plant Physiology and Molecular Plant Biology, ELTE Eötvös Loránd University, 1053 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Schindler J",
+  "papers": [
+   "10.1021/acsomega.6c03090"
+  ],
+  "affiliations": [
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Harján R",
+  "papers": [
+   "10.1021/acsomega.6c03090"
+  ],
+  "affiliations": [
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Keglevich G",
+  "papers": [
+   "10.1021/acsomega.6c03090"
+  ],
+  "affiliations": [
+   "Department of Organic Chemistry and Technology, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111 Budapest, Hungary."
+  ],
+  "themes": [
+   "materials"
   ],
   "total_cited_in_set": 0
  },
@@ -27403,22 +28395,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Földi S",
-  "papers": [
-   "10.3389/frobt.2025.1537470"
-  ],
-  "affiliations": [
-   "András Pető Faculty, Semmelweis University, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Jedlik Innovation Ltd., Budapest, Hungary."
-  ],
-  "themes": [
-   "robotics",
-   "medtech"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Makk Á",
   "papers": [
    "10.3389/frobt.2025.1537470"
@@ -28852,6 +29828,70 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Bató L",
+  "papers": [
+   "10.3390/s25206393"
+  ],
+  "affiliations": [
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Tadić V",
+  "papers": [
+   "10.3390/s25206393"
+  ],
+  "affiliations": [
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Odry P",
+  "papers": [
+   "10.3390/s25206393"
+  ],
+  "affiliations": [
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vizvári Z",
+  "papers": [
+   "10.3390/s25206393"
+  ],
+  "affiliations": [
+   "Bioimpedance Technologies Research Center, University Research and Innovation Center, Óbuda University, H-1034 Budapest, Hungary.",
+   "Department of Mechanical Engineering, Electrical Engineering and Computer Science, Technical College of Applied Sciences in Zrenjanin, 23000 Zrenjanin, Serbia.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, H-1034 Budapest, Hungary.",
+   "Institute of Information Technology, University of Dunaújváros, H-2401 Dunaújváros, Hungary."
+  ],
+  "themes": [
+   "imaging"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Bolló H",
   "papers": [
    "10.1523/eneuro.0304-20.2024"
@@ -29233,25 +30273,6 @@
  },
  {
   "name": "Kele P",
-  "papers": [
-   "10.3390/s24247987"
-  ],
-  "affiliations": [
-   "BrainVisionCenter, H-1094 Budapest, Hungary.",
-   "Chemical Biology Research Group, Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences, H-1117 Budapest, Hungary.",
-   "Complex Fluid Research Department, Institute of Solid-State Physics and Optics, HUN-REN Wigner Research Centre for Physics, H-1121 Budapest, Hungary.",
-   "HUN-REN Institute of Experimental Medicine, H-1083 Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "bci",
-   "drug-discovery",
-   "materials"
-  ],
-  "total_cited_in_set": 3
- },
- {
-  "name": "Fürjes P",
   "papers": [
    "10.3390/s24247987"
   ],
