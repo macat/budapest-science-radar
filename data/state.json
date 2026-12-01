@@ -1,7 +1,7 @@
 {
- "runs_completed": 16,
- "next_batch": 34,
- "total_papers": 443,
+ "runs_completed": 17,
+ "next_batch": 0,
+ "total_papers": 461,
  "history": [
   {
    "batch": 0,
@@ -146,7 +146,13 @@
    "query": "AFF:\"Budapest\" AND (Alzheimer OR Parkinson OR epilepsy) AND PUB_YEAR:[2024 TO 2026]",
    "added": 19,
    "at": "2026-12-01T04:20:56.008594+00:00"
+  },
+  {
+   "batch": 34,
+   "query": "AFF:\"Budapest\" AND (prosthetic OR rehabilitation OR exoskeleton) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 18,
+   "at": "2026-12-01T04:51:12.401394+00:00"
   }
  ],
- "last_run": "2026-12-01T04:20:56.008594+00:00"
+ "last_run": "2026-12-01T04:51:12.401394+00:00"
 }
