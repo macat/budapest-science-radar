@@ -4206,7 +4206,10 @@
    "ai",
    "medtech"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 15,
+  "s2_citation_count": 55,
+  "s2_checked": true
  },
  {
   "name": "Xu D",
@@ -4234,7 +4237,10 @@
    "medtech",
    "neuro"
   ],
-  "total_cited_in_set": 33
+  "total_cited_in_set": 33,
+  "s2_paper_count": 2,
+  "s2_citation_count": 80,
+  "s2_checked": true
  },
  {
   "name": "Jemni M",
@@ -4259,7 +4265,10 @@
    "emg",
    "medtech"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 33,
+  "s2_citation_count": 538,
+  "s2_checked": true
  },
  {
   "name": "Goda TJ",
@@ -4286,7 +4295,9 @@
    "medtech",
    "ai"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 2,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Li F",
