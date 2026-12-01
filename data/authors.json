@@ -568,10 +568,10 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 34,
-  "notes": "HUN-REN KOKI systems neuroscience — FLAG (Nov 2026 research): 2025-26 papers give a Medical University of Vienna present address; treat as Vienna/Budapest split, not a clean Budapest cold-email.",
   "s2_paper_count": 84,
   "s2_citation_count": 5108,
-  "s2_checked": true
+  "s2_checked": true,
+  "notes": "HUN-REN KOKI systems neuroscience — FLAG (Nov 2026 research): 2025-26 papers give a Medical University of Vienna present address; treat as Vienna/Budapest split, not a clean Budapest cold-email."
  },
  {
   "name": "Király B",
@@ -3034,8 +3034,7 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 60,
-  "s2_checked": true,
-  "s2_error": "Remote end closed connection without response"
+  "s2_checked": true
  },
  {
   "name": "Viktor P",
@@ -3511,7 +3510,10 @@
    "sleep",
    "medtech"
   ],
-  "total_cited_in_set": 29
+  "total_cited_in_set": 29,
+  "s2_paper_count": 49,
+  "s2_citation_count": 589,
+  "s2_checked": true
  },
  {
   "name": "Kovács A",
@@ -3599,7 +3601,8 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 19
+  "total_cited_in_set": 19,
+  "s2_checked": true
  },
  {
   "name": "Háden GP",
@@ -4728,7 +4731,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 105,
+  "s2_citation_count": 6936,
+  "s2_checked": true
  },
  {
   "name": "Fadel W",
@@ -4752,7 +4758,10 @@
    "bci",
    "ai"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 2,
+  "s2_citation_count": 59,
+  "s2_checked": true
  },
  {
   "name": "Paulk AC",
