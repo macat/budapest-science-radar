@@ -2140,7 +2140,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -2570,7 +2570,7 @@
   "ratings": {
    "innovation": 5,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 4
   }
  },
@@ -6342,7 +6342,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -6386,7 +6386,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -6423,7 +6423,7 @@
   "ratings": {
    "innovation": 5,
    "importance": 3,
-   "speciality": 6,
+   "speciality": 5,
    "compute": 2
   }
  },
@@ -6463,7 +6463,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -6498,7 +6498,7 @@
   "ratings": {
    "innovation": 5,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 3
   }
  },
@@ -6535,7 +6535,7 @@
   "ratings": {
    "innovation": 6,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 3
   }
  },
@@ -6585,7 +6585,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -6618,7 +6618,7 @@
   "ratings": {
    "innovation": 5,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 6
   }
  },
@@ -6872,7 +6872,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -6912,7 +6912,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -6960,6 +6960,52 @@
    "importance": 4,
    "speciality": 3,
    "compute": 4
+  }
+ },
+ {
+  "id": "10.1002/adma.73419",
+  "doi": "10.1002/adma.73419",
+  "title": "High-Yield Engineering and Identification of Oxygen-Related Modified Divacancies in 4H-SiC",
+  "abstract": "Modified divacancies in the 4H polytype of silicon carbide (SiC) exhibit enhanced charge stability and spin addressability at room temperature, making them attractive for quantum applications. However, their low formation yield and lack of direct structural identification have hindered progress. Here, we demonstrate a controllable method for high-yield engineering and identification of oxygen-related modified divacancy color centers in 4H-SiC via oxygen-ion implantation. Based on their distinct optical and spin-resonance characteristics, we experimentally resolve four types of modified divacancies. Furthermore, by measuring isotope-resolved 17O$^{17}{\\rm O}$ hyperfine interactions, we identify them as the four crystallographic configurations of oxygen-vacancy (OV) complexes. Remarkably, single OV centers account for over 90% of the total defect population and exhibit superior optical properties and spin coherence compared with defects created by conventional carbon or nitrogen implantation. We characterize the zero-phonon lines of these OV centers and reveal distinct temperature-dependent behavior in spin-readout contrast. By optimizing implantation dose and annealing temperature, we achieve high-density ensembles and observe Rabi-oscillation beating patterns associated with different orientations of basal-type defects. These results establish a high-yield route for scalable en",
+  "authors": [
+   "Hu QC",
+   "Zhou JY",
+   "Ren S",
+   "He ZX",
+   "Hao ZH",
+   "Liang RJ",
+   "Lin WX",
+   "Han X",
+   "Gali A",
+   "Xu JS",
+   "Li CF",
+   "Guo GC"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Advanced materials (Deerfield Beach, Fla.)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/adma.73419",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "implant"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
   }
  },
  {
@@ -8441,6 +8487,39 @@
   }
  },
  {
+  "id": "10.1177/08862605261485301",
+  "doi": "10.1177/08862605261485301",
+  "title": "Men's Experiences With Image-Based Sexual Abuse in the United States: Victimization Contexts, Emotional Experiences, and Perceived Vulnerabilities",
+  "abstract": "Image-based sexual abuse (IBSA) is a growing form of technology-facilitated sexual violence, with increasing prevalence across the globe and significant psychological and social consequences. This study explores the unique experiences of United States men victim-survivors of IBSA using a transcendental phenomenological approach to examine how they interpret the interpersonal contexts surrounding their victimization, the forms of abuse they experience, their emotional responses, and the factors they perceive as shaping their vulnerability. Findings highlight the role of intimate partner dynamics in facilitating abuse, with victimization commonly occurring following relational conflict. Participants also described blackmail and retaliatory dissemination as the primary forms of abuse and reported profound emotional consequences following their victimization. Socioeconomic circumstances and social identities also emerged as perceived vulnerability factors. This study underscores the importance of addressing the gendered nature of IBSA, where men (stereotypically framed as perpetrators) are increasingly recognized as victims of this form of abuse. The results call for a reexamination of societal norms around sexual violence and the legal system's response to IBSA, emphasizing the need for more inclusive support structures and policies that account for the unique experiences of male ",
+  "authors": [
+   "Gali AM",
+   "Ortiz Diaz K",
+   "Wolfart R",
+   "Eaton AA"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, USA."
+  ],
+  "year": 2026,
+  "journal": "Journal of interpersonal violence",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1177/08862605261485301",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3390/medsci14070706",
   "doi": "10.3390/medsci14070706",
   "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
@@ -9623,7 +9702,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -9893,7 +9972,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -9924,7 +10003,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -14337,6 +14416,40 @@
   }
  },
  {
+  "id": "10.1080/10538712.2026.2719687",
+  "doi": "10.1080/10538712.2026.2719687",
+  "title": "Male Service Members' Experiences of Sexual Assault Prevention Trainings in the U.S. Military",
+  "abstract": "Sexual violence in the military remains a pervasive public health and organizational concern. Although the U.S. military has implemented prevention policies and trainings, few evaluations have examined their cultural relevance or effectiveness. This exploratory study used a theory-informed qualitative design, guided by the Kirkpatrick model, to explore how military culture shapes the design, reception, and impact of sexual assault prevention trainings. Seventeen male current and former service members from four military branches participated in semi-structured interviews analyzing their perceptions and experiences with these trainings. Codebook thematic analysis revealed multiple factors influencing effectiveness across the model's four levels -reaction, learning, behavior, and results- with leadership emerging as the most influential. Participants emphasized that when leaders modeled engagement and accountability, trainings were perceived as more meaningful, whereas inaction or apathy reinforced skepticism and fear of retaliation. Findings illustrate how cultural elements such as hierarchy, masculinity norms, and heteronormativity affect training outcomes and reporting behaviors. Drawing on Connell's concept of hegemonic masculinity, the study underscores that prevention efforts must move beyond content delivery to address the cultural systems that sustain sexual violence. Res",
+  "authors": [
+   "Ortiz Diaz K",
+   "Gali A",
+   "Solomon D",
+   "Kenny MC",
+   "Stephens D"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, FL, USA."
+  ],
+  "year": 2026,
+  "journal": "Journal of child sexual abuse",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1080/10538712.2026.2719687",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1038/s41592-025-02614-5",
   "doi": "10.1038/s41592-025-02614-5",
   "title": "DREDge: robust motion correction for high-density extracellular recordings across species",
@@ -15161,7 +15274,7 @@
   "ratings": {
    "innovation": 3,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 5
   }
  },
@@ -15893,7 +16006,7 @@
   "ratings": {
    "innovation": 3,
    "importance": 2,
-   "speciality": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -16181,6 +16294,56 @@
    "importance": 3,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1103/tdb3-tqfv",
+  "doi": "10.1103/tdb3-tqfv",
+  "title": "Strain-Enhanced Spin Readout Contrast in Silicon Carbide Membranes",
+  "abstract": "Quantum defects in solids have emerged as a transformative platform for advancing quantum technologies. A key requirement for these applications is achieving high-fidelity single-spin readout, particularly at room temperature for quantum biosensing. Here, we demonstrate through ab initio simulations of a primary quantum defect in 4H silicon carbide that strain is an effective control parameter for significantly enhancing readout contrast. We validate this principle experimentally by inducing local strain in silicon carbide-on-insulator membranes, achieving a readout contrast exceeding 60% while preserving the favorable coherence properties of single spins. Our findings establish strain engineering as a powerful strategy for optimizing coherent spin-photon interfaces in PL6 divacancy centers within silicon carbide membranes and potentially other similar defect systems.",
+  "authors": [
+   "Hu H",
+   "Bian G",
+   "Yi A",
+   "Jiang C",
+   "Tan J",
+   "Luo Q",
+   "Liang B",
+   "Liu Z",
+   "Nie X",
+   "Lu D",
+   "Xiao S",
+   "Ou X",
+   "Gali Á",
+   "Zhou Y",
+   "Song Q"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Physical review letters",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1103/tdb3-tqfv",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "platform",
+   "interface"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
   }
  },
  {
@@ -16564,6 +16727,55 @@
   }
  },
  {
+  "id": "10.1038/s41467-025-59647-9",
+  "doi": "10.1038/s41467-025-59647-9",
+  "title": "Single V2 defect in 4H silicon carbide Schottky diode at low temperature",
+  "abstract": "Nanoelectrical and photonic integration of quantum optical components is crucial for scalable solid-state quantum technologies. Silicon carbide stands out as a material with mature quantum defects and a wide variety of applications in semiconductor industry. Here, we study the behaviour of single silicon vacancy (V2) colour centres in a metal-semiconductor (Au/Ti/4H-SiC) epitaxial wafer device, operating in a Schottky diode configuration. We explore the depletion of free carriers in the vicinity of the defect, as well as electrical tuning of the defect optical transition lines. By detecting single charge traps, we investigate their impact on V2 optical line width. Additionally, we investigate the charge-photon-dynamics of the V2 centre and find its dominating photon-ionisation processes characteristic rate and wavelength dependence. Finally, we probe the spin coherence properties of the V2 system in the junction and demonstrate several key protocols for quantum network applications. Our work shows the first demonstration of low temperature integration of a Schottky device with optical microstructures for quantum applications and paves the way towards fundamentally scalable and reproducible optical spin defect centres in solids.",
+  "authors": [
+   "Steidl T",
+   "Kuna P",
+   "Hesselmeier-Hüttmann E",
+   "Liu D",
+   "Stöhr R",
+   "Knolle W",
+   "Ghezellou M",
+   "Ul-Hassan J",
+   "Schober M",
+   "Bockstedte M",
+   "Bian G",
+   "Gali A",
+   "Vorobyov V",
+   "Wrachtrup J"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "year": 2025,
+  "journal": "Nature communications",
+  "cited_by": 6,
+  "url": "https://doi.org/10.1038/s41467-025-59647-9",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "startup_score": 35,
+  "startup_signals": [
+   "device"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1038/s41467-025-61388-8",
   "doi": "10.1038/s41467-025-61388-8",
   "title": "Quantum emission from coupled spin pairs in hexagonal boron nitride",
@@ -16598,7 +16810,7 @@
   "ratings": {
    "innovation": 3,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -16648,6 +16860,47 @@
    "innovation": 3,
    "importance": 3,
    "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1002/smsc.202500013",
+  "doi": "10.1002/smsc.202500013",
+  "title": "Recent Advances in the Synthesis, Optical Properties, and Applications of Fluorescent Silicon Carbide Quantum Dots",
+  "abstract": "Earth-abundant, fluorescent silicon carbide (SiC) quantum dots (QDs) have recently attracted remarkable attention on account of their long-term chemical and optical stability and impressive biocompatibility. However, there has been a long-standing debate among researchers concerning whether radiative recombination in SiC QDs is governed by quantum confinement effects or by surface-related states. Herein, the underlying mechanism responsible for the photoluminescence observed in SiC QDs is elucidated. Significant progress made through the development of advanced strategies for synthesizing ultrasmall SiC QDs and modifying their surfaces with functional groups, conjugated molecules, and protective shells is discussed. Subsequently, the potential for engineered SiC QDs to be applied to a range of sectors, including energy (photocatalytic-based CO2 reduction systems), electronics/optoelectronics (electroluminescent white light-emitting diodes, nonlinear optics, and quantum sensing), and biomedicine (cell imaging and biosensors), is reviewed. Finally, this review is summarized with some forward-looking challenges and prospects.",
+  "authors": [
+   "Hasanzadeh Azar M",
+   "Jahanzamin J",
+   "Ji Z",
+   "Kitai A",
+   "Beke D",
+   "Gali A"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada."
+  ],
+  "year": 2025,
+  "journal": "Small science",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1002/smsc.202500013",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "startup_score": 34,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -17344,6 +17597,44 @@
   }
  },
  {
+  "id": "10.1002/advs.202503350",
+  "doi": "10.1002/advs.202503350",
+  "title": "Solid State Defect Emitters With no Electrical Activity",
+  "abstract": "Point defects may introduce defect levels into the fundamental bandgap of the host semiconductors that alter the electrical properties of the material. As a consequence, the in-gap defect levels and states automatically lower the threshold energy of optical excitation associated with the optical gap of the host semiconductor. It is, therefore, a common assumption that solid-state defect emitters in semiconductors ultimately alter the conductivity of the host. This study demonstrate, on a particular defect in 4H silicon carbide, that an unrecognized class of point defects exists that are optically active but electrically inactive in the ground state.",
+  "authors": [
+   "Li P",
+   "Li S",
+   "Udvarhelyi P",
+   "Huang B",
+   "Gali A"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, 90095, USA.",
+   "Department of Physics, Beijing Normal University, Beijing, 100875, China."
+  ],
+  "year": 2025,
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1002/advs.202503350",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "materials"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3389/fimmu.2025.1623848",
   "doi": "10.3389/fimmu.2025.1623848",
   "title": "CoreTIA: a modular, statistically robust transduction inhibition assay for AAV neutralization",
@@ -17677,6 +17968,47 @@
   }
  },
  {
+  "id": "10.1136/bmjopen-2025-098893",
+  "doi": "10.1136/bmjopen-2025-098893",
+  "title": "Maximizing Ageing Using Volunteer Engagement (MAUVE): one health system's journey to spread a volunteer-based intervention for acutely ill older adults - a prospective observational study",
+  "abstract": "ObjectivesOlder inpatients face a higher risk of delirium, falls and functional decline during hospital stays. Volunteer programmes have been shown to improve patient outcomes in single settings, but little is known about their implementation and spread across multiple care environments. This study describes the implementation and system-wide spread of Maximizing Ageing Using Volunteer Engagement (MAUVE)-a volunteer-based programme supporting older patients' cognitive, physical and social well-being-and evaluates its impact on healthcare staff satisfaction.DesignA prospective observational service evaluation.SettingEmergency department, seven acute in-patient care units and two transitional care units within a Canadian hospital system from January to December 2019.ParticipantsOlder patients receiving care, volunteers delivering interventions and front-line nursing staff.InterventionsTrained volunteers delivered up to six types of interventions targeting patients' cognitive stimulation, physical activity, social engagement, functional support, orientation and companionship.Outcome measuresStaff satisfaction with the MAUVE programme was measured using a structured survey administered 6 months after programme implementation. Data on patients and volunteers-including the number and type of interventions delivered, volunteer hours and patient reach-were also collected to assess feas",
+  "authors": [
+   "Kokorelias KM",
+   "Foster N",
+   "Gali A",
+   "Ellis B",
+   "Melady D",
+   "Sinha SK"
+  ],
+  "affiliations": [
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "year": 2025,
+  "journal": "BMJ open",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1136/bmjopen-2025-098893",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1016/j.jvscit.2025.101836",
   "doi": "10.1016/j.jvscit.2025.101836",
   "title": "Feasibility of a sutureless anastomotic technique in robot-assisted vascular surgery",
@@ -17710,6 +18042,56 @@
    "importance": 2,
    "speciality": 5,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1021/acs.nanolett.5c03575",
+  "doi": "10.1021/acs.nanolett.5c03575",
+  "title": "Experimental Observation of Spin Defects in the van der Waals Material GeS&lt;sub&gt;2&lt;/sub&gt;",
+  "abstract": "Spin defects in atomically thin two-dimensional (2D) materials are promising for quantum applications, particularly quantum sensing. The long coherence times of the spin defects enable high sensitivity in measurements of the fluctuations of the targeted physical parameters. However, the nuclear-spin bath remains a major source of decoherence. Here, we reveal the presence of optically addressable spin defects in germanium disulfide (β-GeS2) characterized by a wide bandgap and potential nuclear-spin-free lattice. Coherent control of the spin defects has been successfully demonstrated, and the coherence time T2 at 5 K can achieve tens of microseconds, 100 times that of a negatively charged boron vacancy (VB-) in hexagonal boron nitride. An optical-spin defect pair model proposed recently has been used to explain their dynamics. Finally, we use density functional theory calculations to propose possible candidate structures for the spin defects.",
+  "authors": [
+   "Liu W",
+   "Li S",
+   "Guo NJ",
+   "Zeng XD",
+   "Xie LK",
+   "Liu JY",
+   "Ma YH",
+   "Wu YQ",
+   "Wang YT",
+   "Wang ZA",
+   "Ren JM",
+   "Ao C",
+   "Xu JS",
+   "Tang JS",
+   "Gali A",
+   "Li CF",
+   "Guo GC"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "year": 2025,
+  "journal": "Nano letters",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1021/acs.nanolett.5c03575",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "startup_score": 29,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
   }
  },
  {
@@ -17810,7 +18192,7 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
-   "speciality": 5,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -17847,6 +18229,48 @@
    "innovation": 4,
    "importance": 3,
    "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1021/acsphotonics.4c01662",
+  "doi": "10.1021/acsphotonics.4c01662",
+  "title": "Telecom Light-Emitting Diodes Based on Nanoconfined Self-Assembled Silicon-Based Color Centers",
+  "abstract": "Silicon color centers (SiCCs) have recently emerged as potential building blocks for light emitters in Si photonics, quantum emitters with spin storage capabilities, and Si-based quantum repeaters. We have recently developed a noninvasive method to engineer carbon-related SiCCs confined to ultrathin nanolayers within a pristine crystalline environment, which is of utmost importance for the photostability of SiCCs. Here, we demonstrate embedding these C-doping-based SiCCs into the only 9 nm wide intrinsic region of a p-i-n diode using the epitaxial self-assembly of color centers. We report electrically pumped light emission with an exponential increase in the intensity as a function of the driving current until saturation. We associate this property with the shift of quasi-Fermi-level position upon electrical driving, which simultaneously improves the spectral homogeneity of the engineered SiCCs. Despite the low employed growth temperatures, our study demonstrates the electrical control and driving of near-infrared emitters in high-quality silicon diodes, an essential milestone for advancing classical and quantum optoelectronics.",
+  "authors": [
+   "Salomon A",
+   "Aberl J",
+   "Prado Navarrete E",
+   "Karaman M",
+   "Lang OE",
+   "Primetzhofer D",
+   "Deák P",
+   "Gali Á",
+   "Fromherz T",
+   "Brehm M"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "year": 2025,
+  "journal": "ACS photonics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acsphotonics.4c01662",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -18602,6 +19026,47 @@
   }
  },
  {
+  "id": "10.7759/cureus.88162",
+  "doi": "10.7759/cureus.88162",
+  "title": "Side Effects Associated With Respiratory Syncytial Virus Prefusion F (RSVpreF) Maternal Vaccination: A Scoping Review",
+  "abstract": "Respiratory syncytial virus (RSV) is a leading cause of lower respiratory tract infections (LRTIs), with significant morbidity and mortality in infants. In August 2023, the Pfizer RSVpreF (respiratory syncytial virus prefusion F) vaccine was approved in the United States for maternal immunization, aiming to reduce RSV-related illness in neonates. The vaccine has proven efficacy in preventing severe LRTI in infants. However, limited research exists on its potential side effects, particularly on maternal health outcomes. This scoping review aimed to assess the extent and type of evidence available regarding safety and maternal side effects of the Pfizer RSVpreF vaccine when administered during pregnancy. A systematic search was conducted across six databases, including Ovid MEDLINE, Embase, CINAHL (Cumulative Index to Nursing and Allied Health Literature), Cochrane Central, Web of Science, and ClinicalTrials.gov, for peer-reviewed studies published between January 2020 and September 2024. Studies focusing on maternal outcomes following RSVpreF vaccine administration in pregnancy were included. Data extraction and analysis were performed following the Joanna Briggs Institute (JBI) methodology for scoping reviews. Of 1,259 initially identified studies, five met the inclusion criteria. The studies, spanning 2020-2024, included randomized controlled trials and a retrospective cohort ",
+  "authors": [
+   "Palmero M",
+   "Martin RA",
+   "Olson B",
+   "Millares L",
+   "Melinek M",
+   "Waggoner D",
+   "Higginbotham C",
+   "Gali AE",
+   "Kershner SM",
+   "De Gaetano JS"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "year": 2025,
+  "journal": "Cureus",
+  "cited_by": 0,
+  "url": "https://doi.org/10.7759/cureus.88162",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1101/2025.08.05.668618",
   "doi": "10.1101/2025.08.05.668618",
   "title": "A functional trade-off between executive control and implicit statistical learning is dynamically gated by mind wandering",
@@ -19187,6 +19652,42 @@
   }
  },
  {
+  "id": "10.1136/bcr-2025-267957",
+  "doi": "10.1136/bcr-2025-267957",
+  "title": "Tongue myokymia due to microscopic polyangiitis",
+  "abstract": "A woman in her 60s reported 'cramping' of her tongue, and examination showed continuous undulating movements of the right tongue typical of myokymia. MRI demonstrated compression of the right hypoglossal nerve and the right internal carotid artery by a soft tissue mass involving the right carotid space and hypoglossal canal. A biopsy of the mass was considered too dangerous, but anti-MPO-ANCA (myeloperoxidase specific antineutrophil cytoplasmic) antibodies were found positive, and a tentative diagnosis of MPO-ANCA-associated vasculitis (i.e., microscopic polyangiitis-MPA) was made. She was treated with intravenous corticosteroids and then oral prednisone. She did not tolerate rituximab, so was treated with cyclophosphamide, followed by azathioprine. Eight months later, MRI showed complete resolution of the lesion, and her anti-MPO antibodies became negative. Her tongue myokymia was greatly decreased, but had not completely resolved.",
+  "authors": [
+   "Gali A",
+   "Rahman T",
+   "Sumbly P",
+   "Chalk C"
+  ],
+  "affiliations": [
+   "Department of Medicine, McGill University Faculty of Medicine, Montreal, Quebec, Canada alfiya.gali@mail.mcgill.ca.",
+   "Department of Neurology & Neurosurgery, McGill University Faculty of Medicine, Montreal, Quebec, Canada.",
+   "McGill University Faculty of Medicine, Montreal, Quebec, Canada."
+  ],
+  "year": 2025,
+  "journal": "BMJ case reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1136/bcr-2025-267957",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3390/brainsci14121272",
   "doi": "10.3390/brainsci14121272",
   "title": "The Effect of Processing Techniques on the Classification Accuracy of Brain-Computer Interface Systems",
@@ -19743,6 +20244,57 @@
   "ratings": {
    "innovation": 3,
    "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1002/adma.202408424",
+  "doi": "10.1002/adma.202408424",
+  "title": "All-Epitaxial Self-Assembly of Silicon Color Centers Confined Within Sub-Nanometer Thin Layers Using Ultra-Low Temperature Epitaxy",
+  "abstract": "Silicon-based color-centers (SiCCs) have recently emerged as quantum-light sources that can be combined with telecom-range Si Photonics platforms. Unfortunately, using conventional SiCC fabrication schemes, deterministic control over the vertical emitter position is impossible due to the stochastic nature of the required ion-implantation(s). To overcome this bottleneck toward high-yield integration, a radically innovative creation method is demonstrated for various SiCCs with excellent optical quality, solely relying on the epitaxial growth of Si and C-doped Si at atypically-low temperatures in an ultra-clean growth environment. These telecom emitters can be confined within sub-nm thick epilayers embedded within a highly crystalline Si matrix at arbitrary vertical positions. Tuning growth conditions and doping, different well-known SiCC types can be selectively created, including W-centers, T-centers, G-centers, and, especially, a so far unidentified derivative of the latter, introduced as G'-center. The zero-phonon emission from G'-centers at ≈1300 nm can be conveniently tuned by the C-concentration, leading to a systematic wavelength shift and linewidth narrowing toward low emitter densities, which makes both, the epitaxy-based fabrication and the G'-center particularly promising as integrable Si-based single-photon sources and spin-photon interfaces.",
+  "authors": [
+   "Aberl J",
+   "Navarrete EP",
+   "Karaman M",
+   "Enriquez DH",
+   "Wilflingseder C",
+   "Salomon A",
+   "Primetzhofer D",
+   "Schubert MA",
+   "Capellini G",
+   "Fromherz T",
+   "Deák P",
+   "Udvarhelyi P",
+   "Li S",
+   "Gali Á",
+   "Brehm M"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "year": 2024,
+  "journal": "Advanced materials (Deerfield Beach, Fla.)",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1002/adma.202408424",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "implant",
+   "platform",
+   "interface"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
    "speciality": 3,
    "compute": 2
   }
@@ -20334,6 +20886,56 @@
   }
  },
  {
+  "id": "10.1021/acsphotonics.4c00538",
+  "doi": "10.1021/acsphotonics.4c00538",
+  "title": "Precise Characterization of a Waveguide Fiber Interface in Silicon Carbide",
+  "abstract": "Spin-active optical emitters in silicon carbide are excellent candidates toward the development of scalable quantum technologies. However, efficient photon collection is challenged by undirected emission patterns from optical dipoles, as well as low total internal reflection angles due to the high refractive index of silicon carbide. Based on recent advances with emitters in silicon carbide waveguides, we now demonstrate a comprehensive study of nanophotonic waveguide-to-fiber interfaces in silicon carbide. We find that across a large range of fabrication parameters, our experimental collection efficiencies remain above 90%. Further, by integrating silicon vacancy color centers into these waveguides, we demonstrate an overall photon count rate of 181 kilo-counts per second, which is an order of magnitude higher compared to standard setups. We also quantify the shift of the ground state spin states due to strain fields, which can be introduced by waveguide fabrication techniques. Finally, we show coherent electron spin manipulation with waveguide-integrated emitters with state-of-the-art coherence times of T 2 ∼ 42 μs. The robustness of our methods is very promising for quantum networks based on multiple orchestrated emitters.",
+  "authors": [
+   "Krumrein M",
+   "Nold R",
+   "Davidson-Marquis F",
+   "Bouamra A",
+   "Niechziol L",
+   "Steidl T",
+   "Peng R",
+   "Körber J",
+   "Stöhr R",
+   "Gross N",
+   "Smet JH",
+   "Ul-Hassan J",
+   "Udvarhelyi P",
+   "Gali A",
+   "Kaiser F",
+   "Wrachtrup J"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "year": 2024,
+  "journal": "ACS photonics",
+  "cited_by": 9,
+  "url": "https://doi.org/10.1021/acsphotonics.4c00538",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 36,
+  "startup_signals": [
+   "interface"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1007/s11701-024-02087-2",
   "doi": "10.1007/s11701-024-02087-2",
   "title": "Robot-assisted vascular surgery: literature review, clinical applications, and future perspectives",
@@ -20461,6 +21063,59 @@
    "importance": 6,
    "speciality": 3,
    "compute": 4
+  }
+ },
+ {
+  "id": "10.1073/pnas.2316032121",
+  "doi": "10.1073/pnas.2316032121",
+  "title": "Diamond surface functionalization via visible light-driven C-H activation for nanoscale quantum sensing",
+  "abstract": "Nitrogen-vacancy (NV) centers in diamond are a promising platform for nanoscale NMR sensing. Despite significant progress toward using NV centers to detect and localize nuclear spins down to the single spin level, NV-based spectroscopy of individual, intact, arbitrary target molecules remains elusive. Such sensing requires that target molecules are immobilized within nanometers of NV centers with long spin coherence. The inert nature of diamond typically requires harsh functionalization techniques such as thermal annealing or plasma processing, limiting the scope of functional groups that can be attached to the surface. Solution-phase chemical methods can be readily generalized to install diverse functional groups, but they have not been widely explored for single-crystal diamond surfaces. Moreover, realizing shallow NV centers with long spin coherence times requires highly ordered single-crystal surfaces, and solution-phase functionalization has not yet been shown with such demanding conditions. In this work, we report a versatile strategy to directly functionalize C-H bonds on single-crystal diamond surfaces under ambient conditions using visible light, forming C-F, C-Cl, C-S, and C-N bonds at the surface. This method is compatible with NV centers within 10 nm of the surface with spin coherence times comparable to the state of the art. As a proof-of-principle demonstration, w",
+  "authors": [
+   "Rodgers LVH",
+   "Nguyen ST",
+   "Cox JH",
+   "Zervas K",
+   "Yuan Z",
+   "Sangtawesin S",
+   "Stacey A",
+   "Jaye C",
+   "Weiland C",
+   "Pershin A",
+   "Gali A",
+   "Thomsen L",
+   "Meynell SA",
+   "Hughes LB",
+   "Jayich ACB",
+   "Gui X",
+   "Cava RJ",
+   "Knowles RR",
+   "de Leon NP"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "year": 2024,
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "cited_by": 5,
+  "url": "https://doi.org/10.1073/pnas.2316032121",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 34,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
   }
  },
  {
@@ -21863,6 +22518,55 @@
   }
  },
  {
+  "id": "10.1021/acsami.4c11472",
+  "doi": "10.1021/acsami.4c11472",
+  "title": "Elucidating the Molecular Mechanisms by which Porous Polymer Networks Affect Structure, Aging Propensity, and Selectivity of Microporous Glassy Polymer Membranes using a Multiscale Approach",
+  "abstract": "Microporous glassy polymer membranes suffer from physical aging, which adversely affects their performance in the short time frame. We show that the aging propensity of a model microporous polymer, poly(1-trimethylsilyl-1-propyne) (PTMSP), can be effectively mitigated by blending with as little as 5 wt % porous polymer network (PPN) composed of triptycene and isatin. The aging behavior of these materials was monitored via N2 pure gas permeability measurements over the course of 3 weeks, showing a 14% decline in PTMSP blended with 5 wt % PPN vs a 41% decline in neat PTMSP. Noteworthy, PPNs are 2 orders of magnitude cheaper than the porous aromatic frameworks previously used to control PTMSP aging. A variety of experimental and computational techniques, such as Positron Annihilation Lifetime Spectroscopy (PALS), free volume measurements, cross-polarization/magic angle spinning (CP/MAS) 13C NMR, transport measurements and molecular dynamics (MD) simulations were used to uncover the molecular mechanisms leading to enhanced aging resistance. We show that partial PTMSP chain adsorption into the PPN porosity reduces the PTMSP local segmental mobility, leading to improved aging resistance. Permeability coefficients were broken into their elementary sorption and diffusion contributions, to elucidate the mechanism by which the reduced PTMSP local segmental mobility affects selectivity in",
+  "authors": [
+   "Condes LC",
+   "Webb MT",
+   "Le TTB",
+   "Box WJ",
+   "Doherty CM",
+   "Gali A",
+   "Garrido L",
+   "Deng J",
+   "Matesanz-Niño L",
+   "Lozano AE",
+   "Alvarez C",
+   "Buongiorno Nardelli M",
+   "Striolo A",
+   "Hill AJ",
+   "Galizia M"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "year": 2024,
+  "journal": "ACS applied materials & interfaces",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1021/acsami.4c11472",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
+ },
+ {
   "id": "10.1038/s41598-024-77400-y",
   "doi": "10.1038/s41598-024-77400-y",
   "title": "The role of dogs is associated with owner management practices and characteristics, but not with perceived canine behaviour problems",
@@ -21927,6 +22631,49 @@
    "innovation": 3,
    "importance": 3,
    "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1016/j.isci.2024.108958",
+  "doi": "10.1016/j.isci.2024.108958",
+  "title": "Protein kinase D drives the secretion of invasion mediators in triple-negative breast cancer cell lines",
+  "abstract": "The protein kinase D (PKD) family members regulate the fission of cargo vesicles at the Golgi complex and play a pro-oncogenic role in triple-negative breast cancer (TNBC). Whether PKD facilitates the secretion of tumor-promoting factors in TNBC, however, is still unknown. Using the pharmacological inhibition of PKD activity and siRNA-mediated depletion of PKD2 and PKD3, we identified the PKD-dependent secretome of the TNBC cell lines MDA-MB-231 and MDA-MB-468. Mass spectrometry-based proteomics and antibody-based assays revealed a significant downregulation of extracellular matrix related proteins and pro-invasive factors such as LIF, MMP-1, MMP-13, IL-11, M-CSF and GM-CSF in PKD-perturbed cells. Notably, secretion of these proteins in MDA-MB-231 cells was predominantly controlled by PKD2 and enhanced spheroid invasion. Consistently, PKD-dependent secretion of pro-invasive factors was more pronounced in metastatic TNBC cell lines. Our study thus uncovers a novel role of PKD2 in releasing a pro-invasive secretome.",
+  "authors": [
+   "Gali A",
+   "Bijnsdorp IV",
+   "Piersma SR",
+   "Pham TV",
+   "Gutiérrez-Galindo E",
+   "Kühnel F",
+   "Tsolakos N",
+   "Jimenez CR",
+   "Hausser A",
+   "Alexopoulos LG"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "year": 2024,
+  "journal": "iScience",
+  "cited_by": 8,
+  "url": "https://doi.org/10.1016/j.isci.2024.108958",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 22,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 5,
    "compute": 2
   }
  },
@@ -22085,6 +22832,83 @@
   "ratings": {
    "innovation": 3,
    "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1126/sciadv.adn0616",
+  "doi": "10.1126/sciadv.adn0616",
+  "title": "Terahertz emission from diamond nitrogen-vacancy centers",
+  "abstract": "Coherent light sources emitting in the terahertz range are highly sought after for fundamental research and applications. Terahertz lasers rely on achieving population inversion. We demonstrate the generation of terahertz radiation using nitrogen-vacancy centers in a diamond single crystal. Population inversion is achieved through the Zeeman splitting of the S = 1 state in 15 tesla, resulting in a splitting of 0.42 terahertz, where the middle Sz = 0 sublevel is selectively pumped by visible light. To detect the terahertz radiation, we use a phase-sensitive terahertz setup, optimized for electron spin resonance (ESR) measurements. We determine the spin-lattice relaxation time up to 15 tesla using the light-induced ESR measurement, which shows the dominance of phonon-mediated relaxation and the high efficacy of the population inversion. The terahertz radiation is tunable by the magnetic field, thus these findings may lead to the next generation of tunable coherent terahertz sources.",
+  "authors": [
+   "Kollarics S",
+   "Márkus BG",
+   "Kucsera R",
+   "Thiering G",
+   "Gali Á",
+   "Németh G",
+   "Kamarás K",
+   "Forró L",
+   "Simon F"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Science advances",
+  "cited_by": 5,
+  "url": "https://doi.org/10.1126/sciadv.adn0616",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1364/oe.521124",
+  "doi": "10.1364/oe.521124",
+  "title": "Near-zero-field microwave-free magnetometry with nitrogen-vacancy centers in nanodiamonds",
+  "abstract": "We study the fluorescence of nanodiamond ensembles as a function of static external magnetic field and observe characteristic dip features close to the zero field with potential for magnetometry applications. We analyze the dependence of the feature's width and the contrast of the feature on the size of the diamond (in the range 30 nm-3000 nm) and on the strength of a bias magnetic field applied transversely to the field being scanned. We also perform optically detected magnetic resonance (ODMR) measurements to quantify the strain splitting of the zero-field ODMR resonance across various nanodiamond sizes and compare it with the width and contrast measurements of the zero-field fluorescence features for both nanodiamonds and bulk samples. The observed properties provide compelling evidence of cross-relaxation effects in the NV system occurring close to zero magnetic fields. Finally, the potential of this technique for use in practical magnetometry is discussed.",
+  "authors": [
+   "Dhungel O",
+   "Mrózek M",
+   "Lenz T",
+   "Ivády V",
+   "Gali A",
+   "Wickenbrock A",
+   "Budker D",
+   "Gawlik W",
+   "Wojciechowski AM"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "Optics express",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1364/oe.521124",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
    "speciality": 3,
    "compute": 2
   }

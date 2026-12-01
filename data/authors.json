@@ -455,6 +455,109 @@
   "notes": "Semmelweis sleep EEG — Attila emailed him in the Nov 2026 networking wave."
  },
  {
+  "name": "Gali A",
+  "papers": [
+   "10.1021/acsomega.6c06903",
+   "10.1002/advs.76933",
+   "10.3390/nano16100627",
+   "10.1002/adma.73419",
+   "10.1080/10538712.2026.2719687",
+   "10.1038/s41563-025-02382-9",
+   "10.1038/s41467-025-64771-7",
+   "10.1038/s41467-025-59647-9",
+   "10.1038/s41467-025-61388-8",
+   "10.1002/smsc.202500013",
+   "10.1002/advs.202503350",
+   "10.1136/bmjopen-2025-098893",
+   "10.1021/acs.nanolett.5c03575",
+   "10.1136/bcr-2025-267957",
+   "10.1021/acsphotonics.4c00538",
+   "10.1073/pnas.2316032121",
+   "10.1021/acsami.4c11472",
+   "10.1016/j.isci.2024.108958",
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary.",
+   "Florida International University, Miami, FL, USA.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, 90095, USA.",
+   "Department of Physics, Beijing Normal University, Beijing, 100875, China.",
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Department of Medicine, McGill University Faculty of Medicine, Montreal, Quebec, Canada alfiya.gali@mail.mcgill.ca.",
+   "Department of Neurology & Neurosurgery, McGill University Faculty of Medicine, Montreal, Quebec, Canada.",
+   "McGill University Faculty of Medicine, Montreal, Quebec, Canada.",
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary.",
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540.",
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain.",
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials",
+   "imaging",
+   "general",
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 52,
+  "s2_paper_count": 3,
+  "s2_citation_count": 1,
+  "s2_checked": true,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
+ },
+ {
   "name": "Somogyvári Z",
   "papers": [
    "10.64898/2026.08.16.745081",
@@ -1968,6 +2071,54 @@
   "s2_checked": true
  },
  {
+  "name": "Li S",
+  "papers": [
+   "10.1111/aos.70257",
+   "10.1038/s41563-025-02382-9",
+   "10.1038/s41467-025-61388-8",
+   "10.1002/advs.202503350",
+   "10.1021/acs.nanolett.5c03575",
+   "10.1002/adma.202408424",
+   "10.1101/2024.07.22.604711"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary.",
+   "Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Dr. Rolf M. Schwiete Center for Limbal Stem Cell and Congenital Aniridia Research, Saarland University, Homburg/Saar, Germany.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, 90095, USA.",
+   "Department of Physics, Beijing Normal University, Beijing, 100875, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "medtech",
+   "imaging",
+   "quantum",
+   "materials",
+   "neuro",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 14,
+  "s2_paper_count": 3,
+  "s2_citation_count": 7,
+  "s2_checked": true
+ },
+ {
   "name": "Dresler M",
   "papers": [
    "10.1016/j.compbiomed.2026.111853",
@@ -2574,49 +2725,6 @@
   ],
   "total_cited_in_set": 3,
   "s2_checked": true
- },
- {
-  "name": "Gali A",
-  "papers": [
-   "10.1021/acsomega.6c06903",
-   "10.1002/advs.76933",
-   "10.3390/nano16100627",
-   "10.1038/s41563-025-02382-9",
-   "10.1038/s41467-025-64771-7",
-   "10.1038/s41467-025-61388-8"
-  ],
-  "affiliations": [
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
-   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
-   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
-   "Department of Physics, University of California, Berkeley, USA.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
-   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
-   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn."
-  ],
-  "themes": [
-   "quantum",
-   "materials",
-   "imaging"
-  ],
-  "total_cited_in_set": 10,
-  "s2_paper_count": 3,
-  "s2_citation_count": 1,
-  "s2_checked": true,
-  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
  },
  {
   "name": "Váncsa S",
@@ -3892,7 +4000,10 @@
    "sleep",
    "drug-discovery"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 1165,
+  "s2_citation_count": 63165,
+  "s2_checked": true
  },
  {
   "name": "Berényi A",
@@ -3918,7 +4029,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 2,
+  "s2_citation_count": 40,
+  "s2_checked": true
  },
  {
   "name": "Sun D",
@@ -3973,7 +4087,10 @@
    "bci",
    "medtech"
   ],
-  "total_cited_in_set": 8
+  "total_cited_in_set": 8,
+  "s2_paper_count": 23,
+  "s2_citation_count": 182,
+  "s2_checked": true
  },
  {
   "name": "Szabó Á",
@@ -4889,6 +5006,40 @@
   "s2_checked": true
  },
  {
+  "name": "Beke D",
+  "papers": [
+   "10.1021/acsomega.6c06903",
+   "10.3390/nano16100627",
+   "10.1002/adma.75599",
+   "10.1002/smsc.202500013"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary.",
+   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA.",
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada."
+  ],
+  "themes": [
+   "quantum",
+   "materials",
+   "drug-discovery",
+   "imaging"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Lumsden AB",
   "papers": [
    "10.1016/j.jvscit.2025.102113",
@@ -5222,38 +5373,6 @@
   "s2_checked": true
  },
  {
-  "name": "Li S",
-  "papers": [
-   "10.1111/aos.70257",
-   "10.1038/s41563-025-02382-9",
-   "10.1038/s41467-025-61388-8",
-   "10.1101/2024.07.22.604711"
-  ],
-  "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary.",
-   "Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Dr. Rolf M. Schwiete Center for Limbal Stem Cell and Congenital Aniridia Research, Saarland University, Homburg/Saar, Germany.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
-   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
-   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "imaging",
-   "quantum",
-   "materials",
-   "neuro",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 7
- },
- {
   "name": "Brezóczki B",
   "papers": [
    "10.64898/2026.03.16.712037",
@@ -5445,6 +5564,38 @@
   "s2_checked": true
  },
  {
+  "name": "Udvarhelyi P",
+  "papers": [
+   "10.1038/s41563-025-02382-9",
+   "10.1002/advs.202503350",
+   "10.1002/adma.202408424",
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, 90095, USA.",
+   "Department of Physics, Beijing Normal University, Beijing, 100875, China.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy.",
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "imaging",
+   "quantum",
+   "neuro",
+   "materials"
+  ],
+  "total_cited_in_set": 17
+ },
+ {
   "name": "Balogh-Lantos Z",
   "papers": [
    "10.1101/2025.09.15.676310",
@@ -5541,6 +5692,39 @@
    "ai"
   ],
   "total_cited_in_set": 43
+ },
+ {
+  "name": "Gali Á",
+  "papers": [
+   "10.1103/tdb3-tqfv",
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424",
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "general"
+  ],
+  "total_cited_in_set": 8,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
  },
  {
   "name": "Székely A",
@@ -7410,11 +7594,11 @@
   "total_cited_in_set": 5
  },
  {
-  "name": "Beke D",
+  "name": "Kollarics S",
   "papers": [
    "10.1021/acsomega.6c06903",
    "10.3390/nano16100627",
-   "10.1002/adma.75599"
+   "10.1126/sciadv.adn0616"
   ],
   "affiliations": [
    "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
@@ -7425,17 +7609,17 @@
    "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
    "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
    "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary.",
-   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA."
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
   ],
   "themes": [
    "quantum",
    "materials",
-   "drug-discovery"
+   "general"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 5
  },
  {
   "name": "Chinnadurai P",
@@ -7459,6 +7643,90 @@
    "medtech"
   ],
   "total_cited_in_set": 25
+ },
+ {
+  "name": "Xu JS",
+  "papers": [
+   "10.1002/adma.73419",
+   "10.1038/s41563-025-02382-9",
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 7
+ },
+ {
+  "name": "Li CF",
+  "papers": [
+   "10.1002/adma.73419",
+   "10.1038/s41563-025-02382-9",
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 7
+ },
+ {
+  "name": "Guo GC",
+  "papers": [
+   "10.1002/adma.73419",
+   "10.1038/s41563-025-02382-9",
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 7
  },
  {
   "name": "Kojouharova P",
@@ -8339,6 +8607,31 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 43
+ },
+ {
+  "name": "Pershin A",
+  "papers": [
+   "10.1038/s41467-025-64771-7",
+   "10.1038/s41467-025-61388-8",
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
+   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn.",
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum",
+   "materials",
+   "imaging"
+  ],
+  "total_cited_in_set": 11
  },
  {
   "name": "Bankó ÉM",
@@ -12552,26 +12845,46 @@
   "total_cited_in_set": 3
  },
  {
-  "name": "Kollarics S",
+  "name": "Thiering G",
   "papers": [
-   "10.1021/acsomega.6c06903",
-   "10.3390/nano16100627"
+   "10.1002/advs.76933",
+   "10.1126/sciadv.adn0616"
   ],
   "affiliations": [
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem rakpart 3., Budapest H-1111, Hungary.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
-   "Doctoral School on Materials Sciences and Technologies, Óbuda University, Bécsi út 96/b, Budapest H-1034, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
-   "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem Rakpart 3, H-1111 Budapest, Hungary.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Müegyetem Rakpart 3, H-1111 Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, H-1121 Budapest, Hungary."
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
   ],
   "themes": [
+   "imaging",
    "quantum",
-   "materials"
+   "general"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Budker D",
+  "papers": [
+   "10.1002/advs.76933",
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [
+   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
+   "Department of Physics, University of California, Berkeley, USA."
+  ],
+  "themes": [
+   "imaging",
+   "quantum",
+   "general"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Kálmán O",
@@ -12655,6 +12968,28 @@
    "robotics"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Zhou JY",
+  "papers": [
+   "10.1002/adma.73419",
+   "10.1038/s41563-025-02382-9"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
+  ],
+  "themes": [
+   "quantum",
+   "imaging"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Peigneux P",
@@ -13257,6 +13592,22 @@
   "themes": [
    "neuro",
    "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ortiz Diaz K",
+  "papers": [
+   "10.1177/08862605261485301",
+   "10.1080/10538712.2026.2719687"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, USA.",
+   "Florida International University, Miami, FL, USA."
+  ],
+  "themes": [
+   "neuro",
+   "general"
   ],
   "total_cited_in_set": 0
  },
@@ -14223,6 +14574,75 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Márkus BG",
+  "papers": [
+   "10.1002/adma.75599",
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Simon F",
+  "papers": [
+   "10.1002/adma.75599",
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Forró L",
+  "papers": [
+   "10.1002/adma.75599",
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "drug-discovery",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
   "name": "Papp N",
   "papers": [
    "10.3390/sports14090382",
@@ -14886,6 +15306,54 @@
   "total_cited_in_set": 17
  },
  {
+  "name": "Li P",
+  "papers": [
+   "10.1038/s41563-025-02382-9",
+   "10.1002/advs.202503350"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, 90095, USA.",
+   "Department of Physics, Beijing Normal University, Beijing, 100875, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum",
+   "neuro",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Huang B",
+  "papers": [
+   "10.1038/s41563-025-02382-9",
+   "10.1002/advs.202503350"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
+   "Beijing Computational Science Research Center, Beijing, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, 90095, USA.",
+   "Department of Physics, Beijing Normal University, Beijing, 100875, China."
+  ],
+  "themes": [
+   "imaging",
+   "quantum",
+   "neuro",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
   "name": "Shah Idil A",
   "papers": [
    "10.1038/s41467-024-55298-4",
@@ -15337,24 +15805,45 @@
   "total_cited_in_set": 9
  },
  {
-  "name": "Pershin A",
+  "name": "Ivády V",
   "papers": [
    "10.1038/s41467-025-64771-7",
-   "10.1038/s41467-025-61388-8"
+   "10.1364/oe.521124"
   ],
   "affiliations": [
    "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
    "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
    "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Beijing Computational Science Research Center, Beijing, China. li.song@csrc.ac.cn."
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
   ],
   "themes": [
    "quantum",
    "materials",
-   "imaging"
+   "general"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 7
+ },
+ {
+  "name": "Bian G",
+  "papers": [
+   "10.1103/tdb3-tqfv",
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 7
  },
  {
   "name": "G Horváth C",
@@ -15374,6 +15863,94 @@
    "sleep"
   ],
   "total_cited_in_set": 4
+ },
+ {
+  "name": "Steidl T",
+  "papers": [
+   "10.1038/s41467-025-59647-9",
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany.",
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 15
+ },
+ {
+  "name": "Stöhr R",
+  "papers": [
+   "10.1038/s41467-025-59647-9",
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany.",
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 15
+ },
+ {
+  "name": "Ul-Hassan J",
+  "papers": [
+   "10.1038/s41467-025-59647-9",
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany.",
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 15
+ },
+ {
+  "name": "Wrachtrup J",
+  "papers": [
+   "10.1038/s41467-025-59647-9",
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany.",
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 15
  },
  {
   "name": "Weisz F",
@@ -15604,6 +16181,153 @@
    "medtech"
   ],
   "total_cited_in_set": 25
+ },
+ {
+  "name": "Salomon A",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Aberl J",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Karaman M",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Primetzhofer D",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Deák P",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Fromherz T",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Brehm M",
+  "papers": [
+   "10.1021/acsphotonics.4c01662",
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary.",
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
  },
  {
   "name": "Matuscsák A",
@@ -25086,23 +25810,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Thiering G",
-  "papers": [
-   "10.1002/advs.76933"
-  ],
-  "affiliations": [
-   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
-   "Department of Physics, University of California, Berkeley, USA."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Bourgeois E",
   "papers": [
    "10.1002/advs.76933"
@@ -25121,23 +25828,6 @@
  },
  {
   "name": "Ermakova A",
-  "papers": [
-   "10.1002/advs.76933"
-  ],
-  "affiliations": [
-   "Center for Integrated Quantum Science and Technology (IQST), Ulm, Germany.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Biomedical Technology, Faculty of Biomedical Engineering, Czech Technical University in Prague, Kladno, Czech Republic.",
-   "Department of Physics, University of California, Berkeley, USA."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Budker D",
   "papers": [
    "10.1002/advs.76933"
   ],
@@ -25983,6 +26673,118 @@
   "themes": [
    "ai",
    "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hu QC",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ren S",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "He ZX",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hao ZH",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Liang RJ",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Lin WX",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Han X",
+  "papers": [
+   "10.1002/adma.73419"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, Anhui, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
   ],
   "total_cited_in_set": 0
  },
@@ -28461,6 +29263,46 @@
    "Department of Psychology, University of York, York, UK.",
    "Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, The Netherlands.",
    "York Biomedical Research Institute, University of York, York, UK."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gali AM",
+  "papers": [
+   "10.1177/08862605261485301"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, USA."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
+ },
+ {
+  "name": "Wolfart R",
+  "papers": [
+   "10.1177/08862605261485301"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, USA."
+  ],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Eaton AA",
+  "papers": [
+   "10.1177/08862605261485301"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, USA."
   ],
   "themes": [
    "neuro"
@@ -33275,23 +34117,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Márkus BG",
-  "papers": [
-   "10.1002/adma.75599"
-  ],
-  "affiliations": [
-   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA."
-  ],
-  "themes": [
-   "drug-discovery",
-   "materials"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Nyáry A",
   "papers": [
    "10.1002/adma.75599"
@@ -33530,23 +34355,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Simon F",
-  "papers": [
-   "10.1002/adma.75599"
-  ],
-  "affiliations": [
-   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA."
-  ],
-  "themes": [
-   "drug-discovery",
-   "materials"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Szalontai G",
   "papers": [
    "10.1002/adma.75599"
@@ -33565,23 +34373,6 @@
  },
  {
   "name": "Shaw L",
-  "papers": [
-   "10.1002/adma.75599"
-  ],
-  "affiliations": [
-   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
-   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
-   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA."
-  ],
-  "themes": [
-   "drug-discovery",
-   "materials"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Forró L",
   "papers": [
    "10.1002/adma.75599"
   ],
@@ -39216,6 +40007,45 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Solomon D",
+  "papers": [
+   "10.1080/10538712.2026.2719687"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, FL, USA."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Kenny MC",
+  "papers": [
+   "10.1080/10538712.2026.2719687"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, FL, USA."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Stephens D",
+  "papers": [
+   "10.1080/10538712.2026.2719687"
+  ],
+  "affiliations": [
+   "Florida International University, Miami, FL, USA."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Windolf C",
   "papers": [
    "10.1038/s41592-025-02614-5"
@@ -40555,125 +41385,6 @@
   "total_cited_in_set": 6
  },
  {
-  "name": "Li P",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Zhou JY",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Udvarhelyi P",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Xu JS",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Li CF",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Huang B",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
-  "name": "Guo GC",
-  "papers": [
-   "10.1038/s41563-025-02382-9"
-  ],
-  "affiliations": [
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China.",
-   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, China. jsxu@ustc.edu.cn.",
-   "Beijing Computational Science Research Center, Beijing, China.",
-   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei, China."
-  ],
-  "themes": [
-   "imaging",
-   "quantum"
-  ],
-  "total_cited_in_set": 4
- },
- {
   "name": "Marton HZ",
   "papers": [
    "10.1556/650.2025.33224"
@@ -41241,23 +41952,6 @@
   "total_cited_in_set": 3
  },
  {
-  "name": "Ivády V",
-  "papers": [
-   "10.1038/s41467-025-64771-7"
-  ],
-  "affiliations": [
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary. gali.adam@wigner.hun-ren.hu.",
-   "Department of Physics of Complex Systems, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
-  ],
-  "themes": [
-   "quantum",
-   "materials"
-  ],
-  "total_cited_in_set": 3
- },
- {
   "name": "Endrei T",
   "papers": [
    "10.3389/frobt.2025.1537470"
@@ -41588,6 +42282,214 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Hu H",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Yi A",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Jiang C",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Tan J",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Luo Q",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Liang B",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Liu Z",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Nie X",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Lu D",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Xiao S",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Ou X",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Zhou Y",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Song Q",
+  "papers": [
+   "10.1103/tdb3-tqfv"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
   "name": "Hermándy-Berencz K",
   "papers": [
    "10.3390/vetsci12080758"
@@ -41853,6 +42755,142 @@
   "total_cited_in_set": 10
  },
  {
+  "name": "Kuna P",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Hesselmeier-Hüttmann E",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Liu D",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Knolle W",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Ghezellou M",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Schober M",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Bockstedte M",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Vorobyov V",
+  "papers": [
+   "10.1038/s41467-025-59647-9"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany.",
+   "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart, Stuttgart, Germany. v.vorobyov@pi3.uni-stuttgart.de.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping, Sweden.",
+   "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM), Leipzig, Germany."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
   "name": "Kawamura T",
   "papers": [
    "10.1111/acel.70110"
@@ -42038,6 +43076,74 @@
    "medtech"
   ],
   "total_cited_in_set": 8
+ },
+ {
+  "name": "Hasanzadeh Azar M",
+  "papers": [
+   "10.1002/smsc.202500013"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Jahanzamin J",
+  "papers": [
+   "10.1002/smsc.202500013"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Ji Z",
+  "papers": [
+   "10.1002/smsc.202500013"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Kitai A",
+  "papers": [
+   "10.1002/smsc.202500013"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics Institute of Physics Budapest University of Technology and Economics Műegyetem rakpart 3 Budapest H-1111 Hungary.",
+   "Department of Chemical and Biological Engineering University of Ottawa 161 Louis Pasteur Ottawa K1N 6N5 Ontario Canada.",
+   "Department of Engineering Physics McMaster Univeristy Hamilton L8S 4L8 Ontario Canada.",
+   "Department of Materials Science and Engineering McMaster University Hamilton L8S 4L8 Ontario Canada."
+  ],
+  "themes": [
+   "imaging",
+   "quantum"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Bencze D",
@@ -43033,6 +44139,86 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Kokorelias KM",
+  "papers": [
+   "10.1136/bmjopen-2025-098893"
+  ],
+  "affiliations": [
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Foster N",
+  "papers": [
+   "10.1136/bmjopen-2025-098893"
+  ],
+  "affiliations": [
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ellis B",
+  "papers": [
+   "10.1136/bmjopen-2025-098893"
+  ],
+  "affiliations": [
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Melady D",
+  "papers": [
+   "10.1136/bmjopen-2025-098893"
+  ],
+  "affiliations": [
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sinha SK",
+  "papers": [
+   "10.1136/bmjopen-2025-098893"
+  ],
+  "affiliations": [
+   "Division of Emergency Medicine, University of Toronto, Toronto, Ontario, Canada.",
+   "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
+   "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
+   "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Swann RG",
   "papers": [
    "10.1016/j.jvscit.2025.101836"
@@ -43046,6 +44232,210 @@
    "robotics"
   ],
   "total_cited_in_set": 4
+ },
+ {
+  "name": "Liu W",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Guo NJ",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Zeng XD",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Xie LK",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Liu JY",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Ma YH",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Wu YQ",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Wang YT",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Wang ZA",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Ren JM",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Ao C",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Tang JS",
+  "papers": [
+   "10.1021/acs.nanolett.5c03575"
+  ],
+  "affiliations": [
+   "Anhui Province Key Laboratory of Quantum Network, University of Science and Technology of China, Hefei, Anhui 230026, China.",
+   "Beijing Computational Science Research Center, Beijing 100193, China.",
+   "CAS Center For Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China, Hefei 230026, China.",
+   "CAS Key Laboratory of Quantum Information, University of Science and Technology of China, Hefei, Anhui 230026, China."
+  ],
+  "themes": [
+   "quantum",
+   "materials"
+  ],
+  "total_cited_in_set": 3
  },
  {
   "name": "Szeifert N",
@@ -43180,6 +44570,38 @@
    "speech"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Prado Navarrete E",
+  "papers": [
+   "10.1021/acsphotonics.4c01662"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Lang OE",
+  "papers": [
+   "10.1021/acsphotonics.4c01662"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center Beijing 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala 75120, Sweden.",
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest H-1525, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Petrilla B",
@@ -44229,6 +45651,137 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Palmero M",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Martin RA",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Olson B",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Millares L",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Melinek M",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Waggoner D",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Higginbotham C",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gali AE",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
+ },
+ {
+  "name": "Kershner SM",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "De Gaetano JS",
+  "papers": [
+   "10.7759/cureus.88162"
+  ],
+  "affiliations": [
+   "Family Medicine, Nova Southeastern University Dr. Kiran C. Patel College of Osteopathic Medicine, Fort Lauderdale, USA."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Bolló H",
   "papers": [
    "10.1523/eneuro.0304-20.2024"
@@ -44888,6 +46441,54 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Rahman T",
+  "papers": [
+   "10.1136/bcr-2025-267957"
+  ],
+  "affiliations": [
+   "Department of Medicine, McGill University Faculty of Medicine, Montreal, Quebec, Canada alfiya.gali@mail.mcgill.ca.",
+   "Department of Neurology & Neurosurgery, McGill University Faculty of Medicine, Montreal, Quebec, Canada.",
+   "McGill University Faculty of Medicine, Montreal, Quebec, Canada."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Sumbly P",
+  "papers": [
+   "10.1136/bcr-2025-267957"
+  ],
+  "affiliations": [
+   "Department of Medicine, McGill University Faculty of Medicine, Montreal, Quebec, Canada alfiya.gali@mail.mcgill.ca.",
+   "Department of Neurology & Neurosurgery, McGill University Faculty of Medicine, Montreal, Quebec, Canada.",
+   "McGill University Faculty of Medicine, Montreal, Quebec, Canada."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Chalk C",
+  "papers": [
+   "10.1136/bcr-2025-267957"
+  ],
+  "affiliations": [
+   "Department of Medicine, McGill University Faculty of Medicine, Montreal, Quebec, Canada alfiya.gali@mail.mcgill.ca.",
+   "Department of Neurology & Neurosurgery, McGill University Faculty of Medicine, Montreal, Quebec, Canada.",
+   "McGill University Faculty of Medicine, Montreal, Quebec, Canada."
+  ],
+  "themes": [
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Adolf A",
   "papers": [
    "10.3390/brainsci14121272"
@@ -45535,6 +47136,86 @@
   "total_cited_in_set": 5
  },
  {
+  "name": "Navarrete EP",
+  "papers": [
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Enriquez DH",
+  "papers": [
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Wilflingseder C",
+  "papers": [
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Schubert MA",
+  "papers": [
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Capellini G",
+  "papers": [
+   "10.1002/adma.202408424"
+  ],
+  "affiliations": [
+   "Beijing Computational Science Research Center, Beijing, 100193, China.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rakpart 3., Budapest, H-1111, Hungary.",
+   "Department of Physics and Astronomy, Uppsala University, Box 516, Uppsala, 75120, Sweden.",
+   "Dipartimento di Scienze, Universita Roma Tre, Rome, 00146, Italy."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Voroslakos M",
   "papers": [
    "10.21203/rs.3.rs-4800131/v1"
@@ -45800,6 +47481,166 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Krumrein M",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Nold R",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Davidson-Marquis F",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Bouamra A",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Niechziol L",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Peng R",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Körber J",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Gross N",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Smet JH",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Kaiser F",
+  "papers": [
+   "10.1021/acsphotonics.4c00538"
+  ],
+  "affiliations": [
+   "3rd Institute of Physics, IQST, and Research Centre Scope, University of Stuttgart, Stuttgart 70569, Germany.",
+   "Department of Physics and Materials Science, University of Luxembourg, Belvaux 4362, Luxembourg.",
+   "Department of Physics, Chemistry and Biology, Linköping University, Linköping 581 83, Sweden.",
+   "Institute of Physics, Department of Atomic Physics, Budapest University of Technology and Economics, Budapest 1117, Hungary."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
   "name": "Corr SJ",
   "papers": [
    "10.1007/s11701-024-02087-2"
@@ -45968,6 +47809,278 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 4
+ },
+ {
+  "name": "Rodgers LVH",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Nguyen ST",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Cox JH",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Zervas K",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Yuan Z",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Sangtawesin S",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Stacey A",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Jaye C",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Weiland C",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Thomsen L",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Meynell SA",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Hughes LB",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Jayich ACB",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Gui X",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Cava RJ",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Knowles RR",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "de Leon NP",
+  "papers": [
+   "10.1073/pnas.2316032121"
+  ],
+  "affiliations": [
+   "Australian Synchrotron, Australian Nuclear Science and Technology Organisation, Clayton, VIC 3168, Australia.",
+   "Center of Excellence in Advanced Functional Materials, Suranaree University of Technology, Nakhon Ratchasima 30000, Thailand.",
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest H-1111, Hungary.",
+   "Department of Chemistry, Princeton University, Princeton, NJ 08540."
+  ],
+  "themes": [
+   "quantum"
+  ],
+  "total_cited_in_set": 5
  },
  {
   "name": "Csordas A",
@@ -47915,6 +50028,231 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Condes LC",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Webb MT",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Le TTB",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Box WJ",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Doherty CM",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Garrido L",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Deng J",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Matesanz-Niño L",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Lozano AE",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Alvarez C",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Buongiorno Nardelli M",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Striolo A",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Hill AJ",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Galizia M",
+  "papers": [
+   "10.1021/acsami.4c11472"
+  ],
+  "affiliations": [
+   "CSIRO Manufacturing, Research Way, 3168 Clayton, Australia.",
+   "Department of Physics, University of North Texas, 1155 Union Circle, Denton 76203, Texas, United States.",
+   "Instituto de Ciencia y Tecnología de Polímeros, ICTP-CSIC, Juan de la Cierva 3, E-28006 Madrid, Spain.",
+   "SMAP, UA-UVA, CSIC, Research Unit Associated to CSIC, Faculty of Science, University of Valladolid, Paseo Belén 11, E-47011 Valladolid, Spain."
+  ],
+  "themes": [
+   "materials"
+  ],
+  "total_cited_in_set": 1,
+  "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
+ },
+ {
   "name": "Gillet L",
   "papers": [
    "10.1038/s41598-024-77400-y"
@@ -47929,6 +50267,159 @@
    "general"
   ],
   "total_cited_in_set": 10
+ },
+ {
+  "name": "Bijnsdorp IV",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Piersma SR",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Pham TV",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Gutiérrez-Galindo E",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Kühnel F",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Tsolakos N",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Jimenez CR",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Hausser A",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Alexopoulos LG",
+  "papers": [
+   "10.1016/j.isci.2024.108958"
+  ],
+  "affiliations": [
+   "Biomedical Systems Laboratory, National Technical University of Athens, 15780 Athens, Greece.",
+   "Department of Medical Oncology, Cancer Center Amsterdam, Amsterdam UMC, OncoProteomics Laboratory, de Boelelaan 1117, , Amsterdam 1081 HV, the Netherlands.",
+   "Department of Urology, Cancer Center Amsterdam, Cancer Center Amsterdam, Amsterdam UMC, de Boelelaan 1117, Amsterdam 1081 HV, the Netherlands.",
+   "Institute of Cell Biology and Immunology, University of Stuttgart, 70569 Stuttgart, Germany."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 8
  },
  {
   "name": "Szederkényi G",
@@ -48343,6 +50834,120 @@
    "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary. gervan.patricia@ppk.elte.hu.",
    "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, 1097, Hungary."
   ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Kucsera R",
+  "papers": [
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Németh G",
+  "papers": [
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Kamarás K",
+  "papers": [
+   "10.1126/sciadv.adn0616"
+  ],
+  "affiliations": [
+   "Department of Atomic Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Műegyetem rkp.3, H-1111 Budapest, Hungary.",
+   "ELKH-BME Condensed Matter Research Group, Budapest University of Technology and Economics, Műegyetem rkp. 3, H-1111 Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Dhungel O",
+  "papers": [
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Mrózek M",
+  "papers": [
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Lenz T",
+  "papers": [
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Wickenbrock A",
+  "papers": [
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Gawlik W",
+  "papers": [
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Wojciechowski AM",
+  "papers": [
+   "10.1364/oe.521124"
+  ],
+  "affiliations": [],
   "themes": [
    "general"
   ],
