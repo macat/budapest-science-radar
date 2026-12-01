@@ -389,6 +389,61 @@
   "s2_checked": true
  },
  {
+  "name": "Somogyvári Z",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.1038/s41378-025-01115-x",
+   "10.64898/2026.11.11.765955",
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1016/j.neunet.2025.108113",
+   "10.1556/650.2026.33560",
+   "10.64898/2026.09.28.754934",
+   "10.1556/650.2026.33539",
+   "10.1556/650.2026.ho2885",
+   "10.1101/2025.04.11.648355",
+   "10.1101/2025.01.02.631064",
+   "10.1556/650.2024.33139"
+  ],
+  "affiliations": [
+   "Axoncord LLC., Budapest, Hungary.",
+   "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
+   "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
+   "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary.",
+   "1 Peter Cerny Alapítvány a Beteg Koraszülöttek Gyógyításáért Budapest Magyarország.",
+   "1 Peter Cerny Alapítvány Budapest Magyarország.",
+   "2 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "3 Neonatal Intensive Care Unit, Cambridge University Hospitals NHS Trust Cambridge Egyesült Királyság.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,",
+   "1 Peter Cerny Alapítványi Mentőszolgálat Budapest Magyarország.",
+   "2 Semmelweis Egyetem, Általános Orvostudományi Kar, Gyermekgyógyászati Klinika, MTA Kiváló Kutatóhely Budapest Magyarország.",
+   "3 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "4 Neonatal Intensive Care Unit, Cambridge University Hospitals, NHS Foundation Trust, The Rosie Hospital Robinson Way, Cambridge, CB2 0QQ, UK UK."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "ai",
+   "general"
+  ],
+  "total_cited_in_set": 7,
+  "notes": "HUN-REN Wigner — causal inference / neural decoding. Attila giving a talk at Wigner Dec 2, 2026.",
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Rózsa B",
   "papers": [
    "10.64898/2026.02.09.704741",
@@ -660,6 +715,59 @@
   "notes": "HUN-REN KOKI systems neuroscience — FLAG (Nov 2026 research): 2025-26 papers give a Medical University of Vienna present address; treat as Vienna/Budapest split, not a clean Budapest cold-email."
  },
  {
+  "name": "Erőss L",
+  "papers": [
+   "10.1016/j.neurot.2026.e01059",
+   "10.64898/2026.05.08.723812",
+   "10.1038/s41467-026-71502-z",
+   "10.64898/2026.08.19.745828",
+   "10.1002/advs.77795",
+   "10.64898/2026.09.02.748777",
+   "10.3390/ijms27146326",
+   "10.1113/jp287802",
+   "10.1101/2024.12.02.24318298",
+   "10.1101/2024.09.30.615986",
+   "10.1038/s41598-024-76651-z"
+  ],
+  "affiliations": [
+   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
+   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
+   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
+   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
+   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Functional Neurosurgery, Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, 1145, Hungary.",
+   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, 1083, Hungary.",
+   "Department of Neuroscience, Albert Einstein College of Medicine, Bronx, NY, 10461, USA.",
+   "Department of Neuroscience, Psychiatry and Behavioral Sciences, Stanford University, Palo Alto, CA, 94304, USA."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "imaging",
+   "drug-discovery",
+   "sleep"
+  ],
+  "total_cited_in_set": 6,
+  "s2_paper_count": 165,
+  "s2_citation_count": 4252,
+  "s2_checked": true
+ },
+ {
   "name": "Fabó D",
   "papers": [
    "10.64898/2026.05.08.723812",
@@ -890,58 +998,6 @@
   "s2_checked": true
  },
  {
-  "name": "Erőss L",
-  "papers": [
-   "10.1016/j.neurot.2026.e01059",
-   "10.64898/2026.05.08.723812",
-   "10.1038/s41467-026-71502-z",
-   "10.1002/advs.77795",
-   "10.64898/2026.09.02.748777",
-   "10.3390/ijms27146326",
-   "10.1113/jp287802",
-   "10.1101/2024.12.02.24318298",
-   "10.1101/2024.09.30.615986",
-   "10.1038/s41598-024-76651-z"
-  ],
-  "affiliations": [
-   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
-   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Functional Neurosurgery and Center of Neuromodulation, National Institute of Mental Health, Neurology and Neurosurgery, 1145 Budapest, Hungary.",
-   "Department of Pathology, St. Borbála Hospital, 2800 Tatabánya, Hungary.",
-   "Human Brain Research Laboratory, Institute of Experimental Medicine, HUN-REN, 1083 Budapest, Hungary.",
-   "Szentágothai János Doctoral School of Neuroscience, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Functional Neurosurgery, Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, 1145, Hungary.",
-   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, 1083, Hungary.",
-   "Department of Neuroscience, Albert Einstein College of Medicine, Bronx, NY, 10461, USA.",
-   "Department of Neuroscience, Psychiatry and Behavioral Sciences, Stanford University, Palo Alto, CA, 94304, USA."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "imaging",
-   "drug-discovery",
-   "sleep"
-  ],
-  "total_cited_in_set": 6,
-  "s2_paper_count": 165,
-  "s2_citation_count": 4252,
-  "s2_checked": true
- },
- {
   "name": "Kovács I",
   "papers": [
    "10.1111/jsr.70068",
@@ -1000,6 +1056,55 @@
   "s2_checked": true
  },
  {
+  "name": "Kovács B",
+  "papers": [
+   "10.1152/japplphysiol.00274.2026",
+   "10.64898/2026.05.08.723812",
+   "10.1002/advs.77795",
+   "10.64898/2026.09.28.754934",
+   "10.1007/s10006-026-01616-7",
+   "10.1038/s41434-025-00567-0",
+   "10.3389/fimmu.2025.1623848",
+   "10.1101/2025.04.30.651383",
+   "10.21203/rs.3.rs-6803148/v1"
+  ],
+  "affiliations": [
+   "ANTA kids, ANTA (China) Co., Ltd, Xiamen, People's Republic of China.",
+   "Department of Physical Education and Sport, Faculty of Sport Sciences, University of Granada, Granada, Spain.",
+   "Department of Radiology, Ningbo No.2 Hospital, Ningbo, People's Republic of China.",
+   "Doctoral School on Safety and Security Sciences, Óbuda University, Budapest, Hungary.",
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Morphology and Physiology, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
+   "Department of Otorhinolaryngology, Head and Neck Surgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Prosthodontics, Semmelweis University, Budapest, Hungary.",
+   "Multidisciplinary Head and Neck Cancer Center, National Institute of Oncology, 1122 Ráth György Utca 7-9, Budapest, Hungary.",
+   "BrainVisionCenter, Budapest, Hungary.",
+   "Department of Hematology and Stem Cell Transplantation, National Institute for Infectology and Hematology, South-Pest Central Hospital, Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary.",
+   "BrainVisionCenter, Budapest, Hungary.",
+   "Department of Hematology and Stem Cell Transplantation, National Institute for Infectology and Hematology, South-Pest Central Hospital, Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "emg",
+   "ai",
+   "medtech",
+   "neuro",
+   "imaging",
+   "drug-discovery",
+   "materials"
+  ],
+  "total_cited_in_set": 4,
+  "s2_paper_count": 2,
+  "s2_citation_count": 5,
+  "s2_checked": true
+ },
+ {
   "name": "Gu Y",
   "papers": [
    "10.1002/advs.77212",
@@ -1048,54 +1153,6 @@
   "total_cited_in_set": 4,
   "s2_paper_count": 1,
   "s2_citation_count": 1,
-  "s2_checked": true
- },
- {
-  "name": "Kovács B",
-  "papers": [
-   "10.1152/japplphysiol.00274.2026",
-   "10.64898/2026.05.08.723812",
-   "10.1002/advs.77795",
-   "10.1007/s10006-026-01616-7",
-   "10.1038/s41434-025-00567-0",
-   "10.3389/fimmu.2025.1623848",
-   "10.1101/2025.04.30.651383",
-   "10.21203/rs.3.rs-6803148/v1"
-  ],
-  "affiliations": [
-   "ANTA kids, ANTA (China) Co., Ltd, Xiamen, People's Republic of China.",
-   "Department of Physical Education and Sport, Faculty of Sport Sciences, University of Granada, Granada, Spain.",
-   "Department of Radiology, Ningbo No.2 Hospital, Ningbo, People's Republic of China.",
-   "Doctoral School on Safety and Security Sciences, Óbuda University, Budapest, Hungary.",
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Morphology and Physiology, Faculty of Health Sciences, Semmelweis University, Budapest, Hungary.",
-   "Department of Otorhinolaryngology, Head and Neck Surgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Prosthodontics, Semmelweis University, Budapest, Hungary.",
-   "Multidisciplinary Head and Neck Cancer Center, National Institute of Oncology, 1122 Ráth György Utca 7-9, Budapest, Hungary.",
-   "BrainVisionCenter, Budapest, Hungary.",
-   "Department of Hematology and Stem Cell Transplantation, National Institute for Infectology and Hematology, South-Pest Central Hospital, Budapest, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary.",
-   "BrainVisionCenter, Budapest, Hungary.",
-   "Department of Hematology and Stem Cell Transplantation, National Institute for Infectology and Hematology, South-Pest Central Hospital, Budapest, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "emg",
-   "ai",
-   "medtech",
-   "neuro",
-   "imaging",
-   "drug-discovery",
-   "materials"
-  ],
-  "total_cited_in_set": 4,
-  "s2_paper_count": 2,
-  "s2_citation_count": 5,
   "s2_checked": true
  },
  {
@@ -1220,8 +1277,7 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 10,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Kerepesi C",
@@ -1379,6 +1435,45 @@
    "materials"
   ],
   "total_cited_in_set": 0,
+  "s2_checked": true
+ },
+ {
+  "name": "Kiss T",
+  "papers": [
+   "10.1038/s41378-025-01115-x",
+   "10.1016/j.lpm.2026.104376",
+   "10.64898/2026.11.11.765955",
+   "10.1063/5.0320372",
+   "10.64898/2026.09.28.754934",
+   "10.1101/2025.04.11.648355",
+   "10.1103/rcx1-w6j7"
+  ],
+  "affiliations": [
+   "Axoncord LLC., Budapest, Hungary.",
+   "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
+   "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
+   "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary.",
+   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
+   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA.",
+   "Doctoral School of Physics, Eötvös Loránd University, P.O. Box 32, H-1518 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary.",
+   "Qutility @ Faulhorn Labs, H-1117 Budapest, Hungary.",
+   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech",
+   "quantum"
+  ],
+  "total_cited_in_set": 1,
+  "s2_paper_count": 16,
+  "s2_citation_count": 90,
   "s2_checked": true
  },
  {
@@ -1601,6 +1696,41 @@
   "total_cited_in_set": 58,
   "s2_paper_count": 139,
   "s2_citation_count": 8312,
+  "s2_checked": true
+ },
+ {
+  "name": "Laszlovszky T",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.1038/s41467-026-71502-z",
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064",
+   "10.1101/2024.12.02.24318298"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 4,
+  "s2_paper_count": 13,
+  "s2_citation_count": 142,
   "s2_checked": true
  },
  {
@@ -2071,8 +2201,7 @@
    "neuro"
   ],
   "total_cited_in_set": 19,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Szabó A",
@@ -2443,40 +2572,30 @@
   "s2_checked": true
  },
  {
-  "name": "Kiss T",
+  "name": "Stippinger M",
   "papers": [
    "10.1038/s41378-025-01115-x",
-   "10.1016/j.lpm.2026.104376",
-   "10.1063/5.0320372",
-   "10.1101/2025.04.11.648355",
-   "10.1103/rcx1-w6j7"
+   "10.64898/2026.11.11.765955",
+   "10.1016/j.neunet.2025.108113",
+   "10.64898/2026.09.28.754934",
+   "10.1101/2025.04.11.648355"
   ],
   "affiliations": [
    "Axoncord LLC., Budapest, Hungary.",
    "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
    "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
    "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary.",
-   "Department of Dermatology, Roswell Park Comprehensive Cancer Center, Buffalo, New York, USA.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, Budapest, Hungary. Electronic address: kiss.norbert@semmelweis.hu.",
-   "Department of Dermatology, Yale University School of Medicine, New Haven, Connecticut, USA.",
-   "Doctoral School of Physics, Eötvös Loránd University, P.O. Box 32, H-1518 Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, 1525 P.O. Box 49, Budapest, Hungary.",
-   "Qutility @ Faulhorn Labs, H-1117 Budapest, Hungary.",
-   "Czech Technical University in Prague, Faculty of Nuclear Sciences and Physical Engineering, Břehová 7, 115 19 Praha 1-Staré Město, Czech Republic."
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary."
   ],
   "themes": [
    "neuro",
-   "ai",
-   "imaging",
-   "medtech",
-   "drug-discovery",
-   "speech",
-   "quantum"
+   "ai"
   ],
-  "total_cited_in_set": 1,
-  "s2_paper_count": 16,
-  "s2_citation_count": 90,
+  "total_cited_in_set": 0,
+  "s2_paper_count": 1,
+  "s2_citation_count": 205,
   "s2_checked": true
  },
  {
@@ -2891,6 +3010,40 @@
   "s2_checked": true
  },
  {
+  "name": "Lantos L",
+  "papers": [
+   "10.1556/650.2026.33539",
+   "10.1007/s00431-026-07220-x",
+   "10.21203/rs.3.rs-9450895/v1",
+   "10.1038/s41372-024-02043-w",
+   "10.1556/650.2024.33139"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítvány Budapest Magyarország.",
+   "2 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "3 Neonatal Intensive Care Unit, Cambridge University Hospitals NHS Trust Cambridge Egyesült Királyság.",
+   "\"Maternity\" Private Hospital, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary. gusztav.belteki@nhs.net.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, The Rosie Hospital, Robinson Way, Cambridge, CB2 0QQ, UK. gusztav.belteki@nhs.net.",
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com.",
+   "1 Peter Cerny Alapítványi Mentőszolgálat Budapest Magyarország.",
+   "2 Semmelweis Egyetem, Általános Orvostudományi Kar, Gyermekgyógyászati Klinika, MTA Kiváló Kutatóhely Budapest Magyarország.",
+   "3 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "4 Neonatal Intensive Care Unit, Cambridge University Hospitals, NHS Foundation Trust, The Rosie Hospital Robinson Way, Cambridge, CB2 0QQ, UK UK."
+  ],
+  "themes": [
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 6,
+  "s2_paper_count": 7,
+  "s2_citation_count": 2,
+  "s2_checked": true
+ },
+ {
   "name": "Tomacsek V",
   "papers": [
    "10.1111/jsr.70300",
@@ -3061,6 +3214,141 @@
   "s2_paper_count": 174,
   "s2_citation_count": 2647,
   "s2_checked": true
+ },
+ {
+  "name": "Furuglyás K",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Forgó N",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Chadaide Z",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Devinsky O",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.1038/s43856-026-01595-6",
+   "10.1212/cpj.0000000000200589",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
+   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
+   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
+   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "sleep",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Berényi A",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
  },
  {
   "name": "Chen D",
@@ -4331,8 +4619,7 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 56,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Rosenblum Y",
@@ -4699,6 +4986,78 @@
   "s2_paper_count": 15,
   "s2_citation_count": 55,
   "s2_checked": true
+ },
+ {
+  "name": "Horváth B",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Pejin A",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Langó I",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
  },
  {
   "name": "Xu D",
@@ -5635,6 +5994,69 @@
   "total_cited_in_set": 4
  },
  {
+  "name": "Házi V",
+  "papers": [
+   "10.64898/2026.11.11.765955",
+   "10.64898/2026.08.19.745828",
+   "10.64898/2026.09.28.754934"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Barcsai L",
+  "papers": [
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Ráfi P",
+  "papers": [
+   "10.64898/2026.08.19.745828",
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Zhu J",
   "papers": [
    "10.52082/jssm.2026.807",
@@ -5819,6 +6241,31 @@
    "imaging"
   ],
   "total_cited_in_set": 3
+ },
+ {
+  "name": "Szűcs A",
+  "papers": [
+   "10.3390/cells15171617",
+   "10.64898/2026.09.28.754934",
+   "10.1007/s11325-025-03492-z"
+  ],
+  "affiliations": [
+   "Department of Physiology and Neurobiology, Institute of Biology, Eötvös Loránd University, Pázmány Péter sétány 1/c, 1117 Budapest, Hungary.",
+   "Human Neuron Physiology and Therapy Core Group, Hungarian Centre of Excellence for Molecular Medicine, Budapesti út 9, 6728 Szeged, Hungary.",
+   "Hungarian Centre of Excellence for Molecular Medicine-Semmelweis University (HCEMM-SU), Neurobiology and Neurodegenerative Diseases Research Group, Institute of Clinical Pathophysiology, Semmelweis University, Tűzoltó u. 37-47, 1094 Budapest, Hungary.",
+   "Neuronal Network and Behavior Research Group, HUN-REN Institute of Experimental Medicine, Szigony u. 43, 1083 Budapest, Hungary.",
+   "Department of Obstetrics and Gynaecology, Széchenyi István University, Győr, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. biresaw.mengesha@phd.semmelweis.hu.",
+   "Szentágothai Doctoral School, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Lehoczki A",
@@ -6603,6 +7050,50 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Somogyvari Z",
+  "papers": [
+   "10.1007/s00431-026-07220-x",
+   "10.21203/rs.3.rs-9450895/v1",
+   "10.1038/s41372-024-02043-w"
+  ],
+  "affiliations": [
+   "\"Maternity\" Private Hospital, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary. gusztav.belteki@nhs.net.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, The Rosie Hospital, Robinson Way, Cambridge, CB2 0QQ, UK. gusztav.belteki@nhs.net.",
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com."
+  ],
+  "themes": [
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Belteki G",
+  "papers": [
+   "10.1007/s00431-026-07220-x",
+   "10.21203/rs.3.rs-9450895/v1",
+   "10.1038/s41372-024-02043-w"
+  ],
+  "affiliations": [
+   "\"Maternity\" Private Hospital, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary. gusztav.belteki@nhs.net.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, The Rosie Hospital, Robinson Way, Cambridge, CB2 0QQ, UK. gusztav.belteki@nhs.net.",
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com."
+  ],
+  "themes": [
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Li S",
   "papers": [
    "10.1038/s41563-025-02382-9",
@@ -7179,6 +7670,21 @@
   "notes": "CEO MindRove + HUN-REN TTK — EEG headset + EMG armband. Attila is already in contact — do not cold-email."
  },
  {
+  "name": "Huszár-Kis M",
+  "papers": [
+   "10.64898/2026.08.16.745081",
+   "10.64898/2026.08.19.745828"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Zhou H",
   "papers": [
    "10.1002/advs.77212",
@@ -7415,41 +7921,6 @@
    "neuro"
   ],
   "total_cited_in_set": 0
- },
- {
-  "name": "Stippinger M",
-  "papers": [
-   "10.1038/s41378-025-01115-x",
-   "10.1101/2025.04.11.648355"
-  ],
-  "affiliations": [
-   "Axoncord LLC., Budapest, Hungary.",
-   "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
-   "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
-   "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Somogyvári Z",
-  "papers": [
-   "10.1038/s41378-025-01115-x",
-   "10.1101/2025.04.11.648355"
-  ],
-  "affiliations": [
-   "Axoncord LLC., Budapest, Hungary.",
-   "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
-   "Department of Neurosurgery, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.",
-   "HUN-REN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, Integrative Neuroscience Group, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0,
-  "notes": "HUN-REN Wigner — causal inference / neural decoding. Attila giving a talk at Wigner Dec 2, 2026."
  },
  {
   "name": "Hauber Z",
@@ -8487,25 +8958,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Laszlovszky T",
-  "papers": [
-   "10.1038/s41467-026-71502-z",
-   "10.1101/2024.12.02.24318298"
-  ],
-  "affiliations": [
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Miklós G",
   "papers": [
    "10.1038/s41467-026-71502-z",
@@ -8957,6 +9409,182 @@
   "total_cited_in_set": 2
  },
  {
+  "name": "Földi T",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Szoboszlay M",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Radics B",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Vecsernyés E",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Kozák G",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Nagy O",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Nagy AJ",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Lőrincz ML",
+  "papers": [
+   "10.1038/s43856-026-01595-6",
+   "10.1101/2025.01.02.631064"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary.",
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Horváth T",
   "papers": [
    "10.1186/s12891-026-09556-9",
@@ -9018,6 +9646,49 @@
    "medtech"
   ],
   "total_cited_in_set": 2
+ },
+ {
+  "name": "Benkő Z",
+  "papers": [
+   "10.1016/j.neunet.2025.108113",
+   "10.1556/2006.2026.00101"
+  ],
+  "affiliations": [
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary.",
+   "1Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "2Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "3Faculty of Health Sciences, SE, Semmelweis University, Budapest, Hungary.",
+   "4Neuropsychology and Functional Imaging Research Group (UR2NF), Centre for Research in Cognition and Neurosciences (CRCN), UNI - ULB Neuroscience Institute, Université libre de Bruxelles (ULB), Brussels, Belgium."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bencze A",
+  "papers": [
+   "10.1016/j.neunet.2025.108113",
+   "10.3390/e28020162"
+  ],
+  "affiliations": [
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary.",
+   "Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, 1034 Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "quantum",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Kiss-Dala S",
@@ -9465,30 +10136,6 @@
    "imaging"
   ],
   "total_cited_in_set": 2
- },
- {
-  "name": "Szűcs A",
-  "papers": [
-   "10.3390/cells15171617",
-   "10.1007/s11325-025-03492-z"
-  ],
-  "affiliations": [
-   "Department of Physiology and Neurobiology, Institute of Biology, Eötvös Loránd University, Pázmány Péter sétány 1/c, 1117 Budapest, Hungary.",
-   "Human Neuron Physiology and Therapy Core Group, Hungarian Centre of Excellence for Molecular Medicine, Budapesti út 9, 6728 Szeged, Hungary.",
-   "Hungarian Centre of Excellence for Molecular Medicine-Semmelweis University (HCEMM-SU), Neurobiology and Neurodegenerative Diseases Research Group, Institute of Clinical Pathophysiology, Semmelweis University, Tűzoltó u. 37-47, 1094 Budapest, Hungary.",
-   "Neuronal Network and Behavior Research Group, HUN-REN Institute of Experimental Medicine, Szigony u. 43, 1083 Budapest, Hungary.",
-   "Department of Obstetrics and Gynaecology, Széchenyi István University, Győr, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. biresaw.mengesha@phd.semmelweis.hu.",
-   "Szentágothai Doctoral School, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
  },
  {
   "name": "Jarecsny T",
@@ -9997,6 +10644,32 @@
    "neuro"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Jermendy Á",
+  "papers": [
+   "10.1136/bmjopen-2026-120474",
+   "10.1556/650.2024.33139"
+  ],
+  "affiliations": [
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu.",
+   "1 Peter Cerny Alapítványi Mentőszolgálat Budapest Magyarország.",
+   "2 Semmelweis Egyetem, Általános Orvostudományi Kar, Gyermekgyógyászati Klinika, MTA Kiváló Kutatóhely Budapest Magyarország.",
+   "3 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "4 Neonatal Intensive Care Unit, Cambridge University Hospitals, NHS Foundation Trust, The Rosie Hospital Robinson Way, Cambridge, CB2 0QQ, UK UK."
+  ],
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "speech",
+   "general"
+  ],
+  "total_cited_in_set": 2
  },
  {
   "name": "Szabó M",
@@ -11739,6 +12412,27 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Bélteki G",
+  "papers": [
+   "10.1556/650.2026.33539",
+   "10.1556/650.2024.33139"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítvány Budapest Magyarország.",
+   "2 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "3 Neonatal Intensive Care Unit, Cambridge University Hospitals NHS Trust Cambridge Egyesült Királyság.",
+   "1 Peter Cerny Alapítványi Mentőszolgálat Budapest Magyarország.",
+   "2 Semmelweis Egyetem, Általános Orvostudományi Kar, Gyermekgyógyászati Klinika, MTA Kiváló Kutatóhely Budapest Magyarország.",
+   "3 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "4 Neonatal Intensive Care Unit, Cambridge University Hospitals, NHS Foundation Trust, The Rosie Hospital Robinson Way, Cambridge, CB2 0QQ, UK UK."
+  ],
+  "themes": [
+   "medtech",
+   "general"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Faragó T",
   "papers": [
    "10.1007/s10071-026-02074-0",
@@ -11886,6 +12580,40 @@
    "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary.",
    "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, 1082, Hungary. acsnandor@gmail.com.",
    "Department of Physiotherapy, Semmelweis University, Budapest, 1088, Hungary."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szell A",
+  "papers": [
+   "10.1007/s00431-026-07220-x",
+   "10.21203/rs.3.rs-9450895/v1"
+  ],
+  "affiliations": [
+   "\"Maternity\" Private Hospital, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary. gusztav.belteki@nhs.net.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, The Rosie Hospital, Robinson Way, Cambridge, CB2 0QQ, UK. gusztav.belteki@nhs.net."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Szanto G",
+  "papers": [
+   "10.1007/s00431-026-07220-x",
+   "10.21203/rs.3.rs-9450895/v1"
+  ],
+  "affiliations": [
+   "\"Maternity\" Private Hospital, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary. gusztav.belteki@nhs.net.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, The Rosie Hospital, Robinson Way, Cambridge, CB2 0QQ, UK. gusztav.belteki@nhs.net."
   ],
   "themes": [
    "medtech"
@@ -12913,6 +13641,26 @@
   "total_cited_in_set": 13
  },
  {
+  "name": "Balog V",
+  "papers": [
+   "10.1038/s41372-024-02043-w",
+   "10.1556/650.2024.33139"
+  ],
+  "affiliations": [
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com.",
+   "1 Peter Cerny Alapítványi Mentőszolgálat Budapest Magyarország.",
+   "2 Semmelweis Egyetem, Általános Orvostudományi Kar, Gyermekgyógyászati Klinika, MTA Kiváló Kutatóhely Budapest Magyarország.",
+   "3 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "4 Neonatal Intensive Care Unit, Cambridge University Hospitals, NHS Foundation Trust, The Rosie Hospital Robinson Way, Cambridge, CB2 0QQ, UK UK."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
   "name": "Irimie A",
   "papers": [
    "10.3390/cancers16173111",
@@ -13510,6 +14258,58 @@
    "ai"
   ],
   "total_cited_in_set": 1
+ },
+ {
+  "name": "Singla S",
+  "papers": [
+   "10.64898/2026.08.16.745081"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Görög M",
+  "papers": [
+   "10.64898/2026.08.16.745081"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vass P",
+  "papers": [
+   "10.64898/2026.08.16.745081"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bagić AI",
+  "papers": [
+   "10.64898/2026.08.16.745081"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Jie T",
@@ -18911,6 +19711,38 @@
   "total_cited_in_set": 2
  },
  {
+  "name": "Bazsó F",
+  "papers": [
+   "10.1016/j.neunet.2025.108113"
+  ],
+  "affiliations": [
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Telcs A",
+  "papers": [
+   "10.1016/j.neunet.2025.108113"
+  ],
+  "affiliations": [
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Horvath D",
   "papers": [
    "10.1177/23800844251403962"
@@ -19029,25 +19861,6 @@
    "medtech"
   ],
   "total_cited_in_set": 5
- },
- {
-  "name": "Devinsky O",
-  "papers": [
-   "10.1212/cpj.0000000000200589"
-  ],
-  "affiliations": [
-   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
-   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
-   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
-   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 3
  },
  {
   "name": "Leitner DF",
@@ -21967,26 +22780,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Jermendy Á",
-  "papers": [
-   "10.1136/bmjopen-2026-120474"
-  ],
-  "affiliations": [
-   "Bethesda Children's Hospital, Budapest, Hungary.",
-   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Dermatology, Venereology and Dermatooncology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neonatology, Pediatric Centre, Semmelweis University, Budapest, Hungary varga.zsuzsanna2@semmelweis.hu."
-  ],
-  "themes": [
-   "ai",
-   "imaging",
-   "medtech",
-   "drug-discovery",
-   "speech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Lökkös E",
   "papers": [
    "10.1136/bmjopen-2026-120474"
@@ -22364,20 +23157,6 @@
  },
  {
   "name": "Zsóka S",
-  "papers": [
-   "10.3390/e28020162"
-  ],
-  "affiliations": [
-   "Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, 1034 Budapest, Hungary."
-  ],
-  "themes": [
-   "quantum",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Bencze A",
   "papers": [
    "10.3390/e28020162"
   ],
@@ -25411,6 +26190,39 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Édes É",
+  "papers": [
+   "10.64898/2026.09.28.754934"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Mészáros A",
+  "papers": [
+   "10.64898/2026.09.28.754934"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Gazdik ME",
+  "papers": [
+   "10.64898/2026.09.28.754934"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Hren R",
   "papers": [
    "10.3390/medsci14070706"
@@ -27880,23 +28692,6 @@
    "medtech"
   ],
   "total_cited_in_set": 1
- },
- {
-  "name": "Benkő Z",
-  "papers": [
-   "10.1556/2006.2026.00101"
-  ],
-  "affiliations": [
-   "1Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "2Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "3Faculty of Health Sciences, SE, Semmelweis University, Budapest, Hungary.",
-   "4Neuropsychology and Functional Imaging Research Group (UR2NF), Centre for Research in Cognition and Neurosciences (CRCN), UNI - ULB Neuroscience Institute, Université libre de Bruxelles (ULB), Brussels, Belgium."
-  ],
-  "themes": [
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
  },
  {
   "name": "Leindler M",
@@ -31524,6 +32319,21 @@
    "sleep"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Széll A",
+  "papers": [
+   "10.1556/650.2026.33539"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítvány Budapest Magyarország.",
+   "2 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "3 Neonatal Intensive Care Unit, Cambridge University Hospitals NHS Trust Cambridge Egyesült Királyság."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Pőcze B",
@@ -39389,6 +40199,36 @@
    "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary.",
    "Department of Ethology, ELTE Eötvös Loránd University, Budapest, Hungary. dr.attila.salamon@gmail.com.",
    "Department of Microbiology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Valek A",
+  "papers": [
+   "10.1038/s41372-024-02043-w"
+  ],
+  "affiliations": [
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com."
+  ],
+  "themes": [
+   "general"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Jermendy A",
+  "papers": [
+   "10.1038/s41372-024-02043-w"
+  ],
+  "affiliations": [
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com."
   ],
   "themes": [
    "general"

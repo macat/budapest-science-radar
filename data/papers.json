@@ -255,6 +255,58 @@
   }
  },
  {
+  "id": "10.64898/2026.08.16.745081",
+  "doi": "10.64898/2026.08.16.745081",
+  "title": "From Scalp to Source: Precise Phase Retrieval of Intracerebral Epileptic Sources Based on Surface EEG",
+  "abstract": "Accurate phase tracking of deep-brain activity is critical for effective closed-loop and phase-locked neuromodulation therapies. However, direct access to deep neural phase through intracranial recordings remains clinically restrictive due to the invasiveness. Here we validate and clinically benchmark the Gábor-Nelson (GN) dipole estimation method for reconstructing deep-brain oscillatory phase from non-invasive scalp EEG. GN is a geometry-based, imaging-independent approach that offers computationally efficient dipole reconstruction and has rarely been applied to source-level phase estimation in human neuroscience. We compared GN with an established MRI-informed Inverse Solution (IS) method using a three-stage reconstruction pipeline consisting of dipole modeling, dimensionality reduction, and frequency-dependent phase-delay correction. Validation is performed using (i) cadaveric recordings, where known ground-truth seizure waveforms were replayed through implanted deep electrodes, and (ii) simultaneous scalp EEG and SEEG recordings in human patients, where pseudo-ground truth was approximated via the intracranial contacts. GN achieved phase accuracy and signal fidelity comparable to IS across both datasets despite requiring no anatomical imaging. In cadaver recordings, phase-corrected reconstruction correlations exceeded r > 0.91 and Δφ < 9° in mean phase error. In patient SE",
+  "authors": [
+   "Furuglyás K",
+   "Huszár-Kis M",
+   "Horváth B",
+   "Pejin A",
+   "Forgó N",
+   "Langó I",
+   "Singla S",
+   "Görög M",
+   "Vass P",
+   "Chadaide Z",
+   "Laszlovszky T",
+   "Devinsky O",
+   "Bagić AI",
+   "Somogyvári Z",
+   "Berényi A"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.08.16.745081",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 67,
+  "startup_signals": [
+   "implant",
+   "electrode",
+   "patient",
+   "framework",
+   "dataset",
+   "pipeline",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 5
+  }
+ },
+ {
   "id": "10.1002/advs.77212",
   "doi": "10.1002/advs.77212",
   "title": "An Interpretable, Data-Driven, Hierarchical Multi-Domain Fusion Framework for Classification and Motor Function Scoring in Chronic Ankle Instability",
@@ -3125,6 +3177,139 @@
   }
  },
  {
+  "id": "10.64898/2026.11.11.765955",
+  "doi": "10.64898/2026.11.11.765955",
+  "title": "State-Dependent Stimulation for Seizure Termination in a Morris–Lecar Network: A Reinforcement Learning Approach",
+  "abstract": "The efficacy of neurostimulation for seizure termination depends not only on the stimulus itself but also on the dynamical state of the epileptic network. Here, we develop a dynamical-systems-informed reinforcement-learning framework that learns when to deliver a predefined pulse to terminate seizure-like activity. We simulate a sparsely connected network of 100 extended three-dimensional Morris–Lecar neurons. Bifurcation analysis of the single-neuron model identifies bistable regimes and provides a mechanistic basis for considering transitions between resting and oscillatory activity. The learning agent uses semi-gradient Q-learning with tile coding and receives a two-dimensional time-delay embedding of either the population-averaged membrane potential or a derivative-based proxy for extracellular potential. It learns a state-dependent policy that selects between stimulation and no stimulation, without modifying the pulse waveform. Across 30 independently generated test networks, both learned policies markedly reduced median seizure duration compared with trigger-only and state-independent stimulation controls. The two learned policies performed comparably, indicating that the estimated extracellular potential proxy retained sufficient dynamical information for control in this model. These results provide a proof of concept that combining dynamical-systems-based state reconstr",
+  "authors": [
+   "Házi V",
+   "Stippinger M",
+   "Kiss T",
+   "Somogyvári Z"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.11.11.765955",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "framework",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.64898/2026.08.19.745828",
+  "doi": "10.64898/2026.08.19.745828",
+  "title": "Phase-dependent closed-loop intersectional short-pulse stimulation reduces seizure duration: From computational modeling to clinical application",
+  "abstract": "Drug-resistant epilepsy affects one-third of patients with persistent seizures despite optimal therapy. Intersectional short-pulse (ISP) stimulation is a novel transcranial electrical stimulation technique designed to deliver temporally precise, spatially targeted modulation of pathological brain activity. Here, we combined computational modeling with measurements in a rat epilepsy model and in patients with epilepsy to map the relationship between stimulation phase and seizure attenuation. In silico simulations of epileptiform networks showed that ISP stimulation significantly shortened seizure duration, with efficacy strongly depending on the phase of delivery. Phase-targeted stimulation during the rising phase and around the peaks (∼45–90°) of the seizure oscillations led to the greatest reduction in seizure length. In rodents, ISP decreased seizure duration by 42.4% and shortened generalized seizure segments by 58.3%. In humans, stimulation reduced seizure length by 60.9% compared to control seizures. Phase dependence was evident across models and species, with a prominent efficacy window in the rising-to-peak portion of the ictal oscillation and model-specific secondary windows. These findings show that phase-targeted ISP can substantially shorten seizures and support phase-resolved stimulation as a precision-neuromodulation approach for epilepsy.",
+  "authors": [
+   "Barcsai L",
+   "Forgó N",
+   "Somogyvári Z",
+   "Házi V",
+   "Furuglyás K",
+   "Huszár-Kis M",
+   "Chadaide Z",
+   "Ráfi P",
+   "Laszlovszky T",
+   "Erőss L",
+   "Berényi A"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.08.19.745828",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 4
+  }
+ },
+ {
+  "id": "10.1038/s43856-026-01595-6",
+  "doi": "10.1038/s43856-026-01595-6",
+  "title": "Non-vectorial integration of intersectional short-pulse stimulation enables enhanced deep brain modulation and effective seizure control",
+  "abstract": "BackgroundTranscranial electrical stimulation (TES) has limited spatial focus and depth penetration, constraining its therapeutic efficacy. Intersectional Short-Pulse (ISP) stimulation was developed to overcome these limitations by delivering rapidly switching pulses that can be temporally integrated by neuronal membranes. Here, we aimed to establish the biophysical basis of ISP-induced temporal summation and to test whether this mechanism enables effective brain modulation in vivo.MethodsWe combined finite-element modeling, cadaver measurements (n = 2 human cadavers), and biophysically realistic NEURON simulations to characterize the spatial and temporal properties of ISP-induced electric fields. In vivo whole-cell patch-clamp recordings were performed in the rat somatosensory cortex (female Wistar rat) to test the membrane-level integration of sequential electric field pulses. Functional efficacy was evaluated using closed-loop ISP stimulation in a hippocampal kindling model of temporal lobe epilepsy in male Long-Evans rats (n = 11 animals, >500 induced seizures analyzed across conditions).ResultsHere we show that neurons integrate sequential ISP pulses in a non-vectorial, temporally accumulative manner, consistent with membrane-level charge integration rather than extracellular field superposition. ISP and conventional TES simulations produced similar instantaneous field mag",
+  "authors": [
+   "Földi T",
+   "Szoboszlay M",
+   "Chadaide Z",
+   "Radics B",
+   "Horváth B",
+   "Vecsernyés E",
+   "Langó I",
+   "Ráfi P",
+   "Pejin A",
+   "Barcsai L",
+   "Kozák G",
+   "Forgó N",
+   "Furuglyás K",
+   "Nagy O",
+   "Nagy AJ",
+   "Laszlovszky T",
+   "Somogyvári Z",
+   "Lőrincz ML",
+   "Devinsky O",
+   "Berényi A"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Department of Neurology & Stroke, University of Tübingen, Tübingen, Baden-Württemberg, Germany; Hertie-Institute for Clinical Brain Research, Tübingen, Baden-Württemberg, Germany.",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, NYU Grossman School of Medicine, New York, NY, USA.",
+   "Department of Pathology, University of Szeged, Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Communications medicine",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s43856-026-01595-6",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "sensor",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
+ },
+ {
   "id": "10.1556/2060.2026.00745",
   "doi": "10.1556/2060.2026.00745",
   "title": "Effects of resistance on spatiotemporal variables and electromyographic activity of the hamstrings during maximal sprint acceleration",
@@ -3407,6 +3592,44 @@
    "importance": 2,
    "speciality": 4,
    "compute": 3
+  }
+ },
+ {
+  "id": "10.1016/j.neunet.2025.108113",
+  "doi": "10.1016/j.neunet.2025.108113",
+  "title": "Inference of hidden common driver dynamics by anisotropic self-organizing neural networks",
+  "abstract": "We introduce the Anisotropic Self-Organizing Map (ASOM), a novel neural network-based approach for inferring hidden common drivers in nonlinear dynamical systems from observed time series. Grounded in topological theorems, our method integrates time-delay embedding, intrinsic dimension estimation, and a new anisotropic training scheme for Kohonen's self-organizing map, enabling the precise decomposition of attractor manifolds into autonomous and shared components of the dynamics. We validated ASOM through simulations involving chaotic maps, where two driven systems were influenced by a hidden nonlinear driver. The inferred time series showed a strong correlation with the actual hidden common driver, unlike the observed systems. We further compared our reconstruction performance against several established methods for identifying shared features in time series, including PCA, kernel PCA, ICA, dynamical component analysis, canonical correlation analysis, deep canonical correlation analysis, traditional self-organizing map, and recent recurrence-based approaches. Our results demonstrate ASOM's superior accuracy and robustness in recovering latent dynamics, providing a powerful tool for unsupervised learning of hidden causal structures in complex systems.",
+  "authors": [
+   "Benkő Z",
+   "Stippinger M",
+   "Bencze A",
+   "Bazsó F",
+   "Telcs A",
+   "Somogyvári Z"
+  ],
+  "affiliations": [
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Axoncord LLC., Dunakeszi u. 23, Budapest, 1048, Hungary. Electronic address: somogyvari.zoltan@wigner.hu.",
+   "Theoretical Neuroscience and Complex Systems Research Group, Department of Computational Sciences, Institute for Particle and Nuclear Physics, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33, Budapest, 1121, Hungary; Department of Natural Sciences, Institute of Electrophysics, Kandó Kálmán Faculty of Electrical Engineering, Óbuda University, Bécsi út 96/B, Budapest, 1034, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Neural networks : the official journal of the International Neural Network Society",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neunet.2025.108113",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "startup_score": 40,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 6
   }
  },
  {
@@ -5561,6 +5784,40 @@
    "innovation": 5,
    "importance": 3,
    "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1556/650.2026.33560",
+  "doi": "10.1556/650.2026.33560",
+  "title": "[Five decades of premature infant rescue and transport in Hungary]",
+  "abstract": "Due to alarming mortality rates in the 1960-70s, a central decision was made to centralize preterm infant care. Following an Anglo-Saxon model based on regionalization and a network of progressive care, nine perinatal intensive centers were already operating nationwide by 1979. However, a specialized neonatal transport service was only launched in the central region in 1989 with the Peter Cerny Foundation Ambulance Service. Its history can be divided into four periods: I. Transport with general-purpose ambulances and staff (1976-1988): guided by the \"scoop and run!\" principle (also known as \"gas-pedal therapy\"). Neonatal transport was performed nationwide by emergency medical (oxyological) ambulances, supplemented by some neonatal equipment. A leading figure in developing ward and transport care and the creative domestic adaptation of Western techniques was Professor János Kiszel. II. Specially designed neonatal ambulance (1989-2008): acting as the \"extended arm\" of the intensive care center, this era was built on the principle: \"Arrive as soon as possible, start or take over resuscitation, stabilize the patient, and make them transportable.\" Most neonatal transport services nationwide still operate primarily on this principle. III. Multifunctional neonatal ambulances (2009-2017): equipped with dual incubators, this model was based on the principle: \"Replace unnecessary transpo",
+  "authors": [
+   "Somogyvári Z"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítvány a Beteg Koraszülöttek Gyógyításáért Budapest Magyarország."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/650.2026.33560",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 35,
+  "startup_signals": [
+   "portable",
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -7755,6 +8012,42 @@
    "importance": 2,
    "speciality": 4,
    "compute": 3
+  }
+ },
+ {
+  "id": "10.64898/2026.09.28.754934",
+  "doi": "10.64898/2026.09.28.754934",
+  "title": "Low-intensity ultrasound drives offline neuromodulation through passive membrane mechanisms in synaptically isolated hippocampal neurons",
+  "abstract": "Low-intensity ultrasound alters neuronal excitability long after exposure ends, but the basis of this offline effect is unclear and most proposed mechanisms require synaptic receptors. We recorded from cultured mouse hippocampal neurons in whole-cell current clamp, before and 20 min after 1 min of 850 kHz continuous-wave ultrasound at 0.5 W/cm  2 or sham, with synaptic transmission blocked throughout, each neuron re-patched. Sonicated neurons remained intact and firing, yet depolarized, with smaller action potentials and more noise. A passive-membrane fit showed reduced capacitance and a depolarized leak reversal potential in every sonicated cell, with a shortened time constant and no detectable change in input conductance, while sham cells showed no significant change. Changes in the time constant and reversal potential, both independent of membrane area, indicate a modification of the membrane itself rather than a loss of area. Brief ultrasound therefore leaves a lasting, receptor-independent imprint on passive membrane properties.",
+  "authors": [
+   "Stippinger M",
+   "Édes É",
+   "Kovács B",
+   "Mészáros A",
+   "Házi V",
+   "Gazdik ME",
+   "Somogyvári Z",
+   "Szűcs A",
+   "Kiss T"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.09.28.754934",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
   }
  },
  {
@@ -11043,6 +11336,43 @@
   }
  },
  {
+  "id": "10.1556/650.2026.33539",
+  "doi": "10.1556/650.2026.33539",
+  "title": "[Use of inhaled nitric oxide during neonatal transport - a review of seven years of experience]",
+  "abstract": "IntroductionThe management of newborns with persistent pulmonary hypertension has critical importance. These infants require immediate on-site intensive care, which must be continued during transport until arrival at a tertiary regional center. Inhaled nitric oxide is an effective pulmonary vasodilator, and its use during transport may support the treatment of pulmonary hypertension and ensure adequate gas exchange until handover in the intensive care unit. Since March 2018, the Neonatal Transport Service of the Peter Cerny Foundation has been the only provider in Hungary to administer inhaled nitric oxide during neonatal transport.ObjectiveTo evaluate the use of inhaled nitric oxide during definitive on-site management and neonatal transport.MethodIn this retrospective cohort study, we analyzed data from newborn infants born between March 2018 and March 2025 who were transported by the Neonatal Transport Service of the Peter Cerny Foundation and received inhaled nitric oxide therapy. 5 patients were excluded due to postnatal age over one week or postmenstrual age exceeding 46 weeks, and 3 additional patients were excluded because of incomplete ventilation data.ResultsA total of 41 cases were included in the analysis. The mean gestational age was 38 weeks (range: 28-41). The most common primary diagnosis was meconium aspiration syndrome (n = 19), followed by congenital diaphrag",
+  "authors": [
+   "Lantos L",
+   "Somogyvári Z",
+   "Széll A",
+   "Bélteki G"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítvány Budapest Magyarország.",
+   "2 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "3 Neonatal Intensive Care Unit, Cambridge University Hospitals NHS Trust Cambridge Egyesült Királyság."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1556/650.2026.33539",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -12690,6 +13020,105 @@
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
   "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1007/s00431-026-07220-x",
+  "doi": "10.1007/s00431-026-07220-x",
+  "title": "Safely developing respiratory care during emergency neonatal transport through systematic collection and analysis of detailed ventilator data",
+  "abstract": "In a retrospective observational study of prospectively collected data, we investigated whether systematic computerised data collection and analysis enable the safe introduction of advanced ventilation modes-volume guarantee (VG) and high-frequency oscillatory ventilation (HFOV)-into routine clinical care during emergency neonatal transport. Data were downloaded from ventilators during interhospital transport over an 8.5-year period. Ventilator parameters, waveforms and loops were reconstructed and discussed during case review meetings. The quality of respiratory care was assessed against a set of quality indicators for each year. Trends in ventilation practice were also analysed. A total of 1031 infants were included. The use of ventilation modes supporting all breaths increased from 38% in 2017-2020 to 56% in 2021-2025 (p 2 after transport met the criteria in 87% of cases, with no significant change over the years. In infants ventilated without VG, the mean expired tidal volume was 4-6 mL/kg in only 31% (52/166) of cases. A significantly (p ConclusionAdvanced ventilation modes can be safely introduced into clinical use when accompanied by systematic data collection and analysis. Regular case reviews lead to practice development even without an explicit ventilation protocol.What is known• Modern ventilators offering adaptive and advanced modes such as volume guarantee and high",
+  "authors": [
+   "Lantos L",
+   "Szell A",
+   "Szanto G",
+   "Somogyvari Z",
+   "Belteki G"
+  ],
+  "affiliations": [
+   "\"Maternity\" Private Hospital, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Emergency and Transport Service of the Peter Cerny Foundation, Budapest, Hungary. gusztav.belteki@nhs.net.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, The Rosie Hospital, Robinson Way, Cambridge, CB2 0QQ, UK. gusztav.belteki@nhs.net."
+  ],
+  "year": 2026,
+  "journal": "European journal of pediatrics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s00431-026-07220-x",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1556/650.2026.ho2885",
+  "doi": "10.1556/650.2026.ho2885",
+  "title": "[Commemoration of Professor Dr. János Kiszel, one of the pioneers of Hungarian neonatology, on the 35th anniversary of his death]",
+  "abstract": "",
+  "authors": [
+   "Somogyvári Z"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítvány a Beteg Koraszülöttek Gyógyításáért Budapest Magyarország."
+  ],
+  "year": 2026,
+  "journal": "Orvosi hetilap",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1556/650.2026.ho2885",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.21203/rs.3.rs-9450895/v1",
+  "doi": "10.21203/rs.3.rs-9450895/v1",
+  "title": "Safely developing respiratory care during emergency neonatal transport by a long-term quality improvement program",
+  "abstract": "Abstract    Purpose:  In a prospective observational study we investigated whether a quality improvement program using systematic computerized data collection and analysis enables the safe introduction of advanced ventilation modes—Volume Guarantee (VG) and High Frequency Oscillatory Ventilation (HFOV)—into routine clinical care during emergency neonatal transport.  Methods:  Data were downloaded from ventilators during interhospital transport over an 8.5-year period. Ventilator parameters, waveforms and loops were reconstructed and discussed during case review meetings (n=21). Quality of respiratory care was assessed against a set of quality indicators for each year. Trends in ventilation practice were also analysed.  Results:  1,031 infants were included. The use of ventilation modes supporting all breaths increased from 38% in 2017-2020 to 56% in 2021-25 (pConclusion:  Advanced ventilation modes can be safely introduced into clinical use when accompanied by systematic data collection and analysis. Regular case reviews lead to practice development without an explicit ventilation protocol.  ",
+  "authors": [
+   "Lantos L",
+   "Szell A",
+   "Szanto G",
+   "Somogyvari Z",
+   "Belteki G"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.21203/rs.3.rs-9450895/v1",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "unknown",
   "ratings": {
    "innovation": 4,
    "importance": 2,
@@ -14580,6 +15009,60 @@
    "importance": 2,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2025.01.02.631064",
+  "doi": "10.1101/2025.01.02.631064",
+  "title": "Non-vectorial Integration of Intersectional Short-Pulse Stimulation Enables Enhanced Deep Brain Modulation and Effective Seizure Control",
+  "abstract": "Transcranial electrical stimulation (TES) holds promise to treat neurological disorders, but its efficacy is limited by poor spatial focality and depth of penetration. Here, we examined the potential utility of Intersectional Short-Pulse (ISP) stimulation of deeper brain penetration. Using computational modeling and  in vivo patch-clamp recordings in rats, we demonstrate that neurons integrate ISP-induced electric fields in a non-vectorial manner. This mechanism allows ISP to overcome some limits of conventional TES, achieving spatially limited stimulation across cortical and subcortical structures. In a rat model of temporal lobe epilepsy, closed-loop ISP stimulation significantly outperformed conventional TES in reducing seizure duration and severity. ISP reduced hippocampal seizure duration by 49% and 41% compared to sham stimulation and conventional TES and significantly reduced motor seizure severity. Our findings demonstrate that ISP stimulation can rapidly terminate hippocampal seizures, offering a potential new approach for non-invasive neuromodulation with applications across diverse neurologic and psychiatric disorders.",
+  "authors": [
+   "Földi T",
+   "Szoboszlay M",
+   "Chadaide Z",
+   "Radics B",
+   "Horváth B",
+   "Vecsernyés E",
+   "Langó I",
+   "Ráfi P",
+   "Pejin A",
+   "Barcsai L",
+   "Kozák G",
+   "Forgó N",
+   "Furuglyás K",
+   "Nagy O",
+   "Nagy AJ",
+   "Laszlovszky T",
+   "Somogyvári Z",
+   "Lőrincz ML",
+   "Devinsky O",
+   "Berényi A"
+  ],
+  "affiliations": [
+   "Department of Computational Sciences, , , ,",
+   "Department of Neurology & Stroke, , , , ; , , ,",
+   "Department of Neurology, NYU Langone Comprehensive Epilepsy Center, , , ,",
+   "Department of Pathology, ; , ,"
+  ],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1101/2025.01.02.631064",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
   }
  },
  {
@@ -16734,6 +17217,43 @@
   "ratings": {
    "innovation": 3,
    "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41372-024-02043-w",
+  "doi": "10.1038/s41372-024-02043-w",
+  "title": "Stabilization, respiratory care and survival of extremely low birth weight infants transferred on the first day of life",
+  "abstract": "ObjectiveTo assess stabilization, respiratory care and survival of extremely low birth weight (ELBW, Study designRetrospective cohort study of 55 ELBW infants transported by a dedicated neonatal transport service over a 65-month period. Ventilator data were downloaded computationally.Results95% of infants were intubated and received surfactant prior to transfer. Median expired tidal volume was 5.0 mL/kg (interquartile range: 4.6-6.2 mL/kg). Infants ventilated with SIPPV had significantly higher mean airway pressure and minute ventilation, but similar FiO2 compared to babies on SIMV. Blood gases showed significant improvement during transport. 55% of infants survived to discharge from NICU.ConclusionMost ELBW infants transferred on the first day of life require mechanical ventilation and can be ventilated with 5 mL/kg tidal volume.",
+  "authors": [
+   "Balog V",
+   "Lantos L",
+   "Valek A",
+   "Jermendy A",
+   "Somogyvari Z",
+   "Belteki G"
+  ],
+  "affiliations": [
+   "Division of Neonatology, Pediatric Center, MTA Center of Excellence, Semmelweis University, Budapest, Hungary.",
+   "Neonatal Emergency & Transport Services of the Peter Cerny Foundation, Budapest, Hungary.",
+   "Neonatal Intensive Care Unit, The Rosie Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK. gbelteki@aol.com."
+  ],
+  "year": 2025,
+  "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1038/s41372-024-02043-w",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
    "speciality": 3,
    "compute": 2
   }
@@ -19936,6 +20456,43 @@
   "journal": "Sports (Basel, Switzerland)",
   "cited_by": 1,
   "url": "https://doi.org/10.3390/sports12110296",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1556/650.2024.33139",
+  "doi": "10.1556/650.2024.33139",
+  "title": "[The role of a neonatal transport service in the initial care of extremely low birth weight infants]",
+  "abstract": "Introduction: Delivery of an extremely low birth weight infant is unpredictable and in utero transfer to a hospital with tertiary neonatal intensive care unit (NICU) is not always possible. Postnatal transfer is often required. Data about their demographics and outcomes in Hungary is scarce, and the role of transport teams in their initial care has not been reported. Objective: To analyze resuscitation, initial care, transport, and outcome of extremely low birth weight infants requiring transport on the first day of life in the Central Region of Hungary. To present the results of definitive tertiary neonatal intensive care initiated at the place of birth. Method: In a retrospective observational study, data were analyzed from extremely low birth weight infants transferred on the first day of life by the Neonatal Emergency and Transport Service of the Peter Cerny Foundation between 20/03/2017 and 20/08/2022. Infants with major congenital malformations, transport time of 50% were hypothermic upon the team’s arrival. Median transfer distance was 59 kilometers. Infants’ body temperature and blood gases have improved significantly during transport. 30 (55%) neonates survived to discharge from level III NICUs. However, no infants born before 24 weeks survived. Of those born outside hospital, 5 survived. Among all survivors, 7 infants had severe intraventricular hemorrhage. Discussion",
+  "authors": [
+   "Somogyvári Z",
+   "Balog V",
+   "Lantos L",
+   "Jermendy Á",
+   "Bélteki G"
+  ],
+  "affiliations": [
+   "1 Peter Cerny Alapítványi Mentőszolgálat Budapest Magyarország.",
+   "2 Semmelweis Egyetem, Általános Orvostudományi Kar, Gyermekgyógyászati Klinika, MTA Kiváló Kutatóhely Budapest Magyarország.",
+   "3 Maternity Szülészeti és Nőgyógyászati Magánklinika Budapest Magyarország.",
+   "4 Neonatal Intensive Care Unit, Cambridge University Hospitals, NHS Foundation Trust, The Rosie Hospital Robinson Way, Cambridge, CB2 0QQ, UK UK."
+  ],
+  "year": 2024,
+  "journal": "Orvosi hetilap",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1556/650.2024.33139",
   "source": "Europe PMC",
   "themes": [
    "general"

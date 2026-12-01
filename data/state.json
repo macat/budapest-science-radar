@@ -1,7 +1,7 @@
 {
- "runs_completed": 24,
- "next_batch": 7,
- "total_papers": 488,
+ "runs_completed": 25,
+ "next_batch": 8,
+ "total_papers": 502,
  "history": [
   {
    "batch": 0,
@@ -194,7 +194,13 @@
    "query": "AUTH:\"Bodizs R\" AND PUB_YEAR:[2024 TO 2026]",
    "added": 17,
    "at": "2026-12-01T08:50:35.148735+00:00"
+  },
+  {
+   "batch": 7,
+   "query": "AUTH:\"Somogyvari Z\" AND PUB_YEAR:[2024 TO 2026]",
+   "added": 14,
+   "at": "2026-12-01T09:21:06.107064+00:00"
   }
  ],
- "last_run": "2026-12-01T08:50:35.148735+00:00"
+ "last_run": "2026-12-01T09:21:06.107064+00:00"
 }
