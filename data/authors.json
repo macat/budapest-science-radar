@@ -3314,8 +3314,7 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 0,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Nemeth D",
@@ -3340,8 +3339,7 @@
    "sleep"
   ],
   "total_cited_in_set": 1,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Háden GP",
@@ -3714,8 +3712,7 @@
    "medtech"
   ],
   "total_cited_in_set": 0,
-  "s2_checked": true,
-  "s2_error": "HTTP Error 429: "
+  "s2_checked": true
  },
  {
   "name": "Varga P",
@@ -3874,7 +3871,10 @@
    "medtech",
    "general"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 2,
+  "s2_citation_count": 1,
+  "s2_checked": true
  },
  {
   "name": "Fehérvári P",
@@ -3905,7 +3905,10 @@
    "medtech",
    "general"
   ],
-  "total_cited_in_set": 12
+  "total_cited_in_set": 12,
+  "s2_paper_count": 107,
+  "s2_citation_count": 1065,
+  "s2_checked": true
  },
  {
   "name": "Balogh-Lantos Z",
@@ -4137,7 +4140,10 @@
    "materials",
    "imaging"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 10,
+  "s2_citation_count": 12,
+  "s2_checked": true
  },
  {
   "name": "Kivovics M",
@@ -4168,7 +4174,10 @@
    "materials",
    "emg"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 48,
+  "s2_citation_count": 507,
+  "s2_checked": true
  },
  {
   "name": "Becske M",
