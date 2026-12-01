@@ -1,7 +1,7 @@
 {
- "runs_completed": 27,
- "next_batch": 10,
- "total_papers": 524,
+ "runs_completed": 28,
+ "next_batch": 11,
+ "total_papers": 544,
  "history": [
   {
    "batch": 0,
@@ -212,7 +212,13 @@
    "query": "AUTH:\"Laczko J\" AND PUB_YEAR:[2024 TO 2026]",
    "added": 6,
    "at": "2026-12-01T10:20:45.432491+00:00"
+  },
+  {
+   "batch": 10,
+   "query": "AUTH:\"Hegyi P\" AND PUB_YEAR:[2024 TO 2026]",
+   "added": 20,
+   "at": "2026-12-01T10:50:32.692970+00:00"
   }
  ],
- "last_run": "2026-12-01T10:20:45.432491+00:00"
+ "last_run": "2026-12-01T10:50:32.692970+00:00"
 }

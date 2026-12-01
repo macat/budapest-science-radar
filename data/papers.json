@@ -1792,6 +1792,48 @@
   }
  },
  {
+  "id": "10.21203/rs.3.rs-11527100/v1",
+  "doi": "10.21203/rs.3.rs-11527100/v1",
+  "title": "Current evidence on GnRH agonist pretreatment before frozen embryo transfer and pregnancy outcomes in women with adenomyosis: a systematic review and meta-analysis",
+  "abstract": "Abstract  Adenomyosis is increasingly recognized as an important cause of infertility and reduced success rates in assisted reproductive technology (ART). Women with adenomyosis undergoing frozen embryo transfer (FET) have lower implantation and live birth rates compared to women without the disease. Gonadotropin-releasing hormone agonist (GnRH-a) pretreatment before FET has been proposed to improve reproductive outcomes by suppressing adenomyotic activity and enhancing endometrial receptivity; however, published studies have reported conflicting findings. The objective of this review was to evaluate the current evidence regarding the effectiveness of GnRH-a pretreatment before FET in women with adenomyosis. A systematic search of MEDLINE, EMBASE, Cochrane Library, Web of Science, and SCOPUS was performed up to November 9, 2024. Ten eligible studies, including randomized controlled trials and retrospective cohort studies, were identified. Outcomes included live birth, clinical pregnancy, biochemical pregnancy, and miscarriage rates. Although none of the pooled analyses reached statistical significance, GnRH-a pretreatment showed a consistent trend toward improved live birth and clinical pregnancy outcomes. The odds ratio for live birth was 1.47 per cycle and 1.23 per patient, favouring pretreatment. Clinical pregnancy rates also tended to improve, while biochemical pregnancy an",
+  "authors": [
+   "Botos MS",
+   "Frivaldszky L",
+   "Rancz A",
+   "Kepkep B",
+   "Szentes BL",
+   "Harnos A",
+   "Hegyi P",
+   "Valent S",
+   "Ács N",
+   "Sipos M"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.21203/rs.3.rs-11527100/v1",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "implant",
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 5,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1111/jopr.70183",
   "doi": "10.1111/jopr.70183",
   "title": "Complete denture soft liners improve bite force, mastication, and life quality: A systematic review and meta-analysis",
@@ -5799,6 +5841,58 @@
   }
  },
  {
+  "id": "10.1002/ueg2.70306",
+  "doi": "10.1002/ueg2.70306",
+  "title": "The Existence and Significance of Early Chronic Pancreatitis Within the AP-RAP-CP Sequence",
+  "abstract": "BackgroundWe previously proposed that three or more episodes of acute pancreatitis (AP) without radiological evidence of CP constitute early chronic pancreatitis (ECP), but it remains unclear whether ECP represents advanced recurrent acute pancreatitis (RAP) or a distinct clinical stage.MethodsWe performed a post hoc analysis of prospectively collected data from the AP Registry of the Hungarian Pancreatic Study Group, including 1717 patients enrolled between 2017 and 2025. Patients were categorized as AP (single episode; n = 1143), RAP (two episodes without CP morphology; n = 215), ECP (≥ 3 episodes without CP morphology; n = 152), or acute-on-chronic pancreatitis (ACP; radiological CP with at least one AP episode; n = 207). Demographic characteristics, risk factors, outcomes, and endoscopic interventions were compared across the groups.ResultsMale predominance increased progressively from RAP (58%) to ECP (72%) and ACP (79%). Similarly, alcohol-related etiology rose from 23% in RAP to 36% in ECP and 45% in ACP. Smoking prevalence increased markedly from 36% in RAP to 49% in ECP and 68% in ACP. A change in therapeutic indications became apparent in ECP. While endoscopic interventions in AP and RAP were predominantly prophylactic (71% and 67%, respectively), pancreatic duct-directed procedures emerged as a leading indication in ECP (42%) and became dominant in ACP (77%), consist",
+  "authors": [
+   "Venglovecz V",
+   "Abonyi-Tóth Z",
+   "Széplaki P",
+   "Vass V",
+   "Dobszai D",
+   "Marino D",
+   "Gonda T",
+   "Román Z",
+   "Erőss B",
+   "Hegyi PJ",
+   "Vincze Á",
+   "Izbéki F",
+   "Papp M",
+   "Mikó A",
+   "Márta K",
+   "Szentesi A",
+   "Hegyi P"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Biostatistics, University of Veterinary Medicine, Budapest, Hungary.",
+   "Department of Gastroenterology, Institute of Internal Medicine, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Department of Medical Genetics, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "United European gastroenterology journal",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/ueg2.70306",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1371/journal.pbio.3003600",
   "doi": "10.1371/journal.pbio.3003600",
   "title": "Human newborns form musical predictions based on rhythmic but not melodic structure",
@@ -5986,6 +6080,52 @@
   "ratings": {
    "innovation": 4,
    "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.3390/dj14110720",
+  "doi": "10.3390/dj14110720",
+  "title": "Diagnostic Accuracy of Teledentistry for Dental Caries Detection: A Systematic Review and Meta-Analysis",
+  "abstract": "Background/Objectives: Image-based teledentistry can support remote caries screening, but diagnostic performance varies. This systematic review evaluated its accuracy against in-person dental examination. Methods: PubMed, Embase and CENTRAL were searched again on 22 September 2026. Fifty-three reports were retained: 43 diagnostic-accuracy and ten agreement/AUC-only reports described separately. Separate logit-scale multilevel random-effects models included 32 outcomes from 20 reports per endpoint. Moderator models excluding age included 26 outcomes from 16 reports and assessed dentition, image-acquisition role, and device. Risk of bias was assessed using QUADAS-2 and a separate adapted framework for agreement reports. Results: Summary sensitivity was 85.50% (95% CI 79.57-89.92%) and specificity was 92.25% (84.77-96.22%), with substantial heterogeneity (both Q tests p p = 0.0015), but not specificity (p = 0.9632). Intraoral camera use was associated with higher sensitivity than smartphone use after Holm adjustment (p = 0.0011). Dentition and acquisition-role contrasts were not significant after adjustment. Conclusions: Image-based teledentistry may support screening and triage. Mixed diagnostic units, heterogeneous thresholds, overlapping outcomes, sparse moderator categories and source-data limitations require cautious interpretation and prevent universal device or user ranking",
+  "authors": [
+   "Keskeny GÁ",
+   "Sandu D",
+   "Szabó B",
+   "Gulyás L",
+   "Qian X",
+   "Vág J",
+   "Márton K",
+   "Hegyi P",
+   "Joós-Kovács G",
+   "Róth I"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1428 Budapest, Hungary.",
+   "Department of Biostatistics, University of Veterinary Medicine Budapest, 1400 Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University, 1428 Budapest, Hungary.",
+   "Department of Preclinical Dentistry, Faculty of Dentistry, Semmelweis University, 1428 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Dentistry journal",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/dj14110720",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 35,
+  "startup_signals": [
+   "device",
+   "diagnostic",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
    "speciality": 3,
    "compute": 2
   }
@@ -6774,6 +6914,52 @@
    "importance": 2,
    "speciality": 4,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.3389/fendo.2026.1965013",
+  "doi": "10.3389/fendo.2026.1965013",
+  "title": "Machine learning predictors of cardiovascular autonomic neuropathy in type 2 diabetes: insights from a prospectively collected single-center registry",
+  "abstract": "BackgroundCardiac autonomic neuropathy (CAN) is a severe complication of type 2 diabetes (T2DM) associated with increased cardiovascular morbidity and mortality. Machine learning (ML) can integrate multidimensional clinical data and identify features associated with CAN. We aimed to characterize predictors of CAN categories using ML.MethodsData were obtained from a prospective single-center observational registry of patients with T2DM undergoing standardized cardiovascular autonomic reflex tests (CARTs) based on Ewing's protocol. Demographic, anthropometric, clinical, laboratory, and medication data were analyzed. Patients were classified as CAN0 (no or borderline CAN), CAN1 (early CAN), or CAN2 (definite or severe CAN). Three extreme gradient boosting models were evaluated: a CART-inclusive model, a CART-excluded model restricted to patients with T2DM, and a CART-excluded model supplemented with non-diabetic controls without abnormal CART results. Model performance was assessed using area under the receiver operating characteristic curve (AUC), and feature contributions were interpreted using SHapley Additive exPlanations values.ResultsAmong 693 patients with T2DM, 19 (2.7%) had completely normal autonomic function, whereas 674 (97.3%) exhibited at least one borderline or abnormal CART result. Greater CAN severity was associated with older age, longer diabetes duration, higher",
+  "authors": [
+   "Farkas K",
+   "Vedelek V",
+   "Vámos M",
+   "Csajbók É",
+   "Baczkó I",
+   "Zádori J",
+   "Szentesi A",
+   "Hegyi P",
+   "Várkonyi T",
+   "Lengyel C",
+   "Vágvölgyi A"
+  ],
+  "affiliations": [
+   "Center of Reproductive Medicine, Department of Obstetrics and Gynecology, Albert Szent-Györgyi Medical School, University of Szeged, Szeged, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Genetics, Faculty of Science and Informatics, University of Szeged, Szeged, Hungary.",
+   "Department of Medicine, Albert Szent-Györgyi Medical School, University of Szeged, Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in endocrinology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fendo.2026.1965013",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 4
   }
  },
  {
@@ -9133,6 +9319,157 @@
   }
  },
  {
+  "id": "10.1016/j.jot.2026.101230",
+  "doi": "10.1016/j.jot.2026.101230",
+  "title": "Targeting bone and cartilage: A practical guideline for tissue- and cell-specific delivery tools in preclinical studies",
+  "abstract": "Bone and joint diseases, including osteoporosis, osteoarthritis, and genetic skeletal disorders, are increasingly studied in the context of aging and metabolic dysfunction. To investigate these underlying pathways, preclinical research requires precise tools to functionally interrogate specific genes within defined skeletal cell populations. Accurately delivering gain- or loss-of-function agents to bone or cartilage compartments is essential for elucidating molecular mechanisms and validating therapeutic targets. Therefore, achieving spatial precision in skeletal tissue delivery is a critical methodological requirement. Targeted delivery systems serve as specific pharmacological tools that localize bioactive molecules to bone or cartilage to study the function and pathogenic mechanisms of specific molecules. Safety, efficacy, and cost-effectiveness are paramount for clinical translation of the targeted delivery systems discussed herein. However, their effectiveness heavily relies on the choice of targeting moiety. Different tissues, cell types, and experimental objectives require distinct ligands, and inappropriate selection may lead to inefficient targeting or misleading conclusions. Despite their importance, clear guidance for selecting skeletal targeting moieties in preclinical studies remains limited. To address this need, the Translational European-Asian Network (TEA-NET) ",
+  "authors": [
+   "Lyu A",
+   "Qin L",
+   "Hegyi P",
+   "Zhang G",
+   "Liu J",
+   "Ferdinandy P",
+   "Chen D",
+   "Ding Y",
+   "Xia W",
+   "Li M",
+   "Weng X",
+   "Zhang Z",
+   "Zhong C",
+   "Wang L",
+   "Yu S",
+   "Zhang H",
+   "Tao X",
+   "Que Y",
+   "Li N"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Endocrinology, Key Laboratory of Endocrinology, National Commission of Health, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital, Peking Union Medical College, Chinese Academy of Medical Sciences, Beijing, China.",
+   "Department of Orthopaedics, Peking Union Medical College Hospital, Peking Union Medical College, Chinese Academy of Medical Sciences, Beijing, China.",
+   "Department of Orthopedics, Sun Yat-Sen Memorial Hospital, Sun Yat-Sen University, Guangzhou, China."
+  ],
+  "year": 2026,
+  "journal": "Journal of orthopaedic translation",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.jot.2026.101230",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "platform",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1016/j.jdent.2026.107171",
+  "doi": "10.1016/j.jdent.2026.107171",
+  "title": "Diagnostic accuracy of intraoral scanners in caries detection: A systematic review and meta-analysis",
+  "abstract": "ObjectivesThis systematic review and meta-analysis synthesised the available evidence on the diagnostic accuracy of intraoral scanner (IOS)-assisted caries detection and compared it with conventional diagnostic methods.MethodsWe included in vitro and clinical studies of IOS diagnostic accuracy for caries in human patients. On August 28, 2024, we performed a systematic search of PubMed, Cochrane and Embase, updated on August 28, 2026. We pooled sensitivity and specificity using a multilevel random-effects meta-regression with fixed effects for tooth surfaces and diagnostic method. A second model evaluated IOS as a function of light wavelength.ResultsOf 4,997 records, 22 studies were included. For the in vitro subset, the pooled sensitivities were 0.77 (0.58-0.89) and 0.53 (0.37-0.69), and the pooled specificities were 0.79 (0.25-0.98) and 0.87 (0.70-0.95) for occlusal and approximal surfaces, respectively. For the clinical subset, the pooled sensitivity and specificity were 0.61 (0.48-0.73) and 0.94 (0.86-0.97). Sensitivity was significantly higher for occlusal than approximal surfaces (p = 0.015). There were no significant differences in diagnostic performance between IOS and conventional methods.ConclusionsIOS-assisted caries detection demonstrated moderate diagnostic accuracy, with no statistically significant differences compared with conventional diagnostic methods; its dia",
+  "authors": [
+   "Carvalho BKG",
+   "Nolden EL",
+   "Wenning AS",
+   "Szentes BL",
+   "Kói T",
+   "Agócs G",
+   "Kerémi B",
+   "Varga G",
+   "Vág J",
+   "Hegyi P",
+   "Kivovics M"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Tűzoltó utca, 37-47, 1072 Budapest, Hungary. Electronic address: brunaguimaraess@icloud.com.",
+   "Centre for Translational Medicine, Semmelweis University, Tűzoltó utca, 37-47, 1072 Budapest, Hungary. Electronic address: szentesboglarka@gmail.com.",
+   "Centre for Translational Medicine, Semmelweis University, Tűzoltó utca, 37-47, 1072 Budapest, Hungary; Department of Biophysics and Radiation Biology, Semmelweis University, Tűzoltó utca, 37-47, 1094 Budapest, Hungary. Electronic address: agocs.gergely@semmelweis.hu.",
+   "Centre for Translational Medicine, Semmelweis University, Tűzoltó utca, 37-47, 1072 Budapest, Hungary; Department of Cranio-Maxillofacial Surgery, Regional Plastic Surgery, Dortmund General Hospital, Chair of the University Witten/Herdecke, Muensterstrasse 240, 44145 Dortmund, Germany. Electronic address: a.schulzewenning@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "Journal of dentistry",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.jdent.2026.107171",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1007/s00330-026-12890-0",
+  "doi": "10.1007/s00330-026-12890-0",
+  "title": "Imaging-based diagnosis of pancreatic cancer: a systematic review and meta-analysis of direct comparative studies",
+  "abstract": "ObjectivesPancreatic ductal adenocarcinoma (PDAC) is a fast-evolving malignancy, with resection being the only chance of cure. We aim to determine which imaging technique provides the best diagnostic performance in detecting and assessing the spread of PDAC.Materials and methodsOur study was registered on PROSPERO (CRD42024567008). On July 9, 2024, a systematic search was conducted in three databases, focusing on direct comparative studies that reported on patients suspected of PDAC who underwent at least two imaging methods. When available, the reference test was represented by pathological examinations, and the diagnostic performance of each diagnostic method was assessed. A bivariate model was used to calculate the pooled sensitivity and specificity, along with 95% confidence intervals (CI) for the meta-analysis.ResultsForty direct comparative studies were eligible for meta-analysis. CT, MRI, and endoscopic ultrasound (EUS) had no significant differences in diagnostic performance for detecting PDAC. MRI showed higher sensitivity [0.89 [0.67-0.97]) and specificity (0.91 [0.76-0.97]) compared to CT (sensitivity 0.60 (CI: 0.44-0.74) and specificity 0.84 [CI: 0.70-0.93]) in distinguishing liver metastases. CT outperformed MRI for vascular invasion assessment. For lymph node detection, EUS proved to have higher sensitivity than CT or FDG-PET/CT. CT had a higher specificity (0.88 ",
+  "authors": [
+   "Rezuș II",
+   "Rancz A",
+   "van Nieuwkerk JI",
+   "Said N",
+   "Eperjesi O",
+   "Mihai VC",
+   "Veres DS",
+   "Paczkó M",
+   "Obeidat M",
+   "Bunduc Ș",
+   "Tamba BI",
+   "Hegyi P",
+   "Teutsch B"
+  ],
+  "affiliations": [
+   "Advanced Centre for Research CEMEX, Grigore T. Popa University of Medicine and Pharmacy Iași, Iași, Romania.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. hegyi2009@gmail.com.",
+   "Department of Biophysics and Radiation Biology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "European radiology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s00330-026-12890-0",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "diagnostic"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -9657,6 +9994,48 @@
    "importance": 2,
    "speciality": 3,
    "compute": 5
+  }
+ },
+ {
+  "id": "10.1200/po-26-00955",
+  "doi": "10.1200/po-26-00955",
+  "title": "Longitudinal Pancreatic Imaging Findings in &lt;i&gt;BRCA1&lt;/i&gt;, &lt;i&gt;BRCA2&lt;/i&gt;, &lt;i&gt;ATM,&lt;/i&gt; and &lt;i&gt;PALB2&lt;/i&gt; Heterozygotes Undergoing Pancreatic Cancer Surveillance: A Prospective PRECEDE Consortium Study",
+  "abstract": "PurposeImaging surveillance for pancreatic cancer (PC) is recommended for select high-risk individuals (HRIs) with a goal of downstaging PC diagnosis and improving long-term survival. A common subgroup of HRIs undergoing PC surveillance imaging includes those with a heterozygous pathogenic germline variant (PGV) in breast cancer susceptibility genes BRCA1, BRCA2, ATM, or PALB2. Despite expanding recommendations for PC surveillance imaging in these individuals, limited evidence exists to guide counseling regarding the frequency and longitudinal outcomes of imaging findings.MethodsThe Pancreatic Cancer Early Detection (PRECEDE) Consortium is a prospective multicenter cohort study of HRIs undergoing PC surveillance imaging. In this study, we report imaging outcomes across the first 5 years of enrollment (April 2020-April 2025) for PRECEDE participants with a heterozygous PGV in BRCA1, BRCA2, ATM, or PALB2.ResultsAmong 2,085 eligible participants, PGVs in BRCA2 (51%) were most common, followed by BRCA1 (21%), ATM (19%), and PALB2 (9%). Baseline pancreatic imaging occurred primarily with endoscopic ultrasound (EUS; 55%) or magnetic resonance imaging (43%). More than half (54%) of the participants had at least 1 pancreatic imaging finding during the study, while concerning findings including worrisome cysts, main pancreatic duct dilation ≥5 mm, and solid masses were detected in 9.1% ",
+  "authors": [
+   "Kasselman S",
+   "Long JM",
+   "Hartman TR",
+   "Hawthorne K",
+   "Graff JJ",
+   "Kastrinos F",
+   "Lucas AL",
+   "Katona BW"
+  ],
+  "affiliations": [
+   "Arbor Research Collaborative for Health, Ann Arbor, MI.",
+   "Basser Center for BRCA and the Division of Gastroenterology and Hepatology, University of Pennsylvania, Philadelphia, PA.",
+   "Basser Center for BRCA and the Division of Hematology and Oncology, University of Pennsylvania, Philadelphia, PA.",
+   "Division of Digestive and Liver Diseases, Columbia University, Herbert Irving Comprehensive Cancer Center, New York, NY."
+  ],
+  "year": 2026,
+  "journal": "JCO precision oncology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1200/po-26-00955",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "weak",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
   }
  },
  {
@@ -11671,6 +12050,330 @@
   }
  },
  {
+  "id": "10.1016/j.ebiom.2026.106528",
+  "doi": "10.1016/j.ebiom.2026.106528",
+  "title": "Prognostic value of microRNA expression in pancreatic ductal adenocarcinoma: a systematic review and meta-analysis",
+  "abstract": "BackgroundPancreatic ductal adenocarcinoma (PDAC) ranks among the deadliest malignancies, with limited survival benefits despite recent therapeutic advances. Few prognostic biomarkers are available for PDAC monitoring in clinical practice. We conducted a meta-analysis to evaluate and synthesise evidence on the prognostic significance of miRNA expression in PDAC.MethodsThe protocol was registered with PROSPERO (CRD42023463542). We conducted a systematic search in PubMed, CENTRAL, and Embase on January 27, 2026, to identify studies assessing miRNA expression levels in patients with PDAC with reported overall survival (OS) or progression-free survival (PFS) outcomes. Hazard ratios (HRs) with 95% confidence intervals (CIs) were pooled using a random-effects model. Prediction intervals (PI) were reported if feasible. Separate analyses were performed by miRNA functional categories: oncogenic, tumour suppressor, chemoresistance-related, metastasis-related, and dual-role miRNAs.FindingsA total of 142 studies, including 13,824 patients, were included. High expression of oncogenic miRNAs was associated with worse univariate OS (HR 1.70, 95% CI 1.38-2.10; 95% PI 0.63-4.57) and PFS (HR 2.25, 95% CI 1.63-3.10; 95% PI 1.11-4.55). High expression of chemoresistance-related miRNAs was associated with worse multivariate OS (HR 2.11, 95% CI 1.68-2.66; 95% PI 0.96-4.68) and PFS (HR 2.51, 95% CI 1",
+  "authors": [
+   "Ulmann L",
+   "Obeidat M",
+   "Bunduc S",
+   "Váncsa S",
+   "Szentes BL",
+   "Saleh M",
+   "Baksay M",
+   "Dohán O",
+   "Hegyi P",
+   "Szücs Á"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary; Center for Digestive Diseases and Liver Transplant, Fundeni Clinical Institute, Bucharest, 022328, Romania; Carol Davila University of Medicine and Pharmacy, Bucharest, 020021, Romania.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary; Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, 1082, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, 1085, Hungary; Department of Surgery, Transplantation and Gastroenterology, Semmelweis University, Budapest, 1082, Hungary. Electronic address: szucs.akos@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "EBioMedicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ebiom.2026.106528",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1111/aos.70257",
+  "doi": "10.1111/aos.70257",
+  "title": "Outcomes of therapeutic penetrating keratoplasty and deep anterior lamellar keratoplasty in acanthamoeba keratitis: A systematic review and meta-analysis",
+  "abstract": "While acanthamoeba keratitis (AK) is a sight-threatening corneal infection, a thorough comparison of the outcomes of therapeutic penetrating keratoplasty (PK) and therapeutic deep anterior lamellar keratoplasty (DALK) is lacking. We aimed to compare clinical outcomes of PK and DALK in AK. The study was preregistered in the PROSPERO database (CRD420251233705). A comprehensive search of Embase, MEDLINE, and the Cochrane Central Register of Controlled Trials (CENTRAL) was conducted through 11 November 2025. Eligible studies reported outcomes after PK or DALK in patients with AK, specifically graft survival, best spectacle-corrected visual acuity (BSCVA) and postoperative complications. Of the 1257 studies screened, 28 studies comprising 478 eyes with AK were included in the meta-analysis. Individual participant data (IPD) were available from 11 studies. The pooled graft survival rate was significantly higher after DALK (0.90, 95% CI 0.48-0.99) than after PK (0.63, 95% CI 0.54-0.71) (p = 0.025). No significant difference was observed in either BSCVA improvement between PK (-1.00, 95% CI -1.36 to -0.64) and DALK (-1.29, 95% CI -2.30 to -0.28) (p = 0.314), or in postoperative BSCVA between PK (0.97, 95% CI 0.68 to 1.25) and DALK (0.86, 95% CI -0.02 to 1.74) (p = 0.739). Postoperative complications did not differ significantly between the two procedures (all p ≥ 0.91). DALK may provid",
+  "authors": [
+   "Tóth G",
+   "Wang J",
+   "Liu S",
+   "Li S",
+   "Váncsa S",
+   "Paczkó M",
+   "Kói T",
+   "Hegyi P",
+   "Szentmáry N"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Ophthalmology, Semmelweis University, Budapest, Hungary.",
+   "Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Dr. Rolf M. Schwiete Center for Limbal Stem Cell and Congenital Aniridia Research, Saarland University, Homburg/Saar, Germany."
+  ],
+  "year": 2026,
+  "journal": "Acta ophthalmologica",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/aos.70257",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1002/ueg2.70282",
+  "doi": "10.1002/ueg2.70282",
+  "title": "Aetiology-Specific Pancreatic Enzyme Dose Requirements and Treatment Outcomes in Pancreatic Exocrine Insufficiency: The Multicentre EURO-PEI Registry",
+  "abstract": "BackgroundPancreatic exocrine insufficiency (PEI) is a maldigestion syndrome leading to symptoms and nutritional deficiencies. Prospective real-world data on pancreatic enzyme replacement therapy (PERT) dose requirements across aetiologies are limited.ObjectiveTo define PERT dose requirements and treatment outcomes across PEI aetiologies in specialist European practice.MethodsEURO-PEI was a multicentre observational registry with predominantly prospective data collection conducted at eight pancreatic centres in five European countries between June 2021 and September 2025. Adults with clinician-established PEI in whom PERT was initiated or actively optimised were included. The primary outcome was the optimised PERT dose associated with the achievement of a clinician-assessed therapeutic goal: improvement or resolution of PEI-related symptoms with normalisation or clinically relevant improvement of nutritional abnormalities.ResultsAmong 1015 patients, PEI was secondary to chronic pancreatitis in 496 (48.9%), pancreatectomy in 185 (18.2%), pancreatic cancer in 174 (17.1%), and acute pancreatitis in 95 (9.4%). Median total daily optimised doses were highest after pancreatectomy (240,000 PhU, IQR 175,000-375,000) and in pancreatic cancer (210,000 PhU, 175,000-325,000), compared with chronic pancreatitis (175,000 PhU, 120,000-210,000) and acute pancreatitis (100,000 PhU, 75,000-200,0",
+  "authors": [
+   "Domínguez-Muñoz JE",
+   "Domínguez-Novoa Y",
+   "Martínez-Seara X",
+   "Hegyi P",
+   "Rebours V",
+   "Phillips ME",
+   "Bolado F",
+   "Capurso G",
+   "de Marchi G",
+   "Roberts KJ",
+   "Eperjesi O",
+   "Salmeron S",
+   "Ruiz-Clavijo D",
+   "Lauri G",
+   "Brillo A",
+   "Powell-Brett S",
+   "Lariño-Noia J",
+   "Iglesias-García J"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Gastroenterology and Hepatology, University Hospital of Santiago de Compostela, Santiago de Compostela, Spain.",
+   "Department of Gastroenterology and Pancreatic Diseases, AP-HP, Hôpital Beaujon, University Paris Cité, Clichy, France.",
+   "Department of Gastroenterology, University Hospital of Navarre, Pamplona, Spain."
+  ],
+  "year": 2026,
+  "journal": "United European gastroenterology journal",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/ueg2.70282",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1186/s40635-026-00967-5",
+  "doi": "10.1186/s40635-026-00967-5",
+  "title": "Personalized fluid resuscitation may reduce mortality in septic shock as compared with fixed-volume approach - a systematic review and meta-analysis of randomized controlled trials",
+  "abstract": "IntroductionImmediate fluid resuscitation plays a pivotal role in sepsis management. It remains unclear whether a fixed-volume or personalized strategy is more beneficial. Our aim was to compare effectiveness and safety of personalized vs. fixed-volume resuscitation in septic patients in a systematic review and meta-analysis.MethodsWe conducted a systematic literature search on PubMed, EMBASE and CENTRAL on October 30, 2024. The pre-study protocol was registered with PROSPERO (ID: CRD42024601970). Randomized controlled trials investigated septic patients who received fluid therapy in a personalized way during their initial resuscitation and reported the outcomes of our interest. The meta-analysis was performed using META packages in R with a random-effects model. Risk of bias was assessed using RoB2.ResultsThe selection yielded 10 eligible randomized controlled trials (RCTs) with 1,011 patients. Data from 8 RCTs (n = 901) revealed significantly reduced odds of 30-day mortality, (OR: 0.62; 95% CI: 0.42-0.93); however, there was no significant difference in the requirement for renal replacement therapy (OR: 0.77; 95% CI: 0.23-2.55), duration of mechanical ventilation (MD: 0.27; 95% CI: -3.09-3.63), vasopressor therapy (MD: -3.70; 95% CI: -32.88-25.48) and length of hospital (MD: -0.87; 95% CI: -4.97-3.25) or intensive care unit stay (MD: 0.44; 95% CI: -1.90-2.77).ConclusionPerson",
+  "authors": [
+   "Nagy G",
+   "Hollósi J",
+   "Turan C",
+   "Laczkó D",
+   "Sipos Z",
+   "Hegyi P",
+   "Zubek L",
+   "Molnár Z"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. molnar.zsolt1@semmelweis.hu.",
+   "Department of Anesthesiology and Intensive Therapy, Poznan University for Medical Sciences, Poznan, Poland.",
+   "Department of Anesthesiology and Intensive Therapy, Poznan University for Medical Sciences, Poznan, Poland. molnar.zsolt1@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Intensive care medicine experimental",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s40635-026-00967-5",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1097/mpa.0000000000002685",
+  "doi": "10.1097/mpa.0000000000002685",
+  "title": "Heart Rate Variability as a Tell-Tale Marker of Pain-Related Autonomic Dysfunction in Chronic Pancreatitis",
+  "abstract": "IntroductionChronic pain causes an imbalance of autonomic function, often indicated by reductions in parasympathetic heart rate variability (HRV) indices. This study aimed to investigate HRV measures among patients with chronic pancreatitis (CP), and healthy controls (HCs), and the influence of diabetes on these parameters.MethodsHRV measures, which are time- and frequency-derived noninvasive measures of autonomic function, were obtained from the electrocardiography (ECG) recordings. Moreover, deceleration capacity and periodic repolarization dynamics were assessed as measures of parasympathetic and sympathetic activity.ResultsA total of 141 participants (38 pain-free CP, 53 painful CP, and 50 healthy controls) were analyzed. Painful CP patients exhibited more pronounced parasympathetic reductions assessed with the root mean square of successive differences between normal beats (14.5 ms, IQR: 11.5-22 vs. 21.8 ms, IQR: 17.6-32.4; P =0.01) and high-frequency content (118.2 ms 2 vs. 273.4 ms 2 ; P =0.007) in comparison to pain-free CP. Moreover, there was a decreased standard deviation of normal-to-normal interbeat intervals (31.6±18.7 ms vs. 39.9±18.5 ms; P =0.04) and low-frequency content (158.9 ms 2 vs. 480.4 ms 2 ; P =0.003), indicating altered sympathovagal balance. Furthermore, the mean RR interval was greater in nondiabetic CP patients (830.5±144.2 ms) compared with those w",
+  "authors": [
+   "Peddapulla C",
+   "Nedergaard RB",
+   "Farheen S",
+   "Bootla D",
+   "Unnisa M",
+   "Phillips AE",
+   "Faghih M",
+   "Hagn-Meincke R",
+   "Zoltán H",
+   "Yadav D",
+   "de-Madaria E",
+   "Hegyi P",
+   "Garg P",
+   "Jagannath S",
+   "Chaudhary S",
+   "Singh VK",
+   "Brock C",
+   "Liao D",
+   "Rasheed A",
+   "Olesen SS",
+   "Drewes AM",
+   "Reddy DN",
+   "Talukdar R"
+  ],
+  "affiliations": [
+   "All India Institute of Medical Sciences, Bibinagar, Telangana, India.",
+   "All India Institute of Medical Sciences, New Delhi, India.",
+   "Centre for Pancreatic Diseases and Mech-Sense, Department of Gastroenterology and Hepatology, Aalborg University Hospital, Aalborg, Denmark.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Pancreas",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1097/mpa.0000000000002685",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.3390/dj14100616",
+  "doi": "10.3390/dj14100616",
+  "title": "Impact of Traditional and Alternative Nicotine-Containing Product Use on Non-Surgical Periodontal Therapy: A Systematic Review and Network Meta-Analysis",
+  "abstract": "Background/Objectives: Alternative nicotine-containing products have gained popularity in recent years. Our aim is to compare clinical periodontal outcomes following non-surgical periodontal therapy (NSPT) among patients with periodontitis according to nicotine exposure status: cigarette smokers (CS), former smokers (FS), quitters (Q), users of electronic cigarettes (EC), smokeless tobacco users (ST), and non-smokers (NS). Methods: A systematic search of four electronic databases (PubMed, EMBASE, Web of Science, CENTRAL) was performed until January 2025. Sixty-seven studies were included in the qualitative synthesis, of which 56 studies were included in a frequentist network meta-analysis. Two researchers independently collected data on probing pocket depth (PPD), clinical attachment loss, bleeding on probing, plaque index, full mouth plaque score, gingival index, and gingival crevicular fluid volume. Results: NS had significantly higher change in PPD compared with CS (MD: 0.25; CI: 0.13, 0.37; 50 studies; 1359 patients; moderate certainty), EC (MD: 0.98; CI: 0.47, 1.49; 2 studies; 56 patients; very low certainty), and ST (MD: 0.99; CI: 0.49, 1.49; 2 studies; 82 patients; low certainty). Q (MD: 0.02; CI: -0.56, 0.60; 2 studies; 52 patients; low certainty) and FS (MD: 0.03; CI: -0.62, 0.69; 4 studies; 267 patients; low certainty) did not differ significantly from NS. In secondar",
+  "authors": [
+   "Vámos O",
+   "Komora P",
+   "Gede N",
+   "Kelemen K",
+   "Losonczi M",
+   "Wenning AS",
+   "Varga G",
+   "Hegyi P",
+   "Kispélyi B"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Oral Biology, Semmelweis University, 1089 Budapest, Hungary.",
+   "Department of Prosthodontics, Semmelweis University, 1088 Budapest, Hungary.",
+   "Department of Restorative Dentistry and Endodontics, Semmelweis University, 1088 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Dentistry journal",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/dj14100616",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1007/s10803-026-07543-6",
+  "doi": "10.1007/s10803-026-07543-6",
+  "title": "Early-Life Feeding Behavior and Sensory Processing in Autism Spectrum Disorder: A Systematic Review and Meta-Analysis",
+  "abstract": "PurposeAutism Spectrum Disorder (ASD) affects around 2.8% of the population, yet early diagnosis remains challenging and may delay beneficial interventions. Atypical sensory processing and feeding difficulties are frequently reported in ASD and have been discussed as early behavioral correlates. We conducted a systematic review and meta-analysis to examine associations between these features and to delineate behavioral patterns that may support early developmental assessment.MethodsStudies published until November 15, 2023, were included if they assessed feeding behavior alongside sensory processing or multisensory integration. Articles without original data were excluded. Risk of bias was evaluated using the QUIPS tool, and the protocol was registered in PROSPERO (CRD42023483136). We searched PubMed, Cochrane, Embase, and Scopus. For continuous outcomes, we calculated mean differences (MDs), standardized mean differences (SMDs) and pooled correlation coefficients.ResultsA total of 46 studies met the inclusion criteria, of which 17 contributed to meta-analysis. Children with ASD showed more frequent and severe mealtime behavioral problems than neurotypical peers, with a large difference in BAMBI total scores (SMD = 1.41, 95% CI [0.53, 2.30]). Sensory differences were most pronounced in the tactile domain (SMD = -1.80, 95% CI [-2.52, -1.08]), also evident in taste-smell, visual,",
+  "authors": [
+   "Szalkay K",
+   "Gergő D",
+   "Kói T",
+   "Kenesei D",
+   "Ocskay K",
+   "Garami M",
+   "Hegyi P",
+   "Nagy R",
+   "Farkas K"
+  ],
+  "affiliations": [
+   "András Pető Faculty of Semmelweis University, Budapest, Hungary.",
+   "Bethesda Children's Hospital, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary. farkas.kinga@semmelweis.hu."
+  ],
+  "year": 2026,
+  "journal": "Journal of autism and developmental disorders",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10803-026-07543-6",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "sensor"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -13420,6 +14123,215 @@
   "ratings": {
    "innovation": 4,
    "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1007/s10689-026-00618-4",
+  "doi": "10.1007/s10689-026-00618-4",
+  "title": "The extrapancreatic cancer phenotype of ATM, PALB2, and CDKN2A carrier families: a registry-based analysis from the PRECEDE Consortium",
+  "abstract": "Pathogenic variants of ATM, PALB2, and CDKN2A are associated with elevated pancreatic cancer risk and have been documented in families with multiple malignancies. Extrapancreatic malignancy patterns in carrier families remain poorly characterized in prospective registries. Analysis of family cancer history from 1343 index subjects (ATMn = 705, PALB2n = 323, CDKN2An = 315) across 45 PRECEDE Consortium centers in North America, Europe, Asia, and the Middle East. Early onset proportions (< 50 years) compared with U.S. SEER benchmarks (2018-2022) for 1153 U.S. site subjects. Over 93% of the index subjects reported ≥ 1 family cancer; 71% had ≥ 2 distinct sites. Breast cancer was predominant in ATM (60%), PALB2 (71.5%) and melanoma was predominant in CDKN2A (61.3%). Early-onset cancers substantially exceeded SEER: melanoma in CDKN2A 64.3% versus 6.1% (+ 58.2% points, pp); breast cancer + 35-40 pp across groups; uterine-ovarian + 33-35 pp. The documented burden of pancreatic cancer in first-degree relatives varied significantly by gene group (p = 0.003), with ATM carriers showing the highest proportion. Pancreatic cancer was diagnosed at a younger age in first-degree relatives than in second-degree relatives (median 55 vs. 65 years). Families of ATM, PALB2, and CDKN2A carriers show aggregation of multi-organ cancers with substantially earlier onset compared to the general population. ",
+  "authors": [
+   "Paiella S",
+   "Secchettin E",
+   "Everett JN",
+   "Brand RE",
+   "Zogopoulos G",
+   "Simeone DM",
+   "Farrell JJ"
+  ],
+  "affiliations": [
+   "Department of Medicine, Yale University School of Medicine, New Haven, CT, USA.",
+   "Department of Surgery, Dentistry, Pediatrics and Gynecology, University of Verona, Verona, Italy.",
+   "Department of Surgery, University of California San Diego Health, Moores Cancer Center, San Diego, CA, USA.",
+   "Division of Gastroenterology, Hepatology and Nutrition, University of Pittsburgh Medical Center, Pittsburgh, PA, USA."
+  ],
+  "year": 2026,
+  "journal": "Familial cancer",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s10689-026-00618-4",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "weak",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 3
+  }
+ },
+ {
+  "id": "10.21203/rs.3.rs-11460095/v1",
+  "doi": "10.21203/rs.3.rs-11460095/v1",
+  "title": "Effects of taurine-conjugated bile acids on colorectal cancer cell proliferation and tumor-associated cellular properties",
+  "abstract": "Abstract  Cholecystectomy has been associated with an increased risk of colorectal cancer (CRC), although the underlying mechanisms remain unclear. We investigated bile acid composition in hepatic and gallbladder bile and examined the effects of bile samples and individual bile acids on non-malignant FHC colonic epithelial cells and Caco-2 and HCT-116 CRC cells. Cell proliferation, adhesion, migration, invasion, and colony formation were assessed, alongside potential signaling mechanisms involved in the response to taurocholic acid (TCA). Hepatic and gallbladder bile differed markedly in bile acid composition, and their effects on cell proliferation varied by cell line. TCA, taurochenodeoxycholic acid (TCDCA), and deoxycholic acid (DCA) modulated proliferation and other tumor-associated cellular properties in a bile acid-, cell line-, and endpoint-dependent manner. TCA increased sphingosine-1-phosphate receptor 2 (S1PR2) protein expression in Caco-2 and HCT-116 cells. Pharmacological inhibition of S1PR2, EGFR, AKT, MEK1/2, or COX-2 reduced proliferation in TCA-treated cells, although these inhibitors also affected basal proliferation. These findings demonstrate that bile acids can directly modulate colorectal cell behavior and suggest that S1PR2-associated signaling may contribute to cellular responses to TCA, warranting further mechanistic investigation.",
+  "authors": [
+   "Yosef B",
+   "Gál E",
+   "Menyhárt I",
+   "Varga M",
+   "Szekeres A",
+   "Ábrahám S",
+   "Váczi D",
+   "Vasas B",
+   "Tiszlavicz L",
+   "Szepes Z",
+   "Hegyi P",
+   "Venglovecz V"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.21203/rs.3.rs-11460095/v1",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.3390/ph19111752",
+  "doi": "10.3390/ph19111752",
+  "title": "Nutritional and Related Interventions for Metabolic Markers in Polycystic Ovary Syndrome: A Systematic Review and Exploratory Meta-Analysis",
+  "abstract": "Background/Objectives: Nutritional preparations are used by women with polycystic ovary syndrome (PCOS), but their short-term metabolic effects are uncertain. Methods: MEDLINE, Embase and the Cochrane Library were searched up to 4 December 2025 (PROSPERO: CRD42023424883). Between-group mean differences (MDs) in change from baseline were pooled separately for each intervention-comparator pair (restricted maximum likelihood, modified Hartung-Knapp 95% confidence intervals [CIs]). Risk of bias was assessed with the Cochrane risk-of-bias tool for randomized trials, version 2 (RoB 2) and certainty with GRADE (Grading of Recommendations Assessment, Development and Evaluation). Several analyses were post hoc. Results: Of 40 reports of 38 trials, 28 reports (26 trials) entered the primary analyses. Of 62 pooled estimates, two excluded no difference: 25-hydroxyvitamin D (25(OH)D) increased with vitamin D3 (five trials, 298 participants, MD +15.19 ng/mL, 95% CI 8.36 to 22.02, very low certainty) and homeostatic model assessment of insulin resistance (HOMA-IR) decreased with cinnamon (three trials, 185 participants, MD -1.03, 95% CI -1.97 to -0.09, low certainty), but this was not robust to omitting any single trial. Vitamin D3 did not clearly change fasting insulin or glucose. D-chiro-inositol estimates were highly imprecise. Of 176 graded estimates, 67 were of low and 109 of very low ce",
+  "authors": [
+   "Vajna RZ",
+   "Géczi AM",
+   "das Virgens IPA",
+   "Váncsa S",
+   "Ács N",
+   "Hegyi P",
+   "Feig EZ",
+   "Szabó B",
+   "Várbíró S",
+   "Hetthessy JR",
+   "Sára L"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, 1088 Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, University of Szeged, 6720 Szeged, Hungary.",
+   "Department of Orthopaedics, Semmelweis University, 1083 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Pharmaceuticals (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/ph19111752",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1007/s11357-026-02585-1",
+  "doi": "10.1007/s11357-026-02585-1",
+  "title": "Effect of telemedicine-delivered lifestyle interventions in older adults during the COVID-19 pandemic: a nationwide two-arm randomized trial (PROACTIVE-19)",
+  "abstract": "Older adults are at increased risk of severe COVID-19 outcomes, yet randomized evidence on structured lifestyle interventions in this context remains limited. We aimed to evaluate the effects of a personalized lifestyle intervention on health-related behaviors and adverse outcomes among adults aged ≥ 60 years during the COVID-19 pandemic. PROACTIVE-19 was a nationwide, open-label, randomized trial initiated in Hungary in March 2020, during the first wave of the COVID-19 pandemic. Participants aged ≥ 60 years were randomly assigned (1:1) to general (group A) or personalized (group B) lifestyle counselling delivered via telephone, targeting mental health, smoking, physical activity, diet, and alcohol consumption. The primary planned endpoint was a composite of COVID-19 severity outcomes; however, due to infection rates, all-cause mortality was assessed. Longitudinal lifestyle changes were evaluated using linear mixed-effects models with bootstrap 95% confidence intervals (CIs) in a modified intention-to-treat population. A total of 441 participants were analyzed (214 group A; 227 group B). All-cause mortality did not differ significantly between groups (HR = 0.66, 95% CI 0.28-1.53). Significant overall time effects were observed for fruit and vegetable consumption (β = 0.052, CI 0.026-0.074), smoking reduction among current smokers (β = - 0.372, CI - 0.528 to - 0.222), and psycho",
+  "authors": [
+   "Váncsa S",
+   "Nagy-Szakolczai A",
+   "Molontay R",
+   "Miklós E",
+   "Szentesi A",
+   "Ocskay K",
+   "Hegyi PJ",
+   "Hegyi J",
+   "Hegyi A",
+   "Hegyi E",
+   "Czapári D",
+   "Molnár Z",
+   "Erőss B",
+   "Hegyi P"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross Street 22, Budapest, 1085, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Baross Street 22, Budapest, 1085, Hungary. hegyi2009@gmail.com.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Üllői Út 78, Budapest, 1082, Hungary.",
+   "Department of Stochastics, Institute of Mathematics, Budapest University of Technology and Economics, Egry József Street 1, Budapest, 1111, Hungary."
+  ],
+  "year": 2026,
+  "journal": "GeroScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11357-026-02585-1",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1002/ijgo.71352",
+  "doi": "10.1002/ijgo.71352",
+  "title": "Response: MicroRNA-210 level as a biomarker for pre-eclampsia severity: A systematic review and meta-analysis",
+  "abstract": "",
+  "authors": [
+   "Márai D",
+   "das Virgens IPA",
+   "Vincze Á",
+   "Obeidat M",
+   "Hegyi P",
+   "Bakony M",
+   "Erdélyi ZR",
+   "Melczer Z",
+   "Valent S"
+  ],
+  "affiliations": [
+   "Center for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Obstetrics and Gynecology, Semmelweis University, Budapest, Hungary.",
+   "Institute for Translational Medicine, Medical School, University of Pécs, Pécs, Hungary.",
+   "Institute of Pancreatic Diseases, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/ijgo.71352",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
    "speciality": 3,
    "compute": 2
   }
