@@ -16,6 +16,13 @@ Browsable site of recent papers (2024–2026) from Budapest science labs, with a
 Sources (no API key): Europe PMC (primary), Crossref, Semantic Scholar (author enrichment).
 Startup score is a transparent heuristic: translational signals in title/abstract (device, sensor, wearable, decoding, clinical, prototype…), theme bonus (BCI/EMG > neuro > AI/quantum/robotics), plus citations. The “scout hint” on each paper is a hypothesis for follow-up, not a claim by the paper.
 
+Each paper also carries four 1–10 ratings in `ratings` (recomputed for the whole corpus on every harvest run, see `compute_ratings` in `scripts/harvest.py`):
+- **Innovation** — novelty language in title/abstract (“novel”, “first”, “we propose…”, state-of-the-art, proof-of-concept), + recency and BCI/EMG bonus.
+- **Importance** — citations, plus clinical/population impact language (patients, trials, cohort, guidelines, meta-analysis).
+- **Speciality** — specialised technical-term density, plus rarity of the paper's themes within the corpus.
+- **Compute need** — simulation / ML / HPC signals (GPU, tensor networks, DFT, deep learning, large datasets); AI and quantum-simulation themes push it up. 10 = cannot be done without serious compute; 2 = essentially bench/clinical work.
+The scale is conservative: most papers score 2–5, so 7+ stands out. The site can sort by any of the four.
+
 ## Enrichment schedule
 A scheduled agent run every 30 minutes executes the next batch:
 ```bash

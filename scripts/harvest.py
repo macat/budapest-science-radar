@@ -110,6 +110,53 @@ IDEA_HINTS = {
     "speech": "Speech-interface play: silent/alternative speech input product angle.",
     "general": "Scout note: interesting science — watch the lab for follow-on translational work.",
 }
+INNOVATION_SIGNALS = ["novel","first-in","first in","first demonstration","unprecedented","breakthrough",
+    "we propose","we develop","we introduce","we present a new","new method","new approach","new framework",
+    "new platform","state-of-the-art","outperform","paradigm","pioneering","cutting-edge","proof-of-concept","proof of concept"]
+IMPORTANCE_SIGNALS = ["patient","clinical trial","randomized","mortality","survival","treatment","diagnos",
+    "guideline","public health","burden","prevalence","cohort","meta-analysis","systematic review","large-scale"]
+COMPUTE_SIGNALS = ["gpu","supercomput","high-performance computing","hpc","monte carlo","molecular dynamics",
+    "simulation","tensor network","density functional","dft","deep learning","neural network","transformer",
+    "large language","training data","dataset","benchmark","finite element","computational model","algorithm"]
+SPECIALITY_TERMS = ["receptor","isoform","allele","genotype","spindle","two-photon","µecog","ecog","electrode array",
+    "optogenetic","chemogenetic","photometry","spike sorting","source localization","connectome","organoid",
+    "cryo-em","mass spectrometry","nmr","raman","plasmon","perovskite","qubit","waveguide","catheter","stent"]
+
+def compute_ratings(paper, theme_counts=None):
+    """Four 1-10 ratings, transparent heuristics over title+abstract+citations.
+    Innovation: novelty language. Importance: citations + clinical/population impact language.
+    Speciality: technical-term density + how rare the paper's themes are in the corpus.
+    Compute need: simulation / ML / HPC signals (10 = cannot do this without serious compute)."""
+    text = (paper.get("title","")+" "+paper.get("abstract","")).lower()
+    cited = paper.get("cited_by") or 0
+    themes = paper.get("themes",[])
+    innov_hits = sum(1 for s in INNOVATION_SIGNALS if s in text)
+    innovation = 3 + min(5, innov_hits) + (1 if paper.get("year",0) >= 2026 else 0)
+    if any(t in themes for t in ("bci","emg")): innovation += 1
+    imp_hits = sum(1 for s in IMPORTANCE_SIGNALS if s in text)
+    importance = 2 + min(3, imp_hits) + min(4, cited // 5) + (1 if "review" in paper.get("title","").lower() else 0)
+    spec_hits = sum(1 for s in SPECIALITY_TERMS if s in text)
+    speciality = 3 + min(4, spec_hits)
+    if theme_counts and themes:
+        rarest = min(theme_counts.get(t, 50) for t in themes)
+        if rarest <= 8: speciality += 2
+        elif rarest <= 25: speciality += 1
+    comp_hits = sum(1 for s in COMPUTE_SIGNALS if s in text)
+    compute = 2 + min(4, comp_hits)
+    if "ai" in themes: compute += 2
+    if "quantum" in themes and ("simulation" in text or "tensor" in text): compute += 2
+    if "imaging" in themes and ("reconstruction" in text or "segmentation" in text): compute += 1
+    clamp = lambda v: max(1, min(10, int(round(v))))
+    return {"innovation": clamp(innovation), "importance": clamp(importance),
+            "speciality": clamp(speciality), "compute": clamp(compute)}
+
+def recompute_all_ratings(papers):
+    from collections import Counter
+    counts = Counter(t for p in papers for t in p.get("themes",[]))
+    for p in papers:
+        p["ratings"] = compute_ratings(p, counts)
+    return papers
+
 def idea_hint(themes):
     for t in themes:
         if t in IDEA_HINTS: return IDEA_HINTS[t]
@@ -183,6 +230,11 @@ def enrich_authors(authors_index, limit=4):
 
 def main():
     args = sys.argv[1:]
+    if "--ratings-only" in args:
+        papers = recompute_all_ratings(load("papers.json", []))
+        save("papers.json", papers)
+        print(f"Ratings backfilled for {len(papers)} papers.")
+        return
     state = load("state.json", {"runs_completed":0, "next_batch":0, "total_papers":0, "history":[]})
     if "--next" in args:
         batch = state.get("next_batch",0) % len(BATCHES)
@@ -210,6 +262,7 @@ def main():
         if query.startswith("AFF:") and p["budapest_link"] == "weak": continue
         new.append(p)
     papers.extend(new)
+    papers = recompute_all_ratings(papers)
     papers.sort(key=lambda p: (-p["year"], -p["startup_score"]))
     save("papers.json", papers)
     # authors index

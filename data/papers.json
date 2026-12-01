@@ -40,7 +40,13 @@
    "pipeline"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 6,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s26216710",
@@ -82,7 +88,13 @@
    "pipeline"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/bios16070394",
@@ -126,7 +138,13 @@
    "decoding"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 7,
+   "compute": 3
+  }
  },
  {
   "id": "10.1016/j.prosdent.2026.07.008",
@@ -182,7 +200,13 @@
    "prosthetic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 8
+  }
  },
  {
   "id": "10.1038/s41598-026-52672-8",
@@ -222,7 +246,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 5
+  }
  },
  {
   "id": "10.1002/advs.77212",
@@ -267,7 +297,13 @@
    "framework"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s12311-026-01995-3",
@@ -304,7 +340,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 7,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.3390/s26123942",
@@ -346,7 +388,13 @@
    "dataset"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.1152/japplphysiol.00274.2026",
@@ -391,7 +439,13 @@
    "framework"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 7
+  }
  },
  {
   "id": "10.64898/2026.02.09.704741",
@@ -430,7 +484,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fnagi.2026.1809381",
@@ -465,7 +525,13 @@
    "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s26185905",
@@ -500,7 +566,13 @@
    "pipeline"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1016/j.neuroimage.2026.122178",
@@ -537,7 +609,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 7
+  }
  },
  {
   "id": "10.1016/j.neuroscience.2026.07.029",
@@ -576,7 +654,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.1088/1361-6560/aeaf40",
@@ -611,7 +695,13 @@
    "patient"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 6
+  }
  },
  {
   "id": "10.1186/s41747-026-00763-6",
@@ -651,7 +741,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.1038/s41378-025-01115-x",
@@ -693,7 +789,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.1080/00029157.2026.2711859",
@@ -729,7 +831,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fpsyt.2026.1851256",
@@ -766,7 +874,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-026-38781-4",
@@ -803,7 +917,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s41398-026-04315-9",
@@ -836,7 +956,13 @@
    "pipeline"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.1186/s12984-026-01959-y",
@@ -872,7 +998,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1371/journal.pone.0360314",
@@ -909,7 +1041,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.1016/j.lpm.2026.104376",
@@ -953,7 +1091,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 5,
+   "compute": 7
+  }
  },
  {
   "id": "10.3389/fmed.2026.1918272",
@@ -987,7 +1131,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.1186/s12917-026-05294-1",
@@ -1022,7 +1172,13 @@
    "software"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.3389/fradi.2026.1931738",
@@ -1060,7 +1216,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 8
+  }
  },
  {
   "id": "10.1038/s41392-026-03057-w",
@@ -1098,7 +1260,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 8
+  }
  },
  {
   "id": "10.1007/s10484-026-09809-2",
@@ -1131,7 +1299,13 @@
    "patient"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuron.2026.01.004",
@@ -1177,7 +1351,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s26113528",
@@ -1209,7 +1389,13 @@
    "framework"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.64898/2026.10.04.755411",
@@ -1258,7 +1444,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neurot.2026.e01059",
@@ -1302,7 +1494,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s12974-026-03992-z",
@@ -1351,7 +1549,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/650.2026.33625",
@@ -1386,7 +1590,13 @@
    "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/pharmaceutics18111497",
@@ -1428,7 +1638,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/jopr.70183",
@@ -1465,7 +1681,13 @@
    "patient"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 6,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.isci.2026.116384",
@@ -1500,7 +1722,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 7,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fcogn.2026.1806052",
@@ -1539,7 +1767,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/healthcare14142103",
@@ -1583,7 +1817,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.1093/bib/bbag484",
@@ -1617,7 +1857,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 5
+  }
  },
  {
   "id": "10.3389/fpain.2026.1857591",
@@ -1667,7 +1913,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/ijms27094129",
@@ -1697,7 +1949,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s42977-026-00322-5",
@@ -1726,7 +1984,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.sbi.2026.103380",
@@ -1763,7 +2027,13 @@
    "platform"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/toxics14070557",
@@ -1798,7 +2068,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.1007/s11357-026-02475-6",
@@ -1838,7 +2114,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1093/brain/awag212",
@@ -1875,7 +2157,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1556/650.2026.33590",
@@ -1917,7 +2205,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.euroneuro.2026.113904",
@@ -1957,7 +2251,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.3390/microorganisms14102148",
@@ -1998,7 +2298,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1103/4x97-np1f",
@@ -2035,7 +2341,13 @@
    "framework"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s26123766",
@@ -2070,7 +2382,13 @@
    "framework"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.2196/86647",
@@ -2107,7 +2425,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 8
+  }
  },
  {
   "id": "10.1007/s10278-026-02084-x",
@@ -2138,7 +2462,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.1002/ohn.70392",
@@ -2180,7 +2510,13 @@
    "prosthetic"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/650.2026.33645",
@@ -2212,7 +2548,13 @@
    "prosthetic"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.13107/jocr.2026.v16.i04.7118",
@@ -2247,7 +2589,13 @@
    "prosthetic"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.64898/2026.05.08.723812",
@@ -2295,7 +2643,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41467-026-71502-z",
@@ -2340,7 +2694,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fpsyt.2026.1922640",
@@ -2371,7 +2731,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fendo.2026.1924634",
@@ -2407,7 +2773,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1523/jneurosci.0941-25.2026",
@@ -2445,7 +2817,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/ani16111647",
@@ -2483,7 +2861,13 @@
    "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fnhum.2026.1977941",
@@ -2517,7 +2901,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/cercor/bhag173",
@@ -2554,7 +2944,13 @@
    "portable"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/his.70289",
@@ -2595,7 +2991,13 @@
    "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neubiorev.2026.107116",
@@ -2629,7 +3031,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1159/sfn/aeuag006",
@@ -2670,7 +3078,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/2060.2026.00745",
@@ -2702,7 +3116,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.52082/jssm.2026.807",
@@ -2740,7 +3160,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s12891-026-09556-9",
@@ -2773,7 +3199,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.drudis.2026.104637",
@@ -2807,7 +3239,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1021/acssensors.5c04764",
@@ -2846,7 +3284,13 @@
    "real-time"
   ],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuron.2026.09.028",
@@ -2878,7 +3322,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1519/jsc.0000000000005639",
@@ -2913,7 +3363,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1177/23800844251403962",
@@ -2952,7 +3408,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 7,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1212/cpj.0000000000200589",
@@ -2987,7 +3449,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/diagnostics16213681",
@@ -3020,7 +3488,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1093/bib/bbag463",
@@ -3059,7 +3533,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 6
+  }
  },
  {
   "id": "10.3390/jcm15062447",
@@ -3099,7 +3579,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1016/j.ctarc.2025.101086",
@@ -3128,7 +3614,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.1186/s40635-026-00934-0",
@@ -3167,7 +3659,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41597-026-07873-1",
@@ -3209,7 +3707,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1016/j.jelectrocard.2026.154194",
@@ -3246,7 +3750,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.3390/s26072153",
@@ -3275,7 +3785,13 @@
    "platform"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s26206460",
@@ -3307,7 +3823,13 @@
    "algorithm"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1038/s41598-026-60420-1",
@@ -3340,7 +3862,13 @@
    "pipeline"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 7
+  }
  },
  {
   "id": "10.2533/chimia.2026.487",
@@ -3368,7 +3896,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.2196/95780",
@@ -3403,7 +3937,13 @@
    "pipeline"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 6
+  }
  },
  {
   "id": "10.1007/s11517-026-03596-y",
@@ -3438,7 +3978,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 7
+  }
  },
  {
   "id": "10.1186/s12903-026-09140-6",
@@ -3473,7 +4019,13 @@
    "prosthetic"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1002/advs.77795",
@@ -3524,7 +4076,13 @@
    "platform"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.64898/2026.09.02.748777",
@@ -3563,7 +4121,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.7554/elife.102412",
@@ -3596,7 +4160,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.actpsy.2026.107592",
@@ -3630,7 +4200,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/dmcn.70360",
@@ -3668,7 +4244,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s12021-026-09810-4",
@@ -3697,7 +4279,13 @@
    "algorithm"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.1038/s41398-026-04055-w",
@@ -3733,7 +4321,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fnins.2026.1739294",
@@ -3769,7 +4363,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/ijnp/pyag008",
@@ -3800,7 +4400,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1080/23328940.2026.2687160",
@@ -3838,7 +4444,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/cells15171617",
@@ -3874,7 +4486,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/nu18203421",
@@ -3915,7 +4533,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acs.jctc.6c01476",
@@ -3945,7 +4569,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 5
+  }
  },
  {
   "id": "10.1556/650.2026.33659",
@@ -3980,7 +4610,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/diagnostics16193212",
@@ -4018,7 +4654,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuroscience.2026.10.035",
@@ -4055,7 +4697,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s44323-026-00071-7",
@@ -4091,7 +4739,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fpsyt.2026.1911221",
@@ -4120,7 +4774,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s42000-026-00839-3",
@@ -4158,7 +4818,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s00426-026-02302-9",
@@ -4191,7 +4857,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acsphyschemau.6c00122",
@@ -4219,7 +4891,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.3389/fnhum.2026.1968866",
@@ -4264,7 +4942,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.celrep.2026.118123",
@@ -4299,7 +4983,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1177/09226028261492624",
@@ -4331,7 +5021,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ejps.2026.107674",
@@ -4372,7 +5068,13 @@
    "platform"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1523/jneurosci.2285-25.2026",
@@ -4404,7 +5106,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s10143-026-04561-x",
@@ -4440,7 +5148,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.isci.2026.117228",
@@ -4479,7 +5193,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/ijms27146326",
@@ -4515,7 +5235,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/nu18071091",
@@ -4558,7 +5284,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1371/journal.pbio.3003600",
@@ -4593,7 +5325,13 @@
   "startup_score": 35,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ejps.2026.107620",
@@ -4631,7 +5369,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s26227207",
@@ -4661,7 +5405,13 @@
    "dataset"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/bios16100560",
@@ -4692,7 +5442,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s13197-025-06528-0",
@@ -4725,7 +5481,13 @@
    "sensor"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1136/bmjopen-2026-120474",
@@ -4772,7 +5534,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.1162/imag.a.1088",
@@ -4807,7 +5575,13 @@
   "startup_score": 33,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acsomega.6c06903",
@@ -4845,7 +5619,13 @@
    "sensor"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/advs.76933",
@@ -4883,7 +5663,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1063/5.0320372",
@@ -4914,7 +5700,13 @@
    "diagnostic"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 6,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/nano16100627",
@@ -4948,7 +5740,13 @@
    "implant"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/e28020162",
@@ -4977,7 +5775,13 @@
    "diagnostic"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.1103/ntvs-c48s",
@@ -5008,7 +5812,13 @@
    "algorithm"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.1038/s41467-026-69709-1",
@@ -5052,7 +5862,13 @@
    "device"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/e28070805",
@@ -5079,7 +5895,13 @@
    "algorithm"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 6
+  }
  },
  {
   "id": "10.1038/s41598-026-47133-1",
@@ -5107,7 +5929,13 @@
    "framework"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1016/j.jvscit.2025.102113",
@@ -5140,7 +5968,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.1556/650.2026.33705",
@@ -5170,7 +6004,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3389/pore.2026.1612560",
@@ -5206,7 +6046,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s26020748",
@@ -5234,7 +6080,13 @@
    "real-time"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.34133/csbj.0019",
@@ -5264,7 +6116,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.3390/e28040404",
@@ -5291,7 +6149,13 @@
    "framework"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acsomega.6c01422",
@@ -5325,7 +6189,13 @@
    "device"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1126/science.aeh9302",
@@ -5361,7 +6231,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.64898/2026.04.30.721844",
@@ -5393,7 +6269,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.sleh.2026.08.009",
@@ -5420,7 +6302,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s10071-026-02096-8",
@@ -5450,7 +6338,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.pscychresns.2026.112292",
@@ -5485,7 +6379,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s00421-026-06495-0",
@@ -5524,7 +6424,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.18071/isz.79.0253",
@@ -5550,7 +6456,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fncom.2026.2036015",
@@ -5577,7 +6489,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fnhum.2026.1719515",
@@ -5611,7 +6529,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/ntr/ntag044",
@@ -5643,7 +6567,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41467-026-76574-5",
@@ -5691,7 +6621,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1371/journal.pone.0344733",
@@ -5719,7 +6655,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.chembiol.2026.08.001",
@@ -5751,7 +6693,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 6,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11357-026-02424-3",
@@ -5795,7 +6743,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41467-026-77787-4",
@@ -5837,7 +6791,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1117/1.nph.13.3.035001",
@@ -5867,7 +6827,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1073/pnas.2603114123",
@@ -5898,7 +6864,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1126/sciadv.aej3501",
@@ -5924,7 +6896,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/psyp.70333",
@@ -5950,7 +6928,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.18071/isz.79.0266",
@@ -5982,7 +6966,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.cccb.2026.100567",
@@ -6020,7 +7010,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/abm/kaag003",
@@ -6047,7 +7043,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/jsr.70068",
@@ -6079,7 +7081,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/nyas.70386",
@@ -6105,7 +7113,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11912-026-01854-8",
@@ -6140,7 +7154,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1126/science.adw7709",
@@ -6174,7 +7194,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/dneu.70027",
@@ -6208,7 +7234,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.isci.2026.117913",
@@ -6244,7 +7276,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11357-026-02465-8",
@@ -6280,7 +7318,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11357-026-02615-y",
@@ -6316,7 +7360,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fspor.2026.1840595",
@@ -6347,7 +7397,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/biom16091329",
@@ -6380,7 +7436,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.pharmr.2026.100157",
@@ -6415,7 +7477,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.31083/fbl52555",
@@ -6443,7 +7511,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/medsci14070706",
@@ -6471,7 +7545,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s26165316",
@@ -6498,7 +7578,13 @@
    "dataset"
   ],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.5603/rpor.113323",
@@ -6533,7 +7619,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/cancers18142187",
@@ -6570,7 +7662,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/jbmr/zjag156",
@@ -6607,7 +7705,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/cancers18193127",
@@ -6642,7 +7746,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.slast.2026.100450",
@@ -6677,7 +7787,13 @@
    "interface"
   ],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.1007/s10006-026-01616-7",
@@ -6718,7 +7834,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm15031092",
@@ -6757,7 +7879,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/geriatrics11060160",
@@ -6788,7 +7916,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1039/d6nr00521g",
@@ -6829,7 +7963,13 @@
    "implant"
   ],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s26196047",
@@ -6864,7 +8004,13 @@
    "platform"
   ],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/mi17070782",
@@ -6899,7 +8045,13 @@
    "platform"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.1016/j.pnpbp.2026.111821",
@@ -6934,7 +8086,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s42977-026-00343-0",
@@ -6970,7 +8128,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-026-44201-4",
@@ -7002,7 +8166,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fmedt.2026.1940940",
@@ -7040,7 +8210,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s40348-026-00236-1",
@@ -7087,7 +8263,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/650.2026.33739",
@@ -7123,7 +8305,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.psychres.2026.117377",
@@ -7158,7 +8346,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/650.2026.33668",
@@ -7190,7 +8384,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.3390/sports14100431",
@@ -7231,7 +8431,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1021/acs.jcim.5c02931",
@@ -7264,7 +8470,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.1063/5.0333947",
@@ -7292,7 +8504,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s10198-026-01903-w",
@@ -7327,7 +8545,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ejvs.2026.01.007",
@@ -7355,7 +8579,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-26837-w",
@@ -7384,7 +8614,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/ardp.70342",
@@ -7423,7 +8659,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s41390-026-05237-4",
@@ -7458,7 +8700,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s41524-026-02114-w",
@@ -7491,7 +8739,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1103/nly2-3zq3",
@@ -7520,7 +8774,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1088/1361-648x/ae5c50",
@@ -7545,7 +8805,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/pore.2026.1612376",
@@ -7571,7 +8837,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1002/jmri.70521",
@@ -7601,7 +8873,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41434-025-00567-0",
@@ -7640,7 +8918,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1556/2006.2026.00101",
@@ -7672,7 +8956,13 @@
    "framework"
   ],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.31234/osf.io/akh9r_v1",
@@ -7700,7 +8990,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s10103-026-05018-9",
@@ -7733,7 +9029,13 @@
    "algorithm"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1007/s11136-026-04451-1",
@@ -7766,7 +9068,13 @@
    "framework"
   ],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s10198-026-02009-z",
@@ -7798,7 +9106,13 @@
    "patient"
   ],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s40359-026-05531-0",
@@ -7830,7 +9144,13 @@
    "clinical trial"
   ],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/pore.2026.1612448",
@@ -7867,7 +9187,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1039/d6ra01589a",
@@ -7905,7 +9231,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.1038/s41467-026-77330-5",
@@ -7948,7 +9280,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.5603/rpor.113351",
@@ -7985,7 +9323,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.1093/icvts/ivag283",
@@ -8028,7 +9372,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ejca.2026.117820",
@@ -8068,7 +9418,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/cancers18203263",
@@ -8105,7 +9461,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.tipsro.2026.100421",
@@ -8138,7 +9500,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/aogs.70338",
@@ -8175,7 +9543,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ejphar.2026.179293",
@@ -8222,7 +9596,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1177/10406387261493977",
@@ -8259,7 +9639,13 @@
    "diagnostic"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.jacadv.2026.103279",
@@ -8295,7 +9681,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/cogs.70261",
@@ -8325,7 +9717,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/acel.70467",
@@ -8361,7 +9759,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1103/ygrm-2mn7",
@@ -8392,7 +9796,13 @@
    "platform"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1364/oe.605006",
@@ -8424,7 +9834,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1103/7jsh-bbdb",
@@ -8459,7 +9875,13 @@
    "framework"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.1002/adma.75599",
@@ -8509,7 +9931,13 @@
    "platform"
   ],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/nap2.70154",
@@ -8543,7 +9971,13 @@
    "device"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/sports14090382",
@@ -8577,7 +10011,13 @@
    "framework"
   ],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/jacs.6c10146",
@@ -8615,7 +10055,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.1002/cssc.70661",
@@ -8654,7 +10100,13 @@
    "platform"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s26217025",
@@ -8680,7 +10132,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/microorganisms14112631",
@@ -8713,7 +10171,13 @@
    "sensor"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.dib.2026.113247",
@@ -8741,7 +10205,13 @@
    "dataset"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/biology15222148",
@@ -8775,7 +10245,13 @@
    "sensor"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ceb.2026.102676",
@@ -8803,7 +10279,13 @@
    "sensor"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11357-026-02494-3",
@@ -8840,7 +10322,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuropsychologia.2026.109535",
@@ -8874,7 +10362,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.eplepsyres.2026.107892",
@@ -8910,7 +10404,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1155/vmi/1075604",
@@ -8939,7 +10439,13 @@
    "real-time"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.2340/actadv.v106.adv-2025-0004",
@@ -8974,7 +10480,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.17219/dmp/211427",
@@ -9008,7 +10520,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.pmedr.2026.103569",
@@ -9044,7 +10562,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1177/23259671261444304",
@@ -9085,7 +10609,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11136-026-04452-0",
@@ -9117,7 +10647,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1080/09602011.2026.2730633",
@@ -9150,7 +10686,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s00484-026-03297-z",
@@ -9183,7 +10725,13 @@
    "clinical trial"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/650.2026.33585",
@@ -9212,7 +10760,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.transproceed.2026.10.004",
@@ -9253,7 +10807,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.64898/2026.03.16.712037",
@@ -9280,7 +10840,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/jsr.70300",
@@ -9313,7 +10879,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/ijnp/pyag036",
@@ -9340,7 +10912,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.cnp.2026.03.002",
@@ -9373,7 +10951,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-026-57797-4",
@@ -9405,7 +10989,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm15114317",
@@ -9435,7 +11025,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/abm/kaag025",
@@ -9461,7 +11057,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11136-026-04328-3",
@@ -9494,7 +11096,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.compbiomed.2026.111853",
@@ -9526,7 +11134,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fdgth.2026.1754061",
@@ -9551,7 +11165,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/open.70334",
@@ -9583,7 +11203,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/nano16221497",
@@ -9622,7 +11248,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s00253-026-14010-w",
@@ -9657,7 +11289,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fpsyg.2026.1655164",
@@ -9689,7 +11327,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Speech-interface play: silent/alternative speech input product angle.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41597-026-08335-4",
@@ -9720,7 +11364,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Speech-interface play: silent/alternative speech input product angle.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s10071-026-02074-0",
@@ -9752,7 +11402,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/2060.2026.00958",
@@ -9784,7 +11440,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.aca.2026.346183",
@@ -9812,7 +11474,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/lsm.70175",
@@ -9840,7 +11508,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.1063/5.0320535",
@@ -9866,7 +11540,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1002/advs.77907",
@@ -9898,7 +11578,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fvets.2026.1874230",
@@ -9937,7 +11623,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/mi17080887",
@@ -9966,7 +11658,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/anie.9244932",
@@ -9995,7 +11693,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1039/d6sc04767j",
@@ -10031,7 +11735,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1073/pnas.2621400123",
@@ -10060,7 +11770,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.jenvman.2026.130595",
@@ -10091,7 +11807,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-026-49453-8",
@@ -10122,7 +11844,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/sports14090416",
@@ -10153,7 +11881,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/sports14050185",
@@ -10186,7 +11920,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.cortex.2026.06.006",
@@ -10216,7 +11956,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/sports14090402",
@@ -10242,7 +11988,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/sports14060253",
@@ -10271,7 +12023,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1080/03602532.2026.2625088",
@@ -10302,7 +12060,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fspor.2026.1890063",
@@ -10330,7 +12094,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm15197687",
@@ -10360,7 +12130,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/bios16100550",
@@ -10404,7 +12180,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acsomega.6c03090",
@@ -10430,7 +12212,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.biopha.2026.120002",
@@ -10466,7 +12254,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/jambio/lxag231",
@@ -10506,7 +12300,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fpubh.2026.1979568",
@@ -10537,7 +12337,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.psyneuen.2026.107839",
@@ -10576,7 +12382,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.cccb.2026.100557",
@@ -10603,7 +12415,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41592-025-02614-5",
@@ -10674,7 +12492,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 5,
+   "compute": 4
+  }
  },
  {
   "id": "10.1002/advs.202506225",
@@ -10712,7 +12536,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.22541/au.173645459.93977919/v2",
@@ -10745,7 +12575,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2025.04.11.648355",
@@ -10782,7 +12618,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/nu17243929",
@@ -10823,7 +12665,13 @@
    "clinical trial"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 8,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s41598-025-95282-6",
@@ -10865,7 +12713,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 7
+  }
  },
  {
   "id": "10.1101/2025.09.05.674442",
@@ -10897,7 +12751,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1002/advs.202506109",
@@ -10940,7 +12800,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41586-024-08325-9",
@@ -10977,7 +12843,13 @@
   "startup_score": 47,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s13102-025-01393-y",
@@ -11014,7 +12886,13 @@
    "platform"
   ],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1016/j.brainres.2025.149892",
@@ -11055,7 +12933,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.3389/fpubh.2025.1663298",
@@ -11093,7 +12977,13 @@
    "diagnostic"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 7,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41563-025-02382-9",
@@ -11133,7 +13023,13 @@
    "platform"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41467-024-55298-4",
@@ -11177,7 +13073,13 @@
    "implant"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1113/jp287802",
@@ -11216,7 +13118,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1556/650.2025.33224",
@@ -11250,7 +13158,13 @@
    "platform"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 6,
+   "compute": 2
+  }
  },
  {
   "id": "10.18071/isz.77.0107",
@@ -11285,7 +13199,13 @@
    "patient"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2025.09.15.676310",
@@ -11315,7 +13235,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/jsr.14439",
@@ -11355,7 +13281,13 @@
    "dataset"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/healthcare13161974",
@@ -11388,7 +13320,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41592-024-02554-6",
@@ -11432,7 +13370,13 @@
    "platform"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.isci.2024.111703",
@@ -11465,7 +13409,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.37190/abb/215509",
@@ -11503,7 +13453,13 @@
   "startup_score": 40,
   "startup_signals": [],
   "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s25144465",
@@ -11539,7 +13495,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-89339-9",
@@ -11580,7 +13542,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1002/smll.202410141",
@@ -11620,7 +13588,13 @@
    "implant"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/sleep/zsaf158",
@@ -11660,7 +13634,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41467-025-64771-7",
@@ -11695,7 +13675,13 @@
    "implant"
   ],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/frobt.2025.1537470",
@@ -11728,7 +13714,13 @@
    "patient"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/s25226830",
@@ -11763,7 +13755,13 @@
    "interface"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.colsurfb.2025.114972",
@@ -11802,7 +13800,13 @@
    "stimulation"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.slast.2025.100251",
@@ -11835,7 +13839,13 @@
    "framework"
   ],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-93948-9",
@@ -11866,7 +13876,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/biomedicines14010056",
@@ -11905,7 +13921,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1111/psyp.70183",
@@ -11942,7 +13964,13 @@
    "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2025.01.02.24319683",
@@ -11976,7 +14004,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/vetsci12080758",
@@ -12011,7 +14045,13 @@
    "electrode"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuroimage.2025.121260",
@@ -12040,7 +14080,13 @@
    "wearable"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11325-025-03492-z",
@@ -12076,7 +14122,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1523/jneurosci.1421-24.2025",
@@ -12111,7 +14163,13 @@
   "startup_score": 36,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41467-025-61388-8",
@@ -12144,7 +14202,13 @@
    "platform"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/acel.70110",
@@ -12187,7 +14251,13 @@
   "startup_score": 34,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1113/jp286284",
@@ -12221,7 +14291,13 @@
   "startup_score": 33,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.cortex.2024.11.012",
@@ -12252,7 +14328,13 @@
   "startup_score": 33,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1111/psyp.70125",
@@ -12283,7 +14365,13 @@
   "startup_score": 33,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41540-025-00603-0",
@@ -12316,7 +14404,13 @@
    "framework"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/jcdd12120486",
@@ -12355,7 +14449,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s41598-025-18411-1",
@@ -12391,7 +14491,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "39898167",
@@ -12425,7 +14531,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.31234/osf.io/k3h5f_v4",
@@ -12455,7 +14567,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.31234/osf.io/k3h5f_v3",
@@ -12485,7 +14603,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.31234/osf.io/k3h5f_v2",
@@ -12515,7 +14639,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuroimage.2025.121173",
@@ -12554,7 +14684,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.isci.2025.113583",
@@ -12582,7 +14718,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s40479-025-00324-0",
@@ -12615,7 +14757,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1039/d4ra06245k",
@@ -12647,7 +14795,13 @@
    "framework"
   ],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fimmu.2025.1623848",
@@ -12687,7 +14841,13 @@
    "pipeline"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.crfs.2025.100982",
@@ -12721,7 +14881,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2025.04.30.651383",
@@ -12756,7 +14922,13 @@
    "pipeline"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1039/d5ra04750a",
@@ -12792,7 +14964,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-10575-0",
@@ -12824,7 +15002,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1002/fsn3.70684",
@@ -12858,7 +15042,13 @@
    "software"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s13550-025-01335-2",
@@ -12896,7 +15086,13 @@
    "diagnostic"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.5603/rpor.108009",
@@ -12932,7 +15128,13 @@
    "patient"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.jvscit.2025.101836",
@@ -12962,7 +15164,13 @@
   "startup_score": 29,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "PMC12438440",
@@ -12991,7 +15199,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s41598-025-25863-y",
@@ -13018,7 +15232,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.1103/rcx1-w6j7",
@@ -13046,7 +15266,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s42977-025-00276-0",
@@ -13076,7 +15302,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acs.orglett.5c00284",
@@ -13115,7 +15347,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/vetsci12121189",
@@ -13144,7 +15382,13 @@
    "platform"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-30062-w",
@@ -13182,7 +15426,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.21203/rs.3.rs-6803148/v1",
@@ -13216,7 +15466,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1038/s41467-025-57175-0",
@@ -13259,7 +15515,13 @@
    "implant"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/nano16010019",
@@ -13296,7 +15558,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s25206393",
@@ -13330,7 +15598,13 @@
    "electrode"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-33243-9",
@@ -13369,7 +15643,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.ahjo.2025.100663",
@@ -13398,7 +15678,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm15010248",
@@ -13434,7 +15720,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/children13010055",
@@ -13466,7 +15758,13 @@
    "device"
   ],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fcvm.2025.1714337",
@@ -13502,7 +15800,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-24569-5",
@@ -13542,7 +15846,13 @@
    "implant"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s00705-025-06420-4",
@@ -13579,7 +15889,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/nu17223532",
@@ -13617,7 +15933,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm14248782",
@@ -13650,7 +15972,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2025.08.05.668618",
@@ -13676,7 +16004,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1523/eneuro.0304-20.2024",
@@ -13709,7 +16043,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s12915-025-02410-9",
@@ -13743,7 +16083,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acsmedchemlett.4c00592",
@@ -13784,7 +16130,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1093/nc/niaf036",
@@ -13814,7 +16166,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-93809-5",
@@ -13844,7 +16202,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s25113514",
@@ -13875,7 +16239,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fvets.2025.1709725",
@@ -13905,7 +16275,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fvets.2025.1714377",
@@ -13932,7 +16308,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1042/bcj20253453",
@@ -13965,7 +16347,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1098/rsos.251758",
@@ -13993,7 +16381,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11684-025-1170-2",
@@ -14027,7 +16421,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-025-31643-5",
@@ -14056,7 +16456,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/brainsci14121272",
@@ -14094,7 +16500,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 5,
+   "compute": 6
+  }
  },
  {
   "id": "10.3390/s24247987",
@@ -14142,7 +16554,13 @@
    "interface"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 6,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fnins.2024.1271831",
@@ -14184,7 +16602,13 @@
    "decoding"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/s25010004",
@@ -14224,7 +16648,13 @@
    "patient"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.jpsychires.2024.08.002",
@@ -14262,7 +16692,13 @@
    "diagnostic"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 5
+  }
  },
  {
   "id": "10.1101/2024.12.02.24318298",
@@ -14303,7 +16739,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-024-75170-1",
@@ -14342,7 +16784,13 @@
    "electrode"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/s2589-7500(24)00065-7",
@@ -14366,7 +16814,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "unknown"
+  "budapest_link": "unknown",
+  "ratings": {
+   "innovation": 4,
+   "importance": 8,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41598-024-82980-w",
@@ -14399,7 +16853,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s24113427",
@@ -14430,7 +16890,13 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 6,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 6
+  }
  },
  {
   "id": "10.3390/clockssleep6040041",
@@ -14465,7 +16931,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.neuroimage.2023.120484",
@@ -14496,7 +16968,13 @@
    "implant"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2024.09.09.612112",
@@ -14524,7 +17002,13 @@
    "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-024-76651-z",
@@ -14562,7 +17046,13 @@
    "stimulation"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/hbm.70090",
@@ -14603,7 +17093,13 @@
    "portable"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s12913-024-11828-w",
@@ -14642,7 +17138,13 @@
    "framework"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/cancers16173111",
@@ -14679,7 +17181,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3389/fmed.2024.1488377",
@@ -14712,7 +17220,13 @@
    "framework"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1007/s11701-024-02087-2",
@@ -14743,7 +17257,13 @@
   "startup_score": 35,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 7,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1016/j.eclinm.2024.102902",
@@ -14788,7 +17308,13 @@
    "patient"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.1038/s42003-024-07094-5",
@@ -14818,7 +17344,13 @@
   "startup_score": 33,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1021/acsami.4c10861",
@@ -14854,7 +17386,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.31234/osf.io/k3h5f",
@@ -14884,7 +17422,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.22541/au.173035820.09755482/v1",
@@ -14914,7 +17458,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2024.10.25.620231",
@@ -14948,7 +17498,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1101/2024.07.30.605743",
@@ -14978,7 +17534,13 @@
   "startup_score": 32,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fcimb.2024.1381170",
@@ -15015,7 +17577,13 @@
    "pipeline"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1371/journal.pone.0308008",
@@ -15054,7 +17622,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 7,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/diagnostics14121267",
@@ -15090,7 +17664,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm14010192",
@@ -15129,7 +17709,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s12245-024-00743-w",
@@ -15162,7 +17748,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1088/1748-3190/ad7345",
@@ -15189,7 +17781,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Robotics play: control/hardware could become medtech or automation product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/s24030948",
@@ -15216,7 +17814,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1186/s12903-024-05234-1",
@@ -15247,7 +17851,13 @@
   "startup_score": 28,
   "startup_signals": [],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
  },
  {
   "id": "10.3390/microorganisms12122667",
@@ -15285,7 +17895,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/jcm13164845",
@@ -15322,7 +17938,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/diagnostics14080836",
@@ -15359,7 +17981,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "author"
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1002/chem.202400009",
@@ -15398,7 +18026,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
  },
  {
   "id": "10.1249/mss.0000000000003380",
@@ -15439,7 +18073,13 @@
    "dataset"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3390/biom14121609",
@@ -15479,7 +18119,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s11658-024-00619-0",
@@ -15524,7 +18170,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/ijms25063504",
@@ -15561,7 +18213,13 @@
    "sensor"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fdgth.2024.1464642",
@@ -15592,7 +18250,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1371/journal.pone.0303155",
@@ -15624,7 +18288,13 @@
    "algorithm"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.5114/reum/195324",
@@ -15659,7 +18329,13 @@
    "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s40658-024-00710-7",
@@ -15690,7 +18366,13 @@
    "algorithm"
   ],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 5
+  }
  },
  {
   "id": "10.1038/s41598-024-82006-5",
@@ -15716,7 +18398,13 @@
    "dataset"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3389/froh.2024.1492387",
@@ -15749,7 +18437,13 @@
    "framework"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "39657040",
@@ -15783,7 +18477,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "39657042",
@@ -15829,7 +18529,13 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-024-77400-y",
@@ -15858,7 +18564,13 @@
   "startup_score": 23,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/healthcare12060665",
@@ -15885,7 +18597,13 @@
   "startup_score": 22,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1371/journal.pone.0299501",
@@ -15923,7 +18641,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
  },
  {
   "id": "10.3389/fpsyg.2024.1424381",
@@ -15950,7 +18674,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fendo.2024.1496155",
@@ -15987,7 +18717,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-024-71768-7",
@@ -16020,7 +18756,13 @@
   "startup_score": 21,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1186/s12903-024-05169-7",
@@ -16050,7 +18792,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.1038/s41598-024-72244-y",
@@ -16082,7 +18830,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3389/fpsyt.2024.1457479",
@@ -16113,7 +18867,13 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  },
  {
   "id": "10.3390/sports12110296",
@@ -16146,6 +18906,12 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
-  "budapest_link": "strong"
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
  }
 ]

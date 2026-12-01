@@ -15,13 +15,14 @@ input,select{background:var(--card);color:var(--text);border:1px solid var(--lin
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.card h3{margin:0 0 8px;font-size:17px;line-height:1.35}.card h3 a{color:var(--text);text-decoration:none}.card h3 a:hover{color:var(--accent2)}
 .meta{color:var(--muted);font-size:13px;line-height:1.5}.abs{font-size:14px;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.chip{font-size:12px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-.score{font-weight:700;color:var(--accent)}.hint{font-size:13px;border-left:3px solid var(--accent);padding-left:10px;line-height:1.5}
+.score{font-weight:700;color:var(--accent)}
+.ratings{margin:10px 0;display:grid;gap:5px}.rating{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}.rating span{width:86px;flex:none}.rating b{color:var(--text);width:28px}.rbar{flex:1;height:6px;border-radius:99px;background:var(--line);overflow:hidden}.rbar i{display:block;height:100%;background:var(--accent2);border-radius:99px}.rating.compute .rbar i{background:#fbbf24}.hint{font-size:13px;border-left:3px solid var(--accent);padding-left:10px;line-height:1.5}
 .authors a{color:var(--accent2);cursor:pointer;text-decoration:none}.authors a:hover{text-decoration:underline}
 .hidden{display:none}dialog{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:16px;max-width:640px;width:92%;padding:22px}dialog::backdrop{background:rgba(0,0,0,.6)}
 footer{color:var(--muted);font-size:13px;max-width:1180px;margin:auto;padding:0 20px 40px;line-height:1.6}
 </style></head><body>
 <header><h1>🔬 Budapest Science Radar</h1>
-<p class="sub">Recent papers (2024–2026) from Budapest science labs — browsable by lab, theme and author, with a startup-relevance score and a scout hint on each paper. Built for Attila Maczak's startup scouting: neuro / BCI / EMG first, then AI, quantum, robotics, imaging and medtech. Sources: Europe PMC, Crossref, Semantic Scholar. Scores are heuristics, not investment advice — the “hint” is a hypothesis, not a claim by the paper.</p>
+<p class="sub">Recent papers (2024–2026) from Budapest science labs — browsable by lab, theme and author, with a startup-relevance score and a scout hint on each paper. Built for Attila Maczak's startup scouting: neuro / BCI / EMG first, then AI, quantum, robotics, imaging and medtech. Sources: Europe PMC, Crossref, Semantic Scholar. Scores are heuristics, not investment advice — the “hint” is a hypothesis, not a claim by the paper. Each paper is also rated 1–10 on <b>Innovation</b> (novelty language in the abstract), <b>Importance</b> (citations + clinical/population impact), <b>Speciality</b> (technical depth + how rare its theme is in this corpus) and <b>Compute need</b> (simulation / ML / HPC signals — 10 means it can't be done without serious compute). The scale is conservative by design: most papers land at 2–5, so a 7+ really stands out. Sort by any rating from the dropdown.</p>
 <div class="stats" id="stats"></div></header>
 <main>
 <div class="controls">
@@ -29,7 +30,7 @@ footer{color:var(--muted);font-size:13px;max-width:1180px;margin:auto;padding:0 
 <select id="theme"><option value="">All themes</option></select>
 <select id="lab"><option value="">All labs / affiliations</option></select>
 <select id="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select>
-<select id="sort"><option value="score">Sort: startup score</option><option value="new">Sort: newest</option><option value="cited">Sort: most cited</option></select>
+<select id="sort"><option value="score">Sort: startup score</option><option value="innovation">Sort: innovation</option><option value="importance">Sort: importance</option><option value="speciality">Sort: speciality</option><option value="compute">Sort: compute need</option><option value="new">Sort: newest</option><option value="cited">Sort: most cited</option></select>
 </div>
 <div class="tabs"><button class="tab on" data-v="papers">Papers</button><button class="tab" data-v="authors">Authors</button><button class="tab" data-v="labs">Labs</button></div>
 <section id="view-papers" class="grid"></section>
@@ -55,8 +56,10 @@ function authorLink(n){return `<a onclick="showAuthor('${n.replace(/'/g,"\\'")}'
 function renderPapers(){
  const q=$('#q').value.toLowerCase(),th=$('#theme').value,lb=$('#lab').value,yr=$('#year').value,so=$('#sort').value;
  let list=PAPERS.filter(p=>(!th||p.themes.includes(th))&&(!yr||String(p.year)===yr)&&(!lb||p.affiliations.join(' ').includes(lb))&&(!q||(p.title+' '+p.abstract+' '+p.authors.join(' ')+' '+p.journal).toLowerCase().includes(q)));
- list.sort((a,b)=>so==='new'?b.year-a.year||b.startup_score-a.startup_score:so==='cited'?(b.cited_by||0)-(a.cited_by||0):b.startup_score-a.startup_score);
- $('#view-papers').innerHTML=list.map(p=>`<article class="card"><div class="meta"><span class="score">★ ${p.startup_score} startup score</span> · ${p.year} · cited ${p.cited_by||0}</div><h3><a href="${p.url}" target="_blank" rel="noopener">${p.title}</a></h3><p class="meta authors">${p.authors.map(authorLink).join(', ')}</p><p class="meta">${p.journal||''} · ${p.affiliations[0]||''}</p><div class="chips">${p.themes.map(t=>`<span class="chip">${t}</span>`).join('')}</div><p class="abs">${p.abstract||'No abstract available yet — enrichment pending.'}</p><p class="hint">${p.startup_hint}</p></article>`).join('')||'<p>No papers match — try clearing filters.</p>';
+ const RDIMS=['innovation','importance','speciality','compute'];
+ list.sort((a,b)=>so==='new'?b.year-a.year||b.startup_score-a.startup_score:so==='cited'?(b.cited_by||0)-(a.cited_by||0):RDIMS.includes(so)?((b.ratings||{})[so]||0)-((a.ratings||{})[so]||0)||b.startup_score-a.startup_score:b.startup_score-a.startup_score);
+ const rbar=(p,label,key,cls='')=>{const v=(p.ratings||{})[key]||0;return `<div class="rating ${cls}"><span>${label}</span><div class="rbar"><i style="width:${v*10}%"></i></div><b>${v}/10</b></div>`};
+ $('#view-papers').innerHTML=list.map(p=>`<article class="card"><div class="meta"><span class="score">★ ${p.startup_score} startup score</span> · ${p.year} · cited ${p.cited_by||0}</div><h3><a href="${p.url}" target="_blank" rel="noopener">${p.title}</a></h3><p class="meta authors">${p.authors.map(authorLink).join(', ')}</p><p class="meta">${p.journal||''} · ${p.affiliations[0]||''}</p><div class="chips">${p.themes.map(t=>`<span class="chip">${t}</span>`).join('')}</div><div class="ratings">${rbar(p,'Innovation','innovation')}${rbar(p,'Importance','importance')}${rbar(p,'Speciality','speciality')}${rbar(p,'Compute need','compute','compute')}</div><p class="abs">${p.abstract||'No abstract available yet — enrichment pending.'}</p><p class="hint">${p.startup_hint}</p></article>`).join('')||'<p>No papers match — try clearing filters.</p>';
 }
 function renderAuthors(){
  $('#view-authors').innerHTML=AUTHORS.map(a=>`<article class="card"><h3>${a.name}</h3>${a.notes?`<p class="hint">${a.notes}</p>`:''}<p class="meta">${a.affiliations[0]||''}</p><div class="chips">${(a.themes||[]).map(t=>`<span class="chip">${t}</span>`).join('')}</div><p class="meta"><b>${a.papers.length}</b> papers in this set · cited ${a.total_cited_in_set||0} in-set${a.s2_paper_count?` · Semantic Scholar: ${a.s2_paper_count} papers, ${a.s2_citation_count} citations`:''}</p><p><span class="authors"><a onclick="showAuthor('${a.name.replace(/'/g,"\\'")}')">View papers →</a></span></p></article>`).join('');
