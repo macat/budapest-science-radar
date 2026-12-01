@@ -1768,6 +1768,46 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1007/s11357-026-02475-6",
+  "doi": "10.1007/s11357-026-02475-6",
+  "title": "Stress, mood, and Parkinson's disease: selective dysregulation of corticotropin-releasing hormone and urocortin neurocircuits",
+  "abstract": "Parkinson's disease (PD) is an age-associated neurodegenerative disorder in which affective non-motor symptoms substantially contribute to disease burden, yet their neurobiological basis remains incompletely understood. We investigated region-specific alterations of corticotropin-releasing hormone (CRH) family neuropeptides in a rotenone-induced rat model of PD and evaluated the effects of combined dopaminergic (benserazide/L-DOPA) and antidepressant (fluoxetine) treatment. Motor performance, anhedonia-like behavior, dopaminergic neurodegeneration, and CRH-, urocortin 1 (UCN1)-, urocortin 2 (UCN2)-, and urocortin 3 (UCN3)-related molecular changes were assessed using behavioral testing, immunohistochemistry, and RNAscope in situ hybridization. Rotenone treatment induced robust motor impairment, nigral dopaminergic neurodegeneration with α-synuclein-positive Lewy body-like inclusions, and anhedonia-like behavior. Combined dopaminergic-antidepressant therapy improved affective deficits without reversing dopaminergic neuronal loss. Region-specific analyses revealed pronounced dysregulation of hypothalamic and midbrain stress-related neuropeptide systems, including the paraventricular nucleus/CRH, paraventricular nucleus/UCN2, lateral hypothalamic area/UCN3, and centrally projecting Edinger-Westphal nucleus/UCN1, whereas CRH- and UCN3-expressing populations within the extended amyg",
+  "authors": [
+   "Pytel B",
+   "Márton Z",
+   "Kocsa J",
+   "Berta G",
+   "Kovács LÁ",
+   "Farkas J",
+   "Füredi N",
+   "Havasi Z",
+   "Kormos V",
+   "Gaszner B"
+  ],
+  "affiliations": [
+   "Department of Anatomy, Medical School, University of Pécs, Szigeti út 12, 7624, Pécs, Hungary.",
+   "Department of Anatomy, Medical School, University of Pécs, Szigeti út 12, 7624, Pécs, Hungary. balazs.b.gaszner@aok.pte.hu.",
+   "Department of Medical Biology, Medical School, University of Pécs, 7624, Pécs, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, 7624, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "GeroScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11357-026-02475-6",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 45,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.euroneuro.2026.113904",
   "doi": "10.1016/j.euroneuro.2026.113904",
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
@@ -2332,6 +2372,40 @@
   "startup_signals": [
    "patient",
    "diagnostic"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.neubiorev.2026.107116",
+  "doi": "10.1016/j.neubiorev.2026.107116",
+  "title": "Ascending somatosensory systems processing affiliative social touch",
+  "abstract": "Affiliative social touch is a fundamental channel of mammalian communication that influences attachment, parenting, social buffering, play, and reproduction. Traditionally, somatosensory research focused on discriminative properties of touch, while later studies emphasized affective touch mediated by C-tactile afferents and related pathways. Here, we propose a broader framework in which affiliative social touch is understood not as a specialized affective modality but as a multidimensional social signal whose meaning depends on context, internal state, social relationship, and behavioral goals. Drawing primarily on rodent models, we review the ascending somatosensory systems that convey affiliative tactile information from the periphery to the brain. We discuss the contributions of low-threshold mechanoreceptors, the vibrissal system, and also spinal circuits that begin transforming tactile signals into affectively relevant representations. We further examine parallel ascending pathways through the brainstem, thalamus, and cortex, highlighting the roles of the parabrachial nucleus, posterior intralaminar thalamic nucleus, hypothalamic and limbic networks, and cortical systems involved in sensory processing, salience detection, and social cognition. Neuromodulatory systems, including oxytocin, endogenous opioids, dopamine, and serotonin, which shape the behavioral interpretation",
+  "authors": [
+   "Dobolyi A",
+   "Radvan L",
+   "Darai L",
+   "Láng T",
+   "Puska G"
+  ],
+  "affiliations": [
+   "Laboratory of Molecular and Systems Neurobiology, Department of Physiology and Neurobiology, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular and Systems Neurobiology, Department of Physiology and Neurobiology, Eötvös Loránd University, Budapest, Hungary; Department of Zoology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Laboratory of Molecular and Systems Neurobiology, Department of Physiology and Neurobiology, Eötvös Loránd University, Budapest, Hungary; Laboratory of Neuromorphology, Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary. Electronic address: dobolyi.arpad@ttk.elte.hu.",
+   "Laboratory of Neuromorphology, Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Neuroscience and biobehavioral reviews",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neubiorev.2026.107116",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "sensor",
+   "framework"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
@@ -3779,6 +3853,191 @@
   "startup_score": 37,
   "startup_signals": [
    "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fnhum.2026.1968866",
+  "doi": "10.3389/fnhum.2026.1968866",
+  "title": "Validation of the Hungarian version of the Coma Recovery Scale-Revised in patients with disorders of consciousness",
+  "abstract": "ObjectiveOur objective was to validate the Hungarian version of the Coma Recovery Scale-Revised (CRS-R).DesignWe conducted a multicenter study across neurology, intensive care, neuro-rehabilitation, and nursing departments in Hungary. Thirty-one patients (17 males; mean age 49.1 ± 16.1 years) with disorders of consciousness (DOC) following severe acquired brain injury were assessed. Two independent raters reassessed the same patients within a one-week window to evaluate inter-rater and intra-rater reliability. We assessed reliability using weighted Cohen's Kappa and evaluated concurrent validity using Spearman's rank correlation.ResultsConcurrent validity with the Glasgow Coma Scale (GCS) was strong across all raters and time points (rho = 0.882-0.934, p ConclusionThe Hungarian CRS-R is a valid and reliable instrument that preserves the robustness of the original version. Its implementation fills a critical gap in national healthcare by providing an evidence-based tool to reduce DOC misdiagnosis rates.",
+  "authors": [
+   "Szirmai D",
+   "Kamondi A",
+   "Benkő-Zaja G",
+   "Kovács A",
+   "Kellermayer A",
+   "Dénes Z",
+   "Sógor M",
+   "Tüttő Z",
+   "Boldizsár Z",
+   "Csányi E",
+   "Tóth S",
+   "Molnár Z",
+   "Karim D",
+   "Molnár T",
+   "László GM",
+   "Horváth AA"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in human neuroscience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fnhum.2026.1968866",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.celrep.2026.118123",
+  "doi": "10.1016/j.celrep.2026.118123",
+  "title": "Inhibiting the right dorsolateral prefrontal cortex selectively enhances unsupervised statistical learning",
+  "abstract": "The brain must balance the automatic extraction of regularities with top-down cognitive control, yet the hemispheric contributions of the dorsolateral prefrontal cortex (DLPFC) remain unresolved. Here, we applied inhibitory repetitive transcranial magnetic stimulation to the left, right, or bilateral DLPFC in 95 adults during a probabilistic sequence learning task. We found that inhibiting the right and bilateral DLPFC enhanced statistical learning compared to sham stimulation. Contrary to the hypothesis that interference from existing knowledge would mediate this effect, episodic memory performance was unaffected. As an alternative, we propose that right DLPFC inhibition shifts cognitive processing toward an exploratory information-sampling strategy, supported by our finding of greater reaction time variability in the right and bilateral stimulation groups. Our results provide causal evidence for a right-lateralized suppressive influence of the DLPFC on unsupervised learning and suggest that its role is linked to information-processing style rather than direct competition with episodic memory systems.",
+  "authors": [
+   "Pesthy O",
+   "Pesthy ZV",
+   "Vékony T",
+   "Janacsek K",
+   "Fabó D",
+   "Nemeth D"
+  ],
+  "affiliations": [
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Cell reports",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.celrep.2026.118123",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1177/09226028261492624",
+  "doi": "10.1177/09226028261492624",
+  "title": "From Treadmill to Textbook: Neurovascular and Immune Mechanisms of Exercise-Induced Cognitive Enhancement",
+  "abstract": "It has been well established that physical exercise is associated with augmented cognitive function, but the exact mechanisms by which peripheral activity affects the plasticity of the brain remain mechanistically elusive. This narrative review synthesises evidence from mouse models and human studies to clarify how physical exercise may enhance hippocampus-dependent cognition through systemic, neurovascular, immune, and metabolic mechanisms instead of direct \"brain training\" alone. This distinction is supported by the limited far transfer shown in many cognitive training models, wherein improvements tend to remain task- or circuit-specific rather than reflecting general skill transfer. In rodent models, voluntary physical exercise improves learning, memory, and pattern separation, and these effects correlate with changes in hippocampal neurogenesis, synaptic plasticity, vascular remodelling, and neuroimmune state. A smaller pool of plasma-transfer studies suggests that these effects carry over between individual mice via circulating exercise-induced factors, reproducing select molecular and behavioural effects in completely sedentary recipient mice, but in humans, the causal relevance of such pathways remains unresolved. In rodent transfer experiments, exercise-conditioned blood plasma has been reported to reduce neuroinflammation and to modulate brain endothelial cells, positi",
+  "authors": [
+   "Ascsillán AA",
+   "Fustos Z",
+   "Ascsillán K"
+  ],
+  "affiliations": [
+   "Bioassay Development, Richter Gedeon Plc Budapest, Hungary.",
+   "Department of Dermatology, Venereology and Dermatooncology, Faculty of Medicine, Semmelweis University Budapest, Hungary.",
+   "Department of Physiology, Faculty of Medicine, Semmelweis University Budapest, Hungary.",
+   "Division of Infection and Immunity, University College London, London, UK."
+  ],
+  "year": 2026,
+  "journal": "Restorative neurology and neuroscience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1177/09226028261492624",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "interface"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ejps.2026.107674",
+  "doi": "10.1016/j.ejps.2026.107674",
+  "title": "An integrated experimental-computational platform for evaluating blood-brain barrier permeability of novel kynurenic acid derivatives",
+  "abstract": "Kynurenic acid (KYNA) is an endogenous neuroactive metabolite with considerable therapeutic potential, but its clinical translation is limited by poor blood-brain barrier (BBB) permeability. Although numerous KYNA derivatives have been developed to improve brain delivery, the molecular determinants governing BBB permeability remain insufficiently understood. Here, we established an integrated experimental-computational platform for the rational evaluation and optimisation of BBB permeability in novel KYNA derivatives. The platform combines a validated UHPLC-MS/MS assay, experimental determination of lipophilicity using a modified shake-flask method, and computational prediction of protonation states, tautomeric equilibria, solvent-accessible surface areas, and BBB-related molecular descriptors. Targeted structural modifications markedly improved lipophilicity and BBB permeability compared with KYNA. Apparent permeability coefficients (Papp) ranged from 3.4 × 10⁻⁶ to 1.1 × 10⁻⁵ cm s⁻¹, with Compound 4a exhibiting the highest permeability (3.23-fold higher than KYNA), followed by Compounds 4b (2.57-fold) and 4d (2.11-fold). Experimental BBB permeability showed significant correlations with experimentally determined logD, predicted logBB, and solvent-accessible surface area descriptors. The superior permeability of Compound 4a was associated with a substantially higher population ",
+  "authors": [
+   "Ali Z",
+   "Lőrinczi B",
+   "Simon P",
+   "Fazakas C",
+   "Wilhelm I",
+   "Bogár F",
+   "Szilasi L",
+   "Ilisz I",
+   "Vécsei L",
+   "Szatmári I",
+   "Berkecz R"
+  ],
+  "affiliations": [
+   "Department of Neurology, Albert Szent-Györgyi Faculty of Medicine, University of Szeged, Szeged, Hungary; HUN-REN-SZTE Neuroscience Research Group, University of Szeged, Szeged, Hungary.",
+   "HUN-REN-SZTE Biomimetic Systems Research Group, Department of Medical Chemistry, University of Szeged, Szeged, Hungary.",
+   "Institute of Biophysics, HUN-REN Biological Research Centre, Szeged, Hungary.",
+   "Institute of Pharmaceutical Analysis, Faculty of Pharmacy, University of Szeged, Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ejps.2026.107674",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1523/jneurosci.2285-25.2026",
+  "doi": "10.1523/jneurosci.2285-25.2026",
+  "title": "The Amygdalostriatal Transition Area Exhibits Lateral Amygdala-Like Spiking Activity and Tone-Shock Pairing-Induced Plasticity",
+  "abstract": "During pavlovian fear conditioning, presentation of a conditioned stimulus, such as a tone, together with an unconditioned stimulus, such as an electrical shock, excites neurons in the lateral amygdala (LA). Prevailing models propose that sensory stimulus-evoked activity in the LA is subsequently propagated to its downstream nuclei: the basal amygdala (BA) and central amygdala (CeA). To test this assumption, we performed in vivo electrophysiological recordings in awake, head-fixed male and female mice. We found that tone presentation did not elicit a significant increase in firing in BA or CeA neurons. In contrast, shock presentation evoked similarly robust spiking responses in LA and BA neurons but only a modest increase in CeA neurons. Notably, neurons in the amygdalostriatal transition area (AStria) exhibited LA-like sensory stimulus-evoked responses at both short (<25 ms) and longer (<500 ms) timescales. To examine the role of feedforward inhibition in tone- and shock-evoked activity, we investigated the contribution of parvalbumin interneurons using optogenetics and found that short-latency (<25 ms) spiking in both the LA and AStria was regulated by these inhibitory cells. Finally, LA and AStria neurons exhibited remarkably similar response types, spiking dynamics, and pairing-induced plasticity during repeated tone presentations, subsequent tone-shock pairings, and postpa",
+  "authors": [
+   "Magyar D",
+   "Karlócai MR",
+   "Hájos N"
+  ],
+  "affiliations": [
+   "'Lendület' Laboratory of Network Neurophysiology, HUN-REN Institute of Experimental Medicine, Budapest 1083, Hungary.",
+   "Department of Psychological and Brain Sciences, Indiana University Bloomington, Bloomington, Indiana 47405.",
+   "János Szentágothai Doctoral School of Neurosciences, Semmelweis University, Budapest 1085, Hungary.",
+   "The Linda and Jack Gill Institute for Neuroscience, Indiana University Bloomington, Bloomington, Indiana 47405 nhajos@iu.edu."
+  ],
+  "year": 2026,
+  "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1523/jneurosci.2285-25.2026",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "drug-discovery"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "sensor"
   ],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "strong"
@@ -5434,6 +5693,114 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.isci.2026.117913",
+  "doi": "10.1016/j.isci.2026.117913",
+  "title": "Neuroplastic changes in functional connectivity associated with problematic smartphone use in a data-driven rs-fMRI study",
+  "abstract": "Previous studies revealed altered functional connections in problematic smartphone use (PSU), but most of the studies used self-reported data to assess PSU. Therefore, in the current study, we investigated neuroplastic changes in functional connectivity (FC) associated with PSU and objectively measured smartphone screen time (OMST) using data-driven multivariate pattern analysis. Based on our results, OMST had no direct effect on FC, but the FC between the somatomotor and the frontoparietal networks was negatively, while the connection between the somatomotor and limbic networks was positively associated with PSU. In addition, the FC between the default mode network and the limbic system was negatively, while connectivity between the default mode and the somatomotor networks was also negatively associated with PSU. In light of our findings, PSU may impair higher level brain networks, although future studies are highly needed to determine which specific objectively measured screen time activities might affect brain functions.",
+  "authors": [
+   "Arató Á",
+   "Darnai G",
+   "Dudás B",
+   "Szente AT",
+   "Alhour HA",
+   "Perlaki G",
+   "Orsi G",
+   "Nagy SA",
+   "Janszky J"
+  ],
+  "affiliations": [
+   "Clinical and Cognitive Neuroscience Research Group, Szentágothai Research Centre, University of Pécs, Pécs, Hungary.",
+   "Department of Behavioural Sciences, Medical School, University of Pécs, Pécs, Hungary.",
+   "Department of Neurology, Medical School, University of Pécs, Pécs, Hungary.",
+   "Department of Neurosurgery, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "iScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.isci.2026.117913",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11357-026-02465-8",
+  "doi": "10.1007/s11357-026-02465-8",
+  "title": "Protective role of hemokinin-1 against age-dependent spatial memory and attention decline in mice",
+  "abstract": "Age-related cognitive decline is a major social and medical challenge, but its mechanisms remain poorly understood; prevention and therapy are unsatisfactory. The tachykinin hemokinin-1 (HK-1), encoded by the Tac4 gene, is expressed in brain regions involved in learning and memory and has been implicated in neuroimmune regulation, but its contribution to age-dependent cognitive impairment remains unclear. Here, we investigated whether endogenous HK-1 modulates cognitive performance during aging. Young (3-5 months), middle-aged (12-15 months), and old (18-20 months) male and female C57BL/6 J wildtype (WT) and HK-1-deficient mice were examined in complementary longitudinal and cross-sectional paradigms. Spatial learning and memory were assessed with the Barnes maze, radial arm maze, Y-maze spontaneous alternation, and place recognition tests. Attention and operant learning were examined using 5-choice serial-reaction time task, object recognition memory with the novel object recognition test, and aversive associative memory with fear conditioning. Young mice of both sexes and genotypes generally acquired spatial tasks, but HK-1-dependent deficits emerged with age and task complexity. HK-1-deficient mice showed impaired long-term spatial memory in the Barnes maze and poorer 5-choice serial-reaction time task performance, indicating deficits in spatial memory retention, attention, ",
+  "authors": [
+   "Tajti BT",
+   "Kepe E",
+   "Simon DV",
+   "Ernyey AJ",
+   "Varga BT",
+   "Tékus V",
+   "Helyes Z",
+   "Gyertyán I",
+   "Borbély É"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research & Development, Semmelweis University, Budapest, Hungary.",
+   "Centre for Neuroscience, University of Pécs, Pécs, Hungary.",
+   "Centre for Neuroscience, University of Pécs, Pécs, Hungary. eva.borbely@aok.pte.hu.",
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "GeroScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11357-026-02465-8",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11357-026-02615-y",
+  "doi": "10.1007/s11357-026-02615-y",
+  "title": "How well do dementia risk scores predict dementia? A systematic review and meta-analysis",
+  "abstract": "In our systematic review and meta-analysis, we aimed to assess the predictive accuracy and clinical applicability of ten dementia risk assessment scores for incident dementia in cohort studies. Three of 10 risk scores had sufficient, comparable data for a meta-analysis. We analyzed the Cardiovascular Risk Factors Ageing and Dementia (CAIDE), Lifestyle for brain health (LIBRA), and Alzheimer's Disease Risk Index (ANU-ADRI) in middle- and older-aged baseline populations with short, medium, and long follow-up durations, starting free from dementia, with or without other health conditions. A total of 29 studies met our inclusion criteria; 13 were included in the meta-analyses. CAIDE performed best, particularly among middle-aged participants at baseline, with longer follow-up periods, yielding pooled areas under the curves (AUCs) of 0.74-0.76. ANU-ADRI showed stable, moderate predictive accuracy with AUCs of approximately 0.65-0.71. The original LIBRA showed the lowest discrimination, with AUCs ranging from 0.51 to 0.60, whereas the modified LIBRA performed better, with AUCs of 0.65-0.67 at short follow-up and a pooled AUC of 0.70 (95% CI 0.66-0.74) at medium follow-up. Dementia risk assessment scales show variable predictive performance across scores, baseline age, and follow-up duration, and may be useful for dementia risk stratification in clinical practice. As a substantial pro",
+  "authors": [
+   "Lázár T",
+   "Radics E",
+   "Engh MA",
+   "Turkel C",
+   "Tóth R",
+   "Kói T",
+   "Hegyi P",
+   "Kéri S",
+   "Horváth AA"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, 1085, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, 1085, Budapest, Hungary. horvath.andras1@semmelweis.hu.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, 1094, Budapest, Hungary. horvath.andras1@semmelweis.hu.",
+   "Department of Physiology, Albert-Szent Györgyi Medical School, University of Szeged, 6720, Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "GeroScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11357-026-02615-y",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/medsci14070706",
   "doi": "10.3390/medsci14070706",
   "title": "Optically Pumped Magnetometers for Fetal Arrhythmia Evaluation: Clinical Evidence and Implications for Health Technology Assessment",
@@ -5890,6 +6257,77 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.pnpbp.2026.111821",
+  "doi": "10.1016/j.pnpbp.2026.111821",
+  "title": "Chronic pain and stress: unravelling the common neuroinflammatory, immune and endocrine mechanisms for novel therapeutic approaches",
+  "abstract": "Chronic pain and stress often co-exist and are driven by overlapping neurobiological, immunological, and psychosocial mechanisms. In this review, we provide a mechanistic and translational overview of the common pathways underlying chronic pain-stress comorbidity. We summarize key mechanisms, including dysfunction of the sympatho-adrenomedullary system and HPA axis, neuroimmune crosstalk, neurotransmitter imbalances (e.g., monoamines, neuropeptides, and cytokines), maladaptive neuroplasticity within the stress-pain matrix, as well as peripheral immune activation and autoantibody-mediated sensitization. Together these processes contribute to a bidirectional, self-perpetuating cycle observed in conditions such as fibromyalgia, complex regional pain syndrome, low back pain, irritable bowel syndrome, and rheumatoid arthritis. Current therapeutic options remain insufficient, with many patients showing resistance to traditional treatments. We highlight the importance of a multidisciplinary biopsychosocial strategy integrating pharmacological interventions targeting shared neurotransmitter systems (antidepressants, anticonvulsants), with non-pharmacological modalities (cognitive behavioral therapy, mindfulness, physical activity, neuromodulation). Furthermore, emerging mechanism-based targets, including the endocannabinoid system, neurotrophic factors, and stress-related hormonal path",
+  "authors": [
+   "Tékus V",
+   "Borbély É",
+   "Zelena D",
+   "Czéh B",
+   "Helyes Z"
+  ],
+  "affiliations": [
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary; PharmInVivo Ltd., Pécs, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Medical School, University of Pécs, Pécs, Hungary; PharmInVivo Ltd., Pécs, Hungary; Neuroscience Center, University of Pécs, Pécs, Hungary; National Laboratory for Drug Research and Development, Budapest, Hungary. Electronic address: helyes.zsuzsanna@pte.hu.",
+   "Institute of Physiology, Medical School, University of Pécs, Pécs, Hungary; Neuroscience Center, University of Pécs, Pécs, Hungary; Szentágothai Research Centre, University of Pécs, Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.pnpbp.2026.111821",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s42977-026-00343-0",
+  "doi": "10.1007/s42977-026-00343-0",
+  "title": "The 'good mobile': a mobile launcher for children to facilitate human interactions",
+  "abstract": "Children today grow up in a hybrid physical and digital environment, engaging with mobile devices from an early age, which poses a risk of negatively impacting their development. This usage often replaces social interactions and physical activities, potentially deteriorating relationships, socio-cognitive skills, and mental health. Banning device use is unrealistic, but the way children use mobiles can be altered through responsible technology. In the present study we (1) explored parental expectations regarding children's mobile applications, (2) directlyincorporated these expectations into the design of a specific application (Alphie), and (3) examined its reception through UX testing. Alphie is a child-focused application (launcher) that promotes social interaction, real-world activities, and reduces solitary screen time. Its design is informed by parental expectations and scientific data, emphasizing educational, age-appropriate, and moderately stimulating content, with parental control features. A user study with parent-child dyads showed positive experiences. Notably, the games requiring active parental involvement were also well-received, suggesting that they are effective tools for facilitating joint activities within the family. This research highlights how responsible technology can support the mental and physical health of the new generation. By linking parental expe",
+  "authors": [
+   "Jurányi Z",
+   "Liszkai-Peres K",
+   "Pető R",
+   "Ujfalussy DJ",
+   "Pogány Á",
+   "Kampis G",
+   "Konok V"
+  ],
+  "affiliations": [
+   "Department of Artificial Intelligence, Faculty of Informatics, Eötvös Loránd University, Pázmány Péter s. 1/C, Budapest, H-1117, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Pázmány Péter s. 1/C, Budapest, H-1117, Hungary.",
+   "Department of Ethology, Eötvös Loránd University, Pázmány Péter s. 1/C, Budapest, H-1117, Hungary. konokvera@gmail.com.",
+   "Faculty of Primary and Pre-school Education, , Eötvös Loránd University, Kiss János altábornagy utca 40, Budapest, H-1126, Hungary. konokvera@gmail.com."
+  ],
+  "year": 2026,
+  "journal": "Biologia futura",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s42977-026-00343-0",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "device",
+   "framework"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1556/650.2026.33668",
   "doi": "10.1556/650.2026.33668",
   "title": "[Teaching resuscitation in different settings and situations]",
@@ -6296,6 +6734,36 @@
   "themes": [
    "ai",
    "drug-discovery"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/jmri.70521",
+  "doi": "10.1002/jmri.70521",
+  "title": "Editorial for \"A Combined Clinical/MRI Deep Learning Model for Estimating Outcomes After Percutaneous Transforaminal Endoscopic Discectomy\"",
+  "abstract": "",
+  "authors": [
+   "Orsi G",
+   "Bognár D"
+  ],
+  "affiliations": [
+   "Department of Medical Imaging, Medical School, University of Pécs, Pécs, Hungary.",
+   "Department of Neurology, Medical School, University of Pécs, Pécs, Hungary.",
+   "HUN-REN-PTE Clinical Neuroscience MR Research Group, Hungarian Research Network, Pécs, Hungary.",
+   "Pécs Diagnostic Center (PTE NeuroCT Ltd.), Pécs, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of magnetic resonance imaging : JMRI",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/jmri.70521",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "imaging",
+   "medtech"
   ],
   "startup_score": 28,
   "startup_signals": [],
@@ -7502,6 +7970,77 @@
    "sensor"
   ],
   "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1007/s11357-026-02494-3",
+  "doi": "10.1007/s11357-026-02494-3",
+  "title": "The relationship between inflammation and multiple myeloma: insights into alterations and prognostic value",
+  "abstract": "Multiple myeloma (MM) is an inflammation-driven plasma cell malignancy influenced by the bone marrow microenvironment. Dysregulated cytokine networks and neuroimmune factors may contribute to disease progression and extramedullary disease (EMD), a high-risk variant with poor prognosis. Plasma levels of 13 cytokines (IFN-γ, IL-1β, IL-2, IL-3, IL-6, IL-8, IL-9, IL-10, IL-17A, MCP-1, MIP-1α, TGF-α, TNF-α) and PACAP-38 - wich is an antiinflammatory neuropeptide-were measured in 48 MM patients and 10 healthy controls using ELISA and Luminex assays. MM patients exhibited elevated IFN-γ, IL-10, MCP-1 and reduced IL-17A, TGF-α compared to controls. Active disease correlated with higher IL-10 and TNF-α, while EMD showed marked increases in IFN-γ, IL-10, MCP-1, PACAP-38 and decreased TGF-α. IL-6, IL-10, IL-9, IL-17A, and TGF-α were associated with progression-free survival. PACAP-38 correlated positively with IL-10 and negatively with MCP-1 and MIP-1α. MM and EMD are characterized by distinct inflammatory and neuropeptide profiles with prognostic relevance. Integrating these biomarkers into risk models may improve stratification and guide personalized therapy. Larger studies are needed to validate clinical utility.",
+  "authors": [
+   "Tóth T",
+   "Alizadeh H",
+   "Polgár B",
+   "Csalódi R",
+   "Kemény Á",
+   "Reglődi D",
+   "Faludi P",
+   "Pethő B",
+   "Tamás A"
+  ],
+  "affiliations": [
+   "1st Department of Medicine, Division of Hematology, Clinical Centre, University of Pécs, Pécs, 7624, Hungary.",
+   "Department of Anatomy, HUN-REN PACAP Research Team, Centre for Neuroscience, Medical School, University of Pécs, Pécs, 7624, Hungary.",
+   "Department of Anatomy, HUN-REN PACAP Research Team, Centre for Neuroscience, Medical School, University of Pécs, Pécs, 7624, Hungary. andreatamassz@gmail.com.",
+   "Department of Hematology, Balassa János Hospital of Tolna County, Szekszárd, 7100, Hungary."
+  ],
+  "year": 2026,
+  "journal": "GeroScience",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1007/s11357-026-02494-3",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.neuropsychologia.2026.109535",
+  "doi": "10.1016/j.neuropsychologia.2026.109535",
+  "title": "Deficient processing of regularity violations during visuospatial neglect: a visual mismatch negativity study",
+  "abstract": "Visuospatial neglect (VSN) after right-hemisphere stroke causes reduced engagement with left-sided stimuli, but how VSN affects automatic processes, i.e. the registration of regularities and regularity violations is still equivocal. This study investigated these processes using event-related potential components C1, C2/N1, and the visual mismatch negativity (vMMN), and how they differ in VSN compared to stroke and healthy controls, and their changes with time and rehabilitation. We applied a passive oddball paradigm, where diamond patterns periodically disappeared (OFF events) and reappeared (ON events) on the lower left and right sides, creating two simultaneous but independent sequences with standard and deviant events. The study included a VSN group (N = 17, M = 53.88 ± 0.28 yrs); stroke patients (N = 16, M = 56.81 ± 13.26 yrs); and healthy participants (N = 17, M = 53.89 ± 10.79 yrs). The VSN group underwent measurements three times: pre- and post-rehabilitation, and at a 4-month follow-up. Our results show that the C1 component emerged reliably in healthy participants and as a tendency in stroke controls, but not in VSN at any measurement point. The C2/N1 component emerged for all events without group differences. VSN patients showed no reliable vMMN, while it emerged in stroke patients for left-sided OFF events. Healthy controls showed vMMN in every condition. Our results",
+  "authors": [
+   "Csikós N",
+   "Kojouharova P",
+   "Szabó G",
+   "Fazekas G",
+   "Gaál ZA",
+   "Czigler I"
+  ],
+  "affiliations": [
+   "Department of Rehabilitation, Semmelweis University, Budapest, Hungary. Electronic address: gszaab@gmail.com.",
+   "Department of Rehabilitation, Semmelweis University, Budapest, Hungary; Albert Szent-Györgyi Medical School, University of Szeged, Szeged, Hungary. Electronic address: fazekas123@t-online.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: czigler.istvan@ttk.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: gaal.zsofia.anna@ttk.hu."
+  ],
+  "year": 2026,
+  "journal": "Neuropsychologia",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neuropsychologia.2026.109535",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -8720,6 +9259,82 @@
   "startup_score": 20,
   "startup_signals": [],
   "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.biopha.2026.120002",
+  "doi": "10.1016/j.biopha.2026.120002",
+  "title": "Selection of novel activators of non-genomic estrogen-like signaling (ANGELS) with promising potential for Alzheimer's disease",
+  "abstract": "Alzheimer's disease (AD) is the most common type of dementia, affecting elderly women two- to threefold more than similar aged man, or the younger generations. Although 17β-estradiol offers neuroprotection, its clinical use is limited by serious side effects. This study explored a molecular group called ANGELS (Activators of Non-Genomic Estrogen-Like Signaling) as safer alternatives. A steroid library was screened via computational docking to estrogen receptor α. The top binders were preselected via in vitro and in vivo tests. The neuroprotective effect was examined in two mouse models of AD (neurotoxic and genetic). Morphological and behavioral changes were investigated. From the 15 top binders six molecules were identified without estrogen-like uterus effects and with rapid kinase activation. The chosen compound (A3270), acutely given, significantly restored cholinergic fiber loss without affecting cell loss or AD-related morphologies (amyloid β and phospho-Tau). Furthermore, it increased locomotor activity but had no effect on short term memory. These molecules lack ERE reporter activity and uterotrophic effects in vitro and in vivo and A3270 was promising in two AD model mice. We believe that these or similar compounds may provide novel approaches for AD therapy.",
+  "authors": [
+   "Farkas S",
+   "Jeszenői N",
+   "Kovács T",
+   "Szabó A",
+   "Kövesdi E",
+   "Horváth I",
+   "Zelena D",
+   "Hetényi C",
+   "Ábrahám I"
+  ],
+  "affiliations": [
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu."
+  ],
+  "year": 2026,
+  "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.biopha.2026.120002",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1093/jambio/lxag231",
+  "doi": "10.1093/jambio/lxag231",
+  "title": "Applied antibacterial and surface decontamination potential of methyl salicylate-rich Gaultheria fragrantissima essential oil",
+  "abstract": "AimsThe persistence of biofilm-forming nosocomial pathogens on healthcare-associated surfaces represents a major challenge in infection control. This study aimed to evaluate the antibacterial, antibiofilm, membrane-disruptive, and surface decontamination potential of methyl salicylate-rich Gaultheria fragrantissima essential oil (GFEO) against clinically relevant pathogens.Methods and resultsAntibacterial activity was determined by broth microdilution, while antibiofilm effects were assessed using crystal violet assays. Membrane-disruptive activity was evaluated by measuring cytoplasmic leakage, and synergistic interactions with antibiotics were analyzed using checkerboard titration. Surface disinfection potential was examined using carrier-based assays on stainless steel, glass, and polystyrene surfaces. GFEO exhibited broad-spectrum antibacterial activity (MIC: 0.156-2.5 mg mL⁻¹) and significantly inhibited early-stage biofilm formation (69%-92%). Rapid membrane permeabilization was observed within 10 min, with up to approx. 80% disruption at 2 × MIC after 60 min. Synergistic interactions were identified with selected antibiotics (FICI 0.25-0.5). In surface assays, GFEO achieved approximately 3 log₁₀ reductions for most strain-surface combinations within 20 min and up to 4.77 log₁₀ after 60 min.ConclusionsGFEO exhibits a potent membrane-mediated antimicrobial profile with str",
+  "authors": [
+   "Balázs VL",
+   "Horváth G",
+   "Ormai E",
+   "Kocsis M",
+   "Shubail S",
+   "Biró V",
+   "Csikós E",
+   "Bencsik T",
+   "Bordás B",
+   "Ollmann T",
+   "Kocsis B",
+   "Szilágyi-Utczás M",
+   "Krisch J",
+   "Bencsik-Kerekes E"
+  ],
+  "affiliations": [
+   "Center for Sports Nutrition Science, Hungarian University of Sports Science, 1123 Budapest, Hungary.",
+   "Centre for Neuroscience, University of Pécs, 7624 Pécs, Hungary.",
+   "Department of Agricultural Biology, Institute of Biology, University of Pécs, 7624 Pécs, Hungary.",
+   "Department of Biotechnology and Microbiology, Faculty of Science and Informatics, University of Szeged, 6726 Szeged, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of applied microbiology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1093/jambio/lxag231",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
