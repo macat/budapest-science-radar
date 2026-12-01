@@ -2598,6 +2598,44 @@
   }
  },
  {
+  "id": "10.1111/jsr.70232",
+  "doi": "10.1111/jsr.70232",
+  "title": "Sleep Deprivation in Mice: Looking Beyond the Slow Wave Rebound",
+  "abstract": "Sleep is a fundamental process supporting the dynamic regulation of neural function. Emerging methods have proposed that the aperiodic components of brain signals (such as the spectral slope, spectral intercept, and spectral knee), in addition to entropy-based measures, offer robust empirical markers of neural states. The present study investigates the sensitivity of these broadband spectral metrics in comparison to classical band-limited measures, specifically slow wave activity (SWA; 0.75-4.5 Hz), in a 9-day mouse sleep deprivation paradigm involving baseline, sleep restriction, and recovery phases (open-source database). Spectral parameters were computed using the FOOOF algorithm. Results indicate that SWA differentiates between baseline and rebound sleep only during NREM episodes. In contrast, both the spectral slope and spectral intercept capture sleep deprivation-related changes during both REM and NREM sleep, suggesting these fractal measures reflect sleep homeostasis across stages. Given the shift of the spectral knee towards higher frequencies in mice (~8-10 Hz) as compared to humans (generally around 1 Hz), eliminating the overlap of the spectral slope with the traditional SWA range in these rodents, homeostatic regulation appears to be not strictly bounded to the lower frequencies (0.75-4.5 Hz). Normalised spectral entropy did not differentiate between baseline and r",
+  "authors": [
+   "Magyar TZ",
+   "Szalárdy O",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Clinical Sleep Disorders Research Group, Institute of Psychology, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Psychophysiology and Chronobiology Research Group, Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Sound and Speech Perception Research Group, Research Centre for Natural Sciences Institute of Cognitive Neuroscience and Psychology, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of sleep research",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1111/jsr.70232",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 43,
+  "startup_signals": [
+   "algorithm",
+   "open-source"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
+ },
+ {
   "id": "10.64898/2026.05.08.723812",
   "doi": "10.64898/2026.05.08.723812",
   "title": "Preserved functions with profound morphological reorganization in human organotypic cultures",
@@ -5332,6 +5370,39 @@
    "innovation": 4,
    "importance": 2,
    "speciality": 6,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.64898/2026.08.24.746676",
+  "doi": "10.64898/2026.08.24.746676",
+  "title": "When sleep reports diverge from physiology: correlates of sleep discrepancy in a health population",
+  "abstract": "Study Objectives  Sleep characteristics are often estimated using self-reports, which may differ from objective measurements, a phenomenon known as sleep discrepancy. However, the factors associated with the degree of sleep discrepancy remain poorly understood. Methods  In the current study, a large healthy participant sample of the Budapest Sleep, Experiences and Traits Study (total N=267, 1899 nights) completed a 7-day protocol including mobile EEG recordings and sleep diaries, and also provided questionnaire-based reports of habitual sleep. We compared analogous sleep metrics from these three modalities, and used cross-validated LASSO regression to investigate demographic, psychological and lifestyle-related factors associated with increased sleep discrepancy across all three modalities, at both between- and within-participant levels. Results  Daily diaries estimated EEG-based sleep timing accurately (mean r=0.83), but were less accurate for sleep onset latency and quality. In contrast, questionnaire reports of habitual sleep provided inaccurate measures of even sleep timing (mean r=0.49) and considerably misestimated sleep timing and duration. Insomnia and depressive symptoms, napping, co-sleeping and personality traits were associated with increased sleep discrepancy. Conclusion  In healthy adults, questionnaires about habitual sleep provide only moderately accurate and bi",
+  "authors": [
+   "Ujma PP",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.08.24.746676",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "wearable"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
    "compute": 2
   }
  },
@@ -10936,6 +11007,42 @@
   }
  },
  {
+  "id": "10.20944/preprints202610.0595.v1",
+  "doi": "10.20944/preprints202610.0595.v1",
+  "title": "The Impact of Acceleration Measurement Parameters on Multiday Actigraphic Data across Sleep and Wakeful Periods",
+  "abstract": "Although actigraphy is widespread across disciplines to quantify human locomotor activity, its methodology remains unstandardized: the measurement parameters used to record acceleration and the methods used to compress it into epoch-level activity signals vary substantially across manufacturers. While we previously characterized the impact of the latter by emulating device-specific activity determination methods, the effects of acceleration sampling frequency, bit resolution, and full-scale range remain unclear. To systematically investigate these effects, we had to characterize the correlation-based relationships among activity determination methods during sleep and wakefulness to distinguish differences arising from their distinct motion characteristics from those introduced by reducing acceleration data quality. Then, by modifying measurement parameters to emulate different hardware settings, we found that parameter alterations had no effect over multiday and wakeful timeframes. Even when focusing on sleep periods, modifying the measurement parameters affected only a few activity determination methods, with the extent of these effects also influenced by the post-calibration of acceleration data. Overall, how activity is derived from acceleration has a substantially greater influence on the resulting activity signals than the measurement parameters used to record the underlyi",
+  "authors": [
+   "Hock Á",
+   "Bárándi Z",
+   "Maczák B",
+   "Szabó D",
+   "G. Horváth C",
+   "Bódizs R",
+   "Vadai G"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.20944/preprints202610.0595.v1",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "device"
+  ],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -12668,6 +12775,55 @@
   }
  },
  {
+  "id": "10.1152/physiol.00019.2024",
+  "doi": "10.1152/physiol.00019.2024",
+  "title": "Targeting Sleep Physiology to Modulate Glymphatic Brain Clearance",
+  "abstract": "Sleep has been postulated to play an important role in the removal of potentially neurotoxic molecules, such as amyloid-β, from the brain via the glymphatic system. Disturbed sleep, on the other hand, may contribute to the accumulation of neurotoxins in brain tissue, eventually leading to neuronal death. A bidirectional relationship has been proposed between impaired sleep and neurodegenerative processes, which start years before the onset of clinical symptoms associated with conditions like Alzheimer's and Parkinson's diseases. Given the heavy burden these conditions place on society, it is imperative to develop interventions that promote efficient brain clearance, thereby potentially aiding in the prevention or slowing of neurodegeneration. In this review, we explore whether the metabolic clearance function of sleep can be enhanced through sensory (e.g., auditory, vestibular) or transcranial (e.g., magnetic, ultrasound, infrared light) stimulation, as well as pharmacological (e.g., antiepileptics) and behavioral (e.g., sleeping position, physical exercise, cognitive intervention) modulation of sleep physiology. A particular focus is placed on strategies to enhance slow-wave activity during nonrapid eye movement sleep as a driver of glymphatic brain clearance. Overall, this review provides a comprehensive overview on the potential preventative and therapeutic applications of s",
+  "authors": [
+   "van Hattem T",
+   "Verkaar L",
+   "Krugliakova E",
+   "Adelhöfer N",
+   "Zeising M",
+   "Drinkenburg WHIM",
+   "Claassen JAHR",
+   "Bódizs R",
+   "Dresler M",
+   "Rosenblum Y"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Physiology (Bethesda, Md.)",
+  "cited_by": 24,
+  "url": "https://doi.org/10.1152/physiol.00019.2024",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 58,
+  "startup_signals": [
+   "sensor",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 7,
+   "speciality": 3,
+   "compute": 4
+  }
+ },
+ {
   "id": "10.1002/advs.202506225",
   "doi": "10.1002/advs.202506225",
   "title": "Capturing the Electrical Activity of all Cortical Neurons: Are Solutions Within Reach?",
@@ -13016,6 +13172,56 @@
    "importance": 6,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.7554/elife.96784",
+  "doi": "10.7554/elife.96784",
+  "title": "Fractal cycles of sleep, a new aperiodic activity-based definition of sleep cycles",
+  "abstract": "Sleep cycles are defined as episodes of non-rapid eye movement (non-REM) sleep followed by an episode of REM sleep. Fractal or aperiodic neural activity is a well-established marker of arousal and sleep stages measured using electroencephalography. We introduce a new concept of 'fractal cycles' of sleep, defined as a time interval during which time series of fractal activity descend to their local minimum and ascend to the next local maximum. We assess correlations between fractal and classical (i.e. non-REM - REM) sleep cycle durations and study cycles with skipped REM sleep. The sample comprised 205 healthy adults, 21 children and adolescents and 111 patients with depression. We found that fractal and classical cycle durations (89±34 vs 90±25 min) correlated positively (r=0.5, p<0.001). Children and adolescents had shorter fractal cycles than young adults (76±34 vs 94±32 min). The fractal cycle algorithm detected cycles with skipped REM sleep in 91-98% of cases. Medicated patients with depression showed longer fractal cycles compared to their unmedicated state (107±51 vs 92±38 min) and age-matched controls (104±49 vs 88±31 min). In conclusion, fractal cycles are an objective, quantifiable, continuous and biologically plausible way to display sleep neural activity and its cycles.",
+  "authors": [
+   "Rosenblum Y",
+   "Jafarzadeh Esfahani M",
+   "Adelhöfer N",
+   "Zerr P",
+   "Furrer M",
+   "Huber R",
+   "Roest FF",
+   "Steiger A",
+   "Zeising M",
+   "Horváth CG",
+   "Schneider B",
+   "Bódizs R",
+   "Dresler M"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "year": 2025,
+  "journal": "eLife",
+  "cited_by": 17,
+  "url": "https://doi.org/10.7554/elife.96784",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "algorithm",
+   "patient"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 6,
+   "speciality": 3,
+   "compute": 3
   }
  },
  {
@@ -14338,6 +14544,45 @@
   }
  },
  {
+  "id": "10.3758/s13428-025-02671-w",
+  "doi": "10.3758/s13428-025-02671-w",
+  "title": "Interrelationships between sleep quality, circadian phase and rapid eye movement sleep: Deriving chronotype from sleep architecture",
+  "abstract": "The relationship between sleep quality, circadian rhythms, and REM sleep has not been deliberately investigated in previous scientific reports. Here, we aim to examine the associations between these factors by specifically focusing on the temporal dynamics of REM sleep in all night records, as well as to provide a new, objective, EEG-derived chronotype indicator. To achieve those aims, a wearable EEG headband recorded home sleep database was analyzed in terms of total sleep time (TST), REM dynamics, core body temperature, wrist actigraphy, Munich Chronotype Questionnaire, Pittsburgh Sleep Quality Index, subjective morning sleep quality, and Likert Sleepiness Scale. Furthermore, records from the Budapest-Munich database of polysomnography (PSG) were analyzed for REM sleep patterns, TST, arousal dynamics, and age. The results show that the timing of the crest of REM propensity (REMmaxprop) reliably correlated with weekly average actigraphy sleep midpoints, subjective chronotype measures, and also tended to be associated with core body temperature. Additionally, REMmaxprop emerged at earlier times in children and middle-aged participants as compared to teenagers and young adults. Subjective sleep quality exclusively reflected the shortening of headband-recorded sleep as compared to weekly average TST. REM percent negatively correlated with NREM arousal density. It can be concluded",
+  "authors": [
+   "G Horváth C",
+   "Schneider B",
+   "Rozner B",
+   "Koczur M",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Institute for Biology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary. ghorvathcs@gmail.com."
+  ],
+  "year": 2025,
+  "journal": "Behavior research methods",
+  "cited_by": 2,
+  "url": "https://doi.org/10.3758/s13428-025-02671-w",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "wearable"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1523/jneurosci.1421-24.2025",
   "doi": "10.1523/jneurosci.1421-24.2025",
   "title": "Mind Wandering during Implicit Learning Is Associated with Increased Periodic EEG Activity and Improved Extraction of Hidden Probabilistic Patterns",
@@ -15131,6 +15376,40 @@
   "budapest_link": "author",
   "ratings": {
    "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1111/psyp.70016",
+  "doi": "10.1111/psyp.70016",
+  "title": "Comparing Manual and Automatic Artifact Detection in Sleep EEG Recordings",
+  "abstract": "Sleep electroencephalogram (EEG) recordings can be contaminated by artifacts. Visual and automatic methods have been developed to mark such erroneous segments of EEG data. Here, we systematically explored the effect of artifacts on the sleep EEG power spectrum density (PSD), and we compared gold-standard visual detections to a simple automatic detector using Hjorth parameters to identify artifacts. We found that most distortions in the all-night average PSD occur because of a small minority of highly anomalous artifacts, which mainly affect the beta and gamma frequency ranges and NREM delta. Visual and automatic detections only showed moderate agreement in which data segments are artifactual. However, the resulting all-night average PSD is highly similar across all methods, and PSDs calculated with all methods successfully recover the known correlations of PSD with age and sex. No parameter settings of the automatic detector clearly outperformed others. Additionally, we showed that accurate average PSD estimates can be recovered from just a fraction of available data epochs. Our results suggest that artifacts represent a minor and easily solvable problem in sleep EEG recordings. Most visually identified artifacts do not seriously distort estimates of mid-frequency activity in the sleep EEG spectrum, and distortions to low and high frequencies can be eliminated using a simple au",
+  "authors": [
+   "Ujma PP",
+   "Dresler M",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Donders Institute, Radboud University Medical Center, Nijmegen, the Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Psychophysiology",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1111/psyp.70016",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
    "importance": 2,
    "speciality": 3,
    "compute": 2
@@ -16314,6 +16593,41 @@
   }
  },
  {
+  "id": "10.1016/j.sleh.2025.01.007",
+  "doi": "10.1016/j.sleh.2025.01.007",
+  "title": "Sleep homeostasis occurs in a naturalistic setting",
+  "abstract": "BackgroundSleep, especially non-rapid eye movement sleep depth is homeostatically regulated, as sleep pressure builds up during wakefulness and diminishes during deep sleep. Previous evidence from this phenomenon, however, mainly stems from experimental studies which may not generalize to an ecologically valid setting.MethodsIn the current study, we used a dataset of 246 individuals sleeping for at least seven nights each with a mobile electroencephalography headband according to their ordinary daily schedule to investigate the effect of time spent in wakefulness on sleep characteristics.ResultsIncreased time in wakefulness prior to sleep was associated with decreased sleep onset latency, increased sleep efficiency, a larger percentage of N3 sleep, and higher delta activity. Moreover, increased sleep pressure resulted in an increase in both the slope and the intercept of the sleep electroencephalography spectrum. As predicted, power spectral density effects were most prominent in the earliest hours of sleep.ConclusionOur results demonstrate that experimental findings showing increased sleep depth after extended wakefulness generalize to ecologically valid settings, and that time spent awake is an important determinant of sleep characteristics on the subsequent night. Our findings are evidence for the efficacy of sleep restriction, a behavioral technique already widely used in c",
+  "authors": [
+   "Ujma PP",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary.",
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary. Electronic address: bodizs.robert@semmelweis.hu."
+  ],
+  "year": 2025,
+  "journal": "Sleep health",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.sleh.2025.01.007",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
+ },
+ {
   "id": "10.1101/2025.08.05.668618",
   "doi": "10.1101/2025.08.05.668618",
   "title": "A functional trade-off between executive control and implicit statistical learning is dynamically gated by mind wandering",
@@ -16798,6 +17112,70 @@
   }
  },
  {
+  "id": "10.1101/2025.11.01.685631",
+  "doi": "10.1101/2025.11.01.685631",
+  "title": "A broken power-law model of heart rate variability spectra in sleep",
+  "abstract": "Aims  The aim of the study was to introduce a parametric description of RR-interval spectra using a broken power-law model, in addition to the parametrization of oscillatory peaks. Furthermore, to use this model to evaluate effects of age, sex and sleep architecture on overnight heart rate variability (HRV) in healthy subjects. Methods & Results  From a polysomnography database, 215 whole-night, high quality electrocardiograms (ECGs) were extracted. The fractal and oscillatory power-spectral densities (PSDs) were calculated from evenly resampled RR-interval time-series, then a broken power-law model was fitted using piecewise linear regression to the double-logarithmic PSD, determining a custom breaking point in the fractal component, and allowing for two independent spectral slopes in the lower and higher frequency domains. The two-slope model provided a more optimal description compared to linear regression in all cases, even when penalizing increased model complexity. Peak detection was applied to the oscillatory component in the LF (0.04–0.15 Hz) and HF (0.15–0.4 Hz) bands, extracting the frequency and prominence of the dominant peak from each. The high frequency domain intercept, the breaking point frequency and the LF peak frequency decreased significantly with age. Both slopes were flatter in females, while the high domain intercept and the HF peak prominence was signifi",
+  "authors": [
+   "Schneider B",
+   "Dresler M",
+   "Gombos F",
+   "Kovács I",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2025.11.01.685631",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2025.11.01.685999",
+  "doi": "10.1101/2025.11.01.685999",
+  "title": "Spectral features of heart rate variability in Williams syndrome during sleep",
+  "abstract": "Aims  The study aims to reveal the spectral alterations of heart rate variability (HRV) in Williams syndrome (WS) during sleep, using a two-slope, broken power-law model, taking into account the multi-fractal properties of the RR-interval spectra, including effects of aging and associations with sleep structure indicators. Methods & Results  Extracting ECG recordings from a polysomnography database of 20 subjects with WS and 20 age and sex matched typically developing (TD) controls, RR-interval time series were constructed, then the fractal and oscillatory power-spectral densities computed using the Irregular-Resampling Auto-Spectral Analysis (IRASA) method. The fractal component was parametrized with a piecewise-linear function, that allowed for a custom breaking point in the power spectral density (PSD), and separate slope and intercept values in the lower and higher frequency domains. The frequency and prominence of the dominant peak was extracted from the LF (0.04–0.15 Hz) and HF (0.15–0.4 Hz) bands. Strong WS vs TD group differences were found in the frequency of the breaking point, high domain slope, intercept and HF peak prominence. Analysis of the LF peak frequency revealed age-dependent decrease in the TD, but not in the WS group, while generally decreased values in WS independent of age, potentially reflected accelerated aging, characteristic of the syndrome. As fract",
+  "authors": [
+   "Schneider B",
+   "Gombos F",
+   "Kovács I",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2025.11.01.685999",
+  "source": "Europe PMC",
+  "themes": [
+   "sleep"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Sleep play: analytics could become consumer/clinical sleep product.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3390/brainsci14121272",
   "doi": "10.3390/brainsci14121272",
   "title": "The Effect of Processing Techniques on the Classification Accuracy of Brain-Computer Interface Systems",
@@ -17273,6 +17651,121 @@
   }
  },
  {
+  "id": "10.1101/2024.10.31.621300",
+  "doi": "10.1101/2024.10.31.621300",
+  "title": "Sleep Deprivation in Mice: Looking Beyond the Slow Wave Rebound",
+  "abstract": "Sleep is a fundamental process by which the brain achieves an optimal computational regime; it has been suggested that criticality is an appropriate theoretical framework in which such a process can be understood. Studying the critical and fractal dynamics of the brain involves modelling the nonlinearity of brain signals (such as EEG or ECoG) yielding, among others, the following metrics: spectral slope, spectral intercept, spectral knee, and normalized spectral entropy. Therefore, the present study investigates the nonlinear and critical dynamics of the brain in relation to sleep deprivation in mice, by comparing the sensitivity of the above-mentioned metrics to classical band- limited spectral indices. Mice were exposed to a 9 day-long sleep deprivation paradigm with baseline, sleep deprivation, and recovery phases. Spectral parameters were computed using the FOOOF algorithm. The results suggest that the classical approach (slow wave activity; 0.75-4.5 Hz) to neural signal processing differentiates between baseline sleep and rebound sleep only during the NREM phase. In contrast, the spectral slope and the spectral intercept both capture sleep deprivation related effects during REM and NREM episodes as well. This is particularly notable considering that the spectral knee is shifted towards higher frequencies, essentially rendering the spectral slope unreflective of slow wave a",
+  "authors": [
+   "Magyar TZ",
+   "Szalárdy O",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2024.10.31.621300",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "algorithm",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 3
+  }
+ },
+ {
+  "id": "10.1101/2024.09.30.615986",
+  "doi": "10.1101/2024.09.30.615986",
+  "title": "Heartbeat related activity in the anterior thalamus differs between phasic and tonic REM sleep periods",
+  "abstract": "Rapid eye movement (REM) sleep is a fundamental sleep state associated with diverse functions from elemental physiological processes to higher order neurocognitive functions. A growing body of research indicates that REM sleep with eye movements (phasic REM) differs from REM periods without ocular activity (tonic) in terms of spontaneous and evoked neural responses. Studies using auditory stimulation consistently observed enhanced evoked responses in tonic versus phasic REM, indicating that the external processing is largely diminished when the eyes move during REM sleep. Whereas exteroceptive processing during sleep is widely studies, investigation on interoception (the processing of bodily signals) during sleep is scarce, and limited to scalp electroencephalographic recordings. Here we studied interoceptive processing in a group of epileptic patients (N = 11) by measuring their heartbeat-related neural activity in the anterior nucleus of the thalamus (ANT) during phasic and tonic REM sleep and resting wakefulness. Evoked potentials and beta–low gamma spectral power locked to the heartbeat were significantly different in phasic REM compared to tonic REM and wakefulness. Heartbeat-related neural signals exhibited pronounced inter-trial phase synchronization at lower (7–20 Hz) oscillatory activity in all vigilance states, but reduced gamma synchronization at later time points in",
+  "authors": [
+   "Simor P",
+   "Lilla RZ",
+   "Szalárdy O",
+   "Jordán Z",
+   "Halász L",
+   "Erőss L",
+   "Fabó D",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1101/2024.09.30.615986",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "patient",
+   "stimulation"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2024.08.08.606670",
+  "doi": "10.1101/2024.08.08.606670",
+  "title": "Aperiodic neural activity distinguishes between phasic and tonic REM sleep",
+  "abstract": "Introduction  Traditionally categorized as a uniform sleep phase, rapid eye movement (REM) sleep exhibits substantial heterogeneity with its phasic and tonic constituents showing marked differences regarding neuronal network activity, environmental alertness and information processing. Here, we investigate how tonic and phasic states differ with respect to aperiodic neural activity, a marker of arousal levels, sleep stages, depth of sleep and sleep intensity. We also attempt to challenge the binary categorisation of REM sleep states by introducing graduality into their definition. Specifically, we quantify the intensity of phasic oculomotor events and investigate their temporal relationships with aperiodic activity. Method  We analyzed 57 polysomnographic recordings from three open-access datasets of healthy young volunteers aged 21.7±1.4 years. REM sleep heterogeneity was assessed using either binary phasic-tonic categorization or quantification of eye movement (EM) amplitudes detected by electrooculography with the YASA algorithm. Slopes of the aperiodic power component measured by electroencephalography in the low (2–30Hz) and high (30–48Hz) frequency bands were calculated using the Irregularly Resampled Auto-Spectral Analysis. For statistical analyses, we used ANOVA, Spearman correlations and cross-correlations. Results  The binary approach revealed that the phasic state is",
+  "authors": [
+   "Rosenblum Y",
+   "Bogdány T",
+   "Nádasy LB",
+   "Kovács I",
+   "Gombos F",
+   "Ujma P",
+   "Bódizs R",
+   "Adelhöfer N",
+   "Simor P",
+   "Dresler M"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2024.08.08.606670",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "algorithm",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 4
+  }
+ },
+ {
   "id": "10.1016/j.neuroimage.2023.120484",
   "doi": "10.1016/j.neuroimage.2023.120484",
   "title": "Propagating population activity patterns during spontaneous slow waves in the thalamus of rodents",
@@ -17307,6 +17800,42 @@
    "importance": 3,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41598-024-76117-2",
+  "doi": "10.1038/s41598-024-76117-2",
+  "title": "Correlates of sleep variability in a mobile EEG-based volunteer study",
+  "abstract": "Variable sleep patterns are a risk factor for disease, but the reasons some people express greater within-individual variability of sleep characteristics remains poorly understood. In our study, we leverage BSETS, a novel mobile EEG-based dataset in which 1901 nights in total were recorded from 267 extensively phenotyped participants to identify factors related to demographics, mental health, personality, chronotype and sleep characteristics which predict variability in sleep, including detailed sleep macrostructure metrics. Young age, late chronotype, and napping emerged as robust correlates of increased sleep variability. Correlations with other characteristics (such as student status, personality, mental health and co-sleeping) generally disappeared after controlling for age. We critically examine the utility of controlling the correlates of sleep variability for the means of sleep variables. Our research shows that age and sleep habits affecting the amount of sleep pressure at night are the most important factors underlying sleep variability, with a smaller role of other psychosocial variables. The avoidance of daytime naps emerges as the most promising modifiable behavior associated with increased sleep regularity.",
+  "authors": [
+   "Ujma PP",
+   "Bódizs R"
+  ],
+  "affiliations": [
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. bodizs.robert@semmelweis.hu.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. ujma.peter@semmelweis.hu."
+  ],
+  "year": 2024,
+  "journal": "Scientific reports",
+  "cited_by": 6,
+  "url": "https://doi.org/10.1038/s41598-024-76117-2",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 39,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 3
   }
  },
  {
@@ -17514,6 +18043,71 @@
    "importance": 2,
    "speciality": 4,
    "compute": 3
+  }
+ },
+ {
+  "id": "10.21203/rs.3.rs-4925533/v1",
+  "doi": "10.21203/rs.3.rs-4925533/v1",
+  "title": "Correlates of sleep variability in a mobile EEG-based volunteer study",
+  "abstract": "Abstract  Variable sleep patterns are a risk factor for disease, but the reasons some people express greater within-individual variability of sleep characteristics remains poorly understood. In our study, we leverage BSETS, a novel mobile EEG-based dataset in which 1901 nights in total were recorded from 267 extensively phenotyped participants to identify factors related to demographics, mental health, personality, chronotype and sleep characteristics which predict variability in sleep, including detailed sleep macrostructure metrics. Young age, late chronotype, and napping emerged as robust correlates of increased sleep variability. Correlations with other characteristics (such as student status, personality, mental health and co-sleeping) generally disappeared after controlling for age. We critically examine the utility of controlling the correlates of sleep variability for the means of sleep variables. Our research shows that age and sleep habits affecting the amount of sleep pressure at night are the most important factors underlying sleep variability, with a smaller role of other psychosocial variables. The avoidance of daytime naps emerges as the most promising modifiable behavior associated with increased sleep regularity.",
+  "authors": [
+   "Ujma PP",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.21203/rs.3.rs-4925533/v1",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 3
+  }
+ },
+ {
+  "id": "10.1101/2024.08.29.610292",
+  "doi": "10.1101/2024.08.29.610292",
+  "title": "Effect of sleep deprivation on fractal and oscillatory spectral measures of the sleep EEG: a window on basic regulatory processes",
+  "abstract": "Sleep is vital for sustaining life; therefore, reliable measurement of its regulatory processes is of significant importance in research and medicine. Here we examine the effect of extended wakefulness on the putative indicators of fundamental sleep regulatory processes (spectral slope and spindle frequency) proposed by the Fractal and Oscillatory Adjustment model of sleep regulation by involving a healthy young adult sample in a 35-hour long sleep deprivation protocol. Wearable headband EEG-derived results revealed that NREM sleep electroencephalogram (EEG) spectral slope estimated in the 2–48 Hz range is an accurate indicator of the predicted changes in sleep depth induced by sleep deprivation (steepened slopes in recovery sleep) or by the overnight dissipation of sleep pressure (flattening slopes during successive sleep cycles). While the baseline overnight dynamics of the center frequency of the sleep spindle oscillations followed a U-shaped curve, and the timing of its minimum (the presumed phase indicator) correlated with questionnaire-based chronotype metrics as predicted, a different picture emerged during recovery sleep. Advanced recovery sleep advanced the timing of the minima of the oscillatory spindle frequency, reduced considerably its relationship with chronotype, but retained partially its U-shaped overnight evolution. Overall, our study supports the use of the s",
+  "authors": [
+   "Horváth CG",
+   "Bódizs R"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2024.08.29.610292",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "wearable"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 4,
+   "compute": 2
   }
  },
  {
@@ -18038,6 +18632,37 @@
   "ratings": {
    "innovation": 3,
    "importance": 7,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.21203/rs.3.rs-5290975/v1",
+  "doi": "10.21203/rs.3.rs-5290975/v1",
+  "title": "Sleep timing and structure as a function of daily experiences",
+  "abstract": "Abstract  Sleep characteristics may be affected by daytime experiences, a fact that can be leveraged by non-pharmacological interventions to improve sleep. The effect of daily experiences on sleep has been only sporadically investigated in the previous literature, mainly with small interventional studies. In this study, we leverage BSETS, a large multiday observational study (N = 1901 nights in total) with extensive daily diaries and mobile EEG recordings conducted for at least 7 days per participant to investigate how naturally occurring daily experiences affect sleep during the subsequent night. The strongest influence was on the timing of sleep onset: even after controlling for day of the week, sleep onset occurred later after more intense days and pleasurable activities. After statistically accounting for this extended wakefulness, we found limited evidence that daily experiences influence sleep characteristics. Only four effects survived correction for multiple comparisons: sleep and N3 duration were longer after days with time at the workplace, REM latency was increased after social activity, and sleep onset latency was reduced after alcohol consumption. Our work shows that, aside from homeostatic effects resulting from extended wakefulness, sleep is relatively resilient to and only affected by a few distinct daytime experiences. Non-pharmacological interventions seeking ",
+  "authors": [
+   "Ujma P",
+   "Bodizs R"
+  ],
+  "affiliations": [],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.21203/rs.3.rs-5290975/v1",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "sleep",
+   "drug-discovery"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
    "speciality": 3,
    "compute": 2
   }

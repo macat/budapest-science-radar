@@ -1,5 +1,98 @@
 [
  {
+  "name": "Simor P",
+  "papers": [
+   "10.64898/2026.04.30.721844",
+   "10.1556/2006.2026.00101",
+   "10.31234/osf.io/akh9r_v1",
+   "10.64898/2026.03.16.712037",
+   "10.1111/jsr.70300",
+   "10.1113/jp287802",
+   "10.1111/jsr.14439",
+   "10.1016/j.isci.2024.111703",
+   "10.1093/sleep/zsaf158",
+   "10.1111/psyp.70183",
+   "10.1101/2025.01.02.24319683",
+   "10.1523/jneurosci.1421-24.2025",
+   "10.1016/j.cortex.2024.11.012",
+   "10.31234/osf.io/k3h5f_v4",
+   "10.31234/osf.io/k3h5f_v3",
+   "10.31234/osf.io/k3h5f_v2",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1101/2025.08.05.668618",
+   "10.1093/nc/niaf036",
+   "10.3390/clockssleep6040041",
+   "10.1101/2024.09.30.615986",
+   "10.1101/2024.08.08.606670",
+   "10.1002/hbm.70090",
+   "10.31234/osf.io/k3h5f",
+   "10.22541/au.173035820.09755482/v1",
+   "10.1101/2024.10.25.620231",
+   "10.1101/2024.07.30.605743"
+  ],
+  "affiliations": [
+   "1Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "2Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "3Faculty of Health Sciences, SE, Semmelweis University, Budapest, Hungary.",
+   "4Neuropsychology and Functional Imaging Research Group (UR2NF), Centre for Research in Cognition and Neurosciences (CRCN), UNI - ULB Neuroscience Institute, Université libre de Bruxelles (ULB), Brussels, Belgium.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Centre de Recherche en Neurosciences de Lyon CRNL U1028 UMR5292, INSERM, CRNS, Université Claude Bernard Lyon 1, 69500 Bron, France.",
+   "Centre de Recherche en Épidémiologie et en Santé des Populations, INSERM U1018, Université Paris-Saclay, Université Versailles Saint-Quentin, 94807 Paris, France.",
+   "Department of Psychology, UiT The Arctic University of Norway, 9037 Tromsø, Norway.",
+   "CNRS, INSERM, Centre de Recherche en Neurosciences de Lyon CRNL U1028 UMR5292, PAM, SLEEP and NEUROPAIN Teams, Université Claude Bernard Lyon 1, Bron, France.",
+   "Center for Sleep Medicine, Croix-Rousse Hospital, Hospices Civils de Lyon (HCL), Lyon 1 University, Lyon, France.",
+   "Department of Functional Neurology and Epileptology, Hospices Civils de Lyon (HCL), Lyon 1 University, Lyon, France.",
+   "Department of Neurology, Laboratoire d'Explorations Fonctionnelles, CHU Nantes, Nantes, France.",
+   "Baylor University, Waco, Texas, USA.",
+   "Department of Psychology, University of Toronto Mississauga, Mississauga, Ontario, Canada.",
+   "Doctoral School of Psychology, Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
+   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Kazinczy u. 23-27, 1075 Budapest, Hungary.",
+   "Faculty of Education and Psychology, Institute of Psychology, ELTE Eötvös Loránd University, Izabella utca 46, 1064 Budapest, Hungary.",
+   "IMéRA Institute for Advanced Studies of Aix-Marseille University, 2 Place Leverrier, 13004 Marseille, France.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4, 1089 Budapest, Hungary.",
+   "BBCO-Brain, Body and Cognition, Department of Psychology, Faculty of Psychology and Educational Sciences, Vrije Universiteit Brussel, 1050 Brussel, Belgium.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, 1053 Budapest, Hungary.",
+   "UR2NF-Neuropsychology and Functional Neuroimaging Research Unit, at CRCN-Centre for Research in Cognition and Neurosciences and UNI-ULB Neuroscience Institute, Université Libre de Bruxelles (ULB), 1050 Brussels, Belgium.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "general",
+   "materials",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 85,
+  "s2_paper_count": 162,
+  "s2_citation_count": 2720,
+  "s2_checked": true,
+  "notes": "ELTE PPK — sleep EEG. Attila has a call with him Dec 1, 2026."
+ },
+ {
   "name": "Ulbert I",
   "papers": [
    "10.1038/s41598-026-52672-8",
@@ -108,95 +201,88 @@
   "notes": "PPKE ITK / HUN-REN TTK Integrative Neuroscience — neural probes, ECoG, BCI hub in Budapest."
  },
  {
-  "name": "Simor P",
+  "name": "Bódizs R",
   "papers": [
-   "10.64898/2026.04.30.721844",
-   "10.1556/2006.2026.00101",
-   "10.31234/osf.io/akh9r_v1",
-   "10.64898/2026.03.16.712037",
-   "10.1111/jsr.70300",
+   "10.1111/jsr.70232",
+   "10.64898/2026.08.24.746676",
+   "10.1093/abm/kaag003",
+   "10.20944/preprints202610.0595.v1",
+   "10.3390/jcm15114317",
+   "10.1093/abm/kaag025",
+   "10.1016/j.compbiomed.2026.111853",
+   "10.1152/physiol.00019.2024",
+   "10.7554/elife.96784",
    "10.1113/jp287802",
    "10.1111/jsr.14439",
-   "10.1016/j.isci.2024.111703",
-   "10.1093/sleep/zsaf158",
-   "10.1111/psyp.70183",
-   "10.1101/2025.01.02.24319683",
-   "10.1523/jneurosci.1421-24.2025",
-   "10.1016/j.cortex.2024.11.012",
-   "10.31234/osf.io/k3h5f_v4",
-   "10.31234/osf.io/k3h5f_v3",
-   "10.31234/osf.io/k3h5f_v2",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1101/2025.08.05.668618",
-   "10.1093/nc/niaf036",
-   "10.3390/clockssleep6040041",
-   "10.1002/hbm.70090",
-   "10.31234/osf.io/k3h5f",
-   "10.22541/au.173035820.09755482/v1",
-   "10.1101/2024.10.25.620231",
-   "10.1101/2024.07.30.605743"
+   "10.1016/j.neuroimage.2025.121260",
+   "10.3758/s13428-025-02671-w",
+   "10.1371/journal.pbio.3002962",
+   "10.1111/psyp.70016",
+   "10.1016/j.sleh.2025.01.007",
+   "10.1101/2025.11.01.685631",
+   "10.1101/2025.11.01.685999",
+   "10.1101/2024.10.31.621300",
+   "10.1101/2024.09.30.615986",
+   "10.1101/2024.08.08.606670",
+   "10.1038/s41598-024-76117-2",
+   "10.21203/rs.3.rs-4925533/v1",
+   "10.1101/2024.08.29.610292"
   ],
   "affiliations": [
-   "1Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "2Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "3Faculty of Health Sciences, SE, Semmelweis University, Budapest, Hungary.",
-   "4Neuropsychology and Functional Imaging Research Group (UR2NF), Centre for Research in Cognition and Neurosciences (CRCN), UNI - ULB Neuroscience Institute, Université libre de Bruxelles (ULB), Brussels, Belgium.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Clinical Sleep Disorders Research Group, Institute of Psychology, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Psychophysiology and Chronobiology Research Group, Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Sound and Speech Perception Research Group, Research Centre for Natural Sciences Institute of Cognitive Neuroscience and Psychology, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany.",
    "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
    "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
    "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
    "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
    "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
    "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Centre de Recherche en Neurosciences de Lyon CRNL U1028 UMR5292, INSERM, CRNS, Université Claude Bernard Lyon 1, 69500 Bron, France.",
-   "Centre de Recherche en Épidémiologie et en Santé des Populations, INSERM U1018, Université Paris-Saclay, Université Versailles Saint-Quentin, 94807 Paris, France.",
-   "Department of Psychology, UiT The Arctic University of Norway, 9037 Tromsø, Norway.",
-   "CNRS, INSERM, Centre de Recherche en Neurosciences de Lyon CRNL U1028 UMR5292, PAM, SLEEP and NEUROPAIN Teams, Université Claude Bernard Lyon 1, Bron, France.",
-   "Center for Sleep Medicine, Croix-Rousse Hospital, Hospices Civils de Lyon (HCL), Lyon 1 University, Lyon, France.",
-   "Department of Functional Neurology and Epileptology, Hospices Civils de Lyon (HCL), Lyon 1 University, Lyon, France.",
-   "Department of Neurology, Laboratoire d'Explorations Fonctionnelles, CHU Nantes, Nantes, France.",
-   "Baylor University, Waco, Texas, USA.",
-   "Department of Psychology, University of Toronto Mississauga, Mississauga, Ontario, Canada.",
-   "Doctoral School of Psychology, Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
-   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
-   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
-   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Kazinczy u. 23-27, 1075 Budapest, Hungary.",
-   "Faculty of Education and Psychology, Institute of Psychology, ELTE Eötvös Loránd University, Izabella utca 46, 1064 Budapest, Hungary.",
-   "IMéRA Institute for Advanced Studies of Aix-Marseille University, 2 Place Leverrier, 13004 Marseille, France.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4, 1089 Budapest, Hungary.",
-   "BBCO-Brain, Body and Cognition, Department of Psychology, Faculty of Psychology and Educational Sciences, Vrije Universiteit Brussel, 1050 Brussel, Belgium.",
-   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, 1053 Budapest, Hungary.",
-   "UR2NF-Neuropsychology and Functional Neuroimaging Research Unit, at CRCN-Centre for Research in Cognition and Neurosciences and UNI-ULB Neuroscience Institute, Université Libre de Bruxelles (ULB), 1050 Brussels, Belgium.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu.",
+   "Institute for Biology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary. ghorvathcs@gmail.com.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Donders Institute, Radboud University Medical Center, Nijmegen, the Netherlands.",
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary.",
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary. Electronic address: bodizs.robert@semmelweis.hu.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. bodizs.robert@semmelweis.hu.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. ujma.peter@semmelweis.hu."
   ],
   "themes": [
    "neuro",
    "sleep",
    "medtech",
-   "general",
-   "materials",
-   "drug-discovery"
+   "drug-discovery",
+   "ai"
   ],
-  "total_cited_in_set": 84,
-  "s2_paper_count": 162,
-  "s2_citation_count": 2720,
+  "total_cited_in_set": 88,
+  "s2_paper_count": 223,
+  "s2_citation_count": 4548,
   "s2_checked": true,
-  "notes": "ELTE PPK — sleep EEG. Attila has a call with him Dec 1, 2026."
+  "notes": "Semmelweis sleep EEG — Attila emailed him in the Nov 2026 networking wave."
  },
  {
   "name": "Hegyi P",
@@ -574,6 +660,64 @@
   "notes": "HUN-REN KOKI systems neuroscience — FLAG (Nov 2026 research): 2025-26 papers give a Medical University of Vienna present address; treat as Vienna/Budapest split, not a clean Budapest cold-email."
  },
  {
+  "name": "Fabó D",
+  "papers": [
+   "10.64898/2026.05.08.723812",
+   "10.1038/s41467-026-71502-z",
+   "10.1002/advs.77795",
+   "10.64898/2026.09.02.748777",
+   "10.1016/j.actpsy.2026.107592",
+   "10.1016/j.celrep.2026.118123",
+   "10.1113/jp287802",
+   "10.1016/j.jpsychires.2024.08.002",
+   "10.1101/2024.12.02.24318298",
+   "10.1101/2024.09.30.615986",
+   "10.1038/s41598-024-76651-z"
+  ],
+  "affiliations": [
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Baross utca 22., H-1085, Hungary; Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Budapest, Laky Adolf utca 44.-46., H-1145, Hungary.",
+   "Department of Artificial Intelligence and Systems Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111, Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Budapest, Laky Adolf utca 44.-46., H-1145, Hungary.",
+   "Nyírő Gyula National Institute of Psychiatry and Addictology, Budapest, Lehel utca 59., H-1135, Hungary; Faculty of Health Sciences, Semmelweis University, Budapest, Vas utca 17., H-1088, Hungary. Electronic address: kapitany-foveny.mate@semmelweis.hu.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Measurement and Information Systems, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Magyar Tudósok körútja 2., H-1117, Hungary.",
+   "Department of Measurement and Information Systems, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Magyar Tudósok körútja 2., H-1117, Hungary. Electronic address: m.gabrilovics@gmail.com.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Amerikai út 57., H-1145, Hungary.",
+   "Department of Functional Neurosurgery, Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, 1145, Hungary.",
+   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, 1083, Hungary.",
+   "Department of Neuroscience, Albert Einstein College of Medicine, Bronx, NY, 10461, USA.",
+   "Department of Neuroscience, Psychiatry and Behavioral Sciences, Stanford University, Palo Alto, CA, 94304, USA."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "drug-discovery",
+   "sleep",
+   "ai",
+   "speech"
+  ],
+  "total_cited_in_set": 10,
+  "s2_paper_count": 156,
+  "s2_citation_count": 3558,
+  "s2_checked": true
+ },
+ {
   "name": "Király B",
   "papers": [
    "10.1038/s41467-026-71502-z",
@@ -632,6 +776,66 @@
   "s2_checked": true
  },
  {
+  "name": "Gombos F",
+  "papers": [
+   "10.1111/jsr.70068",
+   "10.3390/jcm15114317",
+   "10.1016/j.compbiomed.2026.111853",
+   "10.1111/jsr.14439",
+   "10.3390/vetsci12080758",
+   "10.3390/children13010055",
+   "10.1523/eneuro.0304-20.2024",
+   "10.1101/2025.11.01.685631",
+   "10.1101/2025.11.01.685999",
+   "10.1101/2024.08.08.606670",
+   "10.1038/s41598-024-71768-7"
+  ],
+  "affiliations": [
+   "Division of Mental Health Sciences, Semmelweis University Doctoral School, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary.",
+   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
+   "ELTE-HUNREN NAP Comparative Ethology Research Group, 1117 Budapest, Hungary.",
+   "HUNREN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, 1117 Budapest, Hungary.",
+   "Klapka Animal Health Centre, 2092 Budakeszi, Hungary.",
+   "Institute of Education and Psychology at Szombathely, ELTE Eötvös Loránd University, 1075 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary.",
+   "Institute of Psychology, Pázmány Péter Catholic University, 1088 Budapest, Hungary.",
+   "Laboratory for Psychological Research, Pázmány Péter Catholic University, 1088 Budapest, Hungary.",
+   "Department of Ethology, ELTE Eötvös Loránd University, Budapest 1117, Hungary.",
+   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest 1117, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group Budapest, Budapest 1075, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, Research Centre for Natural Sciences, Budapest 1117, Hungary bollo.henrietta@ttk.mta.hu.",
+   "Doctoral College of Semmelweis University, Budapest, 1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary. gervan.patricia@ppk.elte.hu.",
+   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, 1097, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 26,
+  "s2_paper_count": 208,
+  "s2_citation_count": 2590,
+  "s2_checked": true
+ },
+ {
   "name": "Meszéna D",
   "papers": [
    "10.1038/s41378-025-01115-x",
@@ -686,63 +890,6 @@
   "s2_checked": true
  },
  {
-  "name": "Fabó D",
-  "papers": [
-   "10.64898/2026.05.08.723812",
-   "10.1038/s41467-026-71502-z",
-   "10.1002/advs.77795",
-   "10.64898/2026.09.02.748777",
-   "10.1016/j.actpsy.2026.107592",
-   "10.1016/j.celrep.2026.118123",
-   "10.1113/jp287802",
-   "10.1016/j.jpsychires.2024.08.002",
-   "10.1101/2024.12.02.24318298",
-   "10.1038/s41598-024-76651-z"
-  ],
-  "affiliations": [
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Baross utca 22., H-1085, Hungary; Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Budapest, Laky Adolf utca 44.-46., H-1145, Hungary.",
-   "Department of Artificial Intelligence and Systems Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111, Budapest, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Faculty of Medicine, Semmelweis University, Budapest, Laky Adolf utca 44.-46., H-1145, Hungary.",
-   "Nyírő Gyula National Institute of Psychiatry and Addictology, Budapest, Lehel utca 59., H-1135, Hungary; Faculty of Health Sciences, Semmelweis University, Budapest, Vas utca 17., H-1088, Hungary. Electronic address: kapitany-foveny.mate@semmelweis.hu.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Measurement and Information Systems, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Magyar Tudósok körútja 2., H-1117, Hungary.",
-   "Department of Measurement and Information Systems, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Magyar Tudósok körútja 2., H-1117, Hungary. Electronic address: m.gabrilovics@gmail.com.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Amerikai út 57., H-1145, Hungary.",
-   "Department of Functional Neurosurgery, Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, 1145, Hungary.",
-   "Department of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, 1083, Hungary.",
-   "Department of Neuroscience, Albert Einstein College of Medicine, Bronx, NY, 10461, USA.",
-   "Department of Neuroscience, Psychiatry and Behavioral Sciences, Stanford University, Palo Alto, CA, 94304, USA."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "medtech",
-   "drug-discovery",
-   "sleep",
-   "ai",
-   "speech"
-  ],
-  "total_cited_in_set": 9,
-  "s2_paper_count": 156,
-  "s2_citation_count": 3558,
-  "s2_checked": true
- },
- {
   "name": "Erőss L",
   "papers": [
    "10.1016/j.neurot.2026.e01059",
@@ -753,6 +900,7 @@
    "10.3390/ijms27146326",
    "10.1113/jp287802",
    "10.1101/2024.12.02.24318298",
+   "10.1101/2024.09.30.615986",
    "10.1038/s41598-024-76651-z"
   ],
   "affiliations": [
@@ -788,9 +936,67 @@
    "drug-discovery",
    "sleep"
   ],
-  "total_cited_in_set": 5,
+  "total_cited_in_set": 6,
   "s2_paper_count": 165,
   "s2_citation_count": 4252,
+  "s2_checked": true
+ },
+ {
+  "name": "Kovács I",
+  "papers": [
+   "10.1111/jsr.70068",
+   "10.3390/jcm15031092",
+   "10.1016/j.ejphar.2026.179293",
+   "10.3390/jcm15114317",
+   "10.1016/j.compbiomed.2026.111853",
+   "10.1111/jsr.14439",
+   "10.1101/2025.11.01.685631",
+   "10.1101/2025.11.01.685999",
+   "10.1101/2024.08.08.606670",
+   "10.1038/s41598-024-71768-7"
+  ],
+  "affiliations": [
+   "Division of Mental Health Sciences, Semmelweis University Doctoral School, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary.",
+   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Psychiatry, Albert Szent-Györgyi Medical School, University of Szeged, 6720 Szeged, Hungary.",
+   "HUN-REN Research Centre for Hungarian Linguistics, 1068 Budapest, Hungary.",
+   "HUN-REN-SZTE Research Group on Artificial Intelligence, 6720 Szeged, Hungary.",
+   "Institute of Informatics, University of Szeged, 6720 Szeged, Hungary.",
+   "Department of Biomedical Engineering, Lund University, Lund, Sweden.",
+   "Department of Biomedical Engineering, Lund University, Lund, Sweden; BioMS-Swedish National Infrastructure for Biological Mass Spectrometry, Lund University, Lund, Sweden. Electronic address: melinda.rezeli@bme.lth.se.",
+   "Department of Experimental Pharmacology and the National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
+   "Doctoral College of Semmelweis University, Budapest, 1089, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary. gervan.patricia@ppk.elte.hu.",
+   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, 1097, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "speech",
+   "imaging",
+   "drug-discovery",
+   "general"
+  ],
+  "total_cited_in_set": 21,
+  "s2_paper_count": 5,
+  "s2_citation_count": 108,
   "s2_checked": true
  },
  {
@@ -985,6 +1191,39 @@
   "s2_checked": true
  },
  {
+  "name": "Ujma PP",
+  "papers": [
+   "10.64898/2026.08.24.746676",
+   "10.1016/j.sleh.2026.08.009",
+   "10.1093/abm/kaag003",
+   "10.1093/abm/kaag025",
+   "10.1111/psyp.70016",
+   "10.1016/j.sleh.2025.01.007",
+   "10.1038/s41598-024-76117-2",
+   "10.21203/rs.3.rs-4925533/v1"
+  ],
+  "affiliations": [
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary.",
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary. Electronic address: pierson.robert@stud.semmelweis.hu.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary.",
+   "Donders Institute, Radboud University Medical Center, Nijmegen, the Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary. Electronic address: bodizs.robert@semmelweis.hu.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. bodizs.robert@semmelweis.hu.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. ujma.peter@semmelweis.hu."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 10,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Kerepesi C",
   "papers": [
    "10.34133/csbj.0019",
@@ -1036,112 +1275,6 @@
   "total_cited_in_set": 71,
   "s2_paper_count": 86,
   "s2_citation_count": 1837,
-  "s2_checked": true
- },
- {
-  "name": "Bódizs R",
-  "papers": [
-   "10.1093/abm/kaag003",
-   "10.3390/jcm15114317",
-   "10.1093/abm/kaag025",
-   "10.1016/j.compbiomed.2026.111853",
-   "10.1113/jp287802",
-   "10.1111/jsr.14439",
-   "10.1016/j.neuroimage.2025.121260",
-   "10.1371/journal.pbio.3002962"
-  ],
-  "affiliations": [
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu.",
-   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
-   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
-   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "drug-discovery",
-   "medtech"
-  ],
-  "total_cited_in_set": 33,
-  "s2_paper_count": 223,
-  "s2_citation_count": 4548,
-  "s2_checked": true,
-  "notes": "Semmelweis sleep EEG — Attila emailed him in the Nov 2026 networking wave."
- },
- {
-  "name": "Gombos F",
-  "papers": [
-   "10.1111/jsr.70068",
-   "10.3390/jcm15114317",
-   "10.1016/j.compbiomed.2026.111853",
-   "10.1111/jsr.14439",
-   "10.3390/vetsci12080758",
-   "10.3390/children13010055",
-   "10.1523/eneuro.0304-20.2024",
-   "10.1038/s41598-024-71768-7"
-  ],
-  "affiliations": [
-   "Division of Mental Health Sciences, Semmelweis University Doctoral School, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary.",
-   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
-   "ELTE-HUNREN NAP Comparative Ethology Research Group, 1117 Budapest, Hungary.",
-   "HUNREN Research Centre for Natural Sciences, Institute of Cognitive Neuroscience and Psychology, 1117 Budapest, Hungary.",
-   "Klapka Animal Health Centre, 2092 Budakeszi, Hungary.",
-   "Institute of Education and Psychology at Szombathely, ELTE Eötvös Loránd University, 1075 Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary.",
-   "Institute of Psychology, Pázmány Péter Catholic University, 1088 Budapest, Hungary.",
-   "Laboratory for Psychological Research, Pázmány Péter Catholic University, 1088 Budapest, Hungary.",
-   "Department of Ethology, ELTE Eötvös Loránd University, Budapest 1117, Hungary.",
-   "HUN-REN-ELTE Comparative Ethology Research Group, Budapest 1117, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group Budapest, Budapest 1075, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, Research Centre for Natural Sciences, Budapest 1117, Hungary bollo.henrietta@ttk.mta.hu.",
-   "Doctoral College of Semmelweis University, Budapest, 1089, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary. gervan.patricia@ppk.elte.hu.",
-   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, 1097, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech",
-   "materials",
-   "general"
-  ],
-  "total_cited_in_set": 26,
-  "s2_paper_count": 208,
-  "s2_citation_count": 2590,
   "s2_checked": true
  },
  {
@@ -1288,6 +1421,48 @@
   "s2_checked": true
  },
  {
+  "name": "Szalárdy O",
+  "papers": [
+   "10.1111/jsr.70232",
+   "10.3389/fnins.2026.1739294",
+   "10.1113/jp287802",
+   "10.1523/jneurosci.1421-24.2025",
+   "10.1371/journal.pbio.3002962",
+   "10.1101/2024.10.31.621300",
+   "10.1101/2024.09.30.615986"
+  ],
+  "affiliations": [
+   "Clinical Sleep Disorders Research Group, Institute of Psychology, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Psychophysiology and Chronobiology Research Group, Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Sound and Speech Perception Research Group, Research Centre for Natural Sciences Institute of Cognitive Neuroscience and Psychology, Budapest, Hungary.",
+   "Acoustics Research Institute, Austrian Academy of Sciences, Vienna, Austria.",
+   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute of Behavioral Sciences, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
+   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
+   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 33,
+  "s2_paper_count": 49,
+  "s2_citation_count": 589,
+  "s2_checked": true
+ },
+ {
   "name": "Garami M",
   "papers": [
    "10.1111/dmcn.70360",
@@ -1333,61 +1508,6 @@
   "total_cited_in_set": 4,
   "s2_paper_count": 7,
   "s2_citation_count": 383,
-  "s2_checked": true
- },
- {
-  "name": "Kovács I",
-  "papers": [
-   "10.1111/jsr.70068",
-   "10.3390/jcm15031092",
-   "10.1016/j.ejphar.2026.179293",
-   "10.3390/jcm15114317",
-   "10.1016/j.compbiomed.2026.111853",
-   "10.1111/jsr.14439",
-   "10.1038/s41598-024-71768-7"
-  ],
-  "affiliations": [
-   "Division of Mental Health Sciences, Semmelweis University Doctoral School, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary.",
-   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Psychiatry, Albert Szent-Györgyi Medical School, University of Szeged, 6720 Szeged, Hungary.",
-   "HUN-REN Research Centre for Hungarian Linguistics, 1068 Budapest, Hungary.",
-   "HUN-REN-SZTE Research Group on Artificial Intelligence, 6720 Szeged, Hungary.",
-   "Institute of Informatics, University of Szeged, 6720 Szeged, Hungary.",
-   "Department of Biomedical Engineering, Lund University, Lund, Sweden.",
-   "Department of Biomedical Engineering, Lund University, Lund, Sweden; BioMS-Swedish National Infrastructure for Biological Mass Spectrometry, Lund University, Lund, Sweden. Electronic address: melinda.rezeli@bme.lth.se.",
-   "Department of Experimental Pharmacology and the National Tumor Biology Laboratory, National Institute of Oncology, Budapest, Hungary.",
-   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
-   "Doctoral College of Semmelweis University, Budapest, 1089, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, 1088, Hungary. gervan.patricia@ppk.elte.hu.",
-   "Institute for the Methodology of Special Needs Education and Rehabilitation, Bárczi Gusztáv Faculty of Special Needs Education, Eötvös Loránd University, Budapest, 1097, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech",
-   "speech",
-   "imaging",
-   "drug-discovery",
-   "general"
-  ],
-  "total_cited_in_set": 21,
-  "s2_paper_count": 5,
-  "s2_citation_count": 108,
   "s2_checked": true
  },
  {
@@ -1440,6 +1560,47 @@
   "total_cited_in_set": 11,
   "s2_paper_count": 167,
   "s2_citation_count": 1730,
+  "s2_checked": true
+ },
+ {
+  "name": "Dresler M",
+  "papers": [
+   "10.1016/j.compbiomed.2026.111853",
+   "10.1152/physiol.00019.2024",
+   "10.7554/elife.96784",
+   "10.1111/jsr.14439",
+   "10.1111/psyp.70016",
+   "10.1101/2025.11.01.685631",
+   "10.1101/2024.08.08.606670"
+  ],
+  "affiliations": [
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
+   "Donders Institute, Radboud University Medical Center, Nijmegen, the Netherlands."
+  ],
+  "themes": [
+   "sleep",
+   "medtech",
+   "neuro",
+   "ai",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 58,
+  "s2_paper_count": 139,
+  "s2_citation_count": 8312,
   "s2_checked": true
  },
  {
@@ -1878,6 +2039,42 @@
   "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
  },
  {
+  "name": "Schneider B",
+  "papers": [
+   "10.3390/jcm15114317",
+   "10.1016/j.compbiomed.2026.111853",
+   "10.7554/elife.96784",
+   "10.3758/s13428-025-02671-w",
+   "10.1101/2025.11.01.685631",
+   "10.1101/2025.11.01.685999"
+  ],
+  "affiliations": [
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany.",
+   "Institute for Biology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary. ghorvathcs@gmail.com."
+  ],
+  "themes": [
+   "sleep",
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 19,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
   "name": "Szabó A",
   "papers": [
    "10.1016/j.biopha.2026.120002",
@@ -2314,6 +2511,38 @@
    "materials"
   ],
   "total_cited_in_set": 12,
+  "s2_checked": true
+ },
+ {
+  "name": "Halász L",
+  "papers": [
+   "10.1016/j.neurot.2026.e01059",
+   "10.1038/s41467-026-71502-z",
+   "10.1113/jp287802",
+   "10.1101/2024.12.02.24318298",
+   "10.1101/2024.09.30.615986"
+  ],
+  "affiliations": [
+   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
+   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
+   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
+   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurology, University of Szeged, Szeged, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "sleep"
+  ],
+  "total_cited_in_set": 6,
   "s2_checked": true
  },
  {
@@ -3088,37 +3317,6 @@
   "s2_checked": true
  },
  {
-  "name": "Halász L",
-  "papers": [
-   "10.1016/j.neurot.2026.e01059",
-   "10.1038/s41467-026-71502-z",
-   "10.1113/jp287802",
-   "10.1101/2024.12.02.24318298"
-  ],
-  "affiliations": [
-   "Department of Neurology, Bajcsy-Zsilinszky Hospital and Clinic, Maglódi út 89-91, Budapest, 1106, Hungary.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany.",
-   "Department of Neurology, Julius-Maximilians-Universität of Würzburg, Josef-Schneider Sraße 11, Würzburg, 97080, Germany; Informatics for Medical Technology, University of Augsburg, Eichleitnerstraße 30, Augsburg, 86159, Germany.",
-   "Department of Neurology, Semmelweis University, Balassa utca 6, Budapest, 1083, Hungary.",
-   "Department of Functional Neurosurgery, Institute of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurology, University of Szeged, Szeged, Hungary.",
-   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery",
-   "sleep"
-  ],
-  "total_cited_in_set": 5,
-  "s2_checked": true
- },
- {
   "name": "Helyes Z",
   "papers": [
    "10.1186/s12974-026-03992-z",
@@ -3477,42 +3675,6 @@
   "total_cited_in_set": 5,
   "s2_paper_count": 16,
   "s2_citation_count": 711,
-  "s2_checked": true
- },
- {
-  "name": "Szalárdy O",
-  "papers": [
-   "10.3389/fnins.2026.1739294",
-   "10.1113/jp287802",
-   "10.1523/jneurosci.1421-24.2025",
-   "10.1371/journal.pbio.3002962"
-  ],
-  "affiliations": [
-   "Acoustics Research Institute, Austrian Academy of Sciences, Vienna, Austria.",
-   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Institute of Behavioral Sciences, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
-   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
-   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
-   "Department of Biological Physics, Institute of Physics, Eötvös Loránd University, Budapest, Hungary.",
-   "Laboratory of Molecular Neuroendocrinology, Institute of Experimental Medicine, Budapest, Hungary.",
-   "Lendület Laboratory of Systems Neuroscience, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Lendület Laboratory of Thalamus Research, HUN-REN Institute of Experimental Medicine, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 29,
-  "s2_paper_count": 49,
-  "s2_citation_count": 589,
   "s2_checked": true
  },
  {
@@ -4138,6 +4300,70 @@
   "s2_paper_count": 2,
   "s2_citation_count": 1,
   "s2_checked": true
+ },
+ {
+  "name": "Adelhöfer N",
+  "papers": [
+   "10.1152/physiol.00019.2024",
+   "10.7554/elife.96784",
+   "10.1111/jsr.14439",
+   "10.1101/2024.08.08.606670"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 56,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
+  "name": "Rosenblum Y",
+  "papers": [
+   "10.1152/physiol.00019.2024",
+   "10.7554/elife.96784",
+   "10.1111/jsr.14439",
+   "10.1101/2024.08.08.606670"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany.",
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 56
  },
  {
   "name": "Fehérvári P",
@@ -5810,26 +6036,6 @@
   "total_cited_in_set": 25
  },
  {
-  "name": "Ujma PP",
-  "papers": [
-   "10.1016/j.sleh.2026.08.009",
-   "10.1093/abm/kaag003",
-   "10.1093/abm/kaag025"
-  ],
-  "affiliations": [
-   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary.",
-   "Semmelweis University, Institute of Behavioural Sciences, Budapest, Hungary. Electronic address: pierson.robert@stud.semmelweis.hu.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest, H-1089, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvarad ter 4., Budapest H-1089, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Kojouharova P",
   "papers": [
    "10.1093/ntr/ntag044",
@@ -6296,6 +6502,30 @@
   "total_cited_in_set": 10
  },
  {
+  "name": "Jordán Z",
+  "papers": [
+   "10.1016/j.eplepsyres.2026.107892",
+   "10.1113/jp287802",
+   "10.1101/2024.09.30.615986"
+  ],
+  "affiliations": [
+   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
+   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
+   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
+   "University Hospitals Plymouth NHS Trust, Plymouth, UK.",
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
   "name": "Volk B",
   "papers": [
    "10.1002/open.70334",
@@ -6447,6 +6677,49 @@
    "general"
   ],
   "total_cited_in_set": 25
+ },
+ {
+  "name": "Bogdány T",
+  "papers": [
+   "10.1111/jsr.14439",
+   "10.1523/jneurosci.1421-24.2025",
+   "10.1101/2024.08.08.606670"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
+   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
+   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 29
+ },
+ {
+  "name": "Ujma P",
+  "papers": [
+   "10.1111/jsr.14439",
+   "10.1101/2024.08.08.606670",
+   "10.21203/rs.3.rs-5290975/v1"
+  ],
+  "affiliations": [
+   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
+   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 15
  },
  {
   "name": "Szalay G",
@@ -8055,6 +8328,23 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Magyar TZ",
+  "papers": [
+   "10.1111/jsr.70232",
+   "10.1101/2024.10.31.621300"
+  ],
+  "affiliations": [
+   "Clinical Sleep Disorders Research Group, Institute of Psychology, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Psychophysiology and Chronobiology Research Group, Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Sound and Speech Perception Research Group, Research Centre for Natural Sciences Institute of Cognitive Neuroscience and Psychology, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 3
  },
  {
   "name": "Tóth EZ",
@@ -11323,6 +11613,25 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Szabó D",
+  "papers": [
+   "10.3390/microorganisms14112631",
+   "10.20944/preprints202610.0595.v1"
+  ],
+  "affiliations": [
+   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
+   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
+   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "sleep"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Kocsis B",
   "papers": [
    "10.3390/microorganisms14112631",
@@ -11364,29 +11673,6 @@
    "robotics"
   ],
   "total_cited_in_set": 0
- },
- {
-  "name": "Jordán Z",
-  "papers": [
-   "10.1016/j.eplepsyres.2026.107892",
-   "10.1113/jp287802"
-  ],
-  "affiliations": [
-   "Cornwall Intellectual Disability Equitable Research (CIDER), Cornwall Partnership NHS Foundation Trust, Truro, UK; Peninsula School of Medicine, University of Plymouth, Truro, UK. Electronic address: rohit.shankar@plymouth.ac.uk.",
-   "National Centre for Epilepsy (Full Member of EpiCARE), Oslo University Hospital, Oslo, Norway.",
-   "Semmelweis University (Full Member of EpiCARE), Budapest, Hungary.",
-   "University Hospitals Plymouth NHS Trust, Plymouth, UK.",
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 4
  },
  {
   "name": "Sárdy M",
@@ -11451,51 +11737,6 @@
    "materials"
   ],
   "total_cited_in_set": 0
- },
- {
-  "name": "Schneider B",
-  "papers": [
-   "10.3390/jcm15114317",
-   "10.1016/j.compbiomed.2026.111853"
-  ],
-  "affiliations": [
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, 1088 Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre of Natural Sciences, 1117 Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, 1064 Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com."
-  ],
-  "themes": [
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Dresler M",
-  "papers": [
-   "10.1016/j.compbiomed.2026.111853",
-   "10.1111/jsr.14439"
-  ],
-  "affiliations": [
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Budapest, Hungary; Laboratory for Psychological Research, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary. Electronic address: schbenc@gmail.com.",
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
-  ],
-  "themes": [
-   "sleep",
-   "medtech",
-   "neuro"
-  ],
-  "total_cited_in_set": 15
  },
  {
   "name": "Faragó T",
@@ -11652,6 +11893,31 @@
   "total_cited_in_set": 0
  },
  {
+  "name": "Zeising M",
+  "papers": [
+   "10.1152/physiol.00019.2024",
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 41
+ },
+ {
   "name": "Kaszás A",
   "papers": [
    "10.1002/advs.202506225",
@@ -11754,6 +12020,25 @@
    "imaging"
   ],
   "total_cited_in_set": 67
+ },
+ {
+  "name": "Horváth CG",
+  "papers": [
+   "10.7554/elife.96784",
+   "10.1101/2024.08.29.610292"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
  },
  {
   "name": "Shah Idil A",
@@ -11908,26 +12193,41 @@
   "total_cited_in_set": 19
  },
  {
-  "name": "Bogdány T",
+  "name": "Lilla RZ",
+  "papers": [
+   "10.1113/jp287802",
+   "10.1101/2024.09.30.615986"
+  ],
+  "affiliations": [
+   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Nádasy LB",
   "papers": [
    "10.1111/jsr.14439",
-   "10.1523/jneurosci.1421-24.2025"
+   "10.1101/2024.08.08.606670"
   ],
   "affiliations": [
    "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
    "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
    "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary.",
-   "BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1071, Hungary.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest 1075, Hungary.",
-   "Department of Psychology, UiT The Arctic University of Norway, Tromsø 9019, Norway.",
-   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary."
+   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
   ],
   "themes": [
    "neuro",
    "sleep"
   ],
-  "total_cited_in_set": 29
+  "total_cited_in_set": 15
  },
  {
   "name": "Ogbolu MO",
@@ -12210,6 +12510,25 @@
    "imaging"
   ],
   "total_cited_in_set": 6
+ },
+ {
+  "name": "G Horváth C",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121260",
+   "10.3758/s13428-025-02671-w"
+  ],
+  "affiliations": [
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu.",
+   "Institute for Biology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary. ghorvathcs@gmail.com."
+  ],
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Weisz F",
@@ -30129,23 +30448,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Szabó D",
-  "papers": [
-   "10.3390/microorganisms14112631"
-  ],
-  "affiliations": [
-   "Central Microbiology Laboratory, National Institute of Hematology and Infectious Disease, Central Hospital of Southern-Pest, 1097 Budapest, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, 1085 Budapest, Hungary.",
-   "Human Microbiota Research Group, HUN-REN-SU, 1052 Budapest, Hungary.",
-   "Institute of Medical Microbiology, Semmelweis University, 1089 Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Tamás K",
   "papers": [
    "10.1016/j.dib.2026.113247"
@@ -31165,6 +31467,61 @@
   "themes": [
    "medtech",
    "drug-discovery"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hock Á",
+  "papers": [
+   "10.20944/preprints202610.0595.v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "sleep"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Bárándi Z",
+  "papers": [
+   "10.20944/preprints202610.0595.v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "sleep"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Maczák B",
+  "papers": [
+   "10.20944/preprints202610.0595.v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "sleep"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "G. Horváth C",
+  "papers": [
+   "10.20944/preprints202610.0595.v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "sleep"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Vadai G",
+  "papers": [
+   "10.20944/preprints202610.0595.v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "sleep"
   ],
   "total_cited_in_set": 0
  },
@@ -34505,6 +34862,106 @@
   "total_cited_in_set": 31
  },
  {
+  "name": "van Hattem T",
+  "papers": [
+   "10.1152/physiol.00019.2024"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Verkaar L",
+  "papers": [
+   "10.1152/physiol.00019.2024"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Krugliakova E",
+  "papers": [
+   "10.1152/physiol.00019.2024"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Drinkenburg WHIM",
+  "papers": [
+   "10.1152/physiol.00019.2024"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
+  "name": "Claassen JAHR",
+  "papers": [
+   "10.1152/physiol.00019.2024"
+  ],
+  "affiliations": [
+   "Department of Cardiovascular Sciences, University of Leicester, Leicester, United Kingdom.",
+   "Donders Institute for Brain, Cognition and Behavior, Radboud University Medical Center, Nijmegen, The Netherlands.",
+   "Groningen Institute for Evolutionary Life Sciences, Neurobiology, University of Groningen, Groningen, The Netherlands.",
+   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "sleep",
+   "medtech",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 24
+ },
+ {
   "name": "Szappanos Á",
   "papers": [
    "10.3390/nu17243929"
@@ -34875,6 +35332,114 @@
    "neuro"
   ],
   "total_cited_in_set": 55
+ },
+ {
+  "name": "Jafarzadeh Esfahani M",
+  "papers": [
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
+ },
+ {
+  "name": "Zerr P",
+  "papers": [
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
+ },
+ {
+  "name": "Furrer M",
+  "papers": [
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
+ },
+ {
+  "name": "Huber R",
+  "papers": [
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
+ },
+ {
+  "name": "Roest FF",
+  "papers": [
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
+ },
+ {
+  "name": "Steiger A",
+  "papers": [
+   "10.7554/elife.96784"
+  ],
+  "affiliations": [
+   "Child Development Center and Children's Research Center, University Children's Hospital Zürich, University of Zürich, Zürich, Switzerland.",
+   "Department of Child and Adolescent Psychiatry and Psychotherapy, Psychiatric University Hospital Zurich, Zurich, Switzerland.",
+   "Klinikum Ingolstadt, Centre of Mental Health, Ingolstadt, Germany.",
+   "Max Planck Institute of Psychiatry, Munich, Germany."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 17
  },
  {
   "name": "Wen J",
@@ -35278,24 +35843,6 @@
   "total_cited_in_set": 4
  },
  {
-  "name": "Lilla RZ",
-  "papers": [
-   "10.1113/jp287802"
-  ],
-  "affiliations": [
-   "Department of Neurosurgery, Faculty of Medicine, Semmelweis University, Budapest, Hungary.",
-   "HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 4
- },
- {
   "name": "Marton HZ",
   "papers": [
    "10.1556/650.2025.33224"
@@ -35401,74 +35948,6 @@
    "neuro"
   ],
   "total_cited_in_set": 0
- },
- {
-  "name": "Rosenblum Y",
-  "papers": [
-   "10.1111/jsr.14439"
-  ],
-  "affiliations": [
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 15
- },
- {
-  "name": "Nádasy LB",
-  "papers": [
-   "10.1111/jsr.14439"
-  ],
-  "affiliations": [
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 15
- },
- {
-  "name": "Ujma P",
-  "papers": [
-   "10.1111/jsr.14439"
-  ],
-  "affiliations": [
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 15
- },
- {
-  "name": "Adelhöfer N",
-  "papers": [
-   "10.1111/jsr.14439"
-  ],
-  "affiliations": [
-   "Doctoral School of Psychology, ELTE, Eötvös Loránd University, Budapest, Hungary.",
-   "HUN-REN-ELTE-PPKE Adolescent Development Research Group, Faculty of Education and Psychology, Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Pázmány Péter Catholic University, Department of General Psychology, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 15
  },
  {
   "name": "Eniade OD",
@@ -36299,21 +36778,6 @@
   "total_cited_in_set": 2
  },
  {
-  "name": "G Horváth C",
-  "papers": [
-   "10.1016/j.neuroimage.2025.121260"
-  ],
-  "affiliations": [
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4. 20th floor, Budapest H-1089, Hungary. Electronic address: horvath.csenge@phd.semmelweis.hu."
-  ],
-  "themes": [
-   "neuro",
-   "sleep"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Biresaw MS",
   "papers": [
    "10.1007/s11325-025-03492-z"
@@ -36388,6 +36852,38 @@
    "medtech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Rozner B",
+  "papers": [
+   "10.3758/s13428-025-02671-w"
+  ],
+  "affiliations": [
+   "Institute for Biology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary. ghorvathcs@gmail.com."
+  ],
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
+  "name": "Koczur M",
+  "papers": [
+   "10.3758/s13428-025-02671-w"
+  ],
+  "affiliations": [
+   "Institute for Biology, University of Veterinary Medicine, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad Tér 4. 20 Floor, 1089, Budapest, Hungary. ghorvathcs@gmail.com."
+  ],
+  "themes": [
+   "neuro",
+   "sleep"
+  ],
+  "total_cited_in_set": 2
  },
  {
   "name": "Biró L",
@@ -40665,6 +41161,19 @@
    "medtech"
   ],
   "total_cited_in_set": 8
+ },
+ {
+  "name": "Bodizs R",
+  "papers": [
+   "10.21203/rs.3.rs-5290975/v1"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "sleep",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Kirsch-Mangu AT",
