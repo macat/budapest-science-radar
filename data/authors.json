@@ -8120,7 +8120,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 13,
+  "s2_citation_count": 154,
+  "s2_checked": true
  },
  {
   "name": "Ráfi P",
@@ -8144,7 +8147,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 3
+  "total_cited_in_set": 3,
+  "s2_paper_count": 1,
+  "s2_citation_count": 0,
+  "s2_checked": true
  },
  {
   "name": "Bán K",
@@ -8164,7 +8170,10 @@
    "medtech",
    "sleep"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 2,
+  "s2_paper_count": 24,
+  "s2_citation_count": 56,
+  "s2_checked": true
  },
  {
   "name": "Zhu J",
@@ -8187,7 +8196,10 @@
    "emg",
    "medtech"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 2,
+  "s2_paper_count": 3,
+  "s2_citation_count": 33,
+  "s2_checked": true
  },
  {
   "name": "Horváth A",

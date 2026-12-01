@@ -1,6 +1,6 @@
 {
- "runs_completed": 46,
- "next_batch": 29,
+ "runs_completed": 47,
+ "next_batch": 30,
  "total_papers": 580,
  "history": [
   {
@@ -326,7 +326,13 @@
    "query": "AFF:\"Budapest\" AND (microfluidics OR \"lab-on-a-chip\" OR sensor) AND PUB_YEAR:[2024 TO 2026]",
    "added": 0,
    "at": "2026-12-01T20:21:05.246995+00:00"
+  },
+  {
+   "batch": 29,
+   "query": "AFF:\"Budapest\" AND (\"deep learning\" OR \"machine learning\") AND (medical OR clinical) AND PUB_YEAR:[2024 TO 2026]",
+   "added": 0,
+   "at": "2026-12-01T20:50:43.829915+00:00"
   }
  ],
- "last_run": "2026-12-01T20:21:05.246995+00:00"
+ "last_run": "2026-12-01T20:50:43.829915+00:00"
 }
