@@ -5406,7 +5406,10 @@
    "imaging",
    "ai"
   ],
-  "total_cited_in_set": 9
+  "total_cited_in_set": 9,
+  "s2_paper_count": 179,
+  "s2_citation_count": 4460,
+  "s2_checked": true
  },
  {
   "name": "Szabó Í",
@@ -5500,7 +5503,10 @@
    "imaging",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 119,
+  "s2_citation_count": 1457,
+  "s2_checked": true
  },
  {
   "name": "Sipos L",
@@ -5607,7 +5613,10 @@
    "drug-discovery",
    "imaging"
   ],
-  "total_cited_in_set": 4
+  "total_cited_in_set": 4,
+  "s2_paper_count": 23,
+  "s2_citation_count": 49,
+  "s2_checked": true
  },
  {
   "name": "Lumsden AB",
@@ -5700,7 +5709,10 @@
    "ai",
    "drug-discovery"
   ],
-  "total_cited_in_set": 4
+  "total_cited_in_set": 4,
+  "s2_paper_count": 15,
+  "s2_citation_count": 271,
+  "s2_checked": true
  },
  {
   "name": "Vanduffel W",
