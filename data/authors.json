@@ -194,6 +194,7 @@
    "10.3390/clockssleep6040041",
    "10.1101/2024.09.30.615986",
    "10.1101/2024.08.08.606670",
+   "10.18071/isz.77.0051",
    "10.1002/hbm.70090",
    "10.31234/osf.io/k3h5f",
    "10.22541/au.173035820.09755482/v1",
@@ -246,6 +247,10 @@
    "Institute of Behavioural Sciences, Semmelweis University, 1085 Budapest, Hungary.",
    "Institute of Psychology, ELTE, Eötvös Loránd University, 1053 Budapest, Hungary.",
    "UR2NF-Neuropsychology and Functional Neuroimaging Research Unit, at CRCN-Centre for Research in Cognition and Neurosciences and UNI-ULB Neuroscience Institute, Université Libre de Bruxelles (ULB), 1050 Brussels, Belgium.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
    "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
   ],
   "themes": [
@@ -254,9 +259,10 @@
    "medtech",
    "general",
    "materials",
-   "drug-discovery"
+   "drug-discovery",
+   "imaging"
   ],
-  "total_cited_in_set": 85,
+  "total_cited_in_set": 89,
   "s2_paper_count": 162,
   "s2_citation_count": 2720,
   "s2_checked": true,
@@ -455,6 +461,102 @@
   "notes": "Semmelweis sleep EEG — Attila emailed him in the Nov 2026 networking wave."
  },
  {
+  "name": "Vidnyánszky Z",
+  "papers": [
+   "10.1186/s12974-026-03992-z",
+   "10.64898/2026.08.14.744886",
+   "10.18071/isz.79.0266",
+   "10.1111/jsr.70300",
+   "10.1148/ryai.240030",
+   "10.1101/2025.11.12.25339989",
+   "10.1038/s41398-025-03411-6",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1016/j.biopsych.2024.12.003",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1038/s41598-025-09949-1",
+   "10.1016/j.neuroimage.2024.120646",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499",
+   "10.18071/isz.77.0051",
+   "10.1002/hbm.70090",
+   "10.1093/cercor/bhae295",
+   "10.1162/jocn_a_02173",
+   "10.1007/s10802-024-01190-0",
+   "10.1101/2024.10.25.620231",
+   "10.1038/s41598-024-71458-4"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Genetics, Cell and Immunobiology, Semmelweis University, Budapest, Hungary.",
+   "Department of Genetics, Cell and Immunobiology, Semmelweis University, Budapest, Hungary. nagy.gyorgy2@semmelweis.hu.",
+   "Department of Internal Medicine 3 - Rheumatology and Clinical Immunology, Friedrich-Alexander-University (FAU) Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Doctoral School of Semmelweis University, Mental Health Sciences Division, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: bunford.nora@ttk.hu.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech",
+   "sleep",
+   "ai",
+   "materials",
+   "general"
+  ],
+  "total_cited_in_set": 44,
+  "s2_paper_count": 174,
+  "s2_citation_count": 3159,
+  "s2_checked": true,
+  "notes": "HUN-REN TTK Brain Imaging Centre."
+ },
+ {
   "name": "Gali A",
   "papers": [
    "10.1021/acsomega.6c06903",
@@ -556,6 +658,152 @@
   "s2_citation_count": 1,
   "s2_checked": true,
   "notes": "Wigner / BME — diamond & SiC qubits, quantum sensors."
+ },
+ {
+  "name": "Hermann P",
+  "papers": [
+   "10.3390/jcm15062447",
+   "10.18071/isz.79.0266",
+   "10.17219/dmp/211427",
+   "10.1111/jsr.70300",
+   "10.1101/2025.11.12.25339989",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.3390/s24247987",
+   "10.1016/j.neuroimage.2024.120646",
+   "10.18071/isz.77.0051",
+   "10.1002/hbm.70090",
+   "10.1093/cercor/bhae295",
+   "10.1162/jocn_a_02173",
+   "10.1007/s10802-024-01190-0",
+   "10.1101/2024.10.25.620231",
+   "10.1038/s41598-024-71458-4"
+  ],
+  "affiliations": [
+   "Centre for Translational Medicine, Semmelweis University, Baross u. 22., 1085 Budapest, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó u. 58., 1094 Budapest, Hungary.",
+   "Department of Oral Biology, Semmelweis University, Nagyvárad tér 4., 1089 Budapest, Hungary.",
+   "Department of Prosthodontics, Semmelweis University, Szentkirályi u. 47., 1088 Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
+   "Department of Prosthodontics, Semmelweis University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "BrainVisionCenter, H-1094 Budapest, Hungary.",
+   "Chemical Biology Research Group, Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences, H-1117 Budapest, Hungary.",
+   "Complex Fluid Research Department, Institute of Solid-State Physics and Optics, HUN-REN Wigner Research Centre for Physics, H-1121 Budapest, Hungary.",
+   "HUN-REN Institute of Experimental Medicine, H-1083 Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "neuro",
+   "materials",
+   "sleep",
+   "imaging",
+   "bci",
+   "drug-discovery"
+  ],
+  "total_cited_in_set": 34,
+  "s2_paper_count": 3,
+  "s2_citation_count": 5,
+  "s2_checked": true
+ },
+ {
+  "name": "Weiss B",
+  "papers": [
+   "10.64898/2026.08.14.744886",
+   "10.3389/fpsyg.2026.1655164",
+   "10.1148/ryai.240030",
+   "10.1101/2025.11.12.25339989",
+   "10.1038/s41398-025-03411-6",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1038/s41598-025-09949-1",
+   "10.1016/j.neuroimage.2024.120646",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499",
+   "10.18071/isz.77.0051",
+   "10.1007/s10802-024-01190-0",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Social and Intercultural Psychology, Faculty of Social Sciences and Humanities, Károli Gáspár University of the Reformed Church in Hungary, Budapest, Hungary.",
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Doctoral School of Semmelweis University, Mental Health Sciences Division, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "speech",
+   "ai",
+   "imaging",
+   "materials",
+   "sleep",
+   "general"
+  ],
+  "total_cited_in_set": 26,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Somogyvári Z",
@@ -1273,6 +1521,59 @@
   "s2_checked": true
  },
  {
+  "name": "Nárai Á",
+  "papers": [
+   "10.18071/isz.79.0266",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1038/s41598-025-09949-1",
+   "10.1016/j.neuroimage.2024.120646",
+   "10.18071/isz.77.0051",
+   "10.1002/hbm.70090",
+   "10.1007/s10802-024-01190-0",
+   "10.1101/2024.10.25.620231",
+   "10.1038/s41598-024-71458-4"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "general",
+   "ai",
+   "imaging"
+  ],
+  "total_cited_in_set": 17,
+  "s2_paper_count": 5,
+  "s2_citation_count": 3,
+  "s2_checked": true
+ },
+ {
   "name": "Gu Y",
   "papers": [
    "10.1002/advs.77212",
@@ -1401,52 +1702,47 @@
   "s2_checked": true
  },
  {
-  "name": "Hermann P",
+  "name": "Tóth K",
   "papers": [
-   "10.3390/jcm15062447",
-   "10.18071/isz.79.0266",
-   "10.17219/dmp/211427",
-   "10.1111/jsr.70300",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.3390/s24247987",
-   "10.1002/hbm.70090",
-   "10.1101/2024.10.25.620231"
+   "10.64898/2026.10.04.755411",
+   "10.64898/2026.05.08.723812",
+   "10.1002/advs.77795",
+   "10.64898/2026.09.02.748777",
+   "10.1038/s41467-024-55298-4",
+   "10.1002/smll.202410141",
+   "10.1038/s41467-025-57175-0",
+   "10.18071/isz.77.0051"
   ],
   "affiliations": [
-   "Centre for Translational Medicine, Semmelweis University, Baross u. 22., 1085 Budapest, Hungary.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó u. 58., 1094 Budapest, Hungary.",
-   "Department of Oral Biology, Semmelweis University, Nagyvárad tér 4., 1089 Budapest, Hungary.",
-   "Department of Prosthodontics, Semmelweis University, Szentkirályi u. 47., 1088 Budapest, Hungary.",
+   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Centre for Energy Research, HUN-REN, Budapest, Hungary.",
+   "Department of Electrical & Electronic Engineering, Imperial College London, London, UK.",
+   "Department of Medical Physics and Biomedical Engineering, University College London, London, UK.",
+   "Department of Microelectronics, Faculty of Electrical Engineering, Mathematics and Computer Science, Delft University of Technology, Delft, The Netherlands.",
+   "Applied Materials, Finland, Masalantie 365, Masala, 02430, Finland.",
+   "Comelec SA, La Chaux-de-Fonds, 2301, Switzerland.",
+   "Department of Environmental & Reliability Engineering, Fraunhofer Institute for Reliability and Microintegration IZM, 13355, Berlin, Germany.",
+   "Department of Microelectronics, Faculty of Electrical Engineering, Mathematics and Computer Science, Delft University of Technology, Delft, 2628 CN, The Netherlands.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
-   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
    "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
-   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
-   "Department of Prosthodontics, Semmelweis University, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "BrainVisionCenter, H-1094 Budapest, Hungary.",
-   "Chemical Biology Research Group, Institute of Organic Chemistry, HUN-REN Research Centre for Natural Sciences, H-1117 Budapest, Hungary.",
-   "Complex Fluid Research Department, Institute of Solid-State Physics and Optics, HUN-REN Wigner Research Centre for Physics, H-1121 Budapest, Hungary.",
-   "HUN-REN Institute of Experimental Medicine, H-1083 Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
   ],
   "themes": [
-   "ai",
-   "medtech",
    "neuro",
+   "medtech",
    "materials",
+   "imaging",
+   "drug-discovery",
    "sleep",
-   "bci",
-   "drug-discovery"
+   "general"
   ],
-  "total_cited_in_set": 7,
-  "s2_paper_count": 3,
-  "s2_citation_count": 5,
+  "total_cited_in_set": 29,
+  "s2_paper_count": 2,
+  "s2_citation_count": 0,
   "s2_checked": true
  },
  {
@@ -1796,45 +2092,6 @@
   "s2_checked": true
  },
  {
-  "name": "Tóth K",
-  "papers": [
-   "10.64898/2026.10.04.755411",
-   "10.64898/2026.05.08.723812",
-   "10.1002/advs.77795",
-   "10.64898/2026.09.02.748777",
-   "10.1038/s41467-024-55298-4",
-   "10.1002/smll.202410141",
-   "10.1038/s41467-025-57175-0"
-  ],
-  "affiliations": [
-   "Clinic for Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy and Histology, University of Veterinary Medicine Budapest, Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
-   "HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Centre for Energy Research, HUN-REN, Budapest, Hungary.",
-   "Department of Electrical & Electronic Engineering, Imperial College London, London, UK.",
-   "Department of Medical Physics and Biomedical Engineering, University College London, London, UK.",
-   "Department of Microelectronics, Faculty of Electrical Engineering, Mathematics and Computer Science, Delft University of Technology, Delft, The Netherlands.",
-   "Applied Materials, Finland, Masalantie 365, Masala, 02430, Finland.",
-   "Comelec SA, La Chaux-de-Fonds, 2301, Switzerland.",
-   "Department of Environmental & Reliability Engineering, Fraunhofer Institute for Reliability and Microintegration IZM, 13355, Berlin, Germany.",
-   "Department of Microelectronics, Faculty of Electrical Engineering, Mathematics and Computer Science, Delft University of Technology, Delft, 2628 CN, The Netherlands."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "materials",
-   "imaging",
-   "drug-discovery",
-   "sleep",
-   "general"
-  ],
-  "total_cited_in_set": 25,
-  "s2_paper_count": 2,
-  "s2_citation_count": 0,
-  "s2_checked": true
- },
- {
   "name": "Ács N",
   "papers": [
    "10.21203/rs.3.rs-11527100/v1",
@@ -1967,6 +2224,53 @@
   "total_cited_in_set": 0,
   "s2_paper_count": 2,
   "s2_citation_count": 0,
+  "s2_checked": true
+ },
+ {
+  "name": "Kovács T",
+  "papers": [
+   "10.1016/j.ejps.2026.107620",
+   "10.1016/j.biopha.2026.120002",
+   "10.1016/j.psyneuen.2026.107839",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.7554/elife.90905",
+   "10.18071/isz.77.0051",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
+   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
+   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
+   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
+   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
+   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
+   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
+   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "medtech",
+   "drug-discovery",
+   "neuro",
+   "sleep",
+   "imaging"
+  ],
+  "total_cited_in_set": 7,
   "s2_checked": true
  },
  {
@@ -2418,45 +2722,6 @@
   "s2_checked": true
  },
  {
-  "name": "Vidnyánszky Z",
-  "papers": [
-   "10.1186/s12974-026-03992-z",
-   "10.18071/isz.79.0266",
-   "10.1111/jsr.70300",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1002/hbm.70090",
-   "10.1101/2024.10.25.620231"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Genetics, Cell and Immunobiology, Semmelweis University, Budapest, Hungary.",
-   "Department of Genetics, Cell and Immunobiology, Semmelweis University, Budapest, Hungary. nagy.gyorgy2@semmelweis.hu.",
-   "Department of Internal Medicine 3 - Rheumatology and Clinical Immunology, Friedrich-Alexander-University (FAU) Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
-   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
-   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "medtech",
-   "sleep"
-  ],
-  "total_cited_in_set": 4,
-  "s2_paper_count": 174,
-  "s2_citation_count": 3159,
-  "s2_checked": true,
-  "notes": "HUN-REN TTK Brain Imaging Centre."
- },
- {
   "name": "Tóth L",
   "papers": [
    "10.1093/bib/bbag484",
@@ -2649,6 +2914,39 @@
   "s2_checked": true
  },
  {
+  "name": "Nemeth D",
+  "papers": [
+   "10.1016/j.celrep.2026.118123",
+   "10.31234/osf.io/akh9r_v1",
+   "10.64898/2026.03.16.712037",
+   "10.1162/jocn_a_02173",
+   "10.1101/2024.07.30.605743",
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery",
+   "general",
+   "medtech",
+   "materials",
+   "imaging",
+   "sleep",
+   "ai"
+  ],
+  "total_cited_in_set": 9,
+  "s2_checked": true
+ },
+ {
   "name": "Schlingloff D",
   "papers": [
    "10.64898/2026.02.19.706866",
@@ -2686,44 +2984,43 @@
   "s2_checked": true
  },
  {
-  "name": "Kovács T",
+  "name": "Bihari A",
   "papers": [
-   "10.1016/j.ejps.2026.107620",
-   "10.1016/j.biopha.2026.120002",
-   "10.1016/j.psyneuen.2026.107839",
+   "10.18071/isz.79.0266",
    "10.1016/j.neuroimage.2025.121173",
-   "10.7554/elife.90905",
-   "10.1101/2024.10.25.620231"
+   "10.1038/s41598-025-09949-1",
+   "10.18071/isz.77.0051",
+   "10.1101/2024.10.25.620231",
+   "10.1038/s41598-024-71458-4"
   ],
   "affiliations": [
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
-   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: szabo.adrienn@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: zelena.dora@pte.hu.",
-   "Laboratory of Behavioral and Stress Studies, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary; Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology, & Neuroscience, King's College London, 5 Cutcombe Road, London SE5 9RX, UK. Electronic address: szidonia.1.farkas@kcl.ac.uk.",
-   "Molecular Neuroendocrinology Research Group, Institute of Physiology, Medical School, University of Pécs, Szigeti Street 12, Pécs 7624, Hungary; Centre for Neuroscience, Szentágothai János Research Centre, University of Pécs, Ifjúság Street 20, Pécs 7624, Hungary. Electronic address: abraham.istvan@pte.hu.",
-   "Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
-   "Hun-Ren Institute of Experimental Medicine, Laboratory of Integrative Neuroendocrinology, Budapest, Hungary.",
-   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary.",
-   "Institute of Physiology, Medical School, University of Pécs, Centre for Neuroscience, Szentágothai Research Centre, Pécs, Hungary; Hun-Ren Institute of Experimental Medicine, Laboratory of Behavioral and Stress Studies, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Biomedical Center, Faculty of Medicine in Pilsen, Charles University, Pilsen, Czech Republic.",
-   "Department of Biological Physics, Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Biomedical Sciences, Southern Illinois University, Carbondale, United States.",
-   "Department of Genetics, Eötvös Loránd University, Budapest, Hungary."
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
   ],
   "themes": [
-   "medtech",
-   "drug-discovery",
    "neuro",
-   "sleep"
+   "sleep",
+   "medtech",
+   "general",
+   "imaging"
   ],
-  "total_cited_in_set": 3,
+  "total_cited_in_set": 7,
+  "s2_paper_count": 4,
+  "s2_citation_count": 0,
   "s2_checked": true
  },
  {
@@ -2769,6 +3066,46 @@
   "total_cited_in_set": 0,
   "s2_paper_count": 158,
   "s2_citation_count": 2003,
+  "s2_checked": true
+ },
+ {
+  "name": "Tomacsek V",
+  "papers": [
+   "10.1111/jsr.70300",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1093/nc/niaf036",
+   "10.18071/isz.77.0051",
+   "10.1002/hbm.70090",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Kazinczy u. 23-27, 1075 Budapest, Hungary.",
+   "Faculty of Education and Psychology, Institute of Psychology, ELTE Eötvös Loránd University, Izabella utca 46, 1064 Budapest, Hungary.",
+   "IMéRA Institute for Advanced Studies of Aix-Marseille University, 2 Place Leverrier, 13004 Marseille, France.",
+   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4, 1089 Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
+  ],
+  "themes": [
+   "sleep",
+   "medtech",
+   "neuro",
+   "general",
+   "imaging"
+  ],
+  "total_cited_in_set": 8,
+  "s2_paper_count": 10,
+  "s2_citation_count": 23,
   "s2_checked": true
  },
  {
@@ -3423,6 +3760,82 @@
   "s2_checked": true
  },
  {
+  "name": "Auer T",
+  "papers": [
+   "10.64898/2026.08.14.744886",
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "ai",
+   "imaging",
+   "materials"
+  ],
+  "total_cited_in_set": 6,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
+ },
+ {
+  "name": "Kamondi A",
+  "papers": [
+   "10.1212/cpj.0000000000200589",
+   "10.3389/fnhum.2026.1968866",
+   "10.1038/s41598-026-44201-4",
+   "10.1016/j.cnp.2026.03.002",
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
+   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
+   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
+   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and.",
+   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
+   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary.",
+   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó utca 58, Budapest, 1094, Hungary.",
+   "Department of Neurology, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary.",
+   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary. christophervaraljai@gmail.com.",
+   "Department of Clinical Neurophysiology, Aarhus University Hospital, Aarhus, Denmark.",
+   "Department of Clinical Neurosphysiology, Royal Free London Hospital, London, UK.",
+   "Department of Neurology, University Medical Center Göttingen, Germany.",
+   "Department of Neurology, and Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "drug-discovery",
+   "imaging"
+  ],
+  "total_cited_in_set": 8,
+  "s2_checked": true
+ },
+ {
   "name": "Molnár Z",
   "papers": [
    "10.1186/s40635-026-00934-0",
@@ -3575,31 +3988,40 @@
   "s2_checked": true
  },
  {
-  "name": "Nemeth D",
+  "name": "Keresztes A",
   "papers": [
-   "10.1016/j.celrep.2026.118123",
-   "10.31234/osf.io/akh9r_v1",
-   "10.64898/2026.03.16.712037",
-   "10.1101/2024.07.30.605743",
-   "10.31234/osf.io/jvumf"
+   "10.1162/imag.a.1088",
+   "10.1073/pnas.2603114123",
+   "10.1101/2025.11.12.25339989",
+   "10.1002/hbm.70090",
+   "10.1093/cercor/bhae295"
   ],
   "affiliations": [
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary."
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Center for Lifespan Psychology, Max Planck Institute for Human Development, Berlin, Germany.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
+   "Brain Imaging Centre, Hungarian Research Network, Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
+   "Hungarian Academy of Sciences Centre of Excellence, Hungarian Research Network, Research Centre for Astronomy and Earth Sciences, Budapest 1121, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest 1064, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
   ],
   "themes": [
    "neuro",
-   "drug-discovery",
-   "general",
+   "imaging",
+   "ai",
    "medtech",
-   "materials",
-   "sleep",
-   "ai"
+   "sleep"
   ],
-  "total_cited_in_set": 1,
-  "s2_checked": true
+  "total_cited_in_set": 11,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Rózsa BJ",
@@ -3676,11 +4098,11 @@
   "s2_checked": true
  },
  {
-  "name": "Tomacsek V",
+  "name": "Báthori N",
   "papers": [
    "10.1111/jsr.70300",
    "10.1016/j.neuroimage.2025.121173",
-   "10.1093/nc/niaf036",
+   "10.18071/isz.77.0051",
    "10.1002/hbm.70090",
    "10.1101/2024.10.25.620231"
   ],
@@ -3692,21 +4114,21 @@
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Kazinczy u. 23-27, 1075 Budapest, Hungary.",
-   "Faculty of Education and Psychology, Institute of Psychology, ELTE Eötvös Loránd University, Izabella utca 46, 1064 Budapest, Hungary.",
-   "IMéRA Institute for Advanced Studies of Aix-Marseille University, 2 Place Leverrier, 13004 Marseille, France.",
-   "Institute of Behavioural Sciences, Semmelweis University, Nagyvárad tér 4, 1089 Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
    "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
   ],
   "themes": [
    "sleep",
    "medtech",
    "neuro",
-   "general"
+   "imaging"
   ],
-  "total_cited_in_set": 4,
-  "s2_paper_count": 10,
-  "s2_citation_count": 23,
+  "total_cited_in_set": 8,
+  "s2_paper_count": 2,
+  "s2_citation_count": 0,
   "s2_checked": true
  },
  {
@@ -3746,6 +4168,41 @@
   "s2_paper_count": 18,
   "s2_citation_count": 191,
   "s2_checked": true
+ },
+ {
+  "name": "Vakli P",
+  "papers": [
+   "10.1101/2025.11.12.25339989",
+   "10.1038/s41398-025-03411-6",
+   "10.1016/j.neuroimage.2024.120646",
+   "10.18071/isz.77.0051",
+   "10.1007/s10802-024-01190-0"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Doctoral School of Semmelweis University, Mental Health Sciences Division, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "sleep"
+  ],
+  "total_cited_in_set": 18
  },
  {
   "name": "Olson JA",
@@ -4562,6 +5019,40 @@
   "s2_checked": true
  },
  {
+  "name": "Dénes Á",
+  "papers": [
+   "10.1523/jneurosci.0941-25.2026",
+   "10.1038/s41467-026-77787-4",
+   "10.18071/isz.77.0051",
+   "10.1002/hbm.70090"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
+   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
+   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary. denes.adam@koki.hun-ren.hu.",
+   "Cells-in-Motion Interfaculty Centre (CIMIC), University of Münster, Münster, Germany.",
+   "Centre for Inflammation Research Institute for Regeneration and Repair, University of Edinburgh, Edinburgh, UK.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
   "name": "Gácsi M",
   "papers": [
    "10.1093/cercor/bhag173",
@@ -4630,41 +5121,6 @@
   "total_cited_in_set": 2,
   "s2_paper_count": 2,
   "s2_citation_count": 0,
-  "s2_checked": true
- },
- {
-  "name": "Kamondi A",
-  "papers": [
-   "10.1212/cpj.0000000000200589",
-   "10.3389/fnhum.2026.1968866",
-   "10.1038/s41598-026-44201-4",
-   "10.1016/j.cnp.2026.03.002"
-  ],
-  "affiliations": [
-   "Center for Cognitive Neurology, Deptartment of Neurology, NYU Grossman School of Medicine, New York.",
-   "Departments of Pathology and Psychiatry, NYU Grossman School of Medicine, Science Building, New York.",
-   "Epilepsy Center, Deptartment of Neurology, Grossman School of Medicine, New York.",
-   "Integrative Neurology Unit, Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary; and.",
-   "Centre for Translational Medicine, Semmelweis University, Budapest, Hungary.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, Budapest, Hungary.",
-   "Department of Anesthesiology and Intensive Therapy, Semmelweis University, Budapest, Hungary.",
-   "Department of Anesthesiology and Intensive Therapy, University of Pécs, Pécs, Hungary.",
-   "Department of Anatomy, Histology and Embryology, Semmelweis University, Tűzoltó utca 58, Budapest, 1094, Hungary.",
-   "Department of Neurology, Semmelweis University, Balassa u. 6, Budapest, 1083, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary.",
-   "Department of Neurosurgery and Neurointervention, Semmelweis University, Laky Adolf utca 44, Budapest, 1145, Hungary. christophervaraljai@gmail.com.",
-   "Department of Clinical Neurophysiology, Aarhus University Hospital, Aarhus, Denmark.",
-   "Department of Clinical Neurosphysiology, Royal Free London Hospital, London, UK.",
-   "Department of Neurology, University Medical Center Göttingen, Germany.",
-   "Department of Neurology, and Department of Neurosurgery and Neurointervention, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 4,
   "s2_checked": true
  },
  {
@@ -4837,6 +5293,36 @@
   ],
   "total_cited_in_set": 0,
   "s2_checked": true
+ },
+ {
+  "name": "Janacsek K",
+  "papers": [
+   "10.1016/j.celrep.2026.118123",
+   "10.1162/jocn_a_02173",
+   "10.1162/opmi_a_00158",
+   "10.31234/osf.io/jvumf"
+  ],
+  "affiliations": [
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
+   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
+   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary.",
+   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
+   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
+   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
+  ],
+  "themes": [
+   "neuro",
+   "drug-discovery",
+   "imaging",
+   "ai"
+  ],
+  "total_cited_in_set": 9
  },
  {
   "name": "Szabó Í",
@@ -5095,37 +5581,6 @@
    "medtech"
   ],
   "total_cited_in_set": 25,
-  "s2_checked": true
- },
- {
-  "name": "Nárai Á",
-  "papers": [
-   "10.18071/isz.79.0266",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1002/hbm.70090",
-   "10.1101/2024.10.25.620231"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
-   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
-   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 4,
-  "s2_paper_count": 5,
-  "s2_citation_count": 3,
   "s2_checked": true
  },
  {
@@ -5403,34 +5858,6 @@
   "s2_checked": true
  },
  {
-  "name": "Báthori N",
-  "papers": [
-   "10.1111/jsr.70300",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1002/hbm.70090",
-   "10.1101/2024.10.25.620231"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Institute of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
-  ],
-  "themes": [
-   "sleep",
-   "medtech",
-   "neuro"
-  ],
-  "total_cited_in_set": 4,
-  "s2_paper_count": 2,
-  "s2_citation_count": 0,
-  "s2_checked": true
- },
- {
   "name": "Mayer Á",
   "papers": [
    "10.3390/sports14050185",
@@ -5562,6 +5989,358 @@
   "s2_paper_count": 107,
   "s2_citation_count": 1065,
   "s2_checked": true
+ },
+ {
+  "name": "Archetti D",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Venkatraghavan V",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Bourgeat P",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Durrleman S",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "van der Flier WM",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Barkhof F",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Alexander DC",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Altmann A",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Redolfi A",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Tijms BM",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Oxtoby NP",
+  "papers": [
+   "10.1148/ryai.240030",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.02.01.24302048",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.).",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "total_cited_in_set": 6
  },
  {
   "name": "Udvarhelyi P",
@@ -5753,6 +6532,35 @@
    "general"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Bankó ÉM",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121173",
+   "10.18071/isz.77.0051",
+   "10.1002/hbm.70090",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "sleep",
+   "medtech",
+   "imaging"
+  ],
+  "total_cited_in_set": 8
  },
  {
   "name": "Csomos A",
@@ -7049,34 +7857,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Dénes Á",
-  "papers": [
-   "10.1523/jneurosci.0941-25.2026",
-   "10.1038/s41467-026-77787-4",
-   "10.1002/hbm.70090"
-  ],
-  "affiliations": [
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary hangya.balazs@koki.hun-ren.hu denes.adam@koki.hun-ren.hu.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest H-1083, Hungary.",
-   "Division of Neurophysiology, Center for Brain Research, Medical University of Vienna, Vienna A-1090, Austria.",
-   "Interdisciplinary Masters' in Life Sciences, Ecole Normale Supérieure, Paris F-75230, France.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "\"Momentum\" Laboratory of Neuroimmunology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary. denes.adam@koki.hun-ren.hu.",
-   "Cells-in-Motion Interfaculty Centre (CIMIC), University of Münster, Münster, Germany.",
-   "Centre for Inflammation Research Institute for Regeneration and Repair, University of Edinburgh, Edinburgh, UK.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging",
-   "sleep"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Szijártó A",
   "papers": [
    "10.1111/his.70289",
@@ -7167,6 +7947,26 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Bán K",
+  "papers": [
+   "10.64898/2026.08.14.744886",
+   "10.1016/j.neuroimage.2025.121173",
+   "10.1101/2024.10.25.620231"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "sleep"
+  ],
+  "total_cited_in_set": 2
+ },
+ {
   "name": "Zhu J",
   "papers": [
    "10.52082/jssm.2026.807",
@@ -7188,6 +7988,38 @@
    "medtech"
   ],
   "total_cited_in_set": 2
+ },
+ {
+  "name": "Horváth A",
+  "papers": [
+   "10.1093/bib/bbag463",
+   "10.1016/j.ejps.2026.107620",
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Üllői út 26., Üllői út 26., H-1085 Budapest, Hungary.",
+   "Department of Pharmacology and Pharmacotherapy, Semmelweis University, Üllői út 26., Üllői út 26., H-1085 Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/A., H-1083 Budapest, Hungary.",
+   "HUN-REN-SU System Pharmacology Research Group, Department of Pharmacology and Pharmacotherapy, Semmelweis University, Üllői út 26., H-1089 Budapest, Hungary.",
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
+   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "ai",
+   "medtech",
+   "drug-discovery",
+   "speech",
+   "neuro",
+   "imaging",
+   "sleep"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Turan C",
@@ -7404,30 +8236,6 @@
   "total_cited_in_set": 24
  },
  {
-  "name": "Janacsek K",
-  "papers": [
-   "10.1016/j.celrep.2026.118123",
-   "10.1162/opmi_a_00158",
-   "10.31234/osf.io/jvumf"
-  ],
-  "affiliations": [
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1117 Budapest, Hungary; Doctoral School of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary; Institute of Psychology, ELTE Eötvös Loránd University, 1075 Budapest, Hungary. Electronic address: zsuzsanna.pesthy@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France. Electronic address: pesthy.orsolya@gmail.com.",
-   "Centre de Recherche en Neurosciences de Lyon, INSERM, CNRS, Université Claude Bernard Lyon 1, CRNL U1028 UMR5292, 69500 Bron, Auvergne-Rhône-Alpes, France; Gran Canaria Cognitive Research Center, Atlántico Medio University, 35017 Las Palmas de Gran Canaria, Spain; BML-NAP Research Group, Institute of Psychology, Eötvös Loránd University & Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, 1071 Budapest, Hungary.",
-   "Flash Clinic, 1125 Budapest, Hungary; Department of Neurology, University of Szeged, 6725 Szeged, Hungary; Department of Voice, Speech and Swallowing, Semmelweis University, 1085 Budapest, Hungary.",
-   "Centre for Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, Faculty of Education, Health and Human Sciences, University of Greenwich, Greenwich, SE10 9LS United Kingdom.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111 Budapest, Hungary.",
-   "Department of Computational Sciences, HUN-REN Wigner Research Centre for Physics, Konkoly-Thege Miklós út 29-33., H-1121, Budapest, Hungary.",
-   "Department of Education and Psychology, Faculty of Social Sciences, University of Atlántico Medio, 35017, Las Palmas de Gran Canaria, Spain."
-  ],
-  "themes": [
-   "neuro",
-   "drug-discovery",
-   "ai"
-  ],
-  "total_cited_in_set": 1
- },
- {
   "name": "Hájos N",
   "papers": [
    "10.1523/jneurosci.2285-25.2026",
@@ -7568,30 +8376,30 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Keresztes A",
+  "name": "Nemecz Z",
   "papers": [
    "10.1162/imag.a.1088",
-   "10.1073/pnas.2603114123",
-   "10.1002/hbm.70090"
+   "10.1002/hbm.70090",
+   "10.1093/cercor/bhae295"
   ],
   "affiliations": [
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
    "Budapest University of Technology and Economics, Budapest, Hungary.",
    "Center for Lifespan Psychology, Max Planck Institute for Human Development, Berlin, Germany.",
    "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Brain Imaging Centre, Hungarian Research Network, Research Centre for Natural Sciences, Budapest 1117, Hungary.",
-   "Doctoral School of Psychology, Eötvös Loránd University, Budapest 1075, Hungary.",
-   "Hungarian Academy of Sciences Centre of Excellence, Hungarian Research Network, Research Centre for Astronomy and Earth Sciences, Budapest 1121, Hungary.",
-   "Institute of Psychology, Eötvös Loránd University, Budapest 1064, Hungary.",
    "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
+   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
   ],
   "themes": [
    "neuro",
    "imaging",
    "sleep"
   ],
-  "total_cited_in_set": 5
+  "total_cited_in_set": 11
  },
  {
   "name": "Kollarics S",
@@ -7804,11 +8612,36 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Bihari A",
+  "name": "Varga V",
+  "papers": [
+   "10.1038/s41467-026-76574-5",
+   "10.64898/2026.09.03.749177",
+   "10.1162/jocn_a_02173"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
+   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
+   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "medtech",
+   "drug-discovery",
+   "imaging"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Zsuga J",
   "papers": [
    "10.18071/isz.79.0266",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1101/2024.10.25.620231"
+   "10.1038/s41598-025-09949-1",
+   "10.1038/s41598-024-71458-4"
   ],
   "affiliations": [
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
@@ -7816,16 +8649,19 @@
    "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
    "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
   ],
   "themes": [
    "neuro",
-   "sleep",
-   "medtech"
+   "general",
+   "imaging"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 1
  },
  {
   "name": "Gerván P",
@@ -8299,30 +9135,6 @@
   "total_cited_in_set": 1
  },
  {
-  "name": "Weiss B",
-  "papers": [
-   "10.3389/fpsyg.2026.1655164",
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1101/2024.10.25.620231"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Department of Artificial Intelligence and Systems Engineering, Faculty of Electrical Engineering and Informatics, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Department of Social and Intercultural Psychology, Faculty of Social Sciences and Humanities, Károli Gáspár University of the Reformed Church in Hungary, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
-  ],
-  "themes": [
-   "speech",
-   "neuro",
-   "sleep",
-   "medtech"
-  ],
-  "total_cited_in_set": 2
- },
- {
   "name": "Pavlik A",
   "papers": [
    "10.3390/sports14050185",
@@ -8634,27 +9446,86 @@
   "total_cited_in_set": 11
  },
  {
-  "name": "Bankó ÉM",
+  "name": "Bunford N",
   "papers": [
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1002/hbm.70090",
-   "10.1101/2024.10.25.620231"
+   "10.1038/s41398-025-03411-6",
+   "10.1016/j.biopsych.2024.12.003",
+   "10.1007/s10802-024-01190-0"
   ],
   "affiliations": [
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Doctoral School of Semmelweis University, Mental Health Sciences Division, Budapest, Hungary. bunford.nora@ttk.hu.",
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: bunford.nora@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu."
   ],
   "themes": [
    "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 12
+ },
+ {
+  "name": "Jiang C",
+  "papers": [
+   "10.1103/tdb3-tqfv",
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
+   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "quantum",
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 1
+ },
+ {
+  "name": "Racsmány M",
+  "papers": [
+   "10.1016/j.cortex.2024.11.012",
+   "10.18071/isz.77.0051",
+   "10.1093/cercor/bhae295"
+  ],
+  "affiliations": [
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
    "sleep",
    "medtech"
   ],
-  "total_cited_in_set": 4
+  "total_cited_in_set": 13
  },
  {
   "name": "Tóth E",
@@ -11575,30 +12446,6 @@
   "total_cited_in_set": 9
  },
  {
-  "name": "Horváth A",
-  "papers": [
-   "10.1093/bib/bbag463",
-   "10.1016/j.ejps.2026.107620"
-  ],
-  "affiliations": [
-   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Üllői út 26., Üllői út 26., H-1085 Budapest, Hungary.",
-   "Department of Pharmacology and Pharmacotherapy, Semmelweis University, Üllői út 26., Üllői út 26., H-1085 Budapest, Hungary.",
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/A., H-1083 Budapest, Hungary.",
-   "HUN-REN-SU System Pharmacology Research Group, Department of Pharmacology and Pharmacotherapy, Semmelweis University, Üllői út 26., H-1089 Budapest, Hungary.",
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
-   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
-   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu."
-  ],
-  "themes": [
-   "ai",
-   "medtech",
-   "drug-discovery",
-   "speech"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Ferdinandy P",
   "papers": [
    "10.1093/bib/bbag463",
@@ -12737,25 +13584,28 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Nemecz Z",
+  "name": "Homolya I",
   "papers": [
    "10.1162/imag.a.1088",
-   "10.1002/hbm.70090"
+   "10.18071/isz.77.0051"
   ],
   "affiliations": [
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
    "Budapest University of Technology and Economics, Budapest, Hungary.",
    "Center for Lifespan Psychology, Max Planck Institute for Human Development, Berlin, Germany.",
    "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary.",
-   "Department of Cognitive Science, Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Doctoral School of Biology and Sportbiology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary."
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
   ],
   "themes": [
    "neuro",
    "imaging",
-   "sleep"
+   "sleep",
+   "medtech"
   ],
-  "total_cited_in_set": 5
+  "total_cited_in_set": 7
  },
  {
   "name": "Ilyés A",
@@ -13096,25 +13946,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Varga V",
-  "papers": [
-   "10.1038/s41467-026-76574-5",
-   "10.64898/2026.09.03.749177"
-  ],
-  "affiliations": [
-   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
-   "Laboratory for Cellular Mechanisms of Learning and Memory, Friedrich Miescher Institute, Basel, Switzerland.",
-   "Laboratory of Cellular Neuropharmacology, HUN-REN Institute of Experimental Medicine, Budapest, Hungary.",
-   "Laboratory of Neural Connectivity, Brain Research Institute, Faculties of Medicine and Science, University of Zürich, Zürich, Switzerland."
-  ],
-  "themes": [
-   "neuro",
-   "medtech",
-   "drug-discovery"
-  ],
-  "total_cited_in_set": 0
- },
- {
   "name": "Nyiri G",
   "papers": [
    "10.1038/s41467-026-76574-5",
@@ -13198,6 +14029,48 @@
    "speech"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "Kóbor A",
+  "papers": [
+   "10.1111/psyp.70333",
+   "10.1162/jocn_a_02173"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Kleber B",
+  "papers": [
+   "10.18071/isz.79.0266",
+   "10.1038/s41598-024-71458-4"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 1
  },
  {
   "name": "Takács TT",
@@ -16022,23 +16895,70 @@
   "total_cited_in_set": 6
  },
  {
-  "name": "Bán K",
+  "name": "Bencze D",
   "papers": [
-   "10.1016/j.neuroimage.2025.121173",
-   "10.1101/2024.10.25.620231"
+   "10.1016/j.cortex.2024.11.012",
+   "10.1093/cercor/bhae295"
   ],
   "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Doctoral School of Biology and Sport Biology, Institute of Biology, Faculty of Sciences, University of Pécs, Pécs, Hungary.",
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Machine Perception Research Laboratory, HUN-REN Institute for Computer Science and Control, Budapest, Hungary."
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
   ],
   "themes": [
    "neuro",
-   "sleep",
-   "medtech"
+   "imaging"
   ],
-  "total_cited_in_set": 2
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Marián M",
+  "papers": [
+   "10.1016/j.cortex.2024.11.012",
+   "10.1093/cercor/bhae295"
+  ],
+  "affiliations": [
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 9
+ },
+ {
+  "name": "Szőllősi Á",
+  "papers": [
+   "10.1016/j.cortex.2024.11.012",
+   "10.1093/cercor/bhae295"
+  ],
+  "affiliations": [
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
+   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
+   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 9
  },
  {
   "name": "Shankar LS",
@@ -16161,6 +17081,160 @@
    "general"
   ],
   "total_cited_in_set": 6
+ },
+ {
+  "name": "van Loenhoud AC",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ossenkoppele R",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Teunissen CE",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "van de Giessen E",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Frisoni GB",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Laws SM",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Maruff P",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381",
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands.",
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "medtech",
+   "neuro"
+  ],
+  "total_cited_in_set": 0
  },
  {
   "name": "Lengyel BC",
@@ -16502,6 +17576,31 @@
   "total_cited_in_set": 5
  },
  {
+  "name": "Manga A",
+  "papers": [
+   "10.1038/s41598-025-09949-1",
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary.",
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "general",
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
   "name": "Irimie A",
   "papers": [
    "10.3390/cancers16173111",
@@ -16615,6 +17714,28 @@
    "drug-discovery"
   ],
   "total_cited_in_set": 6
+ },
+ {
+  "name": "Kovács G",
+  "papers": [
+   "10.1162/jocn_a_02173",
+   "39657042"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary.",
+   "Gottsegen György Országos Kardiovaszkuláris Intézet, Budapest, Hungary.",
+   "Gyermekgyógyászati Klinika, Semmelweis Egyetem, Tűzoltó utcai Részleg, Budapest, Hungary. kovacs.arpad@semmelweis.hu.",
+   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, MTA-SE Lendület Molekuláris Onkohematológia Kutatócsoport, Budapest, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 8
  },
  {
   "name": "Simon B",
@@ -21899,6 +23020,30 @@
   "total_cited_in_set": 1
  },
  {
+  "name": "Gajewski PD",
+  "papers": [
+   "10.64898/2026.08.14.744886"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Wascher E",
+  "papers": [
+   "10.64898/2026.08.14.744886"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Csala D",
   "papers": [
    "10.1556/2060.2026.00745"
@@ -25657,23 +26802,6 @@
   "total_cited_in_set": 0
  },
  {
-  "name": "Homolya I",
-  "papers": [
-   "10.1162/imag.a.1088"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Budapest University of Technology and Economics, Budapest, Hungary.",
-   "Center for Lifespan Psychology, Max Planck Institute for Human Development, Berlin, Germany.",
-   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro",
-   "imaging"
-  ],
-  "total_cited_in_set": 3
- },
- {
   "name": "Kis H",
   "papers": [
    "10.1162/imag.a.1088"
@@ -28091,52 +29219,6 @@
   "affiliations": [
    "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
    "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Kóbor A",
-  "papers": [
-   "10.1111/psyp.70333"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
-   "Brain, Memory and Language Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Kleber B",
-  "papers": [
-   "10.18071/isz.79.0266"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
-   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
-   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Zsuga J",
-  "papers": [
-   "10.18071/isz.79.0266"
-  ],
-  "affiliations": [
-   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
-   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University & The Royal Academy of Music, Aarhus/Aalborg, Denmark.",
-   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
-   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen."
   ],
   "themes": [
    "neuro"
@@ -40751,6 +41833,20 @@
   "total_cited_in_set": 4
  },
  {
+  "name": "Cole JH",
+  "papers": [
+   "10.1101/2025.11.12.25339989"
+  ],
+  "affiliations": [],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
   "name": "Muralidharan C",
   "papers": [
    "10.1002/advs.202506109"
@@ -41952,6 +43048,24 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Ágrez K",
+  "papers": [
+   "10.1038/s41398-025-03411-6"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Doctoral School of Semmelweis University, Mental Health Sciences Division, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
   "name": "Endrei T",
   "papers": [
    "10.3389/frobt.2025.1537470"
@@ -42299,22 +43413,6 @@
  },
  {
   "name": "Yi A",
-  "papers": [
-   "10.1103/tdb3-tqfv"
-  ],
-  "affiliations": [
-   "Budapest University of Technology and Economics, Department of Atomic Physics, Institute of Physics, Műegyetem rakpart 3, 1111 Budapest, Hungary.",
-   "HUN-REN Wigner Research Centre for Physics, Institute for Solid State Physics and Optics, P.O. Box 49, H-1525, Budapest, Hungary.",
-   "Harbin Institute of Technology, Ministry of Industry and Information Technology Key Lab of Micro-Nano Optoelectronic Information System, Guangdong Provincial Key Laboratory of Semiconductor Optoelectronic Materials and Intelligent Photonic Systems, Shenzhen 518055, People's Republic of China.",
-   "MTA-WFK Lendület \"Momentum\" Semiconductor Nanostructures Research Group, P.O. Box 49, H-1525, Budapest, Hungary."
-  ],
-  "themes": [
-   "quantum"
-  ],
-  "total_cited_in_set": 1
- },
- {
-  "name": "Jiang C",
   "papers": [
    "10.1103/tdb3-tqfv"
   ],
@@ -43144,70 +44242,6 @@
    "quantum"
   ],
   "total_cited_in_set": 4
- },
- {
-  "name": "Bencze D",
-  "papers": [
-   "10.1016/j.cortex.2024.11.012"
-  ],
-  "affiliations": [
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
-   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 3
- },
- {
-  "name": "Marián M",
-  "papers": [
-   "10.1016/j.cortex.2024.11.012"
-  ],
-  "affiliations": [
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
-   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 3
- },
- {
-  "name": "Szőllősi Á",
-  "papers": [
-   "10.1016/j.cortex.2024.11.012"
-  ],
-  "affiliations": [
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
-   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 3
- },
- {
-  "name": "Racsmány M",
-  "papers": [
-   "10.1016/j.cortex.2024.11.012"
-  ],
-  "affiliations": [
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary. Electronic address: marian.miklos@ttk.hu.",
-   "Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary; Institute of Psychology, University of Szeged, Szeged, Hungary; Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Szeged, Hungary.",
-   "Institute of Psychology, Eötvös Loránd University, Budapest, Hungary; Institute of Behavioral Sciences, Semmelweis University, Budapest, Hungary."
-  ],
-  "themes": [
-   "neuro"
-  ],
-  "total_cited_in_set": 3
  },
  {
   "name": "Munding M",
@@ -44212,6 +45246,38 @@
    "Emergency Medicine, Schwartz Reisman Emergency Medicine Institute, Toronto, Ontario, Canada.",
    "Geriatrics, Sinai Health, Toronto, XXXXX, Canada.",
    "KITE, Toronto Rehabiliation Insitute, Toronto, XXXXX, Canada."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Ten Kate M",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands."
+  ],
+  "themes": [
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pijnenburg YAL",
+  "papers": [
+   "10.1016/j.neuroimage.2025.121381"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands."
   ],
   "themes": [
    "medtech"
@@ -46849,6 +47915,44 @@
   "total_cited_in_set": 3
  },
  {
+  "name": "Rozmann D",
+  "papers": [
+   "10.1016/j.neuroimage.2024.120646"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
+  "name": "Erőss G",
+  "papers": [
+   "10.1016/j.neuroimage.2024.120646"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 3
+ },
+ {
   "name": "Hajnal MA",
   "papers": [
    "10.1038/s41467-024-49845-2"
@@ -47225,6 +48329,135 @@
    "neuro"
   ],
   "total_cited_in_set": 0
+ },
+ {
+  "name": "ten Kate M",
+  "papers": [
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Pijnenburg YA",
+  "papers": [
+   "10.1101/2024.08.27.24312499"
+  ],
+  "affiliations": [
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "total_cited_in_set": 0
+ },
+ {
+  "name": "Hevesi I",
+  "papers": [
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Havadi-Nagy M",
+  "papers": [
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Kelemen R",
+  "papers": [
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Somogyi E",
+  "papers": [
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
+ },
+ {
+  "name": "Simon Á",
+  "papers": [
+   "10.18071/isz.77.0051"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "total_cited_in_set": 4
  },
  {
   "name": "Keller CJ",
@@ -48083,6 +49316,57 @@
   "total_cited_in_set": 5
  },
  {
+  "name": "Pajkossy P",
+  "papers": [
+   "10.1093/cercor/bhae295"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 6
+ },
+ {
+  "name": "Zavecz Z",
+  "papers": [
+   "10.1162/jocn_a_02173"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
+  "name": "Csépe V",
+  "papers": [
+   "10.1162/jocn_a_02173"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary."
+  ],
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "total_cited_in_set": 8
+ },
+ {
   "name": "Csordas A",
   "papers": [
    "10.1038/s42003-024-07094-5"
@@ -48188,6 +49472,42 @@
    "neuro"
   ],
   "total_cited_in_set": 4
+ },
+ {
+  "name": "Rádosi A",
+  "papers": [
+   "10.1007/s10802-024-01190-0"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 5
+ },
+ {
+  "name": "Réthelyi JM",
+  "papers": [
+   "10.1007/s10802-024-01190-0"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "total_cited_in_set": 5
  },
  {
   "name": "Pantl O",
@@ -49905,21 +51225,6 @@
  },
  {
   "name": "Bertalan R",
-  "papers": [
-   "39657042"
-  ],
-  "affiliations": [
-   "Gottsegen György Országos Kardiovaszkuláris Intézet, Budapest, Hungary.",
-   "Gyermekgyógyászati Klinika, Semmelweis Egyetem, Tűzoltó utcai Részleg, Budapest, Hungary. kovacs.arpad@semmelweis.hu.",
-   "Patológiai és Kísérleti Rákkutató Intézet, Semmelweis Egyetem, MTA-SE Lendület Molekuláris Onkohematológia Kutatócsoport, Budapest, Hungary."
-  ],
-  "themes": [
-   "medtech"
-  ],
-  "total_cited_in_set": 0
- },
- {
-  "name": "Kovács G",
   "papers": [
    "39657042"
   ],

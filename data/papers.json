@@ -3521,6 +3521,43 @@
   }
  },
  {
+  "id": "10.64898/2026.08.14.744886",
+  "doi": "10.64898/2026.08.14.744886",
+  "title": "Cognitive exertion reshapes resting-state EEG markers across the adult lifespan",
+  "abstract": "Resting-state electroencephalography (rsEEG) yields robust indices of ageing, notably individual alpha peak frequency (iAPF), alpha power, and the aperiodic exponent. Whether these markers reflect stable traits or shift with cognitive exertion remains unresolved, with direct consequences for lifespan and clinical research. We parameterised periodic and aperiodic rsEEG activity before and after cognitive tasks in a lifespan cohort (  N = 390, aged 20–70), a five-year longitudinal follow-up (  N = 100), and an independent older-adult dataset completing a different task (  N = 71). Across datasets, cognitive exertion produced lifespan-wide iAPF slowing and increase in associated power. Notably, aperiodic shifts were age-dependent, with post-task steepening of the exponent in younger adults that progressively flattened with advancing age, resulting in a stronger effect of age on post-task exponents. Our results demonstrate that widely used spectral metrics exhibit acute state-dependency and post-task recordings offer a promising translational framework for indexing individual differences in healthy ageing and pathology.  Trial registration  Clinicaltrials.gov:  NCT05155397",
+  "authors": [
+   "Bán K",
+   "Weiss B",
+   "Auer T",
+   "Gajewski PD",
+   "Wascher E",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [],
+  "year": 2026,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.64898/2026.08.14.744886",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "framework",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 3
+  }
+ },
+ {
   "id": "10.1556/2060.2026.00745",
   "doi": "10.1556/2060.2026.00745",
   "title": "Effects of resistance on spatiotemporal variables and electromyographic activity of the hamstrings during maximal sprint acceleration",
@@ -14834,6 +14871,56 @@
   }
  },
  {
+  "id": "10.1148/ryai.240030",
+  "doi": "10.1148/ryai.240030",
+  "title": "A Machine Learning Model to Harmonize Volumetric Brain MRI Data for Quantitative Neuroradiologic Assessment of Alzheimer Disease",
+  "abstract": "Purpose To extend a previously developed machine learning algorithm for harmonizing brain volumetric data of individuals undergoing neuroradiologic assessment of Alzheimer disease not encountered during model training. Materials and Methods Neuroharmony is a recently developed method that uses image quality metrics as predictors to remove scanner-related effects in brain-volumetric data using random forest regression. To account for the interactions between Alzheimer disease pathology and image quality metrics during harmonization, the authors developed a multiclass extension of Neuroharmony for individuals with and without cognitive impairment. Cross-validation experiments were performed to benchmark performance against other available strategies using data from 20 864 participants with and without cognitive impairment, spanning 11 prospective and retrospective cohorts and 43 scanners. Evaluation metrics assessed the ability to remove scanner-related variations in brain volumes (marker concordance between scanner pairs) while retaining the ability to delineate different diagnostic groups (preserving disease-related signal). Results For each strategy, marker concordances between scanners were significantly better (P  0.97) than unseen (concordance Keywords: Image Postprocessing, MR Imaging, Dementia, Random Forest Supplemental material is available for this article. Published u",
+  "authors": [
+   "Archetti D",
+   "Venkatraghavan V",
+   "Weiss B",
+   "Bourgeat P",
+   "Auer T",
+   "Vidnyánszky Z",
+   "Durrleman S",
+   "van der Flier WM",
+   "Barkhof F",
+   "Alexander DC",
+   "Altmann A",
+   "Redolfi A",
+   "Tijms BM",
+   "Oxtoby NP"
+  ],
+  "affiliations": [
+   "From the Laboratory of Neuroinformatics, IRCCS Istituto Centro San Giovanni di Dio Fatebenefratelli, Via Pilastroni 4, Brescia 25125, Italy (D.A., A.R.); Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands (V.V., W.M.v.d.F., B.M.T.); Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary (B.W., T.A., Z.V.); Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest, Hungary (B.W.); The Australian e-Health Research Centre, CSIRO Health and Biosecurity, Brisbane, Australia (P.B.); School of Psychology, University of Surrey, Guildford, United Kingdom (T.A.); Sorbonne Université, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, Hôpital Pitié-Salpêtrière, Paris, France (S.D.); Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands (W.M.v.d.F.); Department of Radiology and Nuclear Medicine, Amsterdam UMC, Vrije Universiteit, Amsterdam, the Netherlands (F.B.); Queen Square Institute of Neurology, University College London, United Kingdom (F.B.); and UCL Hawkes Institute, Department of Medical Physics and Biomedical Engineering and Department of Computer Science, University College London, London, United Kingdom (F.B., D.C.A., A.A., N.P.O.)."
+  ],
+  "year": 2025,
+  "journal": "Radiology. Artificial intelligence",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1148/ryai.240030",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 51,
+  "startup_signals": [
+   "algorithm",
+   "diagnostic"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 6
+  }
+ },
+ {
   "id": "10.1101/2025.09.05.674442",
   "doi": "10.1101/2025.09.05.674442",
   "title": "Local infrared stimulation modulates spontaneous cortical slow wave dynamics in anesthetized rats",
@@ -14905,6 +14992,45 @@
    "importance": 3,
    "speciality": 4,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2025.11.12.25339989",
+  "doi": "10.1101/2025.11.12.25339989",
+  "title": "Regional brain aging patterns reveal disease-specific pathways of neurodegeneration",
+  "abstract": "The heterogeneity of brain aging is a hallmark of neurological and psychiatric disorders, yet machine-learning tools used to characterize this process, including the ‘brain age’ paradigm, have largely relied on global metrics that lack the specificity to map these complex patterns. Here, we introduce BrainAgeMap, an interpretable deep learning framework that generates fine-grained, voxel-wise maps of brain-predicted age difference (brain-PAD) from T1-weighted magnetic resonance imaging scans. We provide converging lines of evidence for the framework’s clinical, prognostic, and neurobiological utility. Disorder-specific topographies of accelerated aging were identified in Alzheimer’s disease (AD), frontotemporal dementia, and schizophrenia. Longitudinal analysis of the hippocampus revealed accelerated aging in individuals with progressive versus stable mild cognitive impairment (MCI), demonstrating prognostic value. Regional brain-PAD in the temporal lobe correlated strongly with  in vivo tau pathology measured by positron emission tomography in AD, linking the maps to underlying molecular pathology. Furthermore, regional brain aging in MCI and AD was linked to individual differences in episodic memory function. BrainAgeMap provides a robust tool to delineate disease-specific pathways of neurodegeneration, offering new opportunities for early diagnosis, patient stratification, a",
+  "authors": [
+   "Vakli P",
+   "Weiss B",
+   "Keresztes A",
+   "Hermann P",
+   "Cole JH",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [],
+  "year": 2025,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2025.11.12.25339989",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "patient",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 5,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 5
   }
  },
  {
@@ -16008,6 +16134,47 @@
    "importance": 2,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41398-025-03411-6",
+  "doi": "10.1038/s41398-025-03411-6",
+  "title": "Assessing the association between ADHD and brain maturation in late childhood and emotion regulation in early adolescence",
+  "abstract": "A delay in brain maturation is a hypothesized pathomechanism of attention-deficit/hyperactivity disorder (ADHD). Differences in emotion regulation are associated with phenotypic and prognostic heterogeneity in ADHD. The development of emotion regulation is driven, in part, by brain maturation. Whether the difference between an individual's brain age predicted by machine-learning algorithms trained on neuroimaging data and that individual's chronological age, i.e. brain-predicted age difference (brain-PAD) predicts differences in emotion regulation, and whether ADHD problems add to this prediction is unknown. Using data from the Adolescent Brain Cognitive Development Study, we examined, in 2711 children (Mage = 120.09 months, SD = 7.61; 54.15% female; 61.23% white), whether adjusting for action cancellation (inhibition), age, sex assigned at birth, psychotropic treatment, and pubertal status, brain-PAD in late childhood predicts self-reported emotion regulation in early adolescence (at 3-year follow-up), and whether parent-reported ADHD problems predict self-reported emotion regulation above and beyond brain-PAD. Greater brain-PAD predicted greater expressive suppression (b = 0.172, SE = 0.051, pFDR = 0.004), whereas ADHD problems did not (b = 0.041, SE = 0.022, pFDR = 0.124), model marginal R2 = 0.020. This pattern of results was replicated across sensitivity tests. Neither bra",
+  "authors": [
+   "Ágrez K",
+   "Vakli P",
+   "Weiss B",
+   "Vidnyánszky Z",
+   "Bunford N"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu.",
+   "Doctoral School of Semmelweis University, Mental Health Sciences Division, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "year": 2025,
+  "journal": "Translational psychiatry",
+  "cited_by": 6,
+  "url": "https://doi.org/10.1038/s41398-025-03411-6",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 39,
+  "startup_signals": [
+   "algorithm"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 4,
+   "speciality": 3,
+   "compute": 3
   }
  },
  {
@@ -17635,6 +17802,38 @@
   }
  },
  {
+  "id": "10.1016/j.biopsych.2024.12.003",
+  "doi": "10.1016/j.biopsych.2024.12.003",
+  "title": "Rethinking Neurodevelopmental Boundaries: Distinct and Overlapping Cortical Profiles in Attention-Deficit/Hyperactivity Disorder, Autism Spectrum Disorder, and Their Comorbidity",
+  "abstract": "",
+  "authors": [
+   "Bunford N",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. Electronic address: bunford.nora@ttk.hu."
+  ],
+  "year": 2025,
+  "journal": "Biological psychiatry",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1016/j.biopsych.2024.12.003",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3389/fimmu.2025.1623848",
   "doi": "10.3389/fimmu.2025.1623848",
   "title": "CoreTIA: a modular, statistically robust transduction inhibition assay for AAV neutralization",
@@ -18006,6 +18205,65 @@
    "importance": 3,
    "speciality": 3,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1016/j.neuroimage.2025.121381",
+  "doi": "10.1016/j.neuroimage.2025.121381",
+  "title": "A large-scale multi-centre study characterising atrophy heterogeneity in Alzheimer's disease",
+  "abstract": "Previous studies identified atrophy-based Alzheimer's disease(AD) subtypes linked to distinct clinical symptoms, but their consistency across subtyping approaches remains unclear. This large-scale study evaluates subtype concordance using two data-driven approaches. In this work, we analyzed data from n=10,011 patients across 10 AD cohorts spanning Europe, the US, and Australia, extracting regional volumes using Freesurfer. To characterize atrophy heterogeneity in the AD continuum, we developed a two-step approach, Snowphlake (Staging NeurOdegeneration With PHenotype informed progression timeLine of biomarKErs), to identify subtypes and atrophy-event sequences within each subtype. Results were compared with SuStaIn (Subtype and Stage Inference), which jointly estimates subtypes and staging, using similar training and validation. Training included Aβ+ participants (n=1,195) and Aβ- cognitively unimpaired controls (n=1,692). We validated model-staging in a held-out clinical dataset (n=6,362) and an independent dataset (n=762), and assessed clinical significance in Aβ+ subsets(n=1,796 held-out; n=159 external). Concordance analysis evaluated consistency between methods. In the AD dementia(AD-D) training data, both Snowphlake and SuStaIn identified four subtypes. In the validation datasets, staging with both methods correlated with Mini-Mental State Examination(MMSE) scores. The Sn",
+  "authors": [
+   "Venkatraghavan V",
+   "Archetti D",
+   "Bourgeat P",
+   "Jiang C",
+   "Ten Kate M",
+   "van Loenhoud AC",
+   "Ossenkoppele R",
+   "Teunissen CE",
+   "van de Giessen E",
+   "Pijnenburg YAL",
+   "Frisoni GB",
+   "Weiss B",
+   "Vidnyánszky Z",
+   "Auer T",
+   "Durrleman S",
+   "Redolfi A",
+   "Laws SM",
+   "Maruff P",
+   "Oxtoby NP",
+   "Altmann A",
+   "Alexander DC",
+   "van der Flier WM",
+   "Barkhof F",
+   "Tijms BM"
+  ],
+  "affiliations": [
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands. Electronic address: v.venkatraghavan@amsterdamumc.nl.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Clinical Memory Research Unit, Lund University, Sweden.",
+   "Alzheimer Centre Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands; Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands; Department of Epidemiology and Data Science, Vrije Universiteit, Amsterdam UMC, location VUmc, the Netherlands."
+  ],
+  "year": 2025,
+  "journal": "NeuroImage",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.neuroimage.2025.121381",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "patient",
+   "dataset"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
   }
  },
  {
@@ -19688,6 +19946,44 @@
   }
  },
  {
+  "id": "10.1038/s41598-025-09949-1",
+  "doi": "10.1038/s41598-025-09949-1",
+  "title": "Reward boosts cognitive control during working memory maintenance",
+  "abstract": "Working memory (WM) involves short-term maintenance and manipulation of goal-relevant information, with cognitive control playing a crucial role in these processes due to WM's limited capacity. Pupillometry studies show distinct pupillary changes for WM stages, reflecting cognitive effort and load. Motivational incentives enhance WM performance by potentially improving encoding, maintenance, or retrieval, though the specific components influenced by reward remain unclear. This study specifically tested whether reward modulates cognitive control processes during WM maintenance using pupillometry. Participants performed a delayed-estimation orientation WM task with reward cues indicating reward levels at the beginning of trials. The results revealed that motivational incentives significantly improved WM performance and increased pupillary dilation during maintenance. These findings provide evidence for the modulation of WM maintenance by reward through enhanced top-down cognitive control processes.",
+  "authors": [
+   "Weiss B",
+   "Manga A",
+   "Nárai Á",
+   "Bihari A",
+   "Zsuga J",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. weiss.bela@ttk.hu.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Psychiatry, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-025-09949-1",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.3390/brainsci14121272",
   "doi": "10.3390/brainsci14121272",
   "title": "The Effect of Processing Techniques on the Classification Accuracy of Brain-Computer Interface Systems",
@@ -19924,6 +20220,51 @@
   }
  },
  {
+  "id": "10.1016/j.neuroimage.2024.120646",
+  "doi": "10.1016/j.neuroimage.2024.120646",
+  "title": "The effect of head motion on brain age prediction using deep convolutional neural networks",
+  "abstract": "Deep learning can be used effectively to predict participants' age from brain magnetic resonance imaging (MRI) data, and a growing body of evidence suggests that the difference between predicted and chronological age-referred to as brain-predicted age difference (brain-PAD)-is related to various neurological and neuropsychiatric disease states. A crucial aspect of the applicability of brain-PAD as a biomarker of individual brain health is whether and how brain-predicted age is affected by MR image artifacts commonly encountered in clinical settings. To investigate this issue, we trained and validated two different 3D convolutional neural network architectures (CNNs) from scratch and tested the models on a separate dataset consisting of motion-free and motion-corrupted T1-weighted MRI scans from the same participants, the quality of which were rated by neuroradiologists from a clinical diagnostic point of view. Our results revealed a systematic increase in brain-PAD with worsening image quality for both models. This effect was also observed for images that were deemed usable from a clinical perspective, with brains appearing older in medium than in good quality images. These findings were also supported by significant associations found between the brain-PAD and standard image quality metrics indicating larger brain-PAD for lower-quality images. Our results demonstrate a spuriou",
+  "authors": [
+   "Vakli P",
+   "Weiss B",
+   "Rozmann D",
+   "Erőss G",
+   "Nárai Á",
+   "Hermann P",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vakli.pal@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary. Electronic address: vidnyanszky.zoltan@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest 1117, Hungary; Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Óbuda University, Budapest 1034, Hungary. Electronic address: weiss.bela@ttk.hu."
+  ],
+  "year": 2024,
+  "journal": "NeuroImage",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1016/j.neuroimage.2024.120646",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 51,
+  "startup_signals": [
+   "diagnostic",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 7
+  }
+ },
+ {
   "id": "10.1038/s41467-024-49845-2",
   "doi": "10.1038/s41467-024-49845-2",
   "title": "Shifts in attention drive context-dependent subspace encoding in anterior cingulate cortex in mice during decision making",
@@ -20099,6 +20440,58 @@
    "importance": 2,
    "speciality": 4,
    "compute": 2
+  }
+ },
+ {
+  "id": "10.1101/2024.02.01.24302048",
+  "doi": "10.1101/2024.02.01.24302048",
+  "title": "A machine-learning model to harmonize brain volumetric data for quantitative neuro-radiological assessment of Alzheimer’s disease",
+  "abstract": "Background Structural MRI plays a pivotal role in the radiological workup for assessing neurodegeneration. Scanner-related differences hinder quantitative neuroradiological assessment of Alzheimer’s disease (QNAD). This study aims to train a machine-learning model to harmonize brain volumetric data of patients not encountered during model training. Method Neuroharmony is a recently developed method that uses image quality metrics (IQM) as predictors to remove scanner-related effects in brain-volumetric data using random forest regression. To account for the interactions between AD-pathology and IQM during harmonization, we developed a multi-class extension of Neuroharmony. We performed cross-validation experiments to benchmark performance against existing approaches using data from 20,864 participants comprising cognitively unimpaired (CU) and impaired (CI) individuals, spanning 11 cohorts and 43 scanners. Evaluation metrics assessed ability to remove scanner-related variations in brain volumes (biomarker concordance), while retaining the ability to delineate different diagnostic groups (preserving disease-related signal). Results For each strategy, biomarker concordances between scanners were significantly better (p  97%) than unseen (concordance Conclusion In a large-scale multi-center dataset, our proposed multi-class Neuroharmony model outperformed other strategies availabl",
+  "authors": [
+   "Archetti D",
+   "Venkatraghavan V",
+   "Weiss B",
+   "Bourgeat P",
+   "Auer T",
+   "Vidnyánszky Z",
+   "Durrleman S",
+   "van der Flier WM",
+   "Barkhof F",
+   "Alexander DC",
+   "Altmann A",
+   "Redolfi A",
+   "Tijms BM",
+   "Oxtoby NP"
+  ],
+  "affiliations": [
+   "Alzheimer Center Amsterdam, Neurology, Vrije Universiteit, Amsterdam UMC, location VUmc, Amsterdam, the Netherlands",
+   "Amsterdam Neuroscience, Neurodegeneration, Amsterdam, the Netherlands",
+   "Biomatics and Applied Artificial Intelligence Institute, John von Neumann Faculty of Informatics, Obuda University, Budapest, Hungary",
+   "Brain Imaging Centre, Research Centre for Natural Sciences, Budapest, Hungary"
+  ],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1101/2024.02.01.24302048",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 47,
+  "startup_signals": [
+   "patient",
+   "diagnostic",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 5,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
   }
  },
  {
@@ -20459,6 +20852,66 @@
   }
  },
  {
+  "id": "10.1101/2024.08.27.24312499",
+  "doi": "10.1101/2024.08.27.24312499",
+  "title": "A large-scale multi-centre study characterising atrophy heterogeneity in Alzheimer’s disease",
+  "abstract": "Background Previous studies reported on the existence of atrophy-based Alzheimer’s disease (AD) subtypes that associate with distinct clinical symptoms. However, the consistency of AD atrophy subtypes across approaches remains uncertain. This large-scale study aims to assess subtype concordance in individuals using two methods of data-driven subtyping. Methods We included n = 10,011 patients across the clinical spectrum from 10 AD cohorts across Europe, regional volumes using Freesurfer v7.1.1. To characterise atrophy heterogeneity in the AD continuum, we introduced a hybrid two-step approach called Snowphlake (Staging NeurOdegeneration With PHenotype informed progression timeLine of biomarKErs) to identify subtypes and sequence of atrophy-events within each subtype. We compared our results with SuStaIn (Subtype and Stage Inference) which jointly estimates both, and was trained and validated similarly. The training dataset included Aβ+ participants ( n = 1,195), and a control group of Aβ-cognitively unimpaired participants ( n = 1,692). We validated model staging within each subtype, in a held-out clinical-validation dataset ( n = 6,362) comprising patients across the clinical spectrum irrespective of Aβ biomarker status and an independent external dataset ( n = 762). Furthermore, we validated the clinical significance of the detected subtypes, in a subset of Aβ+ validation dat",
+  "authors": [
+   "Venkatraghavan V",
+   "Archetti D",
+   "Bourgeat P",
+   "Jiang C",
+   "ten Kate M",
+   "van Loenhoud AC",
+   "Ossenkoppele R",
+   "Teunissen CE",
+   "van de Giessen E",
+   "Pijnenburg YA",
+   "Frisoni GB",
+   "Weiss B",
+   "Vidnyánszky Z",
+   "Auer T",
+   "Durrleman S",
+   "Redolfi A",
+   "Laws SM",
+   "Maruff P",
+   "Oxtoby NP",
+   "Altmann A",
+   "Alexander DC",
+   "van der Flier WM",
+   "Barkhof F",
+   "Tijms BM"
+  ],
+  "affiliations": [
+   ", , , ,",
+   ", Brain Imaging, ,",
+   ", Neurodegeneration, ,",
+   "Alzheimer Centre Amsterdam, Neurology, , , ,"
+  ],
+  "year": 2024,
+  "journal": "PPR",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1101/2024.08.27.24312499",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "patient",
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "author",
+  "ratings": {
+   "innovation": 4,
+   "importance": 5,
+   "speciality": 3,
+   "compute": 4
+  }
+ },
+ {
   "id": "10.1016/j.neuroimage.2023.120484",
   "doi": "10.1016/j.neuroimage.2023.120484",
   "title": "Propagating population activity patterns during spontaneous slow waves in the thalamus of rodents",
@@ -20529,6 +20982,66 @@
    "importance": 3,
    "speciality": 3,
    "compute": 3
+  }
+ },
+ {
+  "id": "10.18071/isz.77.0051",
+  "doi": "10.18071/isz.77.0051",
+  "title": "Study protocol of the Hungarian Longitudinal Study of Healthy Brain Aging (HuBA)",
+  "abstract": "Background and purposeNeurocognitive aging and the associated brain diseases impose a major social and economic burden. Therefore, substantial efforts have been put into revealing the lifestyle, the neurobiological and the genetic underpinnings of healthy neurocognitive aging. However, these studies take place almost exclusively in a limited number of highly-developed countries. Thus, it is an important open question to what extent their findings may generalize to neurocognitive aging in other, not yet investigated regions. The purpose of the Hungarian Longitudinal Study of Healthy Brain Aging (HuBA) is to collect multi-modal longitudinal data on healthy neurocognitive aging to address the data gap in this field in Central and Eastern Europe.MethodsWe adapted the Australian Imaging, Biomarkers and Lifestyle (AIBL) study of aging study protocol to local circumstances and collected demographic, lifestyle, mental and physical health, medication and medical history related information as well as recorded a series of magnetic resonance imaging (MRI) data. In addition, participants were also offered to participate in the collection of blood samples to assess circulating inflammatory biomarkers as well as a sleep study aimed at evaluating the general sleep quality based on multi-day collection of subjective sleep questionnaires and whole-night electroencephalographic (EEG) data.Result",
+  "authors": [
+   "Bankó ÉM",
+   "Weiss B",
+   "Hevesi I",
+   "Manga A",
+   "Vakli P",
+   "Havadi-Nagy M",
+   "Kelemen R",
+   "Somogyi E",
+   "Homolya I",
+   "Bihari A",
+   "Simon Á",
+   "Nárai Á",
+   "Tóth K",
+   "Báthori N",
+   "Tomacsek V",
+   "Horváth A",
+   "Kamondi A",
+   "Racsmány M",
+   "Dénes Á",
+   "Simor P",
+   "Kovács T",
+   "Hermann P",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "\"Momentum\" Laboratory of Neuroimmunology, Institute of Experimental Medicine, Budapest.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest.",
+   "Department of Cognitive Science, Faculty of Natural Sciences, Budapest University of Technology and Economics, Budapest.",
+   "Department of Neurology, National Institute of Mental Health, Neurology and Neurosurgery, Budapest."
+  ],
+  "year": 2024,
+  "journal": "Ideggyogyaszati szemle",
+  "cited_by": 4,
+  "url": "https://doi.org/10.18071/isz.77.0051",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "sleep",
+   "medtech"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 3,
+   "compute": 2
   }
  },
  {
@@ -21119,6 +21632,90 @@
   }
  },
  {
+  "id": "10.1093/cercor/bhae295",
+  "doi": "10.1093/cercor/bhae295",
+  "title": "Contribution of the lateral occipital and parahippocampal cortices to pattern separation of objects and contexts",
+  "abstract": "Contextual features are integral to episodic memories; yet, we know little about context effects on pattern separation, a hippocampal function promoting orthogonalization of overlapping memory representations. Recent studies suggested that various extrahippocampal brain regions support pattern separation; however, the specific role of the parahippocampal cortex-a region involved in context representation-in pattern separation has not yet been studied. Here, we investigated the contribution of the parahippocampal cortex (specifically, the parahippocampal place area) to context reinstatement effects on mnemonic discrimination, using functional magnetic resonance imaging. During scanning, participants saw object images on unique context scenes, followed by a recognition task involving the repetitions of encoded objects or visually similar lures on either their original context or a lure context. Context reinstatement at retrieval improved item recognition but hindered mnemonic discrimination. Crucially, our region of interest analyses of the parahippocampal place area and an object-selective visual area, the lateral occipital cortex indicated that while during successful mnemonic decisions parahippocampal place area activity decreased for old contexts compared to lure contexts irrespective of object novelty, lateral occipital cortex activity differentiated between old and lure obj",
+  "authors": [
+   "Bencze D",
+   "Marián M",
+   "Szőllősi Á",
+   "Pajkossy P",
+   "Nemecz Z",
+   "Keresztes A",
+   "Hermann P",
+   "Vidnyánszky Z",
+   "Racsmány M"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Magyar Tudósok Körútja 2, Budapest 1117, Hungary.",
+   "Cognitive Medicine Research Group, Competence Centre for Neurocybernetics of the Life Sciences Cluster of the Centre of Excellence for Interdisciplinary Research, Development and Innovation of the University of Szeged, University of Szeged, Dugonics tér 13., Szeged 6720, Hungary.",
+   "Department of Cognitive Science, Budapest University of Technology and Economics, Egry József utca 1., Budapest 1111, Hungary.",
+   "Doctoral School of Psychology, ELTE Eötvös Loránd University, Izabella utca 46., Budapest 1064, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Cerebral cortex (New York, N.Y. : 1991)",
+  "cited_by": 6,
+  "url": "https://doi.org/10.1093/cercor/bhae295",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 34,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 4,
+   "importance": 3,
+   "speciality": 4,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1162/jocn_a_02173",
+  "doi": "10.1162/jocn_a_02173",
+  "title": "Finding Pattern in the Noise: Persistent Implicit Statistical Knowledge Impacts the Processing of Unpredictable Stimuli",
+  "abstract": "Humans can extract statistical regularities of the environment to predict upcoming events. Previous research recognized that implicitly acquired statistical knowledge remained persistent and continued to influence behavior even when the regularities were no longer present in the environment. Here, in an fMRI experiment, we investigated how the persistence of statistical knowledge is represented in the brain. Participants (n = 32) completed a visual, four-choice, RT task consisting of statistical regularities. Two types of blocks constantly alternated with one another throughout the task: predictable statistical regularities in one block type and unpredictable ones in the other. Participants were unaware of the statistical regularities and their changing distribution across the blocks. Yet, they acquired the statistical regularities and showed significant statistical knowledge at the behavioral level not only in the predictable blocks but also in the unpredictable ones, albeit to a smaller extent. Brain activity in a range of cortical and subcortical areas, including early visual cortex, the insula, the right inferior frontal gyrus, and the right globus pallidus/putamen contributed to the acquisition of statistical regularities. The right insula, inferior frontal gyrus, and hippocampus as well as the bilateral angular gyrus seemed to play a role in maintaining this statistical k",
+  "authors": [
+   "Kóbor A",
+   "Janacsek K",
+   "Hermann P",
+   "Zavecz Z",
+   "Varga V",
+   "Csépe V",
+   "Vidnyánszky Z",
+   "Kovács G",
+   "Nemeth D"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "Centre of Thinking and Learning, Institute for Lifecourse Development, School of Human Sciences, University of Greenwich, United Kingdom.",
+   "ELTE Eötvös Loránd University & HUN-REN Research Centre for Natural Sciences, Hungary.",
+   "ELTE Eötvös Loránd University, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Journal of cognitive neuroscience",
+  "cited_by": 8,
+  "url": "https://doi.org/10.1162/jocn_a_02173",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 34,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 5,
+   "compute": 2
+  }
+ },
+ {
   "id": "10.1038/s42003-024-07094-5",
   "doi": "10.1038/s42003-024-07094-5",
   "title": "Profiling the transcriptomic age of single-cells in humans",
@@ -21188,6 +21785,48 @@
    "innovation": 3,
    "importance": 2,
    "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1007/s10802-024-01190-0",
+  "doi": "10.1007/s10802-024-01190-0",
+  "title": "Amygdala Volume is Associated with ADHD Risk and Severity Beyond Comorbidities in Adolescents: Clinical Testing of Brain Chart Reference Standards",
+  "abstract": "Understanding atypicalities in ADHD brain correlates is a step towards better understanding ADHD etiology. Efforts to map atypicalities at the level of brain structure have been hindered by the absence of normative reference standards. Recent publication of brain charts allows for assessment of individual variation relative to age- and sex-adjusted reference standards and thus estimation not only of case-control differences but also of intraindividual prediction.MethodsAim was to examine, whether brain charts can be applied in a sample of adolescents (N = 140, 38% female) to determine whether atypical brain subcortical and total volumes are associated with ADHD at-risk status and severity of parent-rated symptoms, accounting for self-rated anxiety and depression, and parent-rated oppositional defiant disorder (ODD) as well as motion.ResultsSmaller bilateral amygdala volume was associated with ADHD at-risk status, beyond effects of comorbidities and motion, and smaller bilateral amygdala volume was associated with inattention and hyperactivity/impulsivity, beyond effects of comorbidities except for ODD symptoms, and motion.ConclusionsIndividual differences in amygdala volume meaningfully add to estimating ADHD risk and severity. Conceptually, amygdalar involvement is consistent with behavioral and functional imaging data on atypical reinforcement sensitivity as a marker of ADHD-",
+  "authors": [
+   "Nárai Á",
+   "Hermann P",
+   "Rádosi A",
+   "Vakli P",
+   "Weiss B",
+   "Réthelyi JM",
+   "Bunford N",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Clinical and Developmental Neuropsychology Research Group, Institute of Cognitive Neuroscience and Psychology, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bunford.nora@ttk.hu."
+  ],
+  "year": 2024,
+  "journal": "Research on child and adolescent psychopathology",
+  "cited_by": 5,
+  "url": "https://doi.org/10.1007/s10802-024-01190-0",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging",
+   "medtech"
+  ],
+  "startup_score": 33,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
+  "ratings": {
+   "innovation": 3,
+   "importance": 3,
+   "speciality": 4,
    "compute": 2
   }
  },
@@ -21493,6 +22132,45 @@
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
   "budapest_link": "author",
+  "ratings": {
+   "innovation": 3,
+   "importance": 2,
+   "speciality": 3,
+   "compute": 2
+  }
+ },
+ {
+  "id": "10.1038/s41598-024-71458-4",
+  "doi": "10.1038/s41598-024-71458-4",
+  "title": "Operatic voices engage the default mode network in professional opera singers",
+  "abstract": "Extensive research with musicians has shown that instrumental musical training can have a profound impact on how acoustic features are processed in the brain. However, less is known about the influence of singing training on neural activity during voice perception, particularly in response to salient acoustic features, such as the vocal vibrato in operatic singing. To address this gap, the present study employed functional magnetic resonance imaging (fMRI) to measure brain responses in trained opera singers and musically untrained controls listening to recordings of opera singers performing in two distinct styles: a full operatic voice with vibrato, and a straight voice without vibrato. Results indicated that for opera singers, perception of operatic voice led to differential fMRI activations in bilateral auditory cortical regions and the default mode network. In contrast, musically untrained controls exhibited differences only in bilateral auditory cortex. These results suggest that operatic singing training triggers experience-dependent neural changes in the brain that activate self-referential networks, possibly through embodiment of acoustic features associated with one's own singing style.",
+  "authors": [
+   "Bihari A",
+   "Nárai Á",
+   "Kleber B",
+   "Zsuga J",
+   "Hermann P",
+   "Vidnyánszky Z"
+  ],
+  "affiliations": [
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. bihari.adel@ttk.hu.",
+   "Brain Imaging Centre, HUN-REN Research Centre for Natural Sciences, Budapest, Hungary. vidnyanszky.zoltan@ttk.hu.",
+   "Center for Music in the Brain, Department of Clinical Medicine, Aarhus University and The Royal Academy of Music, Aarhus/Aalborg, Denmark."
+  ],
+  "year": 2024,
+  "journal": "Scientific reports",
+  "cited_by": 1,
+  "url": "https://doi.org/10.1038/s41598-024-71458-4",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "imaging"
+  ],
+  "startup_score": 32,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong",
   "ratings": {
    "innovation": 3,
    "importance": 2,
