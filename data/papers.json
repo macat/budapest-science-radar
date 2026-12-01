@@ -955,6 +955,41 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1186/s12917-026-05294-1",
+  "doi": "10.1186/s12917-026-05294-1",
+  "title": "Recognising dog movement with behaviour-specific machine learning models: bout length as a biologically relevant parameter for window size",
+  "abstract": "BACKGROUND: Machine learning methods are widely used to detect behavioural data patterns. Although these new mathematical methods are useful tools, the interpretation of the results are often ambivalent unless biologically relevant parameters are included in the analyses. In case of classical (non-neural) machine learning (ML) methods, a crucial first step in time series data analysis is to determine the window length for which the features are computed as input variables for the ML training phase. The bout length of behaviours could be a relevant parameter to determine the window length used by the machine learning methods. METHODS: In this research the movements of dogs were observed. Eight behaviours were defined and motion data was collected using a smartwatch attached to the collar of the dogs. The behaviour sequences of 56 freely moving dogs of various breeds were analysed by using a specific software (SensDog by CEM Inc.). Behaviour recognition was based on binary classification evaluated with a Light Gradient Boosted Machine (LGBM) learning algorithm. For signal processing, sliding window technique was used to find the best window size for the analysis of each behavior. RESULTS: Results showed that for all behaviours, the best recognition was obtained when the window size corresponded to the median bout length of that particular behaviour. CONCLUSIONS: In summary, the m",
+  "authors": [
+   "Csizmadia G",
+   "Daróczy B",
+   "Ferdinandy B",
+   "Nagy B",
+   "Miklósi Á"
+  ],
+  "affiliations": [
+   "AI Laboratory, Institute for Computer Science and Control, HUN-REN SZTAKI, Budapest, Hungary.",
+   "Department of Artificial Intelligence, Eötvös Lóránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Lóránd University, Budapest, Hungary.",
+   "Department of Ethology, Eötvös Lóránd University, Budapest, Hungary. csizmadia.gabor.tamas@ttk.elte.hu."
+  ],
+  "year": 2026,
+  "journal": "BMC veterinary research",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1186/s12917-026-05294-1",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai"
+  ],
+  "startup_score": 50,
+  "startup_signals": [
+   "algorithm",
+   "software"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.neuron.2026.01.004",
   "doi": "10.1016/j.neuron.2026.01.004",
   "title": "Movement-stabilized three-dimensional optical recordings of membrane potential changes and calcium dynamics in hippocampal CA1 dendrites",
@@ -2577,6 +2612,39 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1038/s41598-026-60420-1",
+  "doi": "10.1038/s41598-026-60420-1",
+  "title": "Uncertainty aware stochastic sampling for efficient object detection",
+  "abstract": "The effectiveness of deep learning models is strongly influenced by the quality of training data. Traditional training approaches assume that all samples contribute equally to the learning process, leading to uniform data sampling. However, this assumption overlooks the substantial variation in informational content across samples. This paper introduces a novel and computationally lightweight data prioritization methodology for object detection that dynamically adjusts the sampling probability of training data according to its relevance during learning.The proposed Relative Detection Error (RDE) is a new temporal instability metric defined in a joint classification-regression setting, where classification corresponds to object category prediction and regression corresponds to bounding-box parameter estimation. By explicitly quantifying prediction variability over time, RDE identifies samples with higher learning value and guides an exploration-regularized stochastic sampling policy. As a result, the method improves both classification and localization accuracy while imposing minimal computational overhead and integrating seamlessly into standard training pipelines. The approach is validated using YOLO architectures on diverse datasets, demonstrating consistent improvements and strong generalization across models and domains. Experimental results show that prioritizing high-valu",
+  "authors": [
+   "Balogh CL",
+   "Pap B",
+   "Kővári B",
+   "Bécsi T"
+  ],
+  "affiliations": [
+   "Asura Technologies Ltd., Budapest, H-1122, Hungary.",
+   "Department of Control for Transportation and Vehicle Systems, Faculty of Transportation Engineering and Vehicle Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111, Budapest, Hungary.",
+   "Department of Control for Transportation and Vehicle Systems, Faculty of Transportation Engineering and Vehicle Engineering, Budapest University of Technology and Economics, Műegyetem rkp. 3., H-1111, Budapest, Hungary. becsi.tamas@kjk.bme.hu.",
+   "Systems and Control Laboratory, HUN-REN Institute for Computer Science and Control (SZTAKI), Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-026-60420-1",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 38,
+  "startup_signals": [
+   "dataset",
+   "pipeline"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1002/advs.77795",
   "doi": "10.1002/advs.77795",
   "title": "Adaptive Network Stabilization Despite Profound Structural Reorganization in Human Organotypic Cultures",
@@ -3867,6 +3935,36 @@
   "startup_score": 33,
   "startup_signals": [
    "real-time"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.34133/csbj.0019",
+  "doi": "10.34133/csbj.0019",
+  "title": "Improving Face Age Prediction by Using Multiple-Angle Photos",
+  "abstract": "Face photo-based age provides a cost-effective and readily accessible tool for biological age studies. However, artificial intelligence-based face photo age models were usually trained on a single front-view photo per subject. Here, we hypothesized that face photo-based age prediction performance might be improved by using multiple photos of the same subject at the same time, captured from different angles. To test this hypothesis, we used an available dataset containing mugshots and developed age prediction models trained on (a) only front-view images, (b) only the side-view images, and (c) both front and side images. We found that accurate age prediction is possible using side photos despite the smaller facial area compared to front-facing photos [mean absolute error (MAE) = 3.1 years for the front-view and MAE = 3.7 years for the side-view images]. The age prediction performance further improved by using 2 images from one person at the same time, captured from 2 different angles, front and side (MAE = 2.88 years). We found that subjects who age faster based on front-view face photos generally age faster based on side-view face photos. We also found that side-view models handle the rotation of the face better compared to the front-view model. In summary, we showed that 2 photos of the face at different angles can slightly improve age prediction and may provide a more robust a",
+  "authors": [
+   "Bárdos-Deák B",
+   "Király B",
+   "Kerepesi C"
+  ],
+  "affiliations": [
+   "HUN-REN-SZTAKI-SU Rejuvenation Research Group, Office for Supported Research Groups (TKI), Hungarian Research Network (HUN-REN), Budapest, Hungary.",
+   "Institute for Computer Science and Control (SZTAKI), Hungarian Research Network (HUN-REN), Budapest, Hungary.",
+   "Institute of Mathematics, Budapest University of Technology and Economics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Computational and structural biotechnology journal",
+  "cited_by": 0,
+  "url": "https://doi.org/10.34133/csbj.0019",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
@@ -5334,6 +5432,74 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1038/s41390-026-05237-4",
+  "doi": "10.1038/s41390-026-05237-4",
+  "title": "Automated neonatal sleep positioning assessment by video monitoring and machine learning",
+  "abstract": "BackgroundProper positioning during sleep is critical for musculoskeletal and neurological development of preterm neonates, yet current manual assessment methods are time-intensive and subject to inter-observer variability.MethodsIn this proof-of-concept study, we retrospectively investigated body alignment (supine, prone, right lateral, left lateral, semi-prone) and positioning of infants during sleep episodes. We used the Infant Positioning Assessment Tool (IPAT) scoring from recordings obtained during daily routine care at two NICUs. Anatomical keypoints were annotated manually and used for fine-tuning the ViTPose pose estimator and as input for machine learning classifiers to predict alignment and suboptimal positioning.ResultsA total of 1510 images from 50 stable preterm neonates during their quiet periods in closed incubators (gestational age 23-36 weeks) were assessed. Posture classification of five categories achieved a macro F1-score = 0.80 (95% CI: 0.74, 0.86). Suboptimal positioning prediction reached AUROC = 0.86 (0.79, 0.87) and AUPRC = 0.69 (0.59, 0.79). Input image to decision arrangement yielded AUROC = 0.87 (0.84, 0.92) and AUPRC = 0.70 (0.61, 0.82).ConclusionsVideo-based automated posture and positioning assessment is feasible, enabling continuous monitoring and early warning of positioning-related complications.ImpactPositioning of preterm neonates is critica",
+  "authors": [
+   "Földesy P",
+   "Varga J",
+   "Nagy Á",
+   "Fehér F",
+   "Róka ZL",
+   "Antal Á",
+   "Jánoki IG",
+   "Szabó M"
+  ],
+  "affiliations": [
+   "Department of Neonatology, Pediatric Center, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Péter Pázmány Catholic University, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control - SZTAKI, Budapest, Hungary. foldesy.peter@sztaki.hun-ren.hu."
+  ],
+  "year": 2026,
+  "journal": "Pediatric research",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41390-026-05237-4",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "sleep"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41524-026-02114-w",
+  "doi": "10.1038/s41524-026-02114-w",
+  "title": "Morphology prediction of small nanoparticles in any orientation from single electron micrographs",
+  "abstract": "Accurate and automated data analysis for transmission electron microscopy will enable new high-throughput experiments that can reveal atomic-scale structure-property relationships for many functional materials. A key challenge in this pursuit is scalable three-dimensional structure prediction from single two-dimensional images. Existing tomographic and atom-counting approaches require either high electron doses, complex acquisition schemes, or the object in specific orientations, limiting experimental design. Here, we introduce a diffusion-based generative workflow that predicts the three-dimensional morphology of nanoscale objects directly from a single scanning/transmission electron micrograph. Applied to sub-5 nm platinum nanoparticles on ceria, it successfully predicts reasonable structures across diverse particle morphologies and imaging orientations. Combined with automated data acquisition in operando experiments, we believe techniques like this could be an essential part in relating ensemble-level structural variation and dynamics with performance, particularly fitting for heterogeneous catalysis.",
+  "authors": [
+   "Eliasson H",
+   "Wang F",
+   "Wang X",
+   "Barath D",
+   "Pollefeys M",
+   "Erni R"
+  ],
+  "affiliations": [
+   "Computer Vision and Geometry Group, Department of Computer Science, ETH Zurich, Universitätstrasse 6, Zürich, Switzerland.",
+   "Electron Microscopy Center, Empa - Swiss Federal Laboratories for Materials Science and Technology, Überlandstrasse 129, Dübendorf, Switzerland.",
+   "Machine Perception Research Laboratory, HUN-REN SZTAKI, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "npj computational materials",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41524-026-02114-w",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "imaging",
+   "materials"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41434-025-00567-0",
   "doi": "10.1038/s41434-025-00567-0",
   "title": "Overcoming matrix effects in AAV neutralization assays with a constant serum concentration approach",
@@ -6053,6 +6219,42 @@
   "startup_score": 25,
   "startup_signals": [
    "diagnostic"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1111/acel.70467",
+  "doi": "10.1111/acel.70467",
+  "title": "Physical Fitness Is Negatively Associated With DNA Methylation-Based Risk of Aging-Related Diseases",
+  "abstract": "Physical fitness is a key determinant of health, yet the molecular pathways linking fitness to the risk of aging-related diseases remain unclear. We examined associations between DNA methylation-based protein level estimates (EpiScores) and five fitness traits-VO2max, GripStrength, JumpMax, body mass index (BMI), and cognition-in a cohort of 290 mostly old individuals (mean age of 60 ± 11 years). EpiScores for 109 plasma proteins were obtained using the MethylDetectR tool and tested for associations with fitness traits. We found 33 significant fitness predictor-EpiScore associations independent from age and sex. Integration with available EpiScore-disease associations revealed overlapping pathways linking fitness and chronic disease risk. We found 51 fitness predictor-disease associations based on EpiScores. The BMI was positively associated with diabetes, stroke, ischemic heart disease, lung cancer, COPD, IBD, and depression, while showing a negative association with rheumatoid arthritis. Cognition was negatively associated with rheumatoid arthritis, depression, and COPD. GripStrength showed negative associations with diabetes and COPD. Finally, jump performance was negatively associated with diabetes, stroke, lung cancer, rheumatoid arthritis, and COPD. We also developed a workflow for evaluating patient-level disease risk by using DNA methylation and fitness measurements. Th",
+  "authors": [
+   "Nasser S",
+   "Keringer J",
+   "Gu Y",
+   "Boldogh I",
+   "Ba X",
+   "Higuchi M",
+   "Kerepesi C",
+   "Radak Z"
+  ],
+  "affiliations": [
+   "Department of Microbiology and Immunology, University of Texas Medical Branch at Galveston, Galveston, Texas, USA.",
+   "Division of Human Health, Key Laboratory of Molecular Epigenetics of Ministry of Education, Northeast Normal University, Changchun, China.",
+   "Doctoral School, and Research Center for Molecular Exercise Science, Hungarian University of Sport Science, Budapest, Hungary.",
+   "Faculty of Informatics, Eötvös Loránd University (ELTE), Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Aging cell",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1111/acel.70467",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "patient"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
@@ -6809,6 +7011,49 @@
   "budapest_link": "author"
  },
  {
+  "id": "10.1002/advs.202506109",
+  "doi": "10.1002/advs.202506109",
+  "title": "Human Brain Cell-Type-Specific Aging Clocks Based on Single-Nuclei Transcriptomics",
+  "abstract": "Aging is the primary risk factor for most neurodegenerative diseases, yet the cell-type-specific progression of brain aging remains poorly understood. Here, human cell-type-specific transcriptomic aging clocks are developed using high-quality single-nucleus RNA sequencing data from post mortem human prefrontal cortex tissue of 31 donors aged 18-94 years, encompassing 73,941 high-quality nuclei. Distinct transcriptomic changes are observed across major cell types, including upregulation of inflammatory response genes in microglia from older samples. Aging clocks trained on each major cell type accurately predict chronological age, capture biologically relevant pathways, and remain robust in independent single-nucleus RNA-sequencing datasets, underscoring their broad applicability. Notably, cell-type-specific age acceleration is identified in individuals with Alzheimer's disease and schizophrenia, suggesting altered aging trajectories in these conditions. These findings demonstrate the feasibility of cell-type-specific transcriptomic clocks to measure biological aging in the human brain and highlight potential mechanisms of selective vulnerability in neurodegenerative diseases.",
+  "authors": [
+   "Muralidharan C",
+   "Zakar-Polyák E",
+   "Adami A",
+   "Abbas AA",
+   "Sharma Y",
+   "Garza R",
+   "Johansson JG",
+   "Atacho DAM",
+   "Renner É",
+   "Palkovits M",
+   "Kerepesi C",
+   "Jakobsson J",
+   "Pircs K"
+  ],
+  "affiliations": [
+   "Doctoral School of Informatics, Eötvös Loránd University, Budapest, 1053, Hungary.",
+   "HUN-REN-SZTAKI-SU Rejuvenation Research Group, Office for Supported Research Groups (TKI), Hungarian Research Network (HUN-REN), Budapest, 1052, Hungary.",
+   "Human Brain Tissue Bank, Semmelweis University, Budapest, 1094, Hungary.",
+   "Hungarian Centre of Excellence for Molecular Medicine - Semmelweis University (HCEMM-SU), Neurobiology and Neurodegenerative Diseases Research Group, Budapest, 1094, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "cited_by": 12,
+  "url": "https://doi.org/10.1002/advs.202506109",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 49,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41586-024-08325-9",
   "doi": "10.1038/s41586-024-08325-9",
   "title": "Synaptic basis of feature selectivity in hippocampal neurons",
@@ -7151,6 +7396,39 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/healthcare13161974",
+  "doi": "10.3390/healthcare13161974",
+  "title": "Systematic Review and Meta-Analysis of Risk Factors for Dehydration and the Development of a Predictive Scoring System",
+  "abstract": "Background: Dehydration is a prevalent and potentially serious condition, particularly affecting vulnerable populations such as children and older adults. Prompt recognition and intervention are critical for preventing associated complications. Methods: A systematic review and meta-analysis were conducted, registered in PROSPERO (CRD42024594780), to identify key clinical and demographic risk factors associated with dehydration. A comprehensive search of PubMed, Scopus, and the Cochrane Library was performed for studies published between 2000 and 2024. The risk of bias in included studies was assessed using the Newcastle-Ottawa Scale and the Cochrane Risk-of-Bias (RoB) tool. Ten studies met the inclusion criteria for quantitative synthesis. Based on pooled diagnostic metrics, a preliminary scoring tool was developed for dehydration risk stratification. Results: The pooled sensitivity and specificity of common clinical signs, such as thirst, dry mouth, and dark urine, were 85% (95% CI: 80-90%) and 70% (95% CI: 65-75%), respectively. The positive predictive value (PPV) was 75%, and the negative predictive value (NPV) was 80%. Pediatric subgroup analysis yielded the most robust data, while data for adult and elderly populations were limited. A conceptual risk scoring system was proposed based on relative diagnostic utility, though it has not yet been externally validated. Conclusio",
+  "authors": [
+   "Ogbolu MO",
+   "Eniade OD",
+   "Kozlovszky M"
+  ],
+  "affiliations": [
+   "BioTech Research Center, University Research and Innovation Center, Óbuda University, Bécsi Street 96/B, 1034 Budapest, Hungary.",
+   "Department of Epidemiology and Medical Statistics, College of Medicine, University of Ibadan, CW22+H4W, Queen Elizabeth II Road, Agodi, Ibadan 200285, Nigeria.",
+   "International Foundation Against Infectious Disease in Nigeria (IFAIN), 6A, Dutse Street, War College Estate, Gwarimpa, Abuja 900108, Nigeria.",
+   "John von Neumann Faculty of Informatics, Óbuda University, Bécsi Street 96/B, 1034 Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Healthcare (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/healthcare13161974",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 42,
+  "startup_signals": [
+   "diagnostic",
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41592-024-02554-6",
   "doi": "10.1038/s41592-024-02554-6",
   "title": "Moculus: an immersive virtual reality system for mice incorporating stereo vision",
@@ -7299,6 +7577,47 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-89339-9",
+  "doi": "10.1038/s41598-025-89339-9",
+  "title": "Machine learning prediction of breast cancer local recurrence localization, and distant metastasis after local recurrences",
+  "abstract": "Local recurrences (LR) can occur within residual breast tissue, chest wall, skin, or newly formed scar tissue. Artificial intelligence (AI) technologies can extract a wide range of tumor features from large datasets helping in oncological decision-making. Recently, machine learning (ML) models have been developed to predict breast cancer recurrence or distant metastasis (DM). However, there is still a lack of models that consider the localization of LR as a tumor feature. To address this gap, here, we analysed data from 154 patients including pathological, clinical, and follow-up data (with an average follow-up of 133.16 months) on both primary tumors (PT) and recurrences. By using ML methods we predicted the localization of LR and the occurrence of DM after LR. The performance (ROC AUC) of the best ML models was 0.75, and 0.69 for predicting LR in breast parenchyma, and surgical scar tissue, respectively, and 0.74 for predicting DM after LR. We identified recurrence localization, and the time elapsed between the detection of primary breast carcinoma and the recurrence, and adjuvant chemotherapy as the most important features associated with further DM. We conclude that combining traditional prognostic factors with ML may provide important tools in the risk assessment of patients with breast LR.",
+  "authors": [
+   "Kovács KA",
+   "Kerepesi C",
+   "Rapcsák D",
+   "Madaras L",
+   "Nagy Á",
+   "Takács A",
+   "Dank M",
+   "Szentmártoni G",
+   "Szász AM",
+   "Kulka J",
+   "Tőkés AM"
+  ],
+  "affiliations": [
+   "Department of Internal Medicine and Oncology, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary.",
+   "Department of Pathology, Forensic and Insurance Medicine, Semmelweis University, Budapest, Hungary. tokes.anna.maria@semmelweis.hu."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 8,
+  "url": "https://doi.org/10.1038/s41598-025-89339-9",
+  "source": "Europe PMC",
+  "themes": [
+   "ai",
+   "medtech"
+  ],
+  "startup_score": 40,
+  "startup_signals": [
+   "patient",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
   "budapest_link": "strong"
  },
  {
@@ -7827,6 +8146,49 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1111/acel.70110",
+  "doi": "10.1111/acel.70110",
+  "title": "Organ Specificity and Commonality of Epigenetic Aging in Low- and High-Running Capacity Rats",
+  "abstract": "Epigenetic drift, which is gradual age-related changes in DNA methylation patterns, plays a significant role in aging and age-related diseases. However, the relationship between exercise, epigenetics, and aging, and the molecular mechanisms underlying their interactions are poorly understood. Here, we investigated the relationship between cardiorespiratory fitness (CRF), epigenetic aging, and promoter methylation of individual genes across multiple organs in selectively bred low- and high-capacity runner (LCR and HCR) aged rats. Epigenetic clocks, trained on available rat blood-derived reduced representation bisulfite sequencing data, did not reflect differences in CRF between LCR and HCR rats across all four organs. However, we observed organ-specific differences in global mean DNA methylation and mean methylation entropy between LCR and HCR rats, and the direction of these differences was the opposite compared to the age-related changes in the rat blood. Notably, the soleus muscle exhibited the most pronounced differences in promoter methylation due to CRF. We also identified seven genes whose promoter methylation was consistently influenced by CRF in all four organs. Moreover, we found that age acceleration of the soleus muscle was significantly higher compared to the heart and the hippocampus, and significantly lower compared to the large intestine. Finally, we found that t",
+  "authors": [
+   "Kawamura T",
+   "Kerepesi C",
+   "Sarkar JP",
+   "Torma F",
+   "Bori Z",
+   "Zhou L",
+   "Bakonyi P",
+   "Kolonics A",
+   "Balogh L",
+   "Higuchi M",
+   "Pillár V",
+   "Pircs K",
+   "Koch LG",
+   "Britton SL",
+   "Koltai E",
+   "Radak Z"
+  ],
+  "affiliations": [
+   "Department of Anesthesiology, University of Michigan, Ann Arbor, Michigan, USA.",
+   "Department of Bioengineering, Sapientia Hungarian University of Transylvania, Miercurea Ciuc, Romania.",
+   "Department of Physiology and Pharmacology, The University of Toledo College of Medicine and Life Sciences, Toledo, Ohio, USA.",
+   "Doctoral School of Informatics, Faculty of Informatics, Eötvös Loránd University, Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Aging cell",
+  "cited_by": 8,
+  "url": "https://doi.org/10.1111/acel.70110",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro",
+   "medtech"
+  ],
+  "startup_score": 34,
+  "startup_signals": [],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1113/jp286284",
   "doi": "10.1113/jp286284",
   "title": "Synaptic communication within the microcircuits of pyramidal neurons and basket cells in the mouse prefrontal cortex",
@@ -8223,6 +8585,40 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1016/j.crfs.2025.100982",
+  "doi": "10.1016/j.crfs.2025.100982",
+  "title": "How to measure consumer's inconsistency in sensory testing?",
+  "abstract": "Consumer sensory testing is the basis for determining directions of product development in the food industry. However, while compliance assessment by trained and expert assessors is well developed, few information is available on testing consumer consistency. Therefore, we provide a statistical framework to rank assessors and attributes according to the level of inconsistency, as well as to identify inconsistent assessors, based on Kendall rank correlation coefficients. The detection of (in)consistency requires evaluations on two connected scales. The suggested approach is illustrated by data from sensory tests of biscuits enriched with three pollens at different levels. 100 consumers evaluated the samples on two different scales (nine category monotonic ascending hedonic response scale, five-category just about right (JAR) intensity scale). The 88 consistent assessors are found using a wider range of both the liking scale and JAR scale than the 12 inconsistent assessors whose evaluations do not have a significantly negative rank correlation. Future consumer tests are recommended to include multiple scales. The proposed framework aims to identify and even filter out the potentially biasing inconsistent evaluations. Questions on attributes leading to highly inconsistent responses should be reconsidered in future sensory tests on the same food product.",
+  "authors": [
+   "Sipos L",
+   "Ágoston KC",
+   "Biró P",
+   "Bozóki S",
+   "Csató L"
+  ],
+  "affiliations": [
+   "Department of Operations Research and Actuarial Sciences, Institute of Operations and Decision Sciences, Corvinus University of Budapest, Hungary.",
+   "Department of Postharvest, Commercial and Sensory Science, Institute of Food Science and Technology, Hungarian University of Agriculture and Life Sciences, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control (HUN-REN SZTAKI), Laboratory on Engineering and Management Intelligence, Research Group of Operations Research and Decision Systems, Budapest, Hungary.",
+   "HUN-REN Institute of Economics, Centre for Economic and Regional Studies (HUN-REN KRTK), Budapest, Hungary."
+  ],
+  "year": 2025,
+  "journal": "Current research in food science",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1016/j.crfs.2025.100982",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 31,
+  "startup_signals": [
+   "sensor",
+   "framework"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1101/2025.04.30.651383",
   "doi": "10.1101/2025.04.30.651383",
   "title": "CoreTIA: a modular, statistically robust transduction inhibition assay for AAV neutralization",
@@ -8291,6 +8687,72 @@
    "diagnostic"
   ],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1038/s41598-025-10575-0",
+  "doi": "10.1038/s41598-025-10575-0",
+  "title": "An improved observer design approach for autonomous vehicles using error-based ultra-local model",
+  "abstract": "The paper presents a novel observer design method for an autonomous vehicle-oriented estimation problem. The design process combines two approaches: the Linear Parameter Varying framework and the error-based ultra-local model. The main goal of the error-based ultra-local model is to deal with the uncertainties and the nonlinearities of the model, whose effects cannot be taken into account during the modeling process. In this way, the performance of the LPV-based observer can be significantly improved. The proposed method is implemented for the estimation of the lateral velocity. The efficiency and the operation of the observer algorithm are presented through simulations in CarMaker and using real test measurements from ZalaZone proving ground.",
+  "authors": [
+   "Fenyes D",
+   "Hegedus T",
+   "Nemeth B",
+   "Gaspar P"
+  ],
+  "affiliations": [
+   "Department of Control for Transportation and Vehicle Systems, Budapest University of Technology and Economics, Stoczek u. 2, 1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control (SZTAKI), Kende u. 13-17, 1111, Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control (SZTAKI), Kende u. 13-17, 1111, Budapest, Hungary. daniel.fenyes@sztaki.hu."
+  ],
+  "year": 2025,
+  "journal": "Scientific reports",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1038/s41598-025-10575-0",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "algorithm",
+   "framework"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/fsn3.70684",
+  "doi": "10.1002/fsn3.70684",
+  "title": "Trends and Directions of Preference Elicitation and Assessment in Food Science: Single-, Pair-, and Multi-Criteria Ranking Methods",
+  "abstract": "Different ranking methods have long been used in sensory testing. Their diffusion was mainly due to their simplicity, their standardized methods, their software support, and their wide range of applications. However, a number of research and industrial problems have emerged recently that cannot be adequately solved by the standard approaches, making it necessary to apply and adapt methods from other disciplines. This article discusses the ranking methods of international sensory standardization (single-, pair-ranking methods, balanced incomplete block design (BIBD) according to the structure of standardization). We overview ranking methods in international sensory competitions. We evaluate some potential applications of ranking methodological developments pair ranking, Analytic Hierarchy Process (AHP), multi-criteria decision making (MCDM), graph theory, developed and applied by other disciplines, which are less used in sensory sciences. The principles and applications of these methodologies are summarized, and factors affecting their effectiveness and limitations are discussed. Preference modeling and quantification are key questions of decision and sensory sciences. Both areas require true, unbiased individual responses as well as their appropriate aggregation. Competitions are typically multi-criteria problems, evaluated by several decision makers. To better understand consu",
+  "authors": [
+   "Sipos L",
+   "Galambosi Z",
+   "Biró P",
+   "Csató L",
+   "Bozóki S"
+  ],
+  "affiliations": [
+   "Centre of Economic and Regional Studies, Hungarian Research Network (HUN-REN) Institute of Economics Budapest Hungary.",
+   "Institute for Computer Science and Control (SZTAKI), Hungarian Research Network (HUN-REN), laboratory on Engineering and Management Intelligence, Research Group of Operations Research and Decision Systems Budapest Hungary.",
+   "Institute of Food Science and Technology, Department of Postharvest, Commercial and Sensory Science Hungarian University of Agriculture and Life Sciences Budapest Hungary.",
+   "Institute of Operations Research and Decision Systems, Department of Operations Research and Actuarial Sciences Corvinus University of Budapest Budapest Hungary."
+  ],
+  "year": 2025,
+  "journal": "Food science & nutrition",
+  "cited_by": 2,
+  "url": "https://doi.org/10.1002/fsn3.70684",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 30,
+  "startup_signals": [
+   "sensor",
+   "software"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
   "budapest_link": "strong"
  },
  {
@@ -9088,6 +9550,37 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/s24113427",
+  "doi": "10.3390/s24113427",
+  "title": "LidPose: Real-Time 3D Human Pose Estimation in Sparse Lidar Point Clouds with Non-Repetitive Circular Scanning Pattern",
+  "abstract": "In this paper, we propose a novel, vision-transformer-based end-to-end pose estimation method, LidPose, for real-time human skeleton estimation in non-repetitive circular scanning (NRCS) lidar point clouds. Building on the ViTPose architecture, we introduce novel adaptations to address the unique properties of NRCS lidars, namely, the sparsity and unusual rosetta-like scanning pattern. The proposed method addresses a common issue of NRCS lidar-based perception, namely, the sparsity of the measurement, which needs balancing between the spatial and temporal resolution of the recorded data for efficient analysis of various phenomena. LidPose utilizes foreground and background segmentation techniques for the NRCS lidar sensor to select a region of interest (RoI), making LidPose a complete end-to-end approach to moving pedestrian detection and skeleton fitting from raw NRCS lidar measurement sequences captured by a static sensor for surveillance scenarios. To evaluate the method, we have created a novel, real-world, multi-modal dataset, containing camera images and lidar point clouds from a Livox Avia sensor, with annotated 2D and 3D human skeleton ground truth.",
+  "authors": [
+   "Kovács L",
+   "Bódis BM",
+   "Benedek C"
+  ],
+  "affiliations": [
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Práter utca 50/A, H-1083 Budapest, Hungary.",
+   "HUN-REN Institute for Computer Science and Control (SZTAKI), Kende utca 13-17, H-1111 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 4,
+  "url": "https://doi.org/10.3390/s24113427",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 44,
+  "startup_signals": [
+   "sensor",
+   "real-time",
+   "dataset"
+  ],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/clockssleep6040041",
   "doi": "10.3390/clockssleep6040041",
   "title": "Sleep Fragmentation Modulates the Neurophysiological Correlates of Cognitive Fatigue",
@@ -9329,6 +9822,36 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1038/s42003-024-07094-5",
+  "doi": "10.1038/s42003-024-07094-5",
+  "title": "Profiling the transcriptomic age of single-cells in humans",
+  "abstract": "Although aging clocks predicting the age of individual organisms have been extensively studied, the age of individual cells remained largely unexplored. Most recently single-cell omics clocks were developed for the mouse, however, extensive profiling the age of human cells is still lacking. To fill this gap, here we use available scRNA-seq data of 1,058,909 blood cells of 508 healthy, human donors (between 19 and 75 years), for developing single-cell transcriptomic clocks and predicting the age of human blood cells. By the application of the proposed cell-type-specific single-cell clocks, our main observations are that (i) transcriptomic age is associated with cellular senescence; (ii) the transcriptomic age of classical monocytes as well as naive B and T cells is decreased in moderate COVID-19 followed by an increase for some cell types in severe COVID-19; and (iii) the human embryo cells transcriptomically rejuvenated at the morulae and blastocyst stages. In summary, here we demonstrate that single-cell transcriptomic clocks are useful tools to investigate aging and rejuvenation at the single-cell level.",
+  "authors": [
+   "Zakar-Polyák E",
+   "Csordas A",
+   "Pálovics R",
+   "Kerepesi C"
+  ],
+  "affiliations": [
+   "AgeCurve Limited, Cambridge, UK.",
+   "Department of Neurology and Neurological Sciences, Stanford University School of Medicine, Stanford, CA, USA.",
+   "Doctoral School of Clinical Medicine, University of Szeged, Szeged, Hungary.",
+   "Doctoral School of Informatics, Eötvös Loránd University, Budapest, Hungary. zakar-polyak.eniko@sztaki.hun-ren.hu."
+  ],
+  "year": 2024,
+  "journal": "Communications biology",
+  "cited_by": 40,
+  "url": "https://doi.org/10.1038/s42003-024-07094-5",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 33,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1021/acsami.4c10861",
   "doi": "10.1021/acsami.4c10861",
   "title": "Seeing and Cleaving: Turn-Off Fluorophore Uncaging and Its Application in Hydrogel Photopatterning and Traceable Neurotransmitter Photocages",
@@ -9552,6 +10075,33 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.3390/s24030948",
+  "doi": "10.3390/s24030948",
+  "title": "Hologram Noise Model for Data Augmentation and Deep Learning",
+  "abstract": "This paper introduces a noise augmentation technique designed to enhance the robustness of state-of-the-art (SOTA) deep learning models against degraded image quality, a common challenge in long-term recording systems. Our method, demonstrated through the classification of digital holographic images, utilizes a novel approach to synthesize and apply random colored noise, addressing the typically encountered correlated noise patterns in such images. Empirical results show that our technique not only maintains classification accuracy in high-quality images but also significantly improves it when given noisy inputs without increasing the training time. This advancement demonstrates the potential of our approach for augmenting data for deep learning models to perform effectively in production under varied and suboptimal conditions.",
+  "authors": [
+   "Terbe D",
+   "Orzó L",
+   "Bicsák B",
+   "Zarándy Á"
+  ],
+  "affiliations": [
+   "HUN-REN Institute for Computer Science and Control (SZTAKI), 1111 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Sensors (Basel, Switzerland)",
+  "cited_by": 1,
+  "url": "https://doi.org/10.3390/s24030948",
+  "source": "Europe PMC",
+  "themes": [
+   "ai"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.3390/jcm13164845",
   "doi": "10.3390/jcm13164845",
   "title": "Serum Calcium Level at Diagnosis Can Predict Lethal Prostate Cancer Relapse",
@@ -9665,6 +10215,47 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1249/mss.0000000000003380",
+  "doi": "10.1249/mss.0000000000003380",
+  "title": "Blood Test-Based Age Acceleration Is Inversely Associated with High-Volume Sports Activity",
+  "abstract": "PurposeWe develop blood test-based aging clocks and examine how these clocks reflect high-volume sports activity.MethodsWe use blood tests and body metrics data of 421 Hungarian athletes and 283 age-matched controls (mean age, 24.1 and 23.9 yr, respectively), the latter selected from a group of healthy Caucasians of the National Health and Nutrition Examination Survey (NHANES) to represent the general population ( n = 11,412). We train two age prediction models (i.e., aging clocks) using the NHANES dataset: the first model relies on blood test parameters only, whereas the second one additionally incorporates body measurements and sex.ResultsWe find lower age acceleration among athletes compared with the age-matched controls with a median value of -1.7 and 1.4 yr, P ConclusionsWe develop and apply blood test-based aging clocks to adult athletes and healthy controls. The data suggest that high-volume sports activity is associated with slowed biological aging. Here, we propose an alternative, promising application of routine blood tests.",
+  "authors": [
+   "Juhász V",
+   "Ország A",
+   "Balla D",
+   "Szabó L",
+   "Sydó N",
+   "Kiss O",
+   "Csulak E",
+   "Babity M",
+   "Dohy Z",
+   "Skoda R",
+   "Becker D",
+   "Merkely B",
+   "Benczúr A",
+   "Vágó H",
+   "Kerepesi C"
+  ],
+  "affiliations": [
+   "Heart and Vascular Centre, Semmelweis University, Budapest, HUNGARY.",
+   "Institute for Computer Science and Control (SZTAKI), Hungarian Research Network (HUN-REN), Budapest, HUNGARY."
+  ],
+  "year": 2024,
+  "journal": "Medicine and science in sports and exercise",
+  "cited_by": 3,
+  "url": "https://doi.org/10.1249/mss.0000000000003380",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 26,
+  "startup_signals": [
+   "dataset"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1186/s11658-024-00619-0",
   "doi": "10.1186/s11658-024-00619-0",
   "title": "Monitoring correlates of SARS-CoV-2 infection in cell culture using a two-photon-active calcium-sensitive dye",
@@ -9774,6 +10365,103 @@
   "startup_signals": [
    "patient"
   ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1371/journal.pone.0303155",
+  "doi": "10.1371/journal.pone.0303155",
+  "title": "Constructing and sampling partite, 3-uniform hypergraphs with given degree sequence",
+  "abstract": "Partite, 3-uniform hypergraphs are 3-uniform hypergraphs in which each hyperedge contains exactly one point from each of the 3 disjoint vertex classes. We consider the degree sequence problem of partite, 3-uniform hypergraphs, that is, to decide if such a hypergraph with prescribed degree sequences exists. We prove that this decision problem is NP-complete in general, and give a polynomial running time algorithm for third almost-regular degree sequences, that is, when each degree in one of the vertex classes is k or k - 1 for some fixed k, and there is no restriction for the other two vertex classes. We also consider the sampling problem, that is, to uniformly sample partite, 3-uniform hypergraphs with prescribed degree sequences. We propose a Parallel Tempering method, where the hypothetical energy of the hypergraphs measures the deviation from the prescribed degree sequence. The method has been implemented and tested on synthetic and real data. It can also be applied for χ2 testing of contingency tables. We have shown that this hypergraph-based χ2 test is more sensitive than the standard χ2 test. The extra sensitivity is especially advantageous on small data sets, where the proposed Parallel Tempering method shows promising performance.",
+  "authors": [
+   "Hubai A",
+   "Mezei TR",
+   "Béres F",
+   "Benczúr A",
+   "Miklós I"
+  ],
+  "affiliations": [
+   "HUN-REN Rényi Institute, Budapest, Hungary.",
+   "HUN-REN SZTAKI, Budapest, Hungary.",
+   "Széchenyi University, Győr, Hungary."
+  ],
+  "year": 2024,
+  "journal": "PloS one",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1371/journal.pone.0303155",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "algorithm"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/healthcare12060665",
+  "doi": "10.3390/healthcare12060665",
+  "title": "Assessment of HPV Knowledge and Awareness among Students and Staff at IBB University, Niger State, Nigeria: Implications for Health Education and Prevention",
+  "abstract": "In Nigeria, statistics reveal that there is a high rate of cervical cancer among women and a significant lack of awareness surrounding Human Papillomavirus (HPV), which poses a substantial risk of HPV infection. This cross-sectional survey, conducted at Ibrahim Badamasi Babangida (IBB) University, focuses on adapting and exploring the factors that influence a 20-item scale to measure HPV knowledge, evaluating knowledge-associated patterns and HPV-associated risk factors. We examined HPV vaccination rates, infection awareness, vaccine awareness, and the impact of ethnicity on HPV knowledge. Various validated forms were adapted to measure HPV awareness and knowledge. Non-parametric tests addressed non-normality. Data were presented using median and IQR and categorical data were frequency-based. Bivariate tests (Mann-Witney, Kruskal Wallis) explored knowledge-associated factors, while quantile regression (75th percentile) examined HPV knowledge factors. Variables were considered statistically significant at p < 0.05. The adapted 20-item knowledge scale revealed strong reliability (Cronbach's alpha = 0.913), ensuring internal consistency. The median knowledge score was 0, with an interquartile range (IQR) of 0-5. Our findings revealed a significant lack of awareness and knowledge about HPV; only 34.8% of the population were aware of HPV infection and 25.0% were familiar with HPV va",
+  "authors": [
+   "Ogbolu MO",
+   "Kozlovszky M"
+  ],
+  "affiliations": [
+   "BioTech Research Center, University Research and Innovation Center, Óbuda University, 1034 Budapest, Hungary.",
+   "John von Neumann Faculty of Informatics, Óbuda University, 1034 Budapest, Hungary.",
+   "Medical Device Research Group, LPDS, Institute for Computer Science and Control (SZTAKI), Hungarian Research Network (HUN-REN), 1111 Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "Healthcare (Basel, Switzerland)",
+  "cited_by": 6,
+  "url": "https://doi.org/10.3390/healthcare12060665",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 22,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1371/journal.pone.0299501",
+  "doi": "10.1371/journal.pone.0299501",
+  "title": "Mathematical modeling of transdermal delivery of topical drug formulations in a dynamic microfluidic diffusion chamber in health and disease",
+  "abstract": "Mathematical models of epidermal and dermal transport are essential for optimization and development of products for percutaneous delivery both for local and systemic indication and for evaluation of dermal exposure to chemicals for assessing their toxicity. These models often help directly by providing information on the rate of drug penetration through the skin and thus on the dermal or systemic concentration of drugs which is the base of their pharmacological effect. The simulations are also helpful in analyzing experimental data, reducing the number of experiments and translating the in vitro investigations to an in-vivo setting. In this study skin penetration of topically administered caffeine cream was investigated in a skin-on-a-chip microfluidic diffusion chamber at room temperature and at 32°C. Also the transdermal penetration of caffeine in healthy and diseased conditions was compared in mouse skins from intact, psoriatic and allergic animals. In the last experimental setup dexamethasone, indomethacin, piroxicam and diclofenac were examined as a cream formulation for absorption across the dermal barrier. All the measured data were used for making mathematical simulation in a three-compartmental model. The calculated and measured results showed a good match, which findings indicate that our mathematical model might be applied for prediction of drug delivery through the",
+  "authors": [
+   "Szederkényi G",
+   "Kocsis D",
+   "Vághy MA",
+   "Czárán D",
+   "Sasvári P",
+   "Lengyel M",
+   "Naszlady MB",
+   "Kreis F",
+   "Antal I",
+   "Csépányi-Kömi R",
+   "Erdő F"
+  ],
+  "affiliations": [
+   "Department of Pharmaceutics, Semmelweis University, Budapest, Hungary.",
+   "Department of Physiology, Semmelweis University, Budapest, Hungary.",
+   "Faculty of Information Technology and Bionics, Pázmány Péter Catholic University, Budapest, Hungary.",
+   "Systems and Control Laboratory, HUN-REN Institute for Computer Science and Control (SZTAKI), Budapest, Hungary."
+  ],
+  "year": 2024,
+  "journal": "PloS one",
+  "cited_by": 4,
+  "url": "https://doi.org/10.1371/journal.pone.0299501",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 21,
+  "startup_signals": [],
   "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  }
