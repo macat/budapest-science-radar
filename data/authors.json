@@ -7931,7 +7931,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 29,
+  "s2_citation_count": 25,
+  "s2_checked": true
  },
  {
   "name": "Rácz B",
@@ -7956,7 +7959,10 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 0
+  "total_cited_in_set": 0,
+  "s2_paper_count": 32,
+  "s2_citation_count": 1553,
+  "s2_checked": true
  },
  {
   "name": "Fullajtár M",
@@ -7975,7 +7981,10 @@
    "drug-discovery",
    "general"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 14,
+  "s2_citation_count": 87,
+  "s2_checked": true
  },
  {
   "name": "Kakuszi B",
@@ -7994,7 +8003,10 @@
    "drug-discovery",
    "general"
   ],
-  "total_cited_in_set": 1
+  "total_cited_in_set": 1,
+  "s2_paper_count": 39,
+  "s2_citation_count": 259,
+  "s2_checked": true
  },
  {
   "name": "Bitter I",
