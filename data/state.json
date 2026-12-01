@@ -1,7 +1,7 @@
 {
- "runs_completed": 8,
- "next_batch": 26,
- "total_papers": 295,
+ "runs_completed": 9,
+ "next_batch": 27,
+ "total_papers": 313,
  "history": [
   {
    "batch": 0,
@@ -98,7 +98,13 @@
    "query": "AFF:\"SZTAKI\" AND PUB_YEAR:[2024 TO 2026]",
    "added": 20,
    "at": "2026-12-01T00:20:47.029450+00:00"
+  },
+  {
+   "batch": 26,
+   "query": "AFF:\"Wigner\" AND Budapest AND PUB_YEAR:[2024 TO 2026]",
+   "added": 18,
+   "at": "2026-12-01T00:50:51.106427+00:00"
   }
  ],
- "last_run": "2026-12-01T00:20:47.029450+00:00"
+ "last_run": "2026-12-01T00:50:51.106427+00:00"
 }

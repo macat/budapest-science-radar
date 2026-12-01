@@ -579,6 +579,41 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1088/1361-6560/aeaf40",
+  "doi": "10.1088/1361-6560/aeaf40",
+  "title": "Comparison of proton, helium-ion, and carbon-ion CT imaging for hadron radiotherapy using Monte Carlo simulations",
+  "abstract": "Objective. To perform a comprehensive comparative analysis of proton, helium-ion, and carbon-ion computed tomography (CT) as direct imaging modalities for hadron therapy treatment planning, focusing on relative stopping power (RSP) reconstruction accuracy and patient radiation dose.Approach. High-fidelity Monte Carlo simulations were conducted using the GATE/Geant4 platform to model a standard CTP404 phantom. RSP maps were reconstructed using two iterative algorithms: the simultaneous algebraic reconstruction technique and the Richardson-Lucy deconvolution. Imaging performance was evaluated by comparing reconstructed RSP values against ground truth data for various tissue-equivalent inserts, while integral doses were estimated for a human head geometry using a Shepp-Logan-like phantom.Main results. All investigated particle modalities demonstrated a significant dose reduction compared to conventional x-ray CT protocols (which are approximately 40 mGy). The estimated imaging doses weremGy for protons,mGy for helium ions, andmGy for carbon ions. In terms of accuracy, carbon-ion imaging achieved promising accuracy for soft-tissue materials (mean absolute error). Helium ions offered a balanced performance with sub-errors for most materials and a dose burden significantly lower than carbon ions. Protons exhibited the widest range of RSP deviations.Significance. Direct particle imagi",
+  "authors": [
+   "Jólesz Z",
+   "Bíró G",
+   "Papp G",
+   "Gábor Barnaföldi G"
+  ],
+  "affiliations": [
+   "Eötvös Loránd University, Institute of Physics and Astronomy, 1/A Pázmány Péter Sétány, H-1117 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 29-33 Konkoly-Thege Miklós út, H-1121 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Physics in medicine and biology",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1088/1361-6560/aeaf40",
+  "source": "Europe PMC",
+  "themes": [
+   "emg",
+   "imaging",
+   "medtech",
+   "materials"
+  ],
+  "startup_score": 55,
+  "startup_signals": [
+   "algorithm",
+   "platform",
+   "patient"
+  ],
+  "startup_hint": "Wearable play: EMG sensing + decoding could become a gesture / rehab product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1186/s41747-026-00763-6",
   "doi": "10.1186/s41747-026-00763-6",
   "title": "The AI implementation gap in trauma radiography: standalone versus discretionary AI-integrated fracture detection",
@@ -3363,6 +3398,34 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1021/acsphyschemau.6c00122",
+  "doi": "10.1021/acsphyschemau.6c00122",
+  "title": "Unraveling the Complex Hydrogen-Bonding and Solvation Patterns of Fructose Tautomers via Complementary AIMD and Classical MD Simulations",
+  "abstract": "Understanding the molecular-level hydration of fructose tautomers remains a challenge due to their rapid interconversion and structural complexity. A dual-scale approach was employed, combining long-time classical molecular dynamics (MD) and ab initio molecular dynamics (AIMD) to elucidate differences in the hydrogen-bonding networks of both pyranose and furanose tautomers with statistical and electronic accuracy. Our simulations highlight the inherent competition between intra- and intermolecular hydrogen bonds, driven by the limited number of hydroxyl donor and acceptor sites. Crucially, the formation of these internal bonds is driven by ring puckering in the flexible furanoses alongside the spatial orientation of the hydroxymethyl groups in both tautomer families. This structural interplay indirectly influences the entire intermolecular solvation shell, comprising both hydrophilic and hydrophobic regions. By correlating these competing intra- and intermolecular patterns with Bader charges and water dipole moments, we establish a quantitative electronic-structure basis for carbohydrate solvation. These insights provide a comprehensive atomistic framework that deepens our understanding of biologically relevant processes, such as recognition and docking efficiency within metabolic enzymes.",
+  "authors": [
+   "Bakó I",
+   "Pothoczki S"
+  ],
+  "affiliations": [
+   "HUN-REN Research Centre for Natural Sciences, Magyar tudósok körútja 2, Budapest H-1117, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Konkoly-Thege M. Út 29-33, Budapest H-1121, Hungary."
+  ],
+  "year": 2026,
+  "journal": "ACS physical chemistry Au",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1021/acsphyschemau.6c00122",
+  "source": "Europe PMC",
+  "themes": [
+   "neuro"
+  ],
+  "startup_score": 37,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1371/journal.pbio.3003600",
   "doi": "10.1371/journal.pbio.3003600",
   "title": "Human newborns form musical predictions based on rhythmic but not melodic structure",
@@ -3395,6 +3458,44 @@
   "startup_score": 35,
   "startup_signals": [],
   "startup_hint": "Neurotech play: method or device could seed a research tool or clinical spinout.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.ejps.2026.107620",
+  "doi": "10.1016/j.ejps.2026.107620",
+  "title": "Airway deposition of two fixed-dose triple combination pMDI drugs at different inhalation flow rates and insertion angles",
+  "abstract": "The objective of this study was to establish a robust experimental and computational framework for characterizing pressurized metered-dose inhaler (pMDI) plumes and quantifying regional deposition fractions of two triple-combination aerosol drugs, Trimbow® (BDP/GLY/FF) and Trixeo Aerosphere® (BUD/GLY/FF). Specifically, we investigated the influence of inhalation flow rate and inhaler insertion angle on whole-airway and regional drug deposition. To achieve this, laser-based measurement techniques were developed and coupled with advanced image-processing algorithms. Computational fluid and particle dynamics simulations, combined with analytical particle-tracking methods, were employed to model the fate of aerosol particles from inhalation to deposition or exhalation. Results demonstrated efficient lung deposition for both drugs across a wide range of inhalation flow rates. For BDP/GLY/FF, total lung deposition accounted for 32.1%, 39.8%, 41.2%, and 36.1% of the emitted dose at flow rates of 30, 60, 90, and 120 L/min, respectively. Corresponding deposition fractions for BUD/GLY/FF were 31.9%, 43.0%, 44.0%, and 38.9%. Regional analysis revealed that BDP/GLY/FF exhibited comparable deposition in the first eight bronchial generations (large bronchi) and in the distal airways. In contrast, BUD/GLY/FF showed higher deposition (4 to 6 times greater) in the large bronchi compared to deep",
+  "authors": [
+   "Farkas Á",
+   "Nagy A",
+   "Sánta B",
+   "Keglevich A",
+   "Nagy E",
+   "Kovács T",
+   "Horváth A"
+  ],
+  "affiliations": [
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary.",
+   "Chiesi Hungary Ltd., Dunavirág u. 2, 1138, Budapest, Hungary; Semmelweis University, Üllői út. 26, 1085, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary.",
+   "Institute for Energy Security and Environmental Safety, HUN-REN Centre for Energy Research, Konkoly Thege Miklós út. 29-33, 1121, Budapest, Hungary. Electronic address: farkas.arpad@ek.hun-ren.hu."
+  ],
+  "year": 2026,
+  "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.ejps.2026.107620",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech",
+   "drug-discovery"
+  ],
+  "startup_score": 35,
+  "startup_signals": [
+   "device",
+   "algorithm",
+   "framework"
+  ],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
   "budapest_link": "strong"
  },
  {
@@ -3967,6 +4068,33 @@
    "dataset"
   ],
   "startup_hint": "Software play: model/pipeline could be productised as an API or vertical SaaS.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/e28040404",
+  "doi": "10.3390/e28040404",
+  "title": "Antiunitary Symmetry in Non-Hermitian Dissipative Dynamics and Neutron Scattering",
+  "abstract": "Symmetry transformations are defined by operators in quantum mechanics that preserve the modulus of the scalar product between Hilbert space vectors. According to Wigner's theorem, any such transformation is represented by either a unitary linear operator or an antiunitary (isometric conjugate-linear) operator. Although antiunitary symmetries-most notably time reversal and charge conjugation-are encountered less frequently than unitary ones, they are fundamental to the description of non-conservative and reversible systems. The most frequently treated antiunitary operators are the involutive ones, called conjugations. Any antiunitary operator can be written as a product of a conjugation and a unitary operator. Considering general scattering problems defined by a scattering potential and separating conjugation from the symmetry operator, one can find the role of complex symmetric (in other words self-transpose) unitary operators in physical problems. This approach provides a robust framework for analyzing the role of non-Hermitian symmetries in wave scattering and dissipative dynamics. To demonstrate the practical applicability of these theoretical concepts, we analyze the case of polarized neutron reflectometry (PNR). We show that the scattering potential in PNR, comprising nuclear and magnetic terms, can satisfy the condition of being unitarily equivalent to its transpose, the",
+  "authors": [
+   "Deák L"
+  ],
+  "affiliations": [
+   "Department of Natural Science, Ludovika University of Public Service, 1083 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1121 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Entropy (Basel, Switzerland)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/e28040404",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 33,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
   "budapest_link": "strong"
  },
  {
@@ -5500,6 +5628,60 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1103/nly2-3zq3",
+  "doi": "10.1103/nly2-3zq3",
+  "title": "Solving models with generalized free fermions: Algebras and eigenstates",
+  "abstract": "We study quantum spin chains solvable via hidden free fermionic structures. We review the algebras behind such models, establishing connections to the mathematical literature of the so-called \"graph-Clifford\" or \"quasi-Clifford\" algebras. We also introduce the \"defining representation\" for such algebras, and show that this representation actually coincides with the terms of the Hamiltonian in two relevant models: the XY model and the \"free fermions in disguise\" model of Fendley. Afterwards we study a particular antisymmetric combination of commuting Hamiltonians; this is performed in a model-independent way. We show that for this combination there exists a reference state, and few-body eigenstates can be created by the fermionic operators. Concrete application is presented in the case of the \"free fermions in disguise\" model.",
+  "authors": [
+   "Fukai K",
+   "Pozsgay B",
+   "Vona I"
+  ],
+  "affiliations": [
+   "ELTE Eötvös Loránd University, MTA-ELTE \"Momentum\" Integrable Quantum Dynamics Research Group, 1053 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Holographic Quantum Field Theory Research Group, 1121 Budapest, Hungary.",
+   "RIKEN iTHEMS, Wako, Saitama 351-0198, Japan.",
+   "The University of Tokyo, Department of Physics, Graduate School of Science, 7-3-1, Hongo, Bunkyo-ku, Tokyo 113-0033, Japan."
+  ],
+  "year": 2026,
+  "journal": "Physical review. E",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1103/nly2-3zq3",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1088/1361-648x/ae5c50",
+  "doi": "10.1088/1361-648x/ae5c50",
+  "title": "From generating functions to the geometric Binder cumulant",
+  "abstract": "We present an overview of the role of generating functions in quantum mechanical contexts, mainly in the modern theory of polarization and in the study of quantum phase transitions. Generating functions enable the derivation of moments and cumulants, quantities which characterize the fluctuations of an underlying probability distribution. In all of the cases we review, the fluctuations are those of a quantum system. We show that the original formalism for geometric phases, in which a quantum system is taken around an adiabatic cycle, can be extended to the case when degeneracy points are encountered along the cycle (quasiadiabatic cycles). The essential tool for this extension is a generalized Bargmann invariant which plays the role of a generating function. From the cumulants generated this way one can form ratios according to the Binder cumulant scheme in statistical mechanics. Such geometric Binder cumulants are sensitive to gap closure, as such, they are useful in identifying metal-insulator transitions, localization, and quantum phase transitions. We present example calculations on simple model systems, whose localization properties are well known, to validate to approach. We also complement our geometric Binder cumulant calculations with results for the fidelity susceptibility, a quantity directly related to the quantum geometry of the parameter space.",
+  "authors": [
+   "Hetényi B"
+  ],
+  "affiliations": [
+   "Department of Theoretical Physics, Budapest University of Technology and Economics, Műegyetem rkp. 3, Budapest H-1111, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, PO Box 49, Budapest H-1525, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Journal of physics. Condensed matter : an Institute of Physics journal",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1088/1361-648x/ae5c50",
+  "source": "Europe PMC",
+  "themes": [
+   "quantum"
+  ],
+  "startup_score": 28,
+  "startup_signals": [],
+  "startup_hint": "Deep-tech play: sensing/compute IP — long horizon, high defensibility.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1038/s41434-025-00567-0",
   "doi": "10.1038/s41434-025-00567-0",
   "title": "Overcoming matrix effects in AAV neutralization assays with a constant serum concentration approach",
@@ -6260,6 +6442,188 @@
   "budapest_link": "strong"
  },
  {
+  "id": "10.1103/ygrm-2mn7",
+  "doi": "10.1103/ygrm-2mn7",
+  "title": "Plasmon-enhanced proton acceleration by extended planar resonant nanoantennas",
+  "abstract": "Using fully kinetic three-dimensional particle-in-cell (EPOCH) simulations, we investigate resonant planar nanoantenna configurations supporting localized surface plasmon resonances in hydrogen-rich media under irradiation by 795 nm femtosecond laser pulses with intensities of 10^{17}-10^{19} W/cm^{2}. The study compares higher-order resonant dipoles with coupled planar nanoantenna configurations, including double-dipole and double-Yagi structures. We show that extended resonant nanoantennas support higher-order longitudinal modes with multiple field hot spots, markedly longer plasmon lifetimes, and enhanced absorptivity compared with fundamental λ/2 dipoles. Close-pair 3/2 λ double dipoles sustain resonance for almost the entire pulse duration, yielding proton energies of approximately 0.28 MeV. Among the planar configurations investigated, double-Yagi nanoantennas provide the strongest near-field localization and the highest proton energies, exceeding 0.5 MeV. Coupled nanoantenna configurations sustain plasmon resonances for a substantially larger fraction of the laser pulse, even under strong irradiation, increasing proton energies by approximately two to three orders of magnitude compared with undoped media. At laser intensities above approximately 10^{18} W/cm^{2}, rapid electron depletion suppresses the plasmon resonance and limits further ion-energy gain, highlighting th",
+  "authors": [
+   "Zsukovszki K",
+   "Papp I",
+   "Csernai LP"
+  ],
+  "affiliations": [
+   "Csernai Consult Bergen, Bergen, Norway.",
+   "Frankfurt Institute for Advanced Studies, Frankfurt am Main, Germany.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, NAPLIFE, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Physical review. E",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1103/ygrm-2mn7",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1364/oe.605006",
+  "doi": "10.1364/oe.605006",
+  "title": "Thermally assisted ultrafast damage in femtosecond laser mirrors",
+  "abstract": "Femtosecond laser-induced damage in metals is an important aspect for ultrafast optical systems in which broadband optical response and damage resistance must be satisfied simultaneously. Here, we use an advanced three-temperature model (3TM) to describe the coupled dynamics of the thermalized electron subsystem, the lattice, and the non-thermal electron population, enabling a comprehensive description of thermally assisted femtosecond laser-induced damage in metals. To validate this model, we measured the laser-induced damage threshold (LIDT) of silver and gold mirrors across an ultrabroad spectral range from 268 to 1030 nm. The measured thresholds generally increase with wavelength for all investigated mirrors, and this wavelength-dependent behavior is reproduced well by our 3TM. The agreement between experiment and calculation indicates that the observed LIDT trends can be best described within a 3TM framework that accounts for nonequilibrium carrier dynamics, pointing out the thermally assisted nature of ultrafast damage in metals.",
+  "authors": [
+   "Inger Á",
+   "Pápa Z",
+   "Gera A",
+   "Rácz P",
+   "Dombi P"
+  ],
+  "affiliations": [
+   "Doctoral School on Materials Sciences and Technologies, Óbuda University, 1081 Budapest, Hungary.",
+   "ELI ALPS, ELI-HUN Nonprofit Ltd., 6728 Szeged, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, 1121 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Optics express",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1364/oe.605006",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1103/7jsh-bbdb",
+  "doi": "10.1103/7jsh-bbdb",
+  "title": "Generalized Theory of Domain-Wall Width in Multisublattice Heisenberg Magnets",
+  "abstract": "We propose a general expression for the domain-wall width in generic multisublattice Heisenberg magnets with collinear order and uniaxial anisotropy, applicable to ferro-, antiferro-, and ferrimagnetic orders. The result follows from an exact connection between the domain-wall profile and the long-wavelength spin-wave dispersion, yielding a unified framework for describing magnetic textures across distinct ordering types. The predictions show excellent quantitative agreement with large-scale atomistic spin dynamics simulations over a broad range of exchange and anisotropy values and multisublattice spin structures, including three-dimensional rock-salt-type magnets and two-dimensional honeycomb and kagome ferromagnets. Moreover, we establish a general microscopic foundation for the temperature dependence of the domain-wall width. Our approach offers a powerful tool for understanding domain-wall profiles in complex spin systems.",
+  "authors": [
+   "Lendínez JM",
+   "Yanguas M",
+   "Griepe T",
+   "Saur M",
+   "Otxoa RM",
+   "Rózsa L",
+   "Atxitia U"
+  ],
+  "affiliations": [
+   "Budapest University of Technology and Economics, Department of Theoretical Physics, Műegyetem rakpart 3, H-1111 Budapest, Hungary.",
+   "HUN-REN Wigner Research Centre for Physics, Department of Theoretical Solid State Physics, Institute of Solid State Physics and Optics, H-1525 Budapest, Hungary.",
+   "Hitachi Cambridge Laboratory, J. J. Thomson Avenue, Cambridge CB3 0HE, United Kingdom.",
+   "Instituto de Ciencia de Materiales de Madrid, CSIC, Cantoblanco, 28049 Madrid, Spain."
+  ],
+  "year": 2026,
+  "journal": "Physical review letters",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1103/7jsh-bbdb",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "framework"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/adma.75599",
+  "doi": "10.1002/adma.75599",
+  "title": "Highly Efficient Functionalization of hBN With Lithium Oxalate: A Multifunctional Platform for Composites, Ion Transport, and Spin Labeling",
+  "abstract": "Multifunctional solid-state materials are crucial for enabling safer and simpler lithium battery architectures. Here we report a scalable, solvent-free mechanochemical strategy to overcome the chemical inertness of hexagonal boron nitride and produce Li2(BN)6C2O4 (LBNCO), a lithium-rich boron nitride nanostructure. High-energy milling simultaneously exfoliates hBN and induces robust covalent oxalate functionalization, yielding a nanocrystalline lamellar compound with intrinsically incorporated lithium. LBNCO exhibits Li+ ionic conductivity, electronic insulation, and thermal stability exceeding 350∘C . Additional mechanochemical processing enables further lithium enrichment without compromising chemical stability, allowing tunable ionic conductivity. By integrating ion transport, mechanical robustness, and thermal stability within a single material, LBNCO establishes a new platform for solid-state lithium batteries and related technologies.",
+  "authors": [
+   "Márkus BG",
+   "Nyáry A",
+   "Beke D",
+   "Vajtai L",
+   "Radhakrishnan S",
+   "Tatagari VR",
+   "McIntosh BJ",
+   "Saleem A",
+   "Chen C",
+   "Zsirka B",
+   "Teferi MY",
+   "Niklas J",
+   "Poluektov OG",
+   "Bloom ID",
+   "Dogan F",
+   "Kovács M",
+   "Simon F",
+   "Szalontai G",
+   "Shaw L",
+   "Forró L",
+   "Németh K"
+  ],
+  "affiliations": [
+   "Chemical Sciences and Engineering Division, Argonne National Laboratory, Lemont, Illinois, USA.",
+   "Department of Physics, Institute of Physics, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Mechanical, Materials and Aerospace Engineering Department, Illinois Institute of Technology, Chicago, Illinois, USA."
+  ],
+  "year": 2026,
+  "journal": "Advanced materials (Deerfield Beach, Fla.)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/adma.75599",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "platform"
+  ],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/nap2.70154",
+  "doi": "10.1002/nap2.70154",
+  "title": "Chiral Light-Matter Interaction for Controlling Nanoplasmonic Fields",
+  "abstract": "The dichroic response of plasmonic nanostructures shows great potential for controlling chiral light-matter interactions. This approach is also promising for all-optical switching using low-intensity optical beams. In this work, plasmonic circular dichroism is demonstrated using closely spaced gold nanoparticle dimers, exhibiting high near-field contrast under left-circularly polarized (LCP) and right-circularly polarized (RCP) illumination. Using scanning near-field optical microscopy (SNOM), the dichroic behavior of the dimers under LCP and RCP illumination is mapped, enabling hot spots to become cold spots with full optical control. More importantly, the eigenmode excitations and their contributions to the plasmonic chiroptical response are directly revealed, which enables the complete understanding of the chiral behavior in complex nanostructures. These findings are valuable for designing nanophotonic devices.",
+  "authors": [
+   "Tóth L",
+   "Budai J",
+   "Márton Z",
+   "Rácz P",
+   "Dombi P",
+   "Pápa Z"
+  ],
+  "affiliations": [
+   "ELI ALPS The Extreme Light Infrastructure ERIC Szeged Hungary.",
+   "HUN-REN Wigner Research Center for Physics Budapest Hungary.",
+   "University of Szeged Szeged Hungary."
+  ],
+  "year": 2026,
+  "journal": "Nanophotonics (Berlin, Germany)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/nap2.70154",
+  "source": "Europe PMC",
+  "themes": [
+   "imaging",
+   "materials"
+  ],
+  "startup_score": 25,
+  "startup_signals": [
+   "device"
+  ],
+  "startup_hint": "Imaging play: hardware/method could become a research-tool or diagnostics product.",
+  "budapest_link": "strong"
+ },
+ {
   "id": "10.1016/j.transproceed.2026.10.004",
   "doi": "10.1016/j.transproceed.2026.10.004",
   "title": "Vascular Anatomic Variations in Living Donor Kidney Transplantation: A Single Centre Experience",
@@ -6790,6 +7154,220 @@
   "journal": "Animal cognition",
   "cited_by": 0,
   "url": "https://doi.org/10.1007/s10071-026-02074-0",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1556/2060.2026.00958",
+  "doi": "10.1556/2060.2026.00958",
+  "title": "Indoor exercise and particulate matter: PM2.5 resuspension during the use of different gym equipment: A pilot study",
+  "abstract": "This study aimed to assess the elevation of PM2.5 concentrations during physical exercise by healthy adults using different gym equipment in a physiotherapy exercise room.Eight optical particle counters measured PM concentrations at head height in the physiotherapy exercise room, which was equipped with two stationary bicycles, an elliptic trainer, and a rowing machine. Measurements were performed before the exercises to obtain background particle concentrations and during medium intensity training. Four healthy volunteers (either men or women) exercised on two bicycles, one rowing machine and one elliptic trainer for 30 min, and the measurements were repeated on eight different days.The background PM2.5 concentrations varied from 2.28 ± 0.27 µg m-3 to 4.14 ± 0.25 µg m-3 before the training. The concentrations significantly increased when men exercised, by 3.42 ± 1.30 µg m-3 using a rowing machine and 3.50 ± 1.35 µg m-3 using a stationary bicycle, compared to the background at exercise intensities ranging from 53 to 96 W. For women, a smaller increase was observed (PM2.5 contribution increased between 1.17 ± 0.13 µg m-3 and 1.78 ± 0.69 µg m-3 at exercise intensities from 35 to 60 W).We investigated, for the first time, PM2.5 exposure levels among individuals performing medium intensity exercise in an indoor gym, broken down by gender and type of gym equipment. Using various gym",
+  "authors": [
+   "Kugler S",
+   "Kup KA",
+   "Erdélyi T",
+   "Varga JT",
+   "Török S",
+   "Nagy A",
+   "Müller V"
+  ],
+  "affiliations": [
+   "1Environmental Physics Department, HUN-REN Centre for Energy Research, Budapest, Hungary.",
+   "2Department of Pulmonology, Semmelweis University, Budapest, Hungary.",
+   "3Department of Photonics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Physiology international",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1556/2060.2026.00958",
+  "source": "Europe PMC",
+  "themes": [
+   "medtech"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Clinical play: needs validation + regulatory path, but clear buyer if it works.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1016/j.aca.2026.346183",
+  "doi": "10.1016/j.aca.2026.346183",
+  "title": "Alternative acidic medium to enhance atomic emission intensity in electrolyte cathode atmospheric glow discharges",
+  "abstract": "BackgroundA shortcoming of the electrolyte cathode atmospheric glow discharge optical emission spectrometry (ELCAD-OES) is the dependence of sensitivity on sample solution pH and acidic medium.ResultsAn ELCAD-OES system was studied in various acidifying media (HBr, HCl, HNO3, H2SO4) to compare atomic emission intensities and improve limit of detection (LOD) of selected environmentally relevant elements (Cd, Cu, Hg, Ni, Pb, Zn). HBr-acidified medium increased the emission intensity by 1.5-2.1-fold (standards) and 1.3-1.4-fold (diluted seawater), compared to the other acids studied, thus it was optimized for sample pH, flow rate, plasma current and observation height. Calibration curves were linear up to 90-120 mg/L. LODs ranged from 0.14 mg/L (Hg) to 1.2 mg/L (Pb) at a plasma current of 80 mA. ELCAD-OES results for Cu and Zn in dietary supplements showed good agreement with those observed with flame AAS. Recoveries ranged between 87 and 113%. The ELCAD model was examined for MX-type (mono)oxides and halides of the analytes by considering bond polarizability alongside atomic line intensity ratios determined with different acidic media. The peaks of the vertical analyte profiles of the plasma depended on metal polarizability. Plasma operation with HBr-acidified solution is characterized by a higher total evaporation point, cathode fall voltage, and increased H concentration, compa",
+  "authors": [
+   "Csontos D",
+   "Medve M",
+   "Kuntár Á",
+   "Bencs L"
+  ],
+  "affiliations": [
+   "Photonics Department, Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest, H-1525, Hungary.",
+   "Photonics Department, Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, P.O. Box 49, Budapest, H-1525, Hungary. Electronic address: bencs.laszlo@wigner.hun-ren.hu."
+  ],
+  "year": 2026,
+  "journal": "Analytica chimica acta",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1016/j.aca.2026.346183",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/lsm.70175",
+  "doi": "10.1002/lsm.70175",
+  "title": "Finite Element Modeling of Aqueous Outflow and Trabeculotomy in Glaucomatous Eyes With Resistive and Segmented Schlemm's Canal",
+  "abstract": "ObjectivesA novel open-angle glaucoma treatment procedure, femtosecond laser image-guided high-precision trabeculotomy (FLIGHT), non-invasively creates aqueous humor (AH) drainage channels from the anterior chamber (AC) to Schlemm's canal (SC) through the trabecular meshwork (TM). The channels decrease AH outflow resistance, thus decreasing intraocular pressure (IOP). The effect of the procedure greatly depends on the condition of the SC segment where the drainage channel ends. The purpose of this study was to develop a 3D finite element model (FEM) of the FLIGHT procedure in the case of resistive flow of the AH in the SC, including cases of segmental flow resulting from blocked or collapsed segments of the SC.MethodsWe adopted the 3D FEM of the intact glaucomatous eye, including drainage system parameters, from our previous paper to simulate the FLIGHT treatment in eyes with resistive and segmental flow in the SC. The TM, SC and collector channels (CCs) were modeled as porous materials, with assigned permeability, to approximate the outflow resistance found in these tissues in-vivo. The permeability of segments of the SC was varied to model resistive and segmental flow within the SC. The FLIGHT treatment was simulated by removing block-like pieces of the TM to create channels that connected the AC to the SC. The size and locations of collapsed segments of SC in the FEM were va",
+  "authors": [
+   "Djotyan GP",
+   "Mikula ER",
+   "Juhasz T"
+  ],
+  "affiliations": [
+   "Department of Ophthalmology, University of California, Irvine, Irvine, California, USA.",
+   "HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "ViaLase Inc., Aliso Viejo, California, USA."
+  ],
+  "year": 2026,
+  "journal": "Lasers in surgery and medicine",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/lsm.70175",
+  "source": "Europe PMC",
+  "themes": [
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Materials play: process/material IP with industrial licensing potential.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1063/5.0320535",
+  "doi": "10.1063/5.0320535",
+  "title": "Trajectory excited-state dynamics study of pyrazine: Assessment of potential energy surfaces and simulation of picosecond timescales",
+  "abstract": "The femtosecond and picosecond excited-state dynamics of pyrazine are studied using full-dimensional trajectory surface hopping (TSH) dynamics simulations. We assess how different types of potential energy surfaces (PESs) influence the simulated dynamics; these include on-the-fly potentials vs those obtained by the linear vibronic coupling (LVC) model, calculated by multistate multiconfigurational perturbation theory (MS-CASPT2) and time-dependent density functional theory (TD-DFT) as well as machine-learning (ML) PESs. We find that MS-CASPT2 delivers a reliable excited-state description utilizing on-the-fly and LVC PESs for short (fs) and long (ps) timescales, respectively. TD-DFT (B3LYP) provides qualitatively accurate dynamics for short timescales but is unable to account for the coupling with the ground state and is even qualitatively wrong for longer timescales (i.e., failing to account for the internal conversion to the ground state). We observe and rationalize the oscillations (with a period of ∼40 fs) in the populations of 1B3u(nπ*) and 1Au(nπ*) excited states. Both MS-CASPT2- and TD-DFT-based TSH simulations identify significant singlet-triplet intersystem crossing (ISC) on picosecond timescales (∼10 ps). With our simulations, we established the excited-state mechanism for both the internal conversion to the singlet ground state and singlet-triplet ISC that involves th",
+  "authors": [
+   "Buzsáki D",
+   "Mandal S",
+   "Pápai M"
+  ],
+  "affiliations": [
+   "HUN-REN Wigner Research Centre for Physics, P.O. Box 49, H-1525 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "The Journal of chemical physics",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1063/5.0320535",
+  "source": "Europe PMC",
+  "themes": [
+   "general"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Scout note: interesting science — watch the lab for follow-on translational work.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.1002/advs.77907",
+  "doi": "10.1002/advs.77907",
+  "title": "Shear-Mode Direct Piezoelectric Response of Ferroelectric Nematic Liquid Crystals",
+  "abstract": "Piezoelectricity (linear coupling between mechanical deformation and electric signal) was originally observed only in solid crystals. Recently, it was discovered that liquid ferroelectric nematic liquid crystals are also piezoelectric. However, so far only their converse piezoelectric signals (applied voltage-induced mechanical deformation) were measured quantitatively. In this work, we have carried out periodic shear-induced electric current and oscillatory rheology measurements on the two archetypic ferroelectric nematic compounds, RM734 and DIO. From temperature, frequency and strain dependent results of the first and second harmonic current signals together with the results from oscillatory rheometry, we were able to quantitatively determine the shear-mode direct piezoelectric coupling constants. These values are similar for both materials and are compared to results of previous converse piezoelectric measurements. We propose a physical mechanism in which the flow alignment of ferroelectric polarization leads to the direct piezoelectric response.",
+  "authors": [
+   "Salamon P",
+   "Máthé MT",
+   "Nishikawa H",
+   "Araoka F",
+   "Jákli A"
+  ],
+  "affiliations": [
+   "Department of Physics, Kent State University, Kent, Ohio, USA.",
+   "Institute For Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary.",
+   "Materials Sciences Graduate Program and Advanced Materials and Liquid Crystal Institute, Kent State University, Kent, Ohio, USA.",
+   "RIKEN Center for Emergent Matter Science, Saitama, Japan."
+  ],
+  "year": 2026,
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "cited_by": 0,
+  "url": "https://doi.org/10.1002/advs.77907",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3389/fvets.2026.1874230",
+  "doi": "10.3389/fvets.2026.1874230",
+  "title": "Optimizing ovulation synchronization in Holstein heifers: implementing a half-dose GnRH analogue (Buserelin Acetate) in a nanofabricated form within the ovsynch protocol to enhance the ovarian activity and reproductive performance outcomes",
+  "abstract": "IntroductionThe objective of this study was to evaluate the efficacy of a nanofabricated formulation of gonadotropin-releasing hormone analogue, buserelin acetate (GnRH-BA), conjugated with chitosan nanoparticles (CH-NPs) as a nanocarrier. The resulting nano-GnRH-BA formulation was incorporated into the Ovsynch (OVS) protocol at a 50% reduced dose to improve ovulation synchronization and reproductive performance in dairy heifers.MethodsCH-NPs and nano-GnRH-BA were synthesized via the ionic gelation method. Key characteristics, including particle shape, size, Polydispersity Index (PdI), and drug-loading efficiency (DLE%), were evaluated. A total of 210 Holstein-Friesian heifers were assigned to either a standard OVS (n = 82) or nano-OVS (n = 128) protocol. Ovarian dynamics were monitored on days 0 (baseline), 9 (before the second GnRH administration), and 27 post-inseminations (post-AI) during the protocol. Reproductive parameters, including estrus induction rate (EIR), first conception rate (FCR), and pregnancy loss (PL), were also recorded. Additionally, the association between ovarian activity and FCR was analyzed.ResultsBaseline ovarian activity (day 0) was similar between groups. By day 9, heifers subjected to nano-OVS exhibited improved follicular development, with larger preovulatory follicles (18.9 ± 1.4 mm) than those subjected to the standard OVS group (16.8 ± 1.3 mm; ",
+  "authors": [
+   "Hassanein EM",
+   "Szenci O",
+   "Angi R",
+   "Lipathy I",
+   "Sánta A",
+   "Vajna M",
+   "Péter L",
+   "Niczinger NA",
+   "Kállai N",
+   "Antal I",
+   "Balogh GT",
+   "Szelényi Z"
+  ],
+  "affiliations": [
+   "Center for Pharmacology and Drug Research and Development, Semmelweis University, Budapest, Hungary.",
+   "Department of Animal and Fish Production, Faculty of Agriculture, Alexandria University, Alexandria, Egypt.",
+   "Department of Chemical and Environmental Process Engineering, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Budapest, Hungary.",
+   "Department of Obstetrics and Food Animal Medicine Clinic, University of Veterinary Medicine Budapest, Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Frontiers in veterinary science",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3389/fvets.2026.1874230",
+  "source": "Europe PMC",
+  "themes": [
+   "drug-discovery",
+   "materials"
+  ],
+  "startup_score": 20,
+  "startup_signals": [],
+  "startup_hint": "Bio play: platform/compound angle — partner with pharma rather than solo.",
+  "budapest_link": "strong"
+ },
+ {
+  "id": "10.3390/mi17080887",
+  "doi": "10.3390/mi17080887",
+  "title": "Numerical Design of Plasmonic Structure Integrated Superconducting Nanowire Single-Photon Detector Constructed with BSCCO Patterns",
+  "abstract": "Superconducting nanowire single-photon detectors (SNSPDs) were numerically designed by integrating periodic plasmonic structures onto hBN-protected superconducting BSCCO patterns to enhance absorptance. The numerical investigation of optimized nanocavity array (NCAI) and nanocavity trench array (NCTAI) SNSPDs has revealed that more than one-order-of-magnitude higher absorptance can be achieved at perpendicular incidence, compared to the corresponding meandered BSCCO pattern in a simple resonant optical cavity. The presented SNSPD designs are considerably improved via first and third quarter wavelength nanocavity resonances, as evidenced by the near-field maps and validated by the standard retrieval method. Although the NCAI-SNSPD exhibits a slightly larger absorptance, the NCTAI-SNSPD remains potentially competitive due to its smaller filling factor, which may be beneficial for reduced charge-crowding effect.",
+  "authors": [
+   "Szenes A",
+   "Pothorcki L",
+   "Bánhelyi B",
+   "Csete M"
+  ],
+  "affiliations": [
+   "Department of Computational Optimization, University of Szeged, Árpád tér 2, 6720 Szeged, Hungary.",
+   "Department of Optics and Quantum Electronics, University of Szeged, Dóm tér 9, 6720 Szeged, Hungary.",
+   "HUN-REN Wigner Research Center of Physics, Konkoly-Thege Miklós út 29-33, 1121 Budapest, Hungary."
+  ],
+  "year": 2026,
+  "journal": "Micromachines",
+  "cited_by": 0,
+  "url": "https://doi.org/10.3390/mi17080887",
   "source": "Europe PMC",
   "themes": [
    "general"
