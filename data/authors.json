@@ -6050,7 +6050,9 @@
    "medtech",
    "drug-discovery"
   ],
-  "total_cited_in_set": 56
+  "total_cited_in_set": 56,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Fehérvári P",
@@ -6116,7 +6118,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 29,
+  "s2_citation_count": 168,
+  "s2_checked": true
  },
  {
   "name": "Venkatraghavan V",
@@ -6148,7 +6153,10 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_paper_count": 54,
+  "s2_citation_count": 1158,
+  "s2_checked": true
  },
  {
   "name": "Bourgeat P",
@@ -6180,7 +6188,9 @@
    "medtech",
    "materials"
   ],
-  "total_cited_in_set": 6
+  "total_cited_in_set": 6,
+  "s2_checked": true,
+  "s2_error": "HTTP Error 429: "
  },
  {
   "name": "Durrleman S",
